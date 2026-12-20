@@ -60,6 +60,11 @@
         "farmhouse winter snow",
         "rural house winter",
         "cabin in winter"
+      ],
+      "phases": [
+        "24h",
+        "d2-3",
+        "d4-7"
       ]
     },
     {
@@ -122,12 +127,196 @@
         "carbon-monoxide",
         "fire-safety",
         "hypothermia",
-        "layering"
+        "layering",
+        "heating-one-room",
+        "wood-stove-chimney",
+        "frozen-pipes"
       ],
       "photoQuery": [
         "category:Wood-burning stoves",
         "wood stove",
         "firewood stack"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "heating-one-room",
+      "title": "Heating and insulating one room",
+      "summary": "Without central heat, close off the rest of the house and keep one small room warm, with everyone in it.",
+      "tags": [
+        "heating",
+        "warm room",
+        "insulate",
+        "no heat",
+        "passive solar",
+        "winter outage",
+        "blankets"
+      ],
+      "problems": [
+        "house is cold",
+        "no heat",
+        "power outage",
+        "winter outage"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Choose a small room on the sunny south side, ideally with few windows and away from outside walls, and not the basement unless it is the warmest.",
+        "Close doors to other rooms. Hang blankets over doorways and stuff towels along the bottom of doors.",
+        "Cover windows with blankets, bubble wrap, foam board or cardboard at night. Open curtains on sunny south windows in the day to let the sun in, and close them at sunset.",
+        "Put rugs, foam or cardboard on the floor.",
+        "Put everyone in the one room. Each person gives off about as much heat as a 100 W bulb.",
+        "Build a tent or blanket fort over a bed, or sleep together in sleeping bags, and wear hats and layers indoors.",
+        "Heat only with safe heat: a properly installed wood stove or fireplace insert, or an indoor-rated heater used exactly as the label says, with a CO alarm."
+      ],
+      "warnings": [
+        "Never use barbecues, camp stoves, outdoor propane heaters or generators indoors, or the oven to heat a room. They cause deadly carbon monoxide.",
+        "Candles cause many house fires in outages. Use battery lights instead."
+      ],
+      "related": [
+        "rural-heat",
+        "carbon-monoxide",
+        "frozen-pipes",
+        "wood-stove-chimney",
+        "power-outage-home"
+      ],
+      "photoQuery": [
+        "blanket over doorway insulation",
+        "window insulation film",
+        "family blankets winter"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "wood-stove-chimney",
+      "title": "Wood stoves, chimneys and firewood",
+      "summary": "A certified wood stove is the most reliable heat without gas or power, but chimney fires and carbon monoxide are real dangers. Plan your firewood a year ahead.",
+      "tags": [
+        "wood stove",
+        "chimney",
+        "chimney fire",
+        "creosote",
+        "firewood",
+        "cord",
+        "seasoned wood"
+      ],
+      "problems": [
+        "heat with wood",
+        "chimney fire",
+        "how much firewood"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Have the stove and chimney installed to code, and inspected and swept at least once a year (more often with heavy use).",
+        "Burn only dry, seasoned firewood (split and stacked for 6 to 12 months, with cracks on the ends). Wet wood makes creosote, which causes chimney fires.",
+        "Burn small, hot fires rather than a smouldering fire with the air shut down.",
+        "Keep 1 metre clear around the stove. Use a metal ash bucket with a lid, kept outside on bare ground or concrete; ashes stay hot for days.",
+        "Have a CO alarm and a smoke alarm in the room, and an ABC fire extinguisher nearby.",
+        "Never burn garbage, plastic, painted or treated wood, or use gasoline to start a fire."
+      ],
+      "sections": [
+        {
+          "heading": "How much firewood",
+          "list": [
+            "A full cord is a stack 1.2 m × 1.2 m × 2.4 m (4 × 4 × 8 feet).",
+            "Heating a whole house all winter in Southern Ontario can take 3 to 6 full cords. Heating one or two rooms for an emergency winter, 1 to 2 cords.",
+            "Hardwoods (maple, oak, ash, beech, birch) give much more heat per cord than softwoods (pine, spruce, poplar).",
+            "Store it off the ground and covered on top, with the sides open to the wind."
+          ]
+        },
+        {
+          "heading": "Chimney fire",
+          "list": [
+            "Signs: a loud roaring sound, sparks or flames from the top of the chimney, the pipe glowing red or hot.",
+            "Close the stove's air controls and door, get everyone out, and call 911.",
+            "Don't use the stove again until the chimney has been inspected."
+          ]
+        }
+      ],
+      "related": [
+        "rural-heat",
+        "heating-one-room",
+        "carbon-monoxide",
+        "house-fire",
+        "fire-safety"
+      ],
+      "photoQuery": [
+        "wood stove",
+        "firewood stack",
+        "chimney sweep"
+      ],
+      "phases": [
+        "before",
+        "d2-3",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "frozen-pipes",
+      "title": "Preventing and thawing frozen pipes",
+      "summary": "In a winter outage, pipes in an unheated house freeze and burst. Drain them or keep a trickle running, and thaw them slowly.",
+      "tags": [
+        "frozen pipes",
+        "burst pipe",
+        "drain plumbing",
+        "winterize",
+        "thaw pipes"
+      ],
+      "problems": [
+        "pipes frozen",
+        "pipe burst",
+        "house is cold",
+        "winter outage"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "If the house will drop below freezing for long, shut off the main water valve and drain the pipes: open all taps, starting upstairs, and flush toilets.",
+        "Drain the hot-water tank if it will freeze (turn off its power or gas first).",
+        "Pour a little RV (non-toxic) antifreeze into sink traps, toilet bowls and floor drains.",
+        "If you are keeping the water on, let taps on outside walls drip and open cabinet doors under sinks.",
+        "To thaw a frozen pipe: open the tap, then warm the pipe with a hair dryer, warm towels or a heating pad, working from the tap end back.",
+        "If a pipe bursts, shut the main valve at once."
+      ],
+      "warnings": [
+        "Never use an open flame or torch to thaw pipes. It starts fires."
+      ],
+      "related": [
+        "heating-one-room",
+        "rural-heat",
+        "power-outage-home"
+      ],
+      "photoQuery": [
+        "frozen pipe",
+        "pipe insulation",
+        "main water shut off valve"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -185,6 +374,11 @@
         "category:Hand pumps",
         "hand water pump well",
         "old hand pump"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -241,12 +435,20 @@
         "improvised-fishing",
         "small-game-snares",
         "foraging-rules",
-        "cold-storage-root-cellar"
+        "cold-storage-root-cellar",
+        "garden-calories",
+        "poultry-small-livestock",
+        "pressure-canning"
       ],
       "photoQuery": [
         "category:Chickens",
         "backyard chickens",
         "chicken coop farm"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3",
+        "m3+"
       ]
     },
     {
@@ -305,6 +507,11 @@
         "category:Oil lamps",
         "oil lamp",
         "cast iron cooking wood stove"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
       ]
     }
   ]

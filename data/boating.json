@@ -49,6 +49,9 @@
         "canoeists wearing life jackets",
         "kayak life jacket lake",
         "canoe lake"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -96,6 +99,9 @@
         "capsized canoe",
         "overturned canoe in water",
         "capsized kayak"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -139,6 +145,9 @@
         "man overboard drill",
         "person in water lifebuoy rescue",
         "lifebuoy ring boat"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -213,6 +222,9 @@
         "small sailboat dinghy sailing",
         "sailing dinghy lake",
         "sailboat lake"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -261,6 +273,9 @@
         "red green channel marker buoy",
         "lateral buoy",
         "navigation buoy"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -303,6 +318,9 @@
         "storm clouds over lake boat",
         "thunderstorm over lake",
         "rough water lake storm"
+      ],
+      "phases": [
+        "24h"
       ]
     }
   ]

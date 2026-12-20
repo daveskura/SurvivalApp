@@ -46,6 +46,9 @@
         "car submerged water",
         "car in river flood",
         "car under water"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -110,6 +113,9 @@
         "flooded road",
         "flash flood",
         "flood water street"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -165,6 +171,9 @@
         "landslide British Columbia",
         "landslide road",
         "mudslide"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -220,6 +229,9 @@
         "avalanche",
         "avalanche slope",
         "avalanche debris"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -260,6 +272,9 @@
         "overturned car",
         "car rollover",
         "rolled car accident"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -298,6 +313,9 @@
         "tire blowout",
         "burst tyre",
         "flat tire"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -343,6 +361,9 @@
         "car stuck snow",
         "car stuck in snow",
         "car stuck mud"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -401,6 +422,10 @@
         "sutures wound",
         "skin stitches",
         "butterfly stitches wound"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -457,6 +482,10 @@
         "aspirin tablets",
         "aspirin",
         "chest pain"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -497,6 +526,9 @@
         "abdominal thrusts chair",
         "Heimlich maneuver",
         "choking"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -540,6 +572,9 @@
         "hazmat team",
         "chemical spill",
         "hazmat suit"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -583,6 +618,10 @@
         "fallout shelter sign",
         "radiation warning sign",
         "Geiger counter"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -638,6 +677,11 @@
         "hand washing soap",
         "face mask pandemic",
         "hand washing"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -681,6 +725,10 @@
         "cairn trail",
         "trail cairn",
         "trail marker"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -788,6 +836,9 @@
         "water heater tank",
         "hot water tank",
         "water heater"
+      ],
+      "phases": [
+        "d2-3"
       ]
     },
     {
@@ -844,6 +895,9 @@
         "downed power line",
         "fallen power lines ice storm",
         "power line down"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -886,6 +940,9 @@
         "elevator doors",
         "elevator emergency button",
         "elevator"
+      ],
+      "phases": [
+        "24h"
       ]
     }
   ]

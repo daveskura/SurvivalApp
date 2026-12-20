@@ -64,6 +64,10 @@
         "category:Jerrycans",
         "gasoline jerry can",
         "fuel can"
+      ],
+      "phases": [
+        "before",
+        "w2-4"
       ]
     },
     {
@@ -133,6 +137,10 @@
         "category:Wood gas",
         "wood gas car",
         "propane tank"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -179,6 +187,10 @@
         "category:Oil lamps",
         "olive oil lamp",
         "homemade oil lamp"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     }
   ]

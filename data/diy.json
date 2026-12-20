@@ -42,104 +42,10 @@
         "rocket stove cooking",
         "improvised rocket stove",
         "rocket stove"
-      ]
-    },
-    {
-      "id": "latrine-sanitation",
-      "title": "Toilets and sanitation without plumbing",
-      "summary": "Human waste spreads deadly diarrheal disease. Keep it away from water and food, and wash hands.",
-      "tags": [
-        "latrine",
-        "toilet",
-        "outhouse",
-        "bucket toilet",
-        "sanitation",
-        "sewage",
-        "cathole"
       ],
-      "problems": [
-        "toilet not working",
-        "no plumbing",
-        "where to go to the bathroom"
-      ],
-      "regions": [
-        "all"
-      ],
-      "seasons": [
-        "all"
-      ],
-      "priority": "high",
-      "sections": [
-        {
-          "heading": "At home when toilets don't flush",
-          "list": [
-            "If water is off but sewer works, flush by pouring a bucket of water (any grey water) quickly into the bowl.",
-            "If sewers are backed up, line the toilet or a bucket with two garbage bags. Cover each use with sawdust, ash, soil, or kitty litter. Tie off and store sealed bags away from living areas.",
-            "Two-bucket system: one for urine (can be diluted and poured onto soil away from water), one for solids with cover material."
-          ]
-        },
-        {
-          "heading": "Outdoors",
-          "list": [
-            "Cathole: dig 15 to 20 cm deep, at least 60 m (70 big steps) from water, trails and camp. Cover well.",
-            "Group latrine: a trench 30 cm wide, 60 to 90 cm deep, downhill and downwind of camp and water. Cover after each use with soil and ash. Fill in when 30 cm from the top.",
-            "Put a hand-washing station next to every toilet."
-          ]
-        }
-      ],
-      "warnings": [
-        "Never let waste near wells, streams or lakes.",
-        "Diarrhea spreads through hands. Washing with soap after the toilet and before food is one of the most life-saving habits in a disaster."
-      ],
-      "related": [
-        "handwashing-station",
-        "dehydration-diarrhea"
-      ],
-      "photoQuery": [
-        "category:Outhouses",
-        "category:Bucket toilets",
-        "pit latrine",
-        "outhouse wooden",
-        "composting toilet bucket"
-      ]
-    },
-    {
-      "id": "handwashing-station",
-      "title": "Hands-free washing station (tippy tap)",
-      "summary": "A jug on a stick lets people wash with very little water and without touching a dirty tap.",
-      "tags": [
-        "tippy tap",
-        "hand washing",
-        "hygiene",
-        "soap",
-        "jug"
-      ],
-      "problems": [
-        "wash hands without running water",
-        "hygiene"
-      ],
-      "regions": [
-        "all"
-      ],
-      "seasons": [
-        "all"
-      ],
-      "priority": "normal",
-      "steps": [
-        "Make a small hole near the top of a plastic jug's side, opposite the handle.",
-        "Hang the jug by its handle from a horizontal stick between two forked posts, so tipping it pours water from the hole.",
-        "Tie a string from the jug's neck to a foot-pedal stick on the ground. Stepping on it tips the jug.",
-        "Hang soap in a mesh bag or old stocking from the crossbar.",
-        "Put gravel underneath to soak up the water."
-      ],
-      "related": [
-        "latrine-sanitation",
-        "soap-making"
-      ],
-      "photoQuery": [
-        "tippy tap handwashing",
-        "tippy tap",
-        "handwashing station jerrycan"
+      "phases": [
+        "d2-3",
+        "d4-7"
       ]
     },
     {
@@ -183,6 +89,10 @@
         "homemade lye soap bars",
         "soap making",
         "homemade soap"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
       ]
     },
     {
@@ -236,6 +146,10 @@
         "root cellar",
         "root cellar door hillside",
         "potatoes stored cellar"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
       ]
     },
     {
@@ -278,6 +192,10 @@
         "charcoal kiln",
         "charcoal making pit",
         "lump charcoal"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -323,6 +241,10 @@
         "natural fibre cordage twisted",
         "bark cordage",
         "hand made rope plant fibre"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -360,6 +282,10 @@
         "traditional snowshoes",
         "wooden snowshoes",
         "snowshoes"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -399,6 +325,10 @@
         "improvised stretcher",
         "stretcher carry rescue",
         "rescue stretcher"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -456,6 +386,10 @@
         "vegetable garden raised beds",
         "backyard vegetable garden",
         "lettuce radish garden"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -505,6 +439,9 @@
         "newborn baby wrapped",
         "newborn baby skin to skin",
         "newborn baby"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -548,6 +485,10 @@
         "memorial candles flowers",
         "grave cross flowers",
         "cemetery"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
       ]
     }
   ]

@@ -43,6 +43,42 @@
         "cooler ice food",
         "cooler box food camping",
         "cold storage food"
+      ],
+      "sections": [
+        {
+          "heading": "Fridge and freezer after a power outage",
+          "list": [
+            "A closed fridge keeps food cold for about 4 hours.",
+            "A full closed freezer stays frozen for about 48 hours, a half-full one about 24 hours.",
+            "Keep a fridge thermometer in both. Fridge food is safe at 4°C or below; freezer food is safe if it still has ice crystals or is at 4°C or below.",
+            "Food that still has ice crystals or stayed at 4°C or below can be refrozen. Quality may drop, but it is safe."
+          ]
+        },
+        {
+          "heading": "Throw out if above 4°C for more than 2 hours",
+          "list": [
+            "Raw or cooked meat, poultry, fish and seafood, including deli meats and hot dogs.",
+            "Milk, cream, yogurt, soft cheeses and shredded cheese.",
+            "Eggs and egg dishes, custards and puddings.",
+            "Cooked leftovers, casseroles, soups, cooked pasta and rice, pizza.",
+            "Cut fruit and vegetables, cooked vegetables, bagged salads.",
+            "Opened baby formula, gravy, cream-based sauces and dressings.",
+            "Anything thawed that smells, looks slimy or has a strange colour. Never taste food to check."
+          ]
+        },
+        {
+          "heading": "Usually safe at room temperature for a while",
+          "list": [
+            "Hard cheeses (cheddar, parmesan), butter and margarine.",
+            "Whole raw fruits and vegetables.",
+            "Bread, muffins, peanut butter, jams, mustard, ketchup, pickles, vinegar dressings.",
+            "Opened hard sausages that were sold unrefrigerated."
+          ]
+        }
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -90,6 +126,248 @@
         "jerky drying rack",
         "dried fish racks",
         "drying meat"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
+    },
+    {
+      "id": "pressure-canning",
+      "title": "Canning food safely",
+      "summary": "Canning keeps food for a year or more without power, but low-acid foods canned wrongly can cause botulism, which can kill. Follow tested recipes exactly.",
+      "tags": [
+        "canning",
+        "pressure canning",
+        "water bath",
+        "preserving",
+        "jars",
+        "botulism",
+        "mason jars"
+      ],
+      "problems": [
+        "preserve food",
+        "store food without fridge",
+        "too much harvest"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Use only tested recipes from a reliable source (such as Bernardin, the jar maker in Canada, or the USDA canning guide). Don't change ingredients, jar sizes or times.",
+        "High-acid foods (most fruits, jams, pickles with enough vinegar, tomatoes with added lemon juice or citric acid) can be processed in a boiling-water canner.",
+        "Low-acid foods (vegetables, beans, meat, fish, soups) must be processed in a pressure canner. A boiling-water bath does not get hot enough to kill botulism spores.",
+        "Use proper canning jars with new lids each time. Check jars for chips.",
+        "Adjust for altitude as the recipe says. Above 300 m (1,000 ft), times or pressure increase.",
+        "After cooling, check each lid: it should be sucked down and not flex when pressed. Refrigerate and eat any jar that didn't seal.",
+        "Label with the date. Store cool, dark and dry, and use within a year for the best quality."
+      ],
+      "sections": [
+        {
+          "heading": "Throw out without tasting",
+          "list": [
+            "Bulging or leaking lids, or lids that pop up.",
+            "Spurting liquid or foam when opened, cloudy liquid, mould, or an off smell.",
+            "Put suspect jars in a sealed bag in the garbage. Wash surfaces with bleach solution."
+          ]
+        },
+        {
+          "heading": "Danger signs: botulism",
+          "list": [
+            "Within hours to days of eating: double or blurred vision, drooping eyelids, slurred speech, trouble swallowing, weakness spreading downward, and trouble breathing.",
+            "This is a medical emergency. It needs hospital care and an antitoxin. Get any help possible."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never can low-acid food in an oven, dishwasher or open kettle, or by just turning jars upside down. These methods are not safe."
+      ],
+      "related": [
+        "food-drying",
+        "fermentation",
+        "food-rotation",
+        "cold-storage-root-cellar"
+      ],
+      "photoQuery": [
+        "pressure canner jars",
+        "home canning jars",
+        "canning jars"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "fermentation",
+      "title": "Fermenting vegetables",
+      "summary": "Salt and time turn cabbage, cucumbers and other vegetables into sauerkraut and pickles that keep for months in a cool place, with no power or canning.",
+      "tags": [
+        "fermentation",
+        "sauerkraut",
+        "pickles",
+        "lacto-fermentation",
+        "kimchi",
+        "brine"
+      ],
+      "problems": [
+        "preserve food",
+        "store vegetables",
+        "too much harvest"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Shred or chop clean vegetables. Cabbage is the easiest to start with.",
+        "Weigh them and mix with 2% of their weight in non-iodized salt (20 g salt per 1 kg of cabbage). Squeeze and pound until juice comes out.",
+        "Pack tightly into a clean crock or jar so the vegetables sit under their own juice. Top up with brine (1 tablespoon salt per 2 cups water) if needed.",
+        "Keep the vegetables below the brine with a weight (a clean jar of water or a plate). Cover with a cloth or loose lid.",
+        "Leave at cool room temperature (15 to 22°C) for 1 to 4 weeks, tasting from about day 5. Skim any surface film.",
+        "Once sour enough, move it somewhere cold (a root cellar or near 4°C). It keeps for months."
+      ],
+      "sections": [
+        {
+          "heading": "Throw it out if",
+          "list": [
+            "It is slimy, pink or has fuzzy coloured mould (not just a thin white film on top).",
+            "It smells rotten rather than sour."
+          ]
+        }
+      ],
+      "related": [
+        "pressure-canning",
+        "cold-storage-root-cellar",
+        "food-rotation"
+      ],
+      "photoQuery": [
+        "sauerkraut crock",
+        "fermenting vegetables jars",
+        "sauerkraut"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "smoking-curing",
+      "title": "Smoking and salt-curing meat and fish",
+      "summary": "Salt draws out water and smoke adds protection, letting meat and fish keep for weeks or months. Done poorly, it can make people very sick.",
+      "tags": [
+        "smoking",
+        "curing",
+        "salt",
+        "jerky",
+        "smoked fish",
+        "smokehouse",
+        "brine"
+      ],
+      "problems": [
+        "preserve meat",
+        "preserve fish",
+        "store meat without fridge"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Start with fresh, cold, clean meat or fish. Cut it into thin strips (about 5 mm) or fillets.",
+        "Salt-cure: cover completely in salt, or soak in a strong brine (about 1 cup salt per 4 litres of water, enough to float a raw egg) for several hours to a day depending on thickness, kept cold.",
+        "Rinse, pat dry and let a tacky skin form in a cool, breezy place.",
+        "Hot-smoke (60 to 80°C inside the smoker) until fully cooked and dry: fish until it flakes, jerky until it bends and cracks but doesn't snap.",
+        "Use hardwoods (maple, apple, alder, hickory, birch). Not pine, spruce or treated wood.",
+        "Store cured, dried meat and fish cool and dry, wrapped in paper or cloth, and check often for mould or bad smells."
+      ],
+      "warnings": [
+        "Cold-smoking (below about 30°C) does not cook food and is risky without precise curing salts. Hot-smoke to be safe.",
+        "Bear and wild pork can carry trichinella, which smoking and drying don't reliably kill. Cook them fully."
+      ],
+      "related": [
+        "food-drying",
+        "pemmican",
+        "field-dressing",
+        "cleaning-fish"
+      ],
+      "photoQuery": [
+        "smoked fish rack",
+        "smokehouse",
+        "jerky drying"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
+    },
+    {
+      "id": "food-rotation",
+      "title": "Rotating and storing food for the long term",
+      "summary": "Store what you eat and eat what you store. Rotating stock keeps your supply fresh and avoids waste.",
+      "tags": [
+        "food rotation",
+        "food storage",
+        "pantry",
+        "first in first out",
+        "long term food",
+        "pests"
+      ],
+      "problems": [
+        "prepare",
+        "food storage",
+        "food going bad"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Buy extra of what you already eat, and put new items at the back of the shelf, older at the front (first in, first out).",
+        "Write the purchase date on cans and packages with a marker.",
+        "Store in a cool (10 to 15°C is ideal), dark, dry place. Heat shortens storage life a lot.",
+        "Keep grains, beans, flour and sugar in sealed food-grade buckets or glass jars to keep out moisture, insects and mice.",
+        "Check the store every few months: use up what is getting old and replace it.",
+        "Plan for cooking: stored beans and grains need water and fuel to cook."
+      ],
+      "sections": [
+        {
+          "heading": "How long things keep (cool and dry)",
+          "list": [
+            "White rice, dry beans, sugar, salt, honey: years, many over 10 when sealed.",
+            "Rolled oats, pasta, wheat berries: years when sealed.",
+            "Canned food: well past the best-before date while cans are not bulging, rusted through or dented on the seams.",
+            "Flour, brown rice, nuts, cooking oil: months; they go rancid. Freeze or rotate quickly.",
+            "Throw out bulging, leaking or badly dented cans."
+          ]
+        }
+      ],
+      "related": [
+        "prep-home-supplies",
+        "pressure-canning",
+        "cold-storage-root-cellar"
+      ],
+      "photoQuery": [
+        "pantry shelves food storage",
+        "food storage buckets",
+        "pantry"
+      ],
+      "phases": [
+        "before",
+        "m3+"
       ]
     },
     {
@@ -134,6 +412,10 @@
         "pemmican",
         "dried meat berries fat",
         "bison pemmican"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -176,6 +458,9 @@
         "camp stove cooking",
         "cooking over campfire pot",
         "camping stove"
+      ],
+      "phases": [
+        "d2-3"
       ]
     },
     {
@@ -214,6 +499,10 @@
         "bear hang food bag tree",
         "bear canister",
         "food cache bear"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
       ]
     }
   ]

@@ -4,7 +4,7 @@
     {
       "id": "medicinal-caution",
       "title": "Using plant remedies safely",
-      "summary": "Plant remedies can ease minor problems. They do not replace real medicine for serious illness or injury.",
+      "summary": "Plant remedies can ease minor problems like small cuts, itching or a sore throat. Most traditional uses are not proven by research, and no plant replaces real treatment for serious illness, infection or injury.",
       "tags": [
         "herbal",
         "remedy",
@@ -31,6 +31,15 @@
       ],
       "sections": [
         {
+          "heading": "Traditional use versus proven effect",
+          "list": [
+            "Most uses on these pages are traditional: people have used them for generations. That is valuable knowledge, but it does not prove a plant works or is safe for everyone.",
+            "A few have some scientific support (for example, willow bark contains salicin, related to aspirin). Strength varies greatly from plant to plant, so doses are uncertain.",
+            "Never use a plant instead of insulin, heart medicine, seizure medicine, antibiotics for a serious infection, or epinephrine for anaphylaxis.",
+            "Get real medical care for a high fever, spreading infection, chest pain, trouble breathing, a deep wound or anything getting worse."
+          ]
+        },
+        {
           "heading": "Basic preparations",
           "list": [
             "Tea (infusion): steep leaves or flowers in just-boiled water, covered, for 10 to 15 minutes.",
@@ -51,6 +60,10 @@
         "dried medicinal herbs",
         "herbal medicine",
         "medicinal plants"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -105,6 +118,10 @@
         "insect-stings",
         "wound-care",
         "yarrow"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -164,6 +181,10 @@
         "severe-bleeding",
         "water-hemlock",
         "poison-hemlock"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -220,6 +241,10 @@
         "willow bark",
         "Salix bark",
         "willow branch bark"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -270,6 +295,10 @@
       ],
       "photoQuery": [
         "category:Rubus idaeus (leaves)"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -318,6 +347,10 @@
       },
       "related": [
         "poison-ivy"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -371,6 +404,10 @@
         "spruce resin",
         "spruce pitch",
         "conifer resin bark"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -426,6 +463,10 @@
       ],
       "related": [
         "medicinal-caution"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -469,7 +510,11 @@
         "when": "Spring to fall",
         "lookalikes": []
       },
-      "related": []
+      "related": [],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
     },
     {
       "id": "usnea",
@@ -516,6 +561,10 @@
       "related": [
         "natural-tinder",
         "wound-care"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     }
   ]

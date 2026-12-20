@@ -59,6 +59,10 @@
         "wilderness survival shelter fire",
         "survival kit wilderness",
         "wilderness survival"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -104,6 +108,10 @@
         "hiker map compass forest",
         "lost hiker forest",
         "hiker forest trail"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -177,6 +185,9 @@
         "emergency preparedness kit",
         "72 hour emergency kit",
         "emergency kit supplies"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -294,6 +305,11 @@
             "Report damaged poles or wires; don't go near them."
           ]
         }
+      ],
+      "phases": [
+        "24h",
+        "d2-3",
+        "d4-7"
       ]
     },
     {
@@ -352,6 +368,11 @@
         "carbon monoxide detector",
         "CO alarm",
         "carbon monoxide alarm"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -399,6 +420,10 @@
         "car buried in snow",
         "car stuck snowstorm",
         "car snowstorm"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -478,6 +503,10 @@
         "house fire firefighters",
         "smoke alarm",
         "burning house"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -544,6 +573,9 @@
         "family emergency plan",
         "family preparedness",
         "emergency plan checklist"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -610,6 +642,9 @@
         "car emergency kit",
         "winter car kit",
         "roadside emergency kit"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -661,6 +696,10 @@
         "CPAP machine",
         "oxygen concentrator",
         "home oxygen tank"
+      ],
+      "phases": [
+        "before",
+        "24h"
       ]
     }
   ]

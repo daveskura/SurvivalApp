@@ -59,6 +59,10 @@
         "category:Vegetable gardens",
         "vegetable garden",
         "backyard vegetable garden"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -131,6 +135,10 @@
         "category:Spades",
         "garden tools",
         "spade hoe rake"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
       ]
     },
     {
@@ -193,18 +201,146 @@
           "list": [
             "Rhubarb, asparagus, raspberries, strawberries, haskap, saskatoons and apple trees bred for cold come back every year."
           ]
+        },
+        {
+          "heading": "Southern Ontario notes",
+          "list": [
+            "Last spring frost is usually early to mid May around Toronto and Mississauga, later inland and north. First fall frost usually comes in October.",
+            "That gives about 150 to 180 frost-free days: long enough for potatoes, winter squash, dry beans, corn and tomatoes.",
+            "Start tomatoes, peppers and squash indoors in spring, and plant out after the last frost.",
+            "Garlic is planted in October for harvest the next July.",
+            "Heavy clay soils are common. Add compost every year and use raised beds if drainage is poor."
+          ]
         }
       ],
       "related": [
         "garden-start-here",
         "garden-no-power",
         "cold-storage-root-cellar",
-        "growing-food-quickly"
+        "growing-food-quickly",
+        "garden-calories",
+        "garden-rotation-compost"
       ],
       "photoQuery": [
         "potato harvest",
         "harvested winter squash",
         "dry beans harvest"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "garden-calories",
+      "title": "Growing enough food: calories and space",
+      "summary": "Most vegetables give vitamins but few calories. To feed people, grow calorie crops like potatoes, squash, beans and corn, and expect to need a lot of space.",
+      "tags": [
+        "calories",
+        "garden size",
+        "staple crops",
+        "potatoes",
+        "beans",
+        "squash",
+        "corn",
+        "self-sufficiency"
+      ],
+      "problems": [
+        "grow enough food",
+        "feed my family",
+        "garden size",
+        "producing food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "An adult needs about 2,000 to 2,500 calories a day, about 800,000 to 900,000 a year.",
+        "Growing all of one adult's food takes roughly 300 to 1,000 m² depending on crops, soil, skill and season. Start smaller and grow toward it.",
+        "Put most of your space into calorie-dense crops that store well, and a smaller part into greens and vegetables for vitamins.",
+        "Plant for storage: potatoes, winter squash, dry beans and corn keep for months without power.",
+        "Keep records of what you planted and what you harvested. They help you plan next year."
+      ],
+      "sections": [
+        {
+          "heading": "Rough calories per square metre per season",
+          "list": [
+            "Potatoes: about 1,500 to 3,000.",
+            "Dry corn (flint or dent, for cornmeal): about 1,000 to 2,000.",
+            "Winter squash: about 800 to 1,500.",
+            "Dry beans: about 600 to 1,000, plus protein.",
+            "Sunflower seeds: about 600 to 1,200, plus fat.",
+            "Lettuce, tomatoes and cucumbers: under 300. Grow them for vitamins, not calories."
+          ]
+        }
+      ],
+      "related": [
+        "garden-best-crops",
+        "garden-rotation-compost",
+        "garden-start-here",
+        "poultry-small-livestock",
+        "food-rotation"
+      ],
+      "photoQuery": [
+        "potato harvest",
+        "winter squash harvest",
+        "dry beans"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "garden-rotation-compost",
+      "title": "Crop rotation, compost and soil",
+      "summary": "Healthy soil grows food year after year. Rotate crops, return compost and manure, and grow plants that feed the soil.",
+      "tags": [
+        "crop rotation",
+        "compost",
+        "soil fertility",
+        "manure",
+        "cover crops",
+        "legumes"
+      ],
+      "problems": [
+        "poor soil",
+        "garden not growing",
+        "producing food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Rotate in a 3 or 4 year cycle so the same family doesn't grow in the same bed: for example beans and peas, then leafy crops and squash, then roots like potatoes and carrots.",
+        "Beans and peas add nitrogen to the soil. Follow them with hungry crops like corn, squash and cabbage.",
+        "Compost all plant scraps, leaves, grass and aged manure. Turn the pile and keep it as damp as a wrung-out sponge. Ready in 3 to 12 months.",
+        "Use aged animal manure (chicken, rabbit, cow, horse) composted for at least a few months. Fresh manure burns plants and can carry germs.",
+        "Mulch with leaves or straw to keep moisture in and weeds down.",
+        "Wood ash adds potassium and reduces acidity. Use it lightly, as too much harms most soils."
+      ],
+      "related": [
+        "garden-calories",
+        "garden-what-you-need",
+        "garden-seed-saving",
+        "livestock-health-sanitation"
+      ],
+      "photoQuery": [
+        "compost bin",
+        "compost pile",
+        "crop rotation garden beds"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
       ]
     },
     {
@@ -279,6 +415,10 @@
         "category:Cold frames",
         "cold frame garden",
         "rain barrel garden"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
       ]
     },
     {
@@ -337,6 +477,9 @@
       "photoQuery": [
         "seed saving",
         "dried bean seeds"
+      ],
+      "phases": [
+        "m3+"
       ]
     }
   ]

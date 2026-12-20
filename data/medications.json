@@ -42,18 +42,221 @@
         "meds-never-stop-suddenly",
         "meds-stretching-supply",
         "meds-storage-expired",
-        "otc-pain-fever"
+        "otc-pain-fever",
+        "meds-inventory",
+        "chronic-conditions"
       ],
       "photoQuery": [
         "pharmacy shelves medicines",
         "pharmacist pharmacy",
         "pharmacy"
+      ],
+      "phases": [
+        "before",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "meds-inventory",
+      "title": "Medication inventory and paper records",
+      "summary": "Keep a written list of every medicine, how much is left and the prescription details. It is how a pharmacist or nurse can help you quickly when systems are down.",
+      "tags": [
+        "medication list",
+        "inventory",
+        "prescription",
+        "records",
+        "worksheet",
+        "health card",
+        "allergies"
+      ],
+      "problems": [
+        "running out of medication",
+        "lost my medicine",
+        "prescription records",
+        "no pharmacy"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Copy the worksheet below onto paper for each person. Keep one copy in your go-bag and one at home, and photograph it.",
+        "Update it every time a prescription changes, and check it every few months.",
+        "Once a week during an emergency, count what is left and write the date and count.",
+        "Keep the pharmacy labels or printouts. A label shows the exact drug, strength, prescriber and pharmacy, which makes an emergency refill much easier."
+      ],
+      "sections": [
+        {
+          "heading": "Worksheet: one line per medicine",
+          "list": [
+            "Medicine name and strength (for example, metformin 500 mg): ____",
+            "What it is for: ____",
+            "How much and when (for example, 1 tablet twice a day with food): ____",
+            "Dangerous to stop suddenly? yes / no: ____",
+            "Prescriber and phone: ____",
+            "Pharmacy, phone and prescription number (Rx number): ____",
+            "Amount left and date counted: ____",
+            "Days left at the usual dose: ____"
+          ]
+        },
+        {
+          "heading": "Also write down",
+          "list": [
+            "Full name, date of birth and health card number.",
+            "Allergies, including what happens (rash, swelling, breathing trouble).",
+            "Medical conditions and past surgeries.",
+            "Devices: pacemaker, insulin pump, oxygen, CPAP, ostomy, and their settings or supplier.",
+            "Blood type if known.",
+            "Family doctor and specialist names and numbers.",
+            "An emergency contact."
+          ]
+        }
+      ],
+      "related": [
+        "meds-read-first",
+        "meds-tapering",
+        "chronic-conditions",
+        "numbers-my-local"
+      ],
+      "photoQuery": [
+        "medication list paper",
+        "pill organizer",
+        "prescription label"
+      ],
+      "phases": [
+        "before",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "chronic-conditions",
+      "title": "Living with a chronic medical condition during a long emergency",
+      "summary": "Diabetes, heart and lung disease, epilepsy, severe allergies, kidney disease and other ongoing conditions need extra planning when help may not come for weeks.",
+      "tags": [
+        "chronic illness",
+        "diabetes",
+        "heart disease",
+        "COPD",
+        "asthma",
+        "epilepsy",
+        "allergy",
+        "dialysis",
+        "oxygen",
+        "disability"
+      ],
+      "problems": [
+        "chronic illness",
+        "diabetes",
+        "running out of medication",
+        "oxygen",
+        "dialysis",
+        "long emergency"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Make a written plan now with your doctor or pharmacist for what to do if supplies stop for 2 weeks, 1 month and 3 months.",
+        "Build up a reserve: ask about early refills, a 90-day supply, or a spare inhaler or auto-injector.",
+        "Keep your medication inventory sheet and a short summary of your condition with your go-bag.",
+        "Learn your own warning signs and teach them to someone in your household.",
+        "Protect your health: sleep, steady meals, fluids, staying warm, and avoiding infections (handwashing, clean water)."
+      ],
+      "sections": [
+        {
+          "heading": "Diabetes",
+          "list": [
+            "Insulin: keep it cool but never frozen (see Diabetes medicines). Carry glucose tablets or sugar for lows.",
+            "Eat regular, smaller meals and keep carbohydrates steady. Hard physical work and less food both lower blood sugar.",
+            "Check blood sugar more often if you have a meter. Write the readings down.",
+            "Danger signs: confusion, shakiness or fainting (low sugar: give sugar now); vomiting, deep fast breathing, fruity breath and great thirst (very high sugar or ketoacidosis: an emergency)."
+          ]
+        },
+        {
+          "heading": "Heart disease and high blood pressure",
+          "list": [
+            "Keep taking heart medicines. Avoid heavy lifting, shovelling snow and overexertion, especially in the cold.",
+            "Limit salt, as canned and preserved foods are often very salty.",
+            "Danger signs: chest pain or pressure, new shortness of breath, swelling of the legs, fainting. Chew aspirin for suspected heart attack (see Heart attack) unless allergic."
+          ]
+        },
+        {
+          "heading": "Lung disease: asthma and COPD",
+          "list": [
+            "Keep a rescue inhaler and a spacer. Avoid smoke from stoves, fires and candles; ventilate and use a properly vented heater.",
+            "Home oxygen: know how many hours each tank lasts and keep the supplier's number. Concentrators need power, so plan for a generator or battery and a backup tank. Keep oxygen away from flames.",
+            "Danger signs: can't speak in full sentences, blue lips, using neck and chest muscles to breathe, rescue inhaler not helping."
+          ]
+        },
+        {
+          "heading": "Epilepsy",
+          "list": [
+            "Protect sleep and regular meals, avoid alcohol, and treat fevers: these lower seizure risk.",
+            "Keep rescue medicine if prescribed, and teach others seizure first aid.",
+            "Danger signs: a seizure longer than 5 minutes, or one after another without waking."
+          ]
+        },
+        {
+          "heading": "Severe allergies",
+          "list": [
+            "Carry two epinephrine auto-injectors at all times, and keep them from freezing or overheating.",
+            "Food in emergencies is often shared or unlabelled. Ask, read labels, and cook your own when you can.",
+            "After any epinephrine use, watch the person for at least 4 to 6 hours. Symptoms can return."
+          ]
+        },
+        {
+          "heading": "Kidney disease and dialysis",
+          "list": [
+            "Ask your dialysis unit now for its emergency plan and a 3-day emergency diet.",
+            "Without dialysis: strictly limit fluids, salt, and high-potassium foods (bananas, potatoes, tomatoes, oranges, dried fruit). Avoid ibuprofen and naproxen.",
+            "Danger signs: shortness of breath, swelling, muscle weakness, an irregular heartbeat. Get to any working hospital."
+          ]
+        },
+        {
+          "heading": "Other conditions to plan for",
+          "list": [
+            "Thyroid disease, adrenal insufficiency (steroid sick-day rules), transplant medicines, HIV, mental illness, Parkinson's disease, dementia, ostomies and catheters.",
+            "Anyone who uses powered medical equipment: see 'Medical equipment during a power outage'.",
+            "People with dementia or disabilities: keep a photo, ID and a written list of needs with them, and arrange a buddy who checks on them."
+          ]
+        }
+      ],
+      "warnings": [
+        "This page is general information. Your own doctor's plan comes first."
+      ],
+      "related": [
+        "meds-inventory",
+        "meds-never-stop-suddenly",
+        "meds-stretching-supply",
+        "diabetes-meds",
+        "asthma-inhalers",
+        "seizure-meds",
+        "medical-equipment-outage",
+        "allergic-reaction"
+      ],
+      "photoQuery": [
+        "blood glucose meter",
+        "insulin pen",
+        "asthma inhaler spacer"
+      ],
+      "phases": [
+        "before",
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
       "id": "meds-never-stop-suddenly",
       "title": "Medicines you must never stop suddenly",
-      "summary": "Stopping some medicines abruptly can cause seizures, heart problems, or life-threatening crises. If supply is running out, reduce them slowly instead.",
+      "summary": "Stopping some medicines abruptly can cause seizures, heart problems or life-threatening crises. Know which ones, and protect your supply of them.",
       "tags": [
         "withdrawal",
         "taper",
@@ -94,10 +297,17 @@
         {
           "heading": "Unpleasant but usually not dangerous to stop",
           "list": [
-            "Antidepressants (SSRIs, SNRIs, especially paroxetine and venlafaxine): dizziness, 'brain zaps', flu-like feeling, mood crash. Taper if possible.",
-            "Opioid painkillers: withdrawal is miserable (sweating, diarrhea, aches, anxiety) but rarely life-threatening in healthy adults. Taper to reduce suffering.",
-            "Gabapentin and pregabalin: anxiety, insomnia, pain; rarely seizures at high doses. Taper.",
+            "Antidepressants (SSRIs, SNRIs, especially paroxetine and venlafaxine): dizziness, 'brain zaps', flu-like feeling, mood crash. Ask a professional how to lower it.",
+            "Opioid painkillers: withdrawal is miserable (sweating, diarrhea, aches, anxiety) but rarely life-threatening in healthy adults. Lower it only with professional advice.",
+            "Gabapentin and pregabalin: anxiety, insomnia, pain; rarely seizures at high doses. Lower it only with professional advice.",
             "Proton pump inhibitors (omeprazole, pantoprazole): rebound heartburn for a few weeks."
+          ]
+        },
+        {
+          "heading": "What to do",
+          "list": [
+            "If a medicine on the dangerous list is running low, read 'When a medicine is running out' now, while there is still time to find help.",
+            "Make sure family members know which of your medicines are dangerous to stop, in case you can't speak for yourself."
           ]
         }
       ],
@@ -112,18 +322,24 @@
         "prescription pill bottles",
         "prescription medicine bottles",
         "pill bottles"
+      ],
+      "phases": [
+        "before",
+        "d2-3",
+        "d4-7"
       ]
     },
     {
       "id": "meds-tapering",
-      "title": "How to taper a medicine when supply is short",
-      "summary": "Reduce slowly in small steps and stay at each step until you feel stable. Slower is safer, especially after long-term use.",
+      "title": "When a medicine is running out",
+      "summary": "Do not invent your own reduction plan. Get advice from anyone qualified, protect the most important medicines, and know the danger signs of stopping.",
       "tags": [
-        "taper",
-        "wean",
+        "running out",
+        "medicine running low",
         "reduce dose",
         "withdrawal",
-        "running out"
+        "taper",
+        "pill cutter"
       ],
       "problems": [
         "running out of medication",
@@ -136,29 +352,53 @@
       "seasons": [
         "all"
       ],
-      "priority": "high",
-      "steps": [
-        "Count exactly how many doses you have left and how many days until more might arrive. Plan the taper to end before you run out, not on the last day.",
-        "Benzodiazepines: reduce by about 10% of the current dose every 1 to 2 weeks. After years of use, go slower (5% steps, 2 to 4 weeks each). Hold the dose if withdrawal symptoms are strong.",
-        "Antidepressants (SSRI/SNRI): reduce by about 25% every 2 to 4 weeks, with smaller steps near the end. Fluoxetine is the easiest to stop because it leaves the body slowly.",
-        "Opioids: reduce by about 10% of the original dose each week. Treat symptoms: loperamide for diarrhea, fluids, rest.",
-        "Beta blockers: reduce by about half every 3 to 4 days over 1 to 2 weeks. Avoid heavy exertion during the taper.",
-        "Clonidine: reduce gradually over at least 2 to 4 days; watch blood pressure and headache.",
-        "Prednisone after more than 3 weeks: reduce by 5 to 10 mg every few days down to 5 to 7.5 mg per day, then much more slowly (1 mg steps every 1 to 2 weeks). See the steroid page for warning signs.",
-        "Seizure medicines: do not taper unless forced to. If you must, reduce over many weeks, one medicine at a time, and avoid sleep loss, alcohol and flashing lights.",
-        "Pill cutters split scored tablets. Do not split extended-release (XR, SR, ER, CR), enteric-coated or capsule medicines; it can release the whole dose at once."
-      ],
+      "priority": "critical",
       "warnings": [
-        "Seizures, confusion, hallucinations, chest pain or very high fever during a taper are emergencies. Go back to the last dose that was safe if you have any left."
+        "This guide deliberately does not give reduction schedules. A wrong schedule can cause seizures, heart problems or a dangerous relapse. Get individual advice from a health professional whenever there is any way to reach one."
       ],
       "related": [
         "meds-never-stop-suddenly",
-        "meds-stretching-supply"
+        "meds-stretching-supply",
+        "meds-inventory",
+        "chronic-conditions"
       ],
       "photoQuery": [
         "pill cutter",
         "tablet splitter",
         "pill splitter"
+      ],
+      "steps": [
+        "Count exactly what is left for each medicine and write it on your medication inventory sheet, with how many days it will last at the usual dose.",
+        "Try every way to get advice before changing anything: any pharmacist, doctor, nurse, nurse practitioner, paramedic or community health centre. Pharmacists in every province can give emergency supplies of many ongoing medicines, and nursing stations and hospitals often keep running when pharmacies close.",
+        "Bring your list and your empty or nearly empty containers. They make an emergency refill much easier.",
+        "Keep taking the life-protecting medicines exactly as prescribed for as long as possible (see 'Which medicines can be stretched or paused').",
+        "Never stop a medicine on the 'never stop suddenly' list all at once. Lowering these safely needs a plan made for that person by a professional, because the right pace depends on the drug, the dose, how long they have taken it and their other conditions.",
+        "If only a professional's advice by radio, phone or text is possible, take it. Read them the exact name, strength and how much is left.",
+        "Write down every change: date, new dose and how the person feels. Share this with the next health worker you reach."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs: get help, and do not lower the dose further",
+          "list": [
+            "Seizure, or jerking movements.",
+            "Confusion, seeing or hearing things that are not there, or severe agitation.",
+            "Chest pain, a racing or pounding heart, or fainting.",
+            "Very high fever, rigid muscles or heavy sweating.",
+            "Thoughts of suicide or harming others.",
+            "Severe weakness, vomiting and dizziness in someone who has taken steroid pills for weeks (possible adrenal crisis)."
+          ]
+        },
+        {
+          "heading": "Splitting tablets",
+          "list": [
+            "Only split tablets with a score line, using a pill cutter, if a professional or the label says splitting is OK.",
+            "Never split, crush or chew extended-release tablets (XR, SR, ER, CR, LA, XL), enteric-coated tablets or capsules. This can release the whole day's dose at once."
+          ]
+        }
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -190,7 +430,7 @@
             "Seizure medicines.",
             "Blood thinners for an artificial heart valve, recent clot or recent stent.",
             "Transplant (anti-rejection) medicines and HIV medicines.",
-            "Steroids taken long term (taper, never stop).",
+            "Steroids taken long term (never stop suddenly).",
             "Asthma rescue inhalers and epinephrine auto-injectors.",
             "Heart failure medicines and heart rhythm medicines.",
             "Lithium and antipsychotics for serious mental illness (relapse can be dangerous)."
@@ -203,13 +443,13 @@
             "Vitamins and most supplements.",
             "Osteoporosis medicines (alendronate).",
             "Medicines for enlarged prostate (tamsulosin), unless you can't urinate without it.",
-            "Acid reducers (taper slowly to avoid rebound)."
+            "Acid reducers (expect rebound heartburn for a while)."
           ]
         },
         {
           "heading": "In between",
           "list": [
-            "Blood pressure medicines: many people can reduce if eating less salt and losing weight, but stopping can cause dangerous highs. Never stop beta blockers or clonidine suddenly. Check blood pressure if you can.",
+            "Blood pressure medicines: don't lower or stop them on your own. Stopping can cause dangerous highs, and beta blockers and clonidine must never be stopped suddenly. Eating less salt helps. Check blood pressure if you can.",
             "Thyroid hormone (levothyroxine): it lasts a long time in the body, so missing a few days is not dangerous. Taking it every other day will slowly cause symptoms (tiredness, cold, weight gain) over weeks.",
             "Metformin for type 2 diabetes: reducing is less dangerous than with insulin. Eat fewer carbohydrates and stay active to keep sugar down."
           ]
@@ -224,12 +464,17 @@
         "weekly pill organizer",
         "pill organizer",
         "pill box"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
       "id": "meds-storage-expired",
       "title": "Storing medicines without power, and expired medicines",
-      "summary": "Most pills stay useful well past their expiry date if kept cool and dry. A few medicines lose strength or become unsafe.",
+      "summary": "Heat, damp and freezing damage medicines. Most pills stay useful past their expiry date if kept cool and dry, but a few lose strength or become unsafe.",
       "tags": [
         "expired",
         "expiry date",
@@ -258,6 +503,16 @@
       ],
       "sections": [
         {
+          "heading": "Temperature, damp and light",
+          "list": [
+            "Most tablets and capsules: room temperature, about 15 to 25°C. Short spells up to 30°C are usually OK.",
+            "In winter without heat, keep medicines in an inside room or in an inside coat pocket. Many liquids, creams, insulin and inhalers are damaged by freezing.",
+            "In summer, keep them out of cars, sheds and sunny windows. A cooler in the coolest part of the house helps; do not let pills touch ice.",
+            "Damp ruins tablets fastest. Use tightly closed containers, add silica gel packets, and keep them out of bathrooms and kitchens.",
+            "Light fades some medicines. Keep them in their brown bottles or boxes."
+          ]
+        },
+        {
           "heading": "Do not rely on these once expired or overheated",
           "list": [
             "Insulin (see Diabetes medicines for storage).",
@@ -268,16 +523,33 @@
             "Old tetracycline antibiotics (rarely, can harm kidneys).",
             "Vaccines and biologic injections."
           ]
+        },
+        {
+          "heading": "If medicines get wet, hot or frozen",
+          "list": [
+            "Wet tablets that are swollen, crumbled or stuck together: do not use if you have any replacement. If you have nothing else, a tablet that is only damp and still whole is usually better than none; dry it in a closed container with silica gel.",
+            "Anything that sat in floodwater: throw it out, even sealed bottles. Floodwater carries sewage.",
+            "Insulin that froze, or got hot enough to feel warm (over about 30°C) for a long time: it may not work. Use it only if there is no other insulin, and check blood sugar more often.",
+            "Inhalers left in the cold: warm them in your hand before use, as cold canisters spray less. Do not puncture or heat them.",
+            "Epinephrine auto-injectors: look through the window. If the liquid is cloudy, brown or has bits in it, it may be weaker, but in a severe allergic reaction use it anyway if it is all you have.",
+            "Creams that have separated, liquids that have changed colour or smell, and capsules that have melted or stuck together: throw them out."
+          ]
         }
       ],
       "related": [
         "diabetes-meds",
-        "meds-read-first"
+        "meds-read-first",
+        "meds-inventory"
       ],
       "photoQuery": [
         "medicine cabinet",
         "expired medicines",
         "medicine storage"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -350,6 +622,11 @@
         "insulin pen",
         "insulin vial syringe",
         "blood glucose meter"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -410,6 +687,11 @@
         "blood pressure monitor",
         "blood pressure measurement",
         "sphygmomanometer"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -471,6 +753,11 @@
         "warfarin tablets",
         "warfarin",
         "anticoagulant tablets"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -508,7 +795,7 @@
           "heading": "Antidepressants (SSRIs, SNRIs)",
           "list": [
             "Sertraline, citalopram, escitalopram, fluoxetine, paroxetine, venlafaxine, duloxetine, others.",
-            "Stopping suddenly can cause dizziness, electric 'zaps', nausea, flu-like feelings, irritability and low mood for 1 to 4 weeks. Not dangerous in itself, but mood can crash. Taper if possible (see tapering).",
+            "Stopping suddenly can cause dizziness, electric 'zaps', nausea, flu-like feelings, irritability and low mood for 1 to 4 weeks. Not dangerous in itself, but mood can crash. Lower it only with professional advice (see 'When a medicine is running out').",
             "Do not combine with tramadol, dextromethorphan (DM cough syrups) in high doses, St. John's wort or MAOI medicines: risk of serotonin syndrome (agitation, sweating, fever, muscle jerks, fast heart)."
           ]
         },
@@ -517,14 +804,14 @@
           "list": [
             "Dehydration, heavy sweating, vomiting, diarrhea, low-salt diets, ibuprofen, naproxen, and diuretics can push lithium to toxic levels.",
             "Signs of toxicity: vomiting, diarrhea, shaky hands getting worse, unsteady walking, confusion, slurred speech. Stop lithium and drink fluids; this is an emergency.",
-            "Stopping lithium suddenly increases the risk of mania relapse. Taper if supply is ending."
+            "Stopping lithium suddenly increases the risk of mania relapse. If supply is ending, get professional advice early."
           ]
         },
         {
           "heading": "Antipsychotics (quetiapine, olanzapine, risperidone, aripiprazole)",
           "list": [
             "Relapse of serious illness after stopping can be dangerous for the person and others. Protect the supply.",
-            "Stopping suddenly can also cause insomnia, nausea and restlessness. Taper if forced to."
+            "Stopping suddenly can also cause insomnia, nausea and restlessness. Lower it only with professional advice."
           ]
         },
         {
@@ -548,12 +835,17 @@
         "sertraline tablets",
         "antidepressant tablets",
         "sertraline"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
       "id": "benzodiazepines",
       "title": "Benzodiazepines, sleeping pills and opioids",
-      "summary": "These must be reduced slowly. Combined with each other or with alcohol, they can stop breathing.",
+      "summary": "Never stop these suddenly. Combined with each other or with alcohol, they can stop breathing.",
       "tags": [
         "benzodiazepine",
         "lorazepam",
@@ -584,7 +876,7 @@
       ],
       "priority": "critical",
       "steps": [
-        "Never stop a benzodiazepine suddenly after more than a few weeks of daily use. Withdrawal can cause seizures. Taper (see tapering).",
+        "Never stop a benzodiazepine suddenly after more than a few weeks of daily use. Withdrawal can cause seizures. Reducing it safely needs a professional's plan (see 'When a medicine is running out').",
         "Never mix opioids, benzodiazepines, sleeping pills, gabapentin/pregabalin and alcohol. Together they slow breathing more than any one alone.",
         "Opioid overdose signs: very sleepy or unresponsive, slow or no breathing, blue lips, tiny pupils, gurgling or snoring sounds.",
         "If overdose: shout and rub the breastbone hard. Give naloxone (nasal spray into one nostril, or injection into the thigh). Give rescue breaths or CPR if not breathing. Repeat naloxone after 2 to 3 minutes if no response. Stay with them; naloxone can wear off before the opioid does.",
@@ -603,6 +895,11 @@
         "naloxone kit",
         "naloxone",
         "lorazepam tablets"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -650,6 +947,12 @@
         "epilepsy medication",
         "anticonvulsant tablets",
         "epilepsy"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -694,7 +997,7 @@
       ],
       "steps": [
         "If you've taken steroid pills for less than 3 weeks, they can usually be stopped without a taper.",
-        "After longer use, taper slowly (see tapering) and watch for fatigue, aches, dizziness and nausea, which mean you are going too fast.",
+        "After longer use they must be lowered slowly under professional guidance. Fatigue, aches, dizziness and nausea are warning signs.",
         "'Sick day' rule: people on long-term steroids or with adrenal insufficiency usually need to double their dose for a few days during fever or serious illness.",
         "Take with food to protect the stomach."
       ],
@@ -708,6 +1011,11 @@
         "prednisone tablets",
         "prednisone",
         "prednisolone tablets"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -753,6 +1061,11 @@
         "asthma inhaler spacer",
         "asthma inhaler",
         "inhaler"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -817,6 +1130,11 @@
         "amoxicillin capsules",
         "antibiotic capsules",
         "amoxicillin"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -854,7 +1172,7 @@
           "list": [
             "Levothyroxine (thyroid): take on an empty stomach, apart from iron, calcium and antacids. Long-lasting: a few missed days aren't dangerous.",
             "Statins (cholesterol): safe to pause for weeks. Muscle pain with dark urine is a rare serious side effect; stop the statin.",
-            "Proton pump inhibitors (omeprazole, pantoprazole): taper by taking every other day for 1 to 2 weeks to avoid rebound heartburn. Antacids help in between.",
+            "Proton pump inhibitors (omeprazole, pantoprazole): stopping can cause rebound heartburn for a few weeks. Antacids help.",
             "Birth control pills: a missed pill reduces protection. Use condoms for 7 days after missing 2 or more. Emergency contraception (levonorgestrel) is available without a prescription in Canada and works best within 72 hours.",
             "ADHD stimulants (methylphenidate, lisdexamfetamine): can be stopped without danger, though focus and mood will change. Don't share; they are controlled drugs.",
             "Allopurinol (gout): don't start or stop it during a gout attack.",
@@ -870,6 +1188,11 @@
         "prescription tablets",
         "assorted tablets",
         "tablets"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -950,6 +1273,11 @@
         "acetaminophen tablets",
         "ibuprofen tablets",
         "paracetamol tablets"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -1061,6 +1389,11 @@
         "pharmacy shelf over the counter",
         "pharmacy shelf",
         "medicine shelf"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -1118,6 +1451,11 @@
         "assorted pills",
         "pills capsules",
         "pills"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
       ]
     }
   ]

@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#111412">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <title>Offline Survival Guide: Canada</title>
 <meta name="claude:search" content="An offline survival reference for Canada with over 100 topics on first aid, cold weather, water, fire, shelter, edible and dangerous plants, fishing, hunting and wildlife. Search in plain words, browse categories, or pick a problem to see step-by-step instructions. Dark, phone-first layout with a bottom tab bar, like a field guide app.">
 <style>
@@ -18,6 +22,7 @@
     --warn: #8a6100; --warn-bg: #fbf1d4; --link: #2f6b1f;
   }
   body.big { --fs: 21px; }
+  body.huge { --fs: 25px; }
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--bg); color: var(--text); }
   body { font: var(--fs)/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding-bottom: 64px; }
@@ -78,6 +83,31 @@
   .gallery .credit { font-size: 0.72em; color: var(--muted); }
   .credits li { margin: 6px 0; font-size: 0.85em; }
   mark { background: var(--warn-bg); color: inherit; }
+  .qr { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
+  .qr .card { background: var(--danger-bg); border: 1px solid var(--danger); border-radius: 14px; padding: 12px 14px; }
+  .qr .card h3 { margin: 0; font-size: 1.05em; }
+  .qr .card .sub { color: var(--muted); font-size: 0.85em; margin-bottom: 6px; }
+  .qr .card a { display: block; margin: 4px 0; font-weight: 600; }
+  .infra { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 6px 14px; margin-top: 10px; }
+  .infra div { padding: 6px 0; border-bottom: 1px solid var(--border); }
+  .infra div:last-child { border-bottom: 0; }
+  .infra a { display: inline-block; margin-right: 12px; font-size: 0.9em; }
+  h2.ia { color: var(--danger); } h2.oc { color: var(--accent); } h2.ds { color: var(--warn); }
+  .phasechips { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 8px; }
+  .phasechips a { font-size: 0.75em; background: var(--panel2); border: 1px solid var(--border); border-radius: 999px; padding: 2px 9px; color: var(--muted); }
+  .tabsrow { display: flex; gap: 6px; overflow-x: auto; margin: 8px 0 12px; padding-bottom: 4px; }
+  .tabsrow a { flex: none; background: var(--panel); border: 1px solid var(--border); border-radius: 999px; padding: 6px 12px; font-size: 0.85em; color: var(--text); }
+  .tabsrow a.on { background: var(--accent); color: #000; border-color: var(--accent); }
+  .printbtn { background: none; border: 1px solid var(--border); border-radius: 10px; padding: 4px 10px; float: right; margin-right: 6px; }
+  @media print {
+    header, nav.tabs, footer, .star, .printbtn, .crumbs, .gallery { display: none !important; }
+    body { background: #fff; color: #000; padding: 0; font-size: 12pt; }
+    :root, body.light { --bg: #fff; --panel: #fff; --panel2: #fff; --text: #000; --muted: #444; --border: #999; --danger-bg: #fff; --warn-bg: #fff; --link: #000; }
+    main { max-width: none; padding: 0; }
+    a { color: #000; }
+    ol.steps li::before { border: 1px solid #000; background: #fff; color: #000; }
+    h2 { break-after: avoid; } li { break-inside: avoid; }
+  }
 </style>
 </head>
 <body>
@@ -91,6 +121,7 @@
     <select id="season" aria-label="Season"></select>
     <button id="theme" type="button">☀️ Light</button>
     <button id="size" type="button">A+ Text</button>
+    <button id="install" type="button" hidden>⬇ Install</button>
   </div>
 </header>
 <main id="app"></main>
@@ -99,6 +130,7 @@
   <a href="#/" data-tab="home"><span>🏠</span>Home</a>
   <a href="#/sos" data-tab="sos"><span>🚨</span>Emergency</a>
   <a href="#/problems" data-tab="problems"><span>❓</span>Problems</a>
+  <a href="#/timeline" data-tab="timeline"><span>🕒</span>Timeline</a>
   <a href="#/saved" data-tab="saved"><span>⭐</span>Saved</a>
 </nav>
 
@@ -120,6 +152,9 @@
   const catById = new Map(cats.map(c => [c.id, c]));
   const regionName = new Map(KB.regions.map(r => [r.id, r.name]));
   const PRI = { critical: 0, high: 1, normal: 2 };
+  const phases = KB.phases || [];
+  const phaseById = new Map(phases.map(p => [p.id, p]));
+  const linkTo = id => { const e = byId.get(id); return e ? el("a", { href: "#/e/" + id, text: e.title }) : null; };
 
   function el(tag, attrs, ...kids) {
     const n = document.createElement(tag);
@@ -145,7 +180,9 @@
     saved: new Set(store.get("saved", []))
   };
   if (store.get("light", false)) document.body.classList.add("light");
-  if (store.get("big", false)) document.body.classList.add("big");
+  const SIZES = ["", "big", "huge"];
+  let sizeIx = Math.max(0, SIZES.indexOf(store.get("size", store.get("big", false) ? "big" : "")));
+  if (SIZES[sizeIx]) document.body.classList.add(SIZES[sizeIx]);
 
   const regionSel = document.getElementById("region");
   regionSel.append(...KB.regions.map(r => el("option", { value: r.id, text: r.id === "all" ? "📍 Anywhere in Canada" : "📍 " + r.name })));
@@ -161,10 +198,15 @@
   const sizeBtn = document.getElementById("size");
   function syncButtons() {
     themeBtn.textContent = document.body.classList.contains("light") ? "🌙 Dark" : "☀️ Light";
-    sizeBtn.textContent = document.body.classList.contains("big") ? "A− Text" : "A+ Text";
+    sizeBtn.textContent = ["A+ Text", "A++ Text", "A Text"][sizeIx];
   }
   themeBtn.addEventListener("click", () => { store.set("light", document.body.classList.toggle("light")); syncButtons(); });
-  sizeBtn.addEventListener("click", () => { store.set("big", document.body.classList.toggle("big")); syncButtons(); });
+  sizeBtn.addEventListener("click", () => {
+    if (SIZES[sizeIx]) document.body.classList.remove(SIZES[sizeIx]);
+    sizeIx = (sizeIx + 1) % SIZES.length;
+    if (SIZES[sizeIx]) document.body.classList.add(SIZES[sizeIx]);
+    store.set("size", SIZES[sizeIx]); syncButtons();
+  });
   syncButtons();
 
   function matchesFilters(e) {
@@ -258,8 +300,18 @@
     return [
       el("h1", { text: KB.title }),
       el("p", { class: "muted" }, `${KB.entries.length} topics, fully offline. Search above, or pick a topic.`),
+      el("h2", { text: "🚨 Emergency quick reference" }),
+      el("div", { class: "qr" }, (KB.quickRef || []).map(q => el("div", { class: "card" },
+        el("h3", { text: q.icon + " " + q.title }), el("div", { class: "sub", text: q.sub }),
+        el("div", {}, q.links.map(linkTo))))),
+      (KB.infraFailure || []).length ? el("div", { class: "infra" },
+        el("h3", { text: "🏚 Infrastructure failure" }),
+        KB.infraFailure.map(f => el("div", {}, el("b", { text: f.label + ": " }), f.links.map(linkTo)))) : null,
+      el("p", { class: "muted small", text: "All information is stored on this device and works without any network." }),
       el("h2", { text: "🚨 Right now" }),
       el("div", { class: "sos" }, crit.map(e => el("a", { href: "#/e/" + e.id, text: e.title }))),
+      el("h2", { text: "🕒 By how long it has lasted" }),
+      el("div", { class: "chips" }, phases.map(p => el("a", { class: "chip", href: "#/timeline/" + p.id, text: p.name }))),
       el("h2", { text: "Browse" }),
       el("div", { class: "grid" }, cats.map(c => {
         const n = KB.entries.filter(e => e.category === c.id && matchesFilters(e)).length;
@@ -325,6 +377,19 @@
     return [el("h1", { text: "⭐ Saved" }),
       list.length ? el("div", { class: "list" }, list.map(itemLink)) : el("p", { class: "muted", text: "Tap ☆ Save on any topic to keep it here." })];
   }
+  function viewTimeline(pid) {
+    const cur = phaseById.get(pid) || phases.find(p => p.id === "24h") || phases[0];
+    if (!cur) return viewNotFound();
+    const lst = sortEntries(KB.entries.filter(e => (e.phases || []).includes(cur.id)));
+    const shown = lst.filter(matchesFilters);
+    return [el("h1", { text: "🕒 Survival timeline" }),
+      el("p", { class: "muted", text: "Surviving a three-day blackout and a months-long breakdown are different challenges. Pick how long it has lasted, or how far ahead you are planning." }),
+      el("div", { class: "tabsrow" }, phases.map(p => el("a", { href: "#/timeline/" + p.id, class: p.id === cur.id ? "on" : null, text: p.name }))),
+      el("h2", { text: cur.name }), el("p", {}, el("b", { text: "Main goal: " }), cur.goal),
+      cats.filter(c => shown.some(e => e.category === c.id)).map(c => [el("h3", { text: c.icon + " " + c.name }),
+        el("div", { class: "list" }, shown.filter(e => e.category === c.id).map(itemLink))]),
+      filterNote(lst.length - shown.length)];
+  }
   function list(items) { return el("ul", { class: "plain" }, items.map(x => el("li", { text: x }))); }
 
   function viewEntry(id) {
@@ -338,11 +403,13 @@
     } }, isSaved ? "★ Saved" : "☆ Save");
     const out = [
       el("div", { class: "crumbs" }, el("a", { href: "#/c/" + e.category, text: "← " + (c ? c.icon + " " + c.name : "Back") })),
-      star,
+      star, el("button", { class: "printbtn", type: "button", onclick: () => window.print() }, "🖨 Print"),
       el("h1", {}, e.title, e.priority !== "normal" ? el("span", { class: "badge b-" + e.priority, text: e.priority }) : null),
       el("div", { class: "meta" },
         "📍 " + (e.regions.includes("all") ? "All of Canada" : e.regions.map(r => regionName.get(r) || r).join(", ")) +
-        "   🗓 " + (e.seasons.includes("all") ? "All year" : e.seasons.join(", "))),
+        "   🗓 " + (e.seasons.includes("all") ? "All year" : e.seasons.join(", ")) +
+        (e.verified ? "   ✔ Numbers checked " + e.verified : "")),
+      (e.phases || []).length ? el("div", { class: "phasechips" }, e.phases.map(p => phaseById.get(p)).filter(Boolean).map(p => el("a", { href: "#/timeline/" + p.id, text: "🕒 " + p.name }))) : null,
       e.images && e.images.length ? el("div", { class: "gallery" }, e.images.map(im => el("figure", {},
         el("img", { src: im.file, alt: im.caption || e.title, loading: "lazy" }),
         im.caption ? el("figcaption", { text: im.caption }) : null,
@@ -370,9 +437,10 @@
       }
     }
     if (e.steps && e.steps.length)
-      out.push(el("h2", { text: "What to do" }), el("ol", { class: "steps" }, e.steps.map(s => el("li", { text: s }))));
+      out.push(el("h2", { class: e.stepsHeading === "Immediate action" ? "ia" : null, text: e.stepsHeading === "Immediate action" ? "🚑 Immediate action" : (e.stepsHeading || "What to do") }), el("ol", { class: "steps" }, e.steps.map(s => el("li", { text: s }))));
     for (const s of e.sections || []) {
-      out.push(el("h2", { text: s.heading }));
+      const hk = s.heading === "Ongoing care" ? ["oc", "🩹 Ongoing care"] : /^Danger signs/.test(s.heading) ? ["ds", "⚠️ " + s.heading] : [null, s.heading];
+      out.push(el("h2", { class: hk[0], text: hk[1] }));
       if (s.text) out.push(el("p", { text: s.text }));
       if (s.list) out.push(list(s.list));
     }
@@ -416,6 +484,7 @@
       case "s": view = viewSearch(arg); if (!fromTyping) q.value = arg; break;
       case "p": view = viewProblem(arg); tab = "problems"; break;
       case "problems": view = viewProblems(); tab = "problems"; break;
+      case "timeline": view = viewTimeline(arg); tab = "timeline"; break;
       case "sos": view = viewSOS(); tab = "sos"; break;
       case "credits": view = viewCredits(); break;
       case "saved": view = viewSaved(); tab = "saved"; break;
@@ -432,8 +501,14 @@
     el("p", {}, el("b", { text: "Important: " }),
       "This guide is general information for emergencies when professional help is not available. It is not a substitute for medical care or training. " +
       "Never eat a wild plant or mushroom unless you are completely certain of its identity. If you can reach 911, call 911."),
-    el("p", {}, `Content v${KB.contentVersion} · ${KB.entries.length} topics · works with no internet · `, el("a", { href: "#/credits", text: "Photo credits" }))
+    el("p", {}, `Content v${KB.contentVersion}` + (KB.updated ? `, updated ${new Date(KB.updated + "T12:00:00").toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric" })}` : "") + ` · ${KB.entries.length} topics · works with no internet · `, el("a", { href: "#/credits", text: "Photo credits" }))
   );
+  // Offline install (PWA): only when served over http(s), not when opened as a file.
+  const installBtn = document.getElementById("install");
+  let deferredPrompt = null;
+  window.addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); deferredPrompt = ev; installBtn.hidden = false; });
+  installBtn.addEventListener("click", async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; installBtn.hidden = true; });
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register("sw.js").catch(() => {});
   route(false);
 })();
 </script>

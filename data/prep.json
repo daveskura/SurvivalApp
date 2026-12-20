@@ -69,6 +69,9 @@
       "photoQuery": [
         "emergency preparedness kit",
         "survival kit"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -131,6 +134,9 @@
       "photoQuery": [
         "smartphone in coat pocket",
         "person holding smartphone winter"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -187,6 +193,9 @@
       "photoQuery": [
         "emergency supplies flatlay",
         "flashlight first aid kit water bottle"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -279,6 +288,9 @@
         "category:Bug-out bags",
         "bug out bag",
         "hiking backpack packed gear"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -344,6 +356,9 @@
         "car packed for camping trunk",
         "car trunk loaded luggage",
         "car packed evacuation"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -442,6 +457,9 @@
         "pickup truck loaded camping gear",
         "truck bed loaded supplies",
         "pickup truck camping"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -505,6 +523,9 @@
         "pantry shelves canned food",
         "food storage pantry",
         "canned food shelf"
+      ],
+      "phases": [
+        "before"
       ]
     }
   ]

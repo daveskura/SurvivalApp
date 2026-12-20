@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="800" fill="#fff"/>
+<text x="600" y="62" font-size="46" font-weight="700" text-anchor="middle" fill="#222">A safe 12 V solar setup</text>
+<!-- panel -->
+<g stroke="#333" stroke-width="5">
+<rect x="50" y="130" width="230" height="150" rx="8" fill="#1e3a6b"/>
+<path d="M50 180 H280 M50 230 H280 M107 130 V280 M165 130 V280 M222 130 V280" stroke="#7aa7e0" stroke-width="3"/>
+</g>
+<text x="165" y="320" font-size="30" font-weight="700" text-anchor="middle" fill="#222">1. Solar panel</text>
+<text x="165" y="355" font-size="24" text-anchor="middle" fill="#555">facing south</text>
+<!-- controller -->
+<rect x="450" y="150" width="260" height="120" rx="14" fill="#e8f4ff" stroke="#2f6db3" stroke-width="5"/>
+<text x="580" y="205" font-size="30" font-weight="700" text-anchor="middle" fill="#222">2. Charge</text>
+<text x="580" y="242" font-size="30" font-weight="700" text-anchor="middle" fill="#222">controller</text>
+<!-- battery -->
+<rect x="450" y="470" width="260" height="170" rx="14" fill="#555" stroke="#333" stroke-width="5"/>
+<rect x="490" y="445" width="45" height="30" fill="#c62828" stroke="#333" stroke-width="4"/>
+<rect x="625" y="445" width="45" height="30" fill="#222" stroke="#333" stroke-width="4"/>
+<text x="512" y="437" font-size="30" font-weight="800" text-anchor="middle" fill="#c62828">+</text>
+<text x="647" y="437" font-size="34" font-weight="800" text-anchor="middle" fill="#222">−</text>
+<text x="580" y="560" font-size="30" font-weight="700" text-anchor="middle" fill="#fff">3. 12 V battery</text>
+<text x="580" y="600" font-size="22" text-anchor="middle" fill="#ddd">in a ventilated spot</text>
+<!-- fuse block -->
+<rect x="880" y="420" width="250" height="110" rx="14" fill="#fff4e5" stroke="#f0b35a" stroke-width="5"/>
+<text x="1005" y="465" font-size="28" font-weight="700" text-anchor="middle" fill="#222">5. Fuse block</text>
+<text x="1005" y="500" font-size="22" text-anchor="middle" fill="#555">one fuse per device</text>
+<!-- wires -->
+<g fill="none" stroke-width="8" stroke-linecap="round">
+<path d="M280 190 H450" stroke="#c62828"/><path d="M280 240 H450" stroke="#222"/>
+<path d="M530 270 V445" stroke="#c62828"/><path d="M640 270 V445" stroke="#222"/>
+<path d="M512 470 V400 H770 V450 H880" stroke="#c62828"/>
+<path d="M660 450 V430 H850 V510 H880" stroke="#222"/>
+</g>
+<!-- controller fuse -->
+<rect x="508" y="350" width="44" height="30" rx="6" fill="#ffd54f" stroke="#333" stroke-width="4"/>
+<!-- main fuse near battery -->
+<g>
+<rect x="745" y="383" width="50" height="34" rx="6" fill="#ffd54f" stroke="#333" stroke-width="4"/>
+<line x1="752" y1="400" x2="788" y2="400" stroke="#333" stroke-width="3"/>
+</g>
+<rect x="690" y="300" width="230" height="70" rx="10" fill="#fde7e7" stroke="#c62828" stroke-width="3"/>
+<text x="805" y="330" font-size="24" font-weight="700" text-anchor="middle" fill="#c62828">4. Main fuse</text>
+<text x="805" y="358" font-size="20" text-anchor="middle" fill="#333">within 20 cm of battery +</text>
+<!-- loads -->
+<g font-size="24" text-anchor="middle" fill="#222">
+<rect x="880" y="610" width="110" height="80" rx="10" fill="#f4f7fb" stroke="#c7d3e3" stroke-width="3"/>
+<text x="935" y="645">USB</text><text x="935" y="675">charger</text>
+<rect x="1010" y="610" width="110" height="80" rx="10" fill="#f4f7fb" stroke="#c7d3e3" stroke-width="3"/>
+<text x="1065" y="645">LED</text><text x="1065" y="675">lights</text>
+</g>
+<path d="M940 530 V610 M1065 530 V610" stroke="#c62828" stroke-width="5"/>
+<text x="1005" y="725" font-size="26" font-weight="700" text-anchor="middle" fill="#222">6. Devices</text>
+<!-- legend -->
+<g font-size="24" fill="#222">
+<line x1="60" y1="470" x2="120" y2="470" stroke="#c62828" stroke-width="8"/><text x="135" y="478">Positive (+), red</text>
+<line x1="60" y1="520" x2="120" y2="520" stroke="#222" stroke-width="8"/><text x="135" y="528">Negative (−), black</text>
+<text x="60" y="590" font-weight="700">Connect in order:</text>
+<text x="60" y="625">battery to controller first,</text>
+<text x="60" y="658">then the panel.</text>
+<text x="60" y="705" font-weight="700" fill="#c62828">Never charge a phone</text>
+<text x="60" y="738" font-weight="700" fill="#c62828">straight from a panel.</text>
+</g>
+</svg>

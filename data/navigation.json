@@ -64,6 +64,9 @@
         "Big Dipper Polaris",
         "Ursa Major Polaris",
         "Big Dipper"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -117,6 +120,10 @@
         "signal mirror",
         "rescue signal fire smoke",
         "signal mirror rescue"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -157,6 +164,9 @@
         "smartphone GPS map hiking",
         "smartphone map",
         "GPS smartphone"
+      ],
+      "phases": [
+        "24h"
       ]
     }
   ]

@@ -4,7 +4,7 @@
     {
       "id": "emergency-numbers-canada",
       "title": "Emergency numbers: Canada-wide",
-      "summary": "911 works everywhere in Canada except most of Nunavut. These national lines work from anywhere.",
+      "summary": "For when phones work: 911 covers police, fire and ambulance everywhere in Canada except most of Nunavut. These national lines work from anywhere.",
       "tags": [
         "911",
         "phone numbers",
@@ -41,6 +41,17 @@
       ],
       "priority": "critical",
       "sections": [
+        {
+          "heading": "When phones and internet are down",
+          "list": [
+            "Go in person: fire halls, police stations, hospitals, nursing stations and community centres are where help gathers in a disaster.",
+            "Listen to a battery or crank radio for official news and instructions (CBC Radio One, local AM stations, Weatheradio).",
+            "Check community message boards and reception centres (see 'Message boards and communication points').",
+            "Try texting: a text can get through when calls fail.",
+            "A satellite messenger or a phone with satellite SOS can reach help with no cell tower.",
+            "Amateur radio operators often help with emergency messages; ask at a community centre or a ham club."
+          ]
+        },
         {
           "heading": "National numbers",
           "list": [
@@ -143,18 +154,24 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "These numbers work only when phone service is working. Numbers can change; they were checked in December 2026. In most of Nunavut, 911 does not work: see the Nunavut page."
       ],
       "related": [
         "signaling-rescue",
         "phone-battery",
-        "numbers-my-local"
+        "numbers-my-local",
+        "community-communication-points",
+        "emergency-radios"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "24h"
       ]
     },
     {
       "id": "numbers-my-local",
-      "title": "My local numbers (fill in)",
-      "summary": "Hospitals, pharmacies, grocery delivery and utilities are different in every town. Write yours here and on paper before you need them.",
+      "title": "My local numbers and family information (fill in)",
+      "summary": "Family contacts, meeting places, medical information, hospitals, utilities and repair numbers are different for every household. Write them here and on paper before you need them.",
       "tags": [
         "phone numbers",
         "local numbers",
@@ -198,6 +215,29 @@
             "Meeting place out of the area: ____",
             "Out-of-town contact who relays news (long distance often works when local lines are jammed): ____",
             "Neighbour who can help: ____"
+          ]
+        },
+        {
+          "heading": "Family and neighbours",
+          "list": [
+            "Family member, phone and where they work or go to school: ____",
+            "Family member, phone and where they work or go to school: ____",
+            "Out-of-town contact everyone checks in with: ____",
+            "Nearby neighbour: ____",
+            "Second nearby neighbour: ____",
+            "Children's school or daycare and its emergency plan: ____"
+          ]
+        },
+        {
+          "heading": "Medical information for each person",
+          "list": [
+            "Name, date of birth and health card number: ____",
+            "Medical conditions: ____",
+            "Allergies and what happens: ____",
+            "Medicines and doses (see 'Medication inventory and paper records'): ____",
+            "Devices (pacemaker, insulin pump, oxygen, CPAP) and suppliers: ____",
+            "Blood type, if known: ____",
+            "Family doctor and pharmacy: ____"
           ]
         },
         {
@@ -275,7 +315,13 @@
       "related": [
         "emergency-numbers-canada",
         "home-emergency-kit",
-        "prep-priorities"
+        "prep-priorities",
+        "meds-inventory",
+        "comms-family-plan",
+        "family-reunification"
+      ],
+      "phases": [
+        "before"
       ]
     },
     {
@@ -330,10 +376,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -377,10 +428,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -437,10 +493,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -484,10 +545,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -532,10 +598,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "911 does not work in most of Nunavut. Use your community's RCMP number (the 3-digit local prefix followed by 1111) and your local health centre and fire numbers, and write them down. If one number fails, call the RCMP detachment or go to the health centre in person."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -589,10 +660,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -646,10 +722,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -709,10 +790,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -767,10 +853,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -823,10 +914,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -879,10 +975,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -935,10 +1036,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     },
     {
@@ -992,10 +1098,15 @@
         }
       ],
       "warnings": [
-        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+        "For when phone service is working. Numbers can change; they were checked in December 2026. If a number doesn't work, try its website or your bill for the current one. For police, fire or ambulance, call 911."
       ],
       "related": [
         "emergency-numbers-canada"
+      ],
+      "verified": "December 2026",
+      "phases": [
+        "before",
+        "24h"
       ]
     }
   ]

@@ -26,7 +26,8 @@
       ],
       "priority": "critical",
       "steps": [
-        "Be 100% sure of identification. Check every feature in the guide, not just one. 'Looks like' is not enough.",
+        "Be 100% sure of identification. Match at least 3 or 4 separate features (leaves, stem, flowers or fruit, root, smell, habitat and season), not just one. 'Looks like' is never enough.",
+        "If any single feature does not match, or you are unsure, do not eat it. Compare against its poisonous lookalikes, ideally with a second person or a second guide.",
         "Learn the deadly plants first: water hemlock, poison hemlock, death camas, baneberry, yew and deadly mushrooms.",
         "Avoid anything in the carrot/parsley family (umbrella-shaped clusters of small white flowers, hollow stems) unless you are an expert. It contains Canada's deadliest plants.",
         "Avoid white and yellow berries, which are usually poisonous in Canada. Plants with milky sap, almond smell, or three-part leaves need extra caution.",
@@ -35,6 +36,10 @@
         "Never eat wild mushrooms unless an experienced local expert has confirmed them."
       ],
       "sections": [
+        {
+          "heading": "Wild food is a backup",
+          "list": "Wild food is a backup, not a plan. Foraging, fishing and hunting rarely feed a family for long, especially in cities or in winter. Plan around stored food and growing your own, and use wild food to add to them."
+        },
         {
           "heading": "About the 'universal edibility test'",
           "text": "Taste-testing an unknown plant is risky and should only be a last resort. Some deadly plants (water hemlock, death cap) give no warning until it is too late. In Canada, starvation takes weeks; you have time to find known foods like cattail, berries, fish and small game."
@@ -45,12 +50,17 @@
         "death-camas",
         "deadly-mushrooms",
         "baneberry",
-        "poison-hemlock"
+        "poison-hemlock",
+        "garden-start-here",
+        "prep-home-supplies"
       ],
       "photoQuery": [
         "foraging wild plants",
         "foraging basket berries",
         "foraging"
+      ],
+      "phases": [
+        "w2-4"
       ]
     },
     {
@@ -117,6 +127,10 @@
         "natural-tinder",
         "foraging-rules",
         "blue-flag-iris"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -167,6 +181,10 @@
       },
       "related": [
         "foraging-rules"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -213,6 +231,10 @@
       },
       "related": [
         "food-drying"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -256,6 +278,10 @@
       },
       "related": [
         "blackberry-raspberry-leaf"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -297,7 +323,11 @@
           }
         ]
       },
-      "related": []
+      "related": [],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
     },
     {
       "id": "saskatoon",
@@ -347,6 +377,10 @@
       },
       "related": [
         "pemmican"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -395,6 +429,10 @@
       ],
       "related": [
         "spruce-tips"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -447,6 +485,10 @@
       "related": [
         "yew",
         "rose-hips"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -498,6 +540,10 @@
         "birch sap tapping",
         "tapping birch",
         "maple sap bucket"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -544,7 +590,11 @@
           }
         ]
       },
-      "related": []
+      "related": [],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
     },
     {
       "id": "lambs-quarters",
@@ -586,7 +636,11 @@
       "warnings": [
         "Contains oxalates like spinach. Cook it if eating large amounts."
       ],
-      "related": []
+      "related": [],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
     },
     {
       "id": "fiddleheads",
@@ -637,6 +691,10 @@
       ],
       "related": [
         "foraging-rules"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -677,7 +735,11 @@
       "warnings": [
         "Only use fresh or fully dried clover. Wilted or mouldy clover can affect blood clotting."
       ],
-      "related": []
+      "related": [],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
     },
     {
       "id": "acorns",
@@ -729,7 +791,11 @@
         "Hot leach: boil, change water when brown, repeat until no longer bitter.",
         "Taste: stop when no bitterness remains. Dry the meal and use it as flour or porridge."
       ],
-      "related": []
+      "related": [],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
     },
     {
       "id": "cranberry",
@@ -784,6 +850,10 @@
       },
       "related": [
         "baneberry"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -834,6 +904,10 @@
       ],
       "related": [
         "foraging-rules"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -891,6 +965,10 @@
         "lily-of-the-valley",
         "false-hellebore",
         "death-camas"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     }
   ]

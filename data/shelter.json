@@ -43,6 +43,10 @@
         "wilderness shelter",
         "bushcraft shelter",
         "survival shelter"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -85,6 +89,10 @@
         "debris hut",
         "debris shelter",
         "leaf hut shelter"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -123,6 +131,10 @@
         "lean-to shelter",
         "lean-to",
         "bushcraft lean-to"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -159,6 +171,10 @@
         "tarp shelter",
         "tarp camping",
         "tarp tent"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -206,6 +222,10 @@
         "quinzhee",
         "snow shelter",
         "snow cave"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -246,6 +266,10 @@
         "tree well snow",
         "spruce tree deep snow",
         "snow spruce"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     }
   ]

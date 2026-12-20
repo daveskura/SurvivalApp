@@ -46,6 +46,10 @@
         "poisonous plants",
         "poisonous berries",
         "toxic plants"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -96,6 +100,10 @@
         "plant-poisoning",
         "foraging-rules",
         "giant-hogweed"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -146,6 +154,10 @@
         "water-hemlock",
         "plant-poisoning",
         "foraging-rules"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -191,6 +203,10 @@
       "related": [
         "wild-leek",
         "plant-poisoning"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -235,6 +251,10 @@
       "related": [
         "cranberry",
         "foraging-rules"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -281,6 +301,10 @@
       "related": [
         "spruce-tips",
         "plant-poisoning"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -321,6 +345,10 @@
       },
       "related": [
         "wild-leek"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -364,6 +392,10 @@
       ],
       "related": [
         "wild-leek"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -403,6 +435,10 @@
       },
       "related": [
         "cattail"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -456,6 +492,10 @@
       ],
       "related": [
         "jewelweed"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -502,6 +542,10 @@
       "related": [
         "water-hemlock",
         "burns"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -554,6 +598,10 @@
         "Amanita phalloides",
         "Amanita virosa",
         "death cap"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     }
   ]

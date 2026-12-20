@@ -58,6 +58,10 @@
         "cleaning-fish",
         "fish-trap",
         "ice-fishing"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -99,12 +103,16 @@
         "fish weir",
         "fish trap basket",
         "fish trap"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
       "id": "ice-fishing",
       "title": "Ice fishing",
-      "summary": "Fish are still active under the ice all winter. Check ice thickness first.",
+      "summary": "Fish stay active under the ice all winter. No ice is guaranteed safe, so check it often and go with someone.",
       "tags": [
         "ice fishing",
         "winter fishing",
@@ -123,7 +131,7 @@
       ],
       "priority": "normal",
       "steps": [
-        "Check ice: at least 10 cm of clear blue ice to walk on. Test as you go with an axe or pole.",
+        "Check the ice: at least 15 cm of clear, hard ice to walk on alone, and more for a group. Test every few steps with an axe or pole, and avoid inflows, currents and pressure ridges.",
         "Cut a hole about 20 cm across. An axe, chisel or sharpened pole works without an auger.",
         "Jig: drop the hook near the bottom and lift it a few centimetres every few seconds, then let it flutter down.",
         "Tip-up: tie the line to a stick across the hole with a flag or bright cloth that tips when a fish pulls.",
@@ -134,6 +142,14 @@
         "cold-water-immersion",
         "improvised-fishing",
         "frostbite"
+      ],
+      "warnings": [
+        "Carry ice picks around your neck, a rope, and wear a floater suit or life jacket. Tell someone where you are going.",
+        "No ice thickness is ever guaranteed safe. Ice can be thick in one spot and thin a few steps away, especially over currents, springs, inflows and under snow. These numbers are guidelines for clear, hard ice, not permission to go out."
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -178,6 +194,10 @@
         "filleting fish",
         "gutting fish",
         "cleaning fish knife"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -223,6 +243,10 @@
       "related": [
         "improvised-fishing",
         "cpr"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     }
   ]

@@ -63,6 +63,10 @@
         "Morse code",
         "Morse key telegraph",
         "telegraph key"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -119,6 +123,10 @@
         "distress flare",
         "red hand flare",
         "marine flare"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -165,6 +173,10 @@
         "international maritime signal flags",
         "signal flags ship",
         "code flags"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -227,6 +239,10 @@
         "SOS sign ground",
         "SOS on beach",
         "SOS"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -283,6 +299,10 @@
         "VHF marine radio",
         "marine VHF radio",
         "VHF radio boat"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     },
     {
@@ -317,7 +337,8 @@
           "heading": "Listening only",
           "list": [
             "AM/FM radio: emergency alerts and news. AM signals travel farther, especially at night. Keep a battery, crank or solar radio.",
-            "Weatheradio Canada: Environment Canada weather warnings broadcast on 162.400 to 162.550 MHz. Many emergency radios have a 'weather' band."
+            "Weatheradio Canada: Environment Canada weather warnings broadcast on 162.400 to 162.550 MHz. US 'NOAA weather radios' use the same band, so most work in Canada, but the alert-coding (SAME) settings differ. Coverage is thin in the North and in remote areas.",
+            "Shortwave radio: picks up stations from across the country and the world at night, useful when local stations are off the air (see 'Listening to shortwave radio')."
           ]
         },
         {
@@ -341,18 +362,146 @@
             "Higher is better. Antenna height matters more than power.",
             "Keep spare batteries and a way to charge them."
           ]
+        },
+        {
+          "heading": "Licences and rules in Canada",
+          "list": [
+            "FRS radios, and combined FRS/GMRS radios sold in Canada, are licence-free if used as sold: don't modify them or add bigger antennas.",
+            "CB radio is licence-free.",
+            "Amateur (ham) radio needs the federal Basic Qualification exam. Study guides and practice exams are free online, and local clubs run courses. Without a licence, you may still transmit in a genuine emergency to save a life.",
+            "Marine VHF needs a Restricted Operator Certificate (Maritime)."
+          ]
+        },
+        {
+          "heading": "How to talk on a radio",
+          "list": [
+            "Listen first, so you don't talk over someone.",
+            "Press the button, wait a second, then speak slowly and clearly, with the radio a few centimetres from your mouth.",
+            "Say who you are calling, then who you are: 'Mom, this is Sam.' Keep messages short. Say 'over' when you want a reply.",
+            "Use plain words and spell names with the phonetic alphabet (Alpha, Bravo, Charlie) if needed.",
+            "To call for help, say 'Emergency' or 'Mayday' three times, then your location and what is wrong."
+          ]
+        },
+        {
+          "heading": "Antennas and batteries",
+          "list": [
+            "Height beats power: stand on a hill, an upper floor or a roof. Hold handhelds upright, away from your body.",
+            "A longer antenna on a radio that allows it (ham, CB, scanner) adds a lot of range. A wire strung high outdoors helps shortwave listening greatly.",
+            "Turn radios off between check-in times, use low power when close by, and keep batteries warm in winter (in an inside pocket).",
+            "Rechargeable AA batteries and a small solar charger keep handhelds going for weeks."
+          ]
         }
       ],
       "related": [
         "emergency-radio-calls",
         "crystal-radio",
-        "solar-charging"
+        "solar-charging",
+        "comms-family-plan",
+        "shortwave-listening"
       ],
       "photoQuery": [
         "category:Handheld transceivers",
         "walkie-talkie",
         "two-way radio handheld",
         "hand crank radio"
+      ],
+      "phases": [
+        "before",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "comms-family-plan",
+      "title": "Family communication plan for when networks fail",
+      "summary": "Decide in advance how your family will reach each other with no phones or internet: where, when, on what channel, and through whom.",
+      "tags": [
+        "communication plan",
+        "family",
+        "check-in",
+        "radio channel",
+        "out-of-town contact",
+        "texting"
+      ],
+      "problems": [
+        "no phone service",
+        "can't reach family",
+        "communicate without internet"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Choose an out-of-town contact everyone texts or calls. Long-distance and texts often work when local calls don't.",
+        "Agree on texting first: texts need much less network capacity than calls and can get through in gaps.",
+        "Pick two meeting places, one near home and one outside the neighbourhood.",
+        "If you have radios, agree on a main channel and a backup, and fixed check-in times (for example, 5 minutes past every even hour). Turn radios on only then to save batteries.",
+        "Agree on simple code words: 'safe', 'need help', 'going to meeting place 2'.",
+        "Leave a dated note at home saying where you've gone if you have to leave.",
+        "Write it all on a card for every family member, and practise once a year."
+      ],
+      "related": [
+        "family-emergency-plan",
+        "family-reunification",
+        "emergency-radios",
+        "numbers-my-local"
+      ],
+      "photoQuery": [
+        "two way radio family",
+        "walkie talkie",
+        "family radio service"
+      ],
+      "phases": [
+        "before"
+      ]
+    },
+    {
+      "id": "shortwave-listening",
+      "title": "Listening to shortwave and AM radio",
+      "summary": "A battery shortwave receiver can hear stations from far away when local media is down. Night is best for distant AM and shortwave stations.",
+      "tags": [
+        "shortwave",
+        "AM radio",
+        "SW",
+        "receiver",
+        "antenna",
+        "news"
+      ],
+      "problems": [
+        "no news",
+        "no internet",
+        "how to get news"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Get a portable radio with AM, FM and shortwave (SW) bands, ideally with crank or solar charging.",
+        "At night, try AM first: large stations in Canada and the US can be heard hundreds of kilometres away.",
+        "For shortwave, scan the busy bands: about 5.9 to 6.2 MHz and 7.2 to 7.6 MHz at night, and 9.4 to 9.9 MHz and higher in the day.",
+        "Clip a long wire (5 to 20 m) to the radio's antenna and run it out a window or up a tree. It makes a big difference.",
+        "Write down useful stations and times. Many broadcast news on the hour.",
+        "Check what you hear against more than one source."
+      ],
+      "related": [
+        "emergency-radios",
+        "crystal-radio"
+      ],
+      "photoQuery": [
+        "shortwave radio receiver",
+        "portable shortwave radio",
+        "crank radio"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -411,6 +560,10 @@
         "crystal radio",
         "crystal set radio",
         "homemade crystal radio"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -463,6 +616,9 @@
         "amateur radio station",
         "ham radio",
         "amateur radio"
+      ],
+      "phases": [
+        "w2-4"
       ]
     }
   ]

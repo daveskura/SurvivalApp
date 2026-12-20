@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.4.0",
+  "contentVersion": "0.5.0",
   "featured": [
     "emergency-numbers-canada",
     "severe-bleeding",
@@ -63,7 +63,7 @@
       "name": "Edible plants",
       "icon": "🌿",
       "order": 9,
-      "description": "Wild plants found in Canada that are safe to eat, and how to tell them apart from dangerous lookalikes."
+      "description": "Wild plants found in Canada that are safe to eat, and how to tell them apart from dangerous lookalikes. Wild food is a backup, not a plan: rely first on stored food and gardens."
     },
     {
       "id": "medicinal",
@@ -84,14 +84,14 @@
       "name": "Fishing",
       "icon": "🎣",
       "order": 13,
-      "description": "Catching fish with improvised gear, through ice, and cleaning them."
+      "description": "Catching fish with improvised gear, through ice, and cleaning them. Wild food is a backup, not a plan: rely first on stored food and gardens."
     },
     {
       "id": "hunting",
       "name": "Hunting & trapping",
       "icon": "🦌",
       "order": 14,
-      "description": "Small game, snares, and preparing meat."
+      "description": "Small game, snares, and preparing meat. Wild food is a backup, not a plan: rely first on stored food and gardens."
     },
     {
       "id": "food",
@@ -154,7 +154,7 @@
       "name": "Emergency phone numbers",
       "icon": "☎️",
       "order": 2,
-      "description": "Canada-wide and provincial emergency, poison, health, crisis, search and rescue and wildfire numbers. Checked December 2026."
+      "description": "For when phone service is working. National, provincial and territorial emergency, health, utility and government numbers, last checked December 2026, plus a page to write down your own local numbers."
     },
     {
       "id": "medications",
@@ -204,6 +204,27 @@
       "icon": "⛽",
       "order": 17.5,
       "description": "Storing gasoline safely, why you can't make it, and realistic substitutes for heat, light and engines."
+    },
+    {
+      "id": "sanitation",
+      "name": "Sanitation & hygiene",
+      "icon": "🚽",
+      "order": 6.5,
+      "description": "Toilets, waste, handwashing and keeping disease away when water and sewers stop working."
+    },
+    {
+      "id": "community",
+      "name": "Neighbours & community",
+      "icon": "🤝",
+      "order": 2.5,
+      "description": "Organizing neighbours, sharing resources, finding family and keeping people safe in a long emergency."
+    },
+    {
+      "id": "animals",
+      "name": "Pets & livestock",
+      "icon": "🐾",
+      "order": 16.7,
+      "description": "Water, food, shelter, sanitation and basic care for pets, poultry and livestock when supplies stop."
     }
   ],
   "regions": [
@@ -245,5 +266,156 @@
     "summer",
     "fall",
     "winter"
+  ],
+  "phases": [
+    {
+      "id": "before",
+      "name": "Before it happens",
+      "goal": "Prepare supplies, plans and skills while everything still works."
+    },
+    {
+      "id": "24h",
+      "name": "First 24 hours",
+      "goal": "Immediate safety and stabilization."
+    },
+    {
+      "id": "d2-3",
+      "name": "Days 2 to 3",
+      "goal": "Set up shelter, water, food and sanitation."
+    },
+    {
+      "id": "d4-7",
+      "name": "Days 4 to 7",
+      "goal": "Establish sustainable daily routines."
+    },
+    {
+      "id": "w2-4",
+      "name": "Weeks 2 to 4",
+      "goal": "Manage dwindling supplies and equipment."
+    },
+    {
+      "id": "m2-3",
+      "name": "Months 2 to 3",
+      "goal": "Produce food, maintain health and keep things running."
+    },
+    {
+      "id": "m3+",
+      "name": "Beyond 3 months",
+      "goal": "Build a self-sufficient household and community."
+    }
+  ],
+  "updated": "2026-12-20",
+  "quickRef": [
+    {
+      "icon": "🩸",
+      "title": "Medical emergency",
+      "sub": "Bleeding, CPR, stroke, burns",
+      "links": [
+        "severe-bleeding",
+        "cpr",
+        "stroke",
+        "burns",
+        "choking",
+        "heart-attack",
+        "allergic-reaction"
+      ]
+    },
+    {
+      "icon": "🔥",
+      "title": "Fire and CO",
+      "sub": "Fire, smoke, carbon monoxide",
+      "links": [
+        "house-fire",
+        "carbon-monoxide",
+        "generator-safety",
+        "fire-safety"
+      ]
+    },
+    {
+      "icon": "💧",
+      "title": "No water",
+      "sub": "Finding, treating and storing water",
+      "links": [
+        "water-system-failure",
+        "boiling-water",
+        "chemical-treatment",
+        "water-sources",
+        "water-storage"
+      ]
+    },
+    {
+      "icon": "🔌",
+      "title": "No electricity",
+      "sub": "Heat, food, light and power",
+      "links": [
+        "power-outage-home",
+        "heating-one-room",
+        "food-cold-storage",
+        "diy-lighting",
+        "phone-battery"
+      ]
+    },
+    {
+      "icon": "🥶",
+      "title": "Cold",
+      "sub": "Hypothermia, frostbite, ice",
+      "links": [
+        "hypothermia",
+        "frostbite",
+        "cold-water-immersion",
+        "stuck-in-car-winter"
+      ]
+    },
+    {
+      "icon": "📞",
+      "title": "Who to call",
+      "sub": "When phones work",
+      "links": [
+        "emergency-numbers-canada",
+        "numbers-my-local"
+      ]
+    }
+  ],
+  "infraFailure": [
+    {
+      "label": "No internet or cell service",
+      "links": [
+        "comms-family-plan",
+        "emergency-radios",
+        "community-communication-points"
+      ]
+    },
+    {
+      "label": "No running water",
+      "links": [
+        "water-system-failure",
+        "sanitation-emergency-toilet",
+        "water-storage"
+      ]
+    },
+    {
+      "label": "No heating or electricity",
+      "links": [
+        "heating-one-room",
+        "power-outage-home",
+        "frozen-pipes"
+      ]
+    },
+    {
+      "label": "Food supplies running low",
+      "links": [
+        "food-rotation",
+        "garden-calories",
+        "foraging-rules"
+      ]
+    },
+    {
+      "label": "Evacuation and shelter",
+      "links": [
+        "prep-go-bag",
+        "family-reunification",
+        "shelter-basics"
+      ]
+    }
   ]
 }

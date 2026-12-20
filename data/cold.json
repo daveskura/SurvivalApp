@@ -34,6 +34,24 @@
             "Moderate: stumbles, mumbles, fumbles, grumbles. Confusion, poor judgment, slurred speech. Shivering may be violent.",
             "Severe: shivering stops, very drowsy or unresponsive, slow breathing. A medical emergency."
           ]
+        },
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Keep them lying down, wrapped, insulated from the ground and sheltered. Rewarming moderate or severe hypothermia takes hours.",
+            "Check every 15 minutes: are they awake and making sense? Is breathing regular? Is shivering returning (a good sign)? Write it down.",
+            "If they become unresponsive: check breathing for a full 10 seconds, as it can be very slow and shallow. If breathing, keep them on their side, wrapped. If not breathing at all, start CPR.",
+            "Once fully awake and shivering has stopped because they are warm, give warm sweet drinks and food. Keep them resting for the rest of the day.",
+            "Share body heat: a warm person can lie with them inside a sleeping bag."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Shivering stops while they are still cold.",
+            "Confusion getting worse, or they can't be woken.",
+            "Breathing becomes slow, irregular or stops."
+          ]
         }
       ],
       "steps": [
@@ -61,6 +79,10 @@
         "hypothermia treatment blanket",
         "emergency space blanket person",
         "survival blanket"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -95,6 +117,25 @@
             "Frostnip: red then pale skin, tingling. Reverses fully with warming.",
             "Frostbite: white, grey or waxy skin that feels hard or numb. Blisters appear after rewarming."
           ]
+        },
+        {
+          "heading": "If you can't rewarm safely yet",
+          "list": [
+            "If you still have to walk out, camp in the cold or have no reliable heat, do not thaw frozen feet or hands. It is better to walk on a frozen foot than to thaw it and have it refreeze.",
+            "Protect the frozen part from further cold: dry socks and mitts, extra layers, keep it out of wind and away from snow and metal.",
+            "Keep the rest of the body warm, eat and drink. This keeps blood flowing to the limbs.",
+            "Pad it to prevent bumps and pressure. Frozen skin is easily injured.",
+            "Rewarm only once you reach a place where it will stay warm."
+          ]
+        },
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Keep it clean, dry, raised and loosely padded. Do not break blisters.",
+            "Give ibuprofen for pain and swelling if the person can take it.",
+            "Watch for infection: spreading redness, pus, a bad smell, fever.",
+            "Black, dry tissue may take weeks to separate. Do not cut it off; keep it clean and dry until a doctor sees it."
+          ]
         }
       ],
       "steps": [
@@ -117,12 +158,16 @@
         "frostbite fingers",
         "frostbitten toes",
         "frostbite"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
       ]
     },
     {
       "id": "cold-water-immersion",
       "title": "Falling through ice or into cold water",
-      "summary": "1-10-1: about 1 minute to control breathing, 10 minutes of useful movement, about 1 hour before unconsciousness from hypothermia.",
+      "summary": "Cold shock in the first minute kills more people than hypothermia. The 1-10-1 rule is a rough guide: about 1 minute to control breathing, roughly 10 minutes of useful movement, and up to about an hour before losing consciousness.",
       "tags": [
         "ice",
         "fall through ice",
@@ -160,14 +205,19 @@
           "text": "Reach, throw, don't go. Call to them, then reach with a long branch, rope, or ladder while lying flat on shore or strong ice. Do not walk out onto ice that just broke."
         },
         {
-          "heading": "Ice thickness guide (clear blue ice)",
+          "heading": "Ice thickness guideline (clear blue ice, Canadian Red Cross)",
           "list": [
-            "Under 10 cm: stay off",
-            "10 cm: one person walking",
-            "20 cm: snowmobile",
-            "30 cm or more: small car",
-            "White or grey ice is about half as strong. Avoid ice near moving water, inflows, pressure ridges and in spring."
+            "Under 15 cm: stay off.",
+            "15 cm: one person walking or skating.",
+            "20 cm: a group walking or skating.",
+            "25 cm: a snowmobile.",
+            "30 to 38 cm or more: a car or small truck.",
+            "White, grey or snow ice is about half as strong. Avoid ice near moving water, river mouths, pressure ridges, docks and in spring, when it can rot from inside while still looking thick."
           ]
+        },
+        {
+          "heading": "About 1-10-1",
+          "list": "These times are averages to help you stay calm and act, not a prediction of how long anyone will survive. Children, thin people, rough water and very cold water shorten them a lot. A life jacket keeps you afloat through cold shock and buys time."
         }
       ],
       "related": [
@@ -179,6 +229,13 @@
         "ice rescue training",
         "fell through ice rescue",
         "ice rescue"
+      ],
+      "warnings": [
+        "No ice thickness is ever guaranteed safe. Ice can be thick in one spot and thin a few steps away, especially over currents, springs, inflows and under snow. These numbers are guidelines for clear, hard ice, not permission to go out."
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -236,6 +293,9 @@
         "winter clothing layers",
         "parka mittens winter",
         "dressed for extreme cold"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -287,6 +347,9 @@
         "blizzard whiteout road",
         "snowstorm city blizzard",
         "blizzard"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -330,6 +393,10 @@
         "heat exhaustion first aid",
         "sun heat stroke shade water",
         "heat wave thermometer"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
       ]
     }
   ]

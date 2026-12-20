@@ -40,6 +40,9 @@
         "smartphone low battery",
         "phone battery",
         "smartphone battery"
+      ],
+      "phases": [
+        "24h"
       ]
     },
     {
@@ -97,6 +100,10 @@
         "portable solar panel phone charging",
         "portable solar panel",
         "solar charger phone"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -145,12 +152,21 @@
       "related": [
         "salvage-electronics",
         "diy-12v-battery-charger",
-        "solar-charging"
+        "solar-charging",
+        "battery-bank-safety",
+        "fuses-and-wiring"
       ],
       "photoQuery": [
         "USB charger",
         "USB cable charger",
         "USB power"
+      ],
+      "warnings": [
+        "Never connect a homemade generator, panel or motor directly to a phone or other electronics. Always charge a battery first, then power devices from that battery through a proper USB charger or 12 V adapter, which keeps the voltage steady."
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -222,6 +238,10 @@
         "electronic waste",
         "e-waste circuit boards",
         "electronic scrap"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -256,16 +276,23 @@
         "Charge on a non-flammable surface (stone, metal tray), never unattended or overnight indoors."
       ],
       "warnings": [
+        "Never connect a homemade generator, panel or motor directly to a phone or other electronics. Always charge a battery first, then power devices from that battery through a proper USB charger or 12 V adapter, which keeps the voltage steady.",
         "A lithium fire can't easily be put out with water and gives off toxic smoke. If a cell starts hissing, smoking or swelling, get it outside onto dirt or into a metal bucket of sand, and stay away."
       ],
       "related": [
         "salvage-electronics",
-        "usb-power-basics"
+        "usb-power-basics",
+        "battery-bank-safety",
+        "fuses-and-wiring"
       ],
       "photoQuery": [
         "18650 battery",
         "18650 cells",
         "lithium ion cells"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -298,6 +325,7 @@
         "Spare batteries from abandoned vehicles, boats, ATVs and UPS backup boxes all work the same way."
       ],
       "warnings": [
+        "Never connect a homemade generator, panel or motor directly to a phone or other electronics. Always charge a battery first, then power devices from that battery through a proper USB charger or 12 V adapter, which keeps the voltage steady.",
         "Car batteries can deliver huge currents. A wrench across the terminals can weld itself and burn you; remove rings and watches.",
         "Charging lead-acid batteries releases hydrogen gas. Charge in a ventilated area away from flames and sparks.",
         "Run cars only outdoors to recharge, never in a garage."
@@ -305,12 +333,266 @@
       "related": [
         "usb-power-basics",
         "diy-solar-panel-setup",
-        "carbon-monoxide"
+        "carbon-monoxide",
+        "battery-bank-safety",
+        "fuses-and-wiring"
       ],
       "photoQuery": [
         "car battery",
         "12 V battery",
         "automotive battery"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "battery-bank-safety",
+      "title": "Batteries: types, care and fire safety",
+      "summary": "Lead-acid and lithium batteries both store power well, but both can burn, explode or be ruined by misuse. Know which kind you have and its limits.",
+      "tags": [
+        "battery",
+        "lead acid",
+        "lithium",
+        "LiFePO4",
+        "deep cycle",
+        "battery bank",
+        "battery fire",
+        "hydrogen",
+        "state of charge"
+      ],
+      "problems": [
+        "battery bank",
+        "battery fire",
+        "store power",
+        "battery won't hold charge",
+        "off grid power"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Lead-acid (car, deep-cycle, golf cart, AGM)",
+          "list": [
+            "Heavy and cheap, and tolerant of rough charging.",
+            "Use no more than half the capacity: stop at about 12.1 V (measured after resting). Draining them flat ruins them quickly.",
+            "Charging gives off explosive hydrogen gas. Charge in a ventilated space, away from sparks and flames.",
+            "Flooded batteries contain acid: wear eye protection, keep baking soda and water nearby for spills, and top up with distilled water only.",
+            "They freeze when discharged: a flat battery can freeze at about −10°C and crack. Keep them charged in winter."
+          ]
+        },
+        {
+          "heading": "Lithium iron phosphate (LiFePO4)",
+          "list": [
+            "Lighter, lasts many more cycles, and can use about 80 to 90% of its capacity.",
+            "Needs a built-in battery management system (BMS) and a charger or controller set for LiFePO4.",
+            "Must not be charged below 0°C: it is permanently damaged. Keep it in a heated space in winter.",
+            "Much safer than other lithium types, but still dangerous if shorted or crushed."
+          ]
+        },
+        {
+          "heading": "Other lithium (phones, laptops, power tools, e-bikes, 18650 cells)",
+          "list": [
+            "Highest fire risk. Never charge swollen, dented or damaged packs.",
+            "Charge only with the proper charger, on a hard non-flammable surface, and not while you sleep.",
+            "A lithium fire burns very hot and gives off toxic smoke. Get it outdoors onto dirt or into a metal bucket of sand if you safely can, and stay back."
+          ]
+        },
+        {
+          "heading": "Charging and discharging limits",
+          "list": [
+            "Charge lead-acid at no more than about one-tenth of its amp-hour rating (10 A for a 100 Ah battery) unless the label says otherwise.",
+            "Every battery needs a charge controller or proper charger between it and the power source. It stops overcharging, which boils lead-acid and can set lithium on fire.",
+            "Don't draw more current than the battery, wires and fuse are rated for."
+          ]
+        },
+        {
+          "heading": "Keeping batteries alive for months",
+          "list": [
+            "Top up to full charge at least once a month, even when not in use. Lead-acid left half-charged loses capacity permanently.",
+            "Store them cool and dry, off bare concrete in winter cold, with terminals clean (a little petroleum jelly stops corrosion).",
+            "Check voltage weekly and write it down. A battery that drops quickly overnight is failing.",
+            "Tighten loose connections: they get hot and can start fires."
+          ]
+        },
+        {
+          "heading": "Fire safety",
+          "list": [
+            "Keep batteries in a ventilated box or on a metal or stone surface, away from anything that burns.",
+            "Put a fuse within about 20 cm of the battery's positive terminal (see 'Fuses and wiring').",
+            "Keep a dry chemical (ABC) fire extinguisher nearby and a smoke alarm in the room.",
+            "Never lay tools across terminals. Remove rings and watches."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never connect a homemade generator, panel or motor directly to a phone or other electronics. Always charge a battery first, then power devices from that battery through a proper USB charger or 12 V adapter, which keeps the voltage steady."
+      ],
+      "related": [
+        "fuses-and-wiring",
+        "power-load-priorities",
+        "diy-solar-panel-setup",
+        "diy-12v-battery-charger",
+        "salvaged-lithium-cells"
+      ],
+      "photoQuery": [
+        "deep cycle battery",
+        "battery bank off grid",
+        "lead acid battery"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "fuses-and-wiring",
+      "title": "Fuses, wire size and safe 12 V wiring",
+      "summary": "Wire that is too thin, or a circuit without a fuse, is how homemade power systems start fires. Fuse every circuit and use wire thick enough for the current.",
+      "tags": [
+        "fuse",
+        "wire size",
+        "wire gauge",
+        "AWG",
+        "12 volt",
+        "wiring",
+        "short circuit",
+        "fuse block"
+      ],
+      "problems": [
+        "wiring a battery",
+        "off grid power",
+        "wire getting hot",
+        "fuse"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Put the main fuse on the battery's positive (+) wire, as close to the terminal as possible (within about 20 cm).",
+        "Choose a fuse rated a little above the normal current of the circuit, and no higher than the wire can carry.",
+        "Run positive and negative wires side by side, and keep them as short as practical.",
+        "Give each separate device or circuit its own smaller fuse, ideally from a fuse block.",
+        "Use proper crimped ring terminals, not twisted wires, on battery posts. Cover bare metal with tape or heat-shrink.",
+        "Check connections by touch after an hour of use. Warm wires or terminals mean the wire is too thin or a connection is loose. Turn off and fix."
+      ],
+      "sections": [
+        {
+          "heading": "Rough wire sizes for 12 V, short runs (under 3 m)",
+          "list": [
+            "Up to 5 A (lights, USB chargers, radios): 18 AWG (0.75 mm²) or thicker.",
+            "Up to 10 A: 16 AWG (1.5 mm²).",
+            "Up to 15 A: 14 AWG (2.5 mm²).",
+            "Up to 20 A: 12 AWG (4 mm²).",
+            "Up to 30 A: 10 AWG (6 mm²).",
+            "Longer runs lose voltage: go one or two sizes thicker. Inverters over 300 W draw large currents and need very thick cable (6 AWG or thicker) and a matching fuse.",
+            "Lower AWG numbers mean thicker wire."
+          ]
+        },
+        {
+          "heading": "Never",
+          "list": [
+            "Wire anything into your house's 120 V wiring yourself, or plug an inverter or generator into a wall outlet.",
+            "Use a nail, foil or wire in place of a fuse.",
+            "Leave a circuit with no fuse at the battery."
+          ]
+        }
+      ],
+      "warnings": [
+        "12 V can't usually give a dangerous shock, but a car battery can push hundreds of amps through a short circuit, melting wire and starting fires in seconds.",
+        "120 V from an inverter or generator can kill. Treat it like house wiring."
+      ],
+      "related": [
+        "battery-bank-safety",
+        "diy-solar-panel-setup",
+        "power-load-priorities"
+      ],
+      "photoQuery": [
+        "blade fuse block",
+        "automotive fuse",
+        "battery terminal fuse"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "power-load-priorities",
+      "title": "Deciding what to power",
+      "summary": "Small batteries and panels can't run a house. Power the things that keep people alive and informed first, and know roughly how much each one uses.",
+      "tags": [
+        "power budget",
+        "watts",
+        "watt hours",
+        "loads",
+        "what to power",
+        "energy use",
+        "inverter"
+      ],
+      "problems": [
+        "limited power",
+        "what can I run",
+        "off grid power",
+        "power outage"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "List what you need powered, in order: medical devices, communication (phone, radio), light, then food storage and comfort.",
+        "Find the watts on each device's label. Watts × hours of use = watt-hours (Wh) per day.",
+        "Compare with what you can store and make. A 100 Ah lead-acid battery gives about 600 Wh usable; a 100 W panel makes 300 to 500 Wh on a summer day, under 100 Wh on a winter day.",
+        "Run high-draw devices only when the sun is shining or the generator is on.",
+        "Use 12 V or USB devices directly from the battery when you can. Inverters waste 10 to 20% and draw power even when idle; switch them off."
+      ],
+      "sections": [
+        {
+          "heading": "Typical use",
+          "list": [
+            "Phone charge: about 10 to 20 Wh.",
+            "LED light: 2 to 10 W.",
+            "Radio: 1 to 5 W.",
+            "Laptop: 30 to 60 W.",
+            "CPAP: 30 to 60 W without the heater.",
+            "Oxygen concentrator: 300 W or more. Hard for small systems; plan a backup tank.",
+            "Fridge: 100 to 200 W while running, about 1,000 to 1,500 Wh a day.",
+            "Chest freezer: about 500 to 1,000 Wh a day.",
+            "Furnace fan: 300 to 800 W while running.",
+            "Sump pump: 800 to 1,500 W while running, with a bigger surge at start.",
+            "Kettle, heater, toaster, hair dryer: 1,000 to 1,800 W. Not practical on small batteries."
+          ]
+        }
+      ],
+      "related": [
+        "battery-bank-safety",
+        "fuses-and-wiring",
+        "diy-solar-panel-setup",
+        "generator-safety",
+        "medical-equipment-outage"
+      ],
+      "photoQuery": [
+        "power meter watt",
+        "kill a watt meter",
+        "appliance label watts"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
       ]
     },
     {
@@ -340,7 +622,7 @@
         "Panel: any 12 V-nominal solar panel (from RVs, sheds, cabins, road signs, boats). Its open-circuit voltage will read about 18 to 22 V.",
         "Charge controller: connects between the panel and the battery and prevents overcharging. Salvage from RVs, cabins and road signs. Connect the battery to the controller first, then the panel.",
         "Battery: a 12 V car, deep-cycle or golf-cart battery.",
-        "Load: plug USB adapters or 12 V lights into the controller's load output or a fused socket on the battery.",
+        "Load: plug USB adapters or 12 V lights into the controller's load output or a fused socket on the battery. Put a fuse on every wire leaving the battery (see 'Fuses and wiring').",
         "Face panels south, tilted steeply (about your latitude, steeper in winter), and keep them clear of snow and shade."
       ],
       "sections": [
@@ -354,17 +636,45 @@
         {
           "heading": "Small garden lights",
           "text": "Solar garden lights each make only a tiny trickle. Ten or more wired together in parallel, through a diode and into a power bank's input, can slowly add charge on sunny days. Useful but slow."
+        },
+        {
+          "heading": "Positioning through the year",
+          "list": [
+            "Face panels true south, away from trees and buildings that shade them. Even a small shadow on part of a panel cuts its output a lot.",
+            "Tilt: about your latitude for all-year use (about 45° in Southern Ontario). Steeper in winter (latitude plus 15°) to catch the low sun and shed snow; flatter in summer.",
+            "Brush snow and frost off gently. Clean dust and pollen with water.",
+            "Cold, sunny days are excellent; panels work better cold. Short, cloudy December days make very little."
+          ]
+        },
+        {
+          "heading": "If the charge controller fails",
+          "list": [
+            "Disconnect the panel first, then the battery.",
+            "Do not connect the panel straight to the battery for long. On sunny days it will overcharge: lead-acid boils and can give off a lot of hydrogen, and lithium can catch fire.",
+            "If you must, connect a lead-acid battery directly for short periods only while you watch the voltage, and disconnect at about 14.4 V. Never do this with lithium.",
+            "Replace it with any working controller from an RV, cabin, boat or road sign of the right voltage and current rating. Keep a spare."
+          ]
         }
       ],
       "related": [
         "solar-charging",
         "diy-12v-battery-charger",
-        "usb-power-basics"
+        "usb-power-basics",
+        "battery-bank-safety",
+        "fuses-and-wiring",
+        "power-load-priorities"
       ],
       "photoQuery": [
         "solar charge controller",
         "solar panel battery charge controller",
         "off grid solar battery"
+      ],
+      "warnings": [
+        "Never connect a homemade generator, panel or motor directly to a phone or other electronics. Always charge a battery first, then power devices from that battery through a proper USB charger or 12 V adapter, which keeps the voltage steady."
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -401,17 +711,24 @@
         "Bicycle hub dynamos (front wheel generators) produce about 6 V AC; use a rectifier and USB regulator made for dynamos."
       ],
       "warnings": [
+        "Never connect a homemade generator, panel or motor directly to a phone or other electronics. Always charge a battery first, then power devices from that battery through a proper USB charger or 12 V adapter, which keeps the voltage steady.",
         "Never connect a spinning motor directly to a phone. Speed changes cause voltage swings that can damage it."
       ],
       "related": [
         "usb-power-basics",
         "diy-wind-water-power",
-        "salvage-electronics"
+        "salvage-electronics",
+        "battery-bank-safety",
+        "fuses-and-wiring"
       ],
       "photoQuery": [
         "bicycle generator",
         "pedal generator",
         "hand crank generator"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -458,16 +775,23 @@
         }
       ],
       "warnings": [
+        "Never connect a homemade generator, panel or motor directly to a phone or other electronics. Always charge a battery first, then power devices from that battery through a proper USB charger or 12 V adapter, which keeps the voltage steady.",
         "Secure poles and blades well. Spinning blades that come loose can injure people."
       ],
       "related": [
         "diy-motor-generator",
-        "usb-power-basics"
+        "usb-power-basics",
+        "battery-bank-safety",
+        "fuses-and-wiring"
       ],
       "photoQuery": [
         "small wind turbine",
         "homemade wind turbine",
         "micro hydro"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -501,13 +825,22 @@
       ],
       "related": [
         "usb-power-basics",
-        "salvage-electronics"
+        "salvage-electronics",
+        "battery-bank-safety",
+        "fuses-and-wiring"
       ],
       "photoQuery": [
         "category:Peltier elements",
         "thermoelectric generator",
         "Peltier module",
         "thermoelectric module"
+      ],
+      "warnings": [
+        "Never connect a homemade generator, panel or motor directly to a phone or other electronics. Always charge a battery first, then power devices from that battery through a proper USB charger or 12 V adapter, which keeps the voltage steady."
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -558,6 +891,10 @@
         "LED lantern",
         "oil lamp",
         "candle lantern"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
       ]
     },
     {
@@ -599,6 +936,10 @@
         {
           "heading": "Battery power stations",
           "text": "Battery stations give off no fumes and are safe indoors, but follow their charging and load limits, and keep them away from heat and water."
+        },
+        {
+          "heading": "Which loads first",
+          "list": "A typical 3,000 W portable generator can run a fridge, a freezer, a furnace fan, lights and phone chargers, but not all at once with a kettle or heater. Start the biggest load first, then add smaller ones. See 'Deciding what to power'."
         }
       ],
       "warnings": [
@@ -608,12 +949,17 @@
         "carbon-monoxide",
         "power-outage-home",
         "solar-charging",
-        "fuel-gasoline"
+        "fuel-gasoline",
+        "power-load-priorities"
       ],
       "photoQuery": [
         "portable generator outdoor",
         "portable generator",
         "gasoline generator"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
       ]
     }
   ]

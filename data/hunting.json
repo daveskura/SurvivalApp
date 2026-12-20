@@ -39,6 +39,24 @@
       "related": [
         "field-dressing",
         "rabbit-starvation"
+      ],
+      "sections": [
+        {
+          "heading": "Wild food is a backup",
+          "list": "Wild food is a backup, not a plan. Foraging, fishing and hunting rarely feed a family for long, especially in cities or in winter. Plan around stored food and growing your own, and use wild food to add to them."
+        },
+        {
+          "heading": "Laws and humane trapping",
+          "list": [
+            "In normal times, hunting and trapping need a provincial licence and are limited by seasons, species and methods. Firearms need a Possession and Acquisition Licence (PAL). Learn your province's rules now.",
+            "Use the right size of snare and check it at least once a day so animals do not suffer for long. Set snares where pets and people won't walk into them.",
+            "Kill caught animals quickly. Release animals you can't use or that are protected."
+          ]
+        }
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -78,7 +96,11 @@
         "small-game-snares",
         "pemmican"
       ],
-      "photoQuery": "snowshoe hare"
+      "photoQuery": "snowshoe hare",
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
     },
     {
       "id": "field-dressing",
@@ -125,6 +147,22 @@
         "field dressing deer",
         "deer hunting hunter",
         "white-tailed deer hunter"
+      ],
+      "sections": [
+        {
+          "heading": "Safe meat handling",
+          "list": [
+            "Cool meat fast: in warm weather, within a few hours. Hang it in shade with air moving around it, or quarter large animals to cool them.",
+            "Keep meat clean and dry, and away from flies. Wash hands and knives before and after.",
+            "Cook all wild meat to at least 71°C (no pink). Freezing does not kill all parasites in bear or northern wild meat.",
+            "Wild birds can carry avian flu: wear gloves, don't handle birds found dead, and cook well.",
+            "Rabies: never handle an animal that acted strangely, was found dead or bit someone."
+          ]
+        }
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
       ]
     },
     {
@@ -155,6 +193,10 @@
       "priority": "normal",
       "sections": [
         {
+          "heading": "Wild food is a backup",
+          "list": "Wild food is a backup, not a plan. Foraging, fishing and hunting rarely feed a family for long, especially in cities or in winter. Plan around stored food and growing your own, and use wild food to add to them."
+        },
+        {
           "heading": "Good options",
           "list": [
             "Grubs and ant larvae in rotten logs, grasshoppers and crickets. Cook insects to kill parasites; remove legs and wings.",
@@ -173,7 +215,11 @@
         "small-game-snares",
         "field-dressing"
       ],
-      "photoQuery": "spruce grouse"
+      "photoQuery": "spruce grouse",
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
     }
   ]
 }

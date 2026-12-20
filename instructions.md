@@ -81,7 +81,9 @@ Each topic is an entry in its category file:
   "seasons": ["all"],                    // spring | summer | fall | winter | all
   "priority": "critical | high | normal",
   "steps": ["Numbered instructions, in order."],
-  "sections": [{ "heading": "...", "text": "...", "list": ["..."] }],
+  "stepsHeading": "Immediate action",     // optional; medical topics use this label
+  "phases": ["24h", "d2-3"],              // optional; ids from "phases" in _categories.json (shown on the Timeline)
+  "sections": [{ "heading": "...", "text": "...", "list": ["..."] }],  // "Ongoing care" and "Danger signs" headings get their own colours
   "warnings": ["Shown in a red box at the top."],
   "related": ["other-topic-id"],
   "plant": {                             // optional, for plants, trees and fungi
@@ -98,13 +100,15 @@ Each topic is an entry in its category file:
 
 Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are required.
 
+`data/_categories.json` also holds the survival phases (`phases`), the emergency quick-reference cards on the home screen (`quickRef`, `infraFailure`), the content version and the `updated` date shown at the bottom of the app. Bump `contentVersion` and `updated` when you publish changes.
+
 ## Content status
 
-251 topics in 27 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
+291 topics in 30 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
 **Nothing has been reviewed by a doctor, pharmacist, botanist or wilderness instructor yet.** That review is essential before a public release, especially for Medications, First aid and the plant pages.
 
 ## Path to a phone app
 
 1. Keep adding content and photos, and get expert review.
-2. Wrap the app with **Capacitor** (turns this same HTML into Android and iOS apps) or publish as a **PWA** (installable website that works offline).
+2. The website already works as a **PWA**: open it on a phone over https (for example GitHub Pages) and choose "Install" or "Add to Home Screen". `sw.js` (made by the build), `manifest.webmanifest` and the two icons make it work with no internet afterwards. For app-store versions, wrap the same HTML with **Capacitor**.
 3. Ship `dist/kb.json` and the `images/_small/` photos inside the app.
