@@ -1,0 +1,309 @@
+{
+  "category": "boating",
+  "entries": [
+    {
+      "id": "boating-safety-basics",
+      "title": "Small boat safety basics",
+      "summary": "Wear a lifejacket, tell someone your plan, and respect cold water. Most boating deaths in Canada involve people not wearing one.",
+      "tags": [
+        "boat",
+        "canoe",
+        "kayak",
+        "lifejacket",
+        "PFD",
+        "safety",
+        "float plan"
+      ],
+      "problems": [
+        "going out on the water",
+        "boat safety",
+        "canoe trip"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "high",
+      "steps": [
+        "Wear a properly fitted lifejacket or PFD at all times on the water, not just stored in the boat.",
+        "Leave a trip plan with someone: where you're going, who is with you, when you'll return.",
+        "Check the weather. On big lakes, wind and waves can build within an hour. Stay close to shore in open boats.",
+        "Carry the basics: bailer, paddle, whistle or horn, throw line, light, and a waterproof bag with dry clothes and fire starters.",
+        "Load low and centred. Do not overload; follow the capacity plate.",
+        "In a canoe, keep three points of contact when moving, and kneel in rough water for stability.",
+        "Never drink alcohol while operating a boat."
+      ],
+      "warnings": [
+        "Water colder than 15°C is dangerous. Canadian lakes stay that cold well into June and again from September."
+      ],
+      "related": [
+        "capsized-boat",
+        "cold-water-immersion",
+        "maritime-distress-signals"
+      ],
+      "photoQuery": [
+        "canoeists wearing life jackets",
+        "kayak life jacket lake",
+        "canoe lake"
+      ]
+    },
+    {
+      "id": "capsized-boat",
+      "title": "Capsized boat or canoe",
+      "summary": "Stay with the boat. It floats and is easier for rescuers to see than a head in the water.",
+      "tags": [
+        "capsize",
+        "tipped canoe",
+        "swamped",
+        "overturned boat",
+        "HELP position",
+        "huddle"
+      ],
+      "problems": [
+        "boat tipped over",
+        "capsized",
+        "canoe flipped",
+        "fell out of boat"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Control your breathing for the first minute (cold shock).",
+        "Grab the boat and stay with it. Climb onto or over it to get as much of your body out of the water as possible.",
+        "Only swim for shore if it is very close, there is no rescue coming, and you are not in cold water.",
+        "If alone in the water with a lifejacket, use the HELP position: knees pulled up to chest, arms crossed tight. It slows heat loss.",
+        "If in a group, huddle with sides of chests touching and arms around each other.",
+        "Signal with a whistle, a bright object or by waving one arm.",
+        "In warm water close to shore, a canoe can be emptied by flipping it with a partner or doing a canoe-over-canoe rescue."
+      ],
+      "related": [
+        "cold-water-immersion",
+        "hypothermia",
+        "maritime-distress-signals"
+      ],
+      "photoQuery": [
+        "capsized canoe",
+        "overturned canoe in water",
+        "capsized kayak"
+      ]
+    },
+    {
+      "id": "man-overboard",
+      "title": "Person overboard",
+      "summary": "Shout, point, throw something that floats, and keep them in sight. Approach slowly from downwind.",
+      "tags": [
+        "man overboard",
+        "person overboard",
+        "MOB",
+        "rescue",
+        "throw line"
+      ],
+      "problems": [
+        "someone fell overboard",
+        "person in water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Shout 'Person overboard!' and assign one person to point at them and never look away.",
+        "Throw a lifering, cushion, or anything that floats right away.",
+        "Slow down and turn back. In a powerboat, turn toward the side they fell from to swing the propeller away.",
+        "Approach slowly from downwind so the boat doesn't drift onto them. Stop the engine when close.",
+        "Get them aboard over the stern or lowest point. A loop of rope can act as a step.",
+        "Treat for hypothermia once aboard."
+      ],
+      "related": [
+        "cold-water-immersion",
+        "hypothermia",
+        "sailing-basics"
+      ],
+      "photoQuery": [
+        "man overboard drill",
+        "person in water lifebuoy rescue",
+        "lifebuoy ring boat"
+      ]
+    },
+    {
+      "id": "sailing-basics",
+      "title": "Sailing basics",
+      "summary": "A sailboat cannot sail straight into the wind. Understand points of sail, how to turn, and when to reduce sail.",
+      "tags": [
+        "sailing",
+        "sailboat",
+        "tack",
+        "jibe",
+        "points of sail",
+        "reef",
+        "wind"
+      ],
+      "problems": [
+        "how to sail",
+        "sailboat",
+        "too much wind"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Points of sail",
+          "list": [
+            "No-go zone: within about 45 degrees of where the wind comes from. Sails flap and the boat stalls.",
+            "Close-hauled: as close to the wind as possible, sails pulled in tight.",
+            "Beam reach: wind across the side of the boat. Usually the fastest and easiest.",
+            "Broad reach and running: wind from behind. Sails let out wide."
+          ]
+        },
+        {
+          "heading": "Turning",
+          "list": [
+            "Tacking: turning the bow through the wind. Call 'Ready about', then 'Helm's a-lee' as you turn. The sails swing across; crew change sides.",
+            "Jibing: turning the stern through the wind. The boom swings across hard and fast. Call 'Prepare to jibe', control the mainsheet, and keep heads low.",
+            "To slow or stop, turn into the wind and let the sails flap (luff)."
+          ]
+        },
+        {
+          "heading": "Too much wind",
+          "list": [
+            "If the boat heels too far, ease (let out) the mainsheet and the boat will straighten up.",
+            "Reduce sail (reef) early, before the wind builds, not after.",
+            "Keep weight on the high side and low in the boat."
+          ]
+        },
+        {
+          "heading": "Right of way (simplified)",
+          "list": [
+            "Powerboats generally give way to sailboats under sail, except large ships in channels that cannot manoeuvre.",
+            "Between sailboats: a boat on starboard tack (wind on its right side) has right of way over port tack.",
+            "On the same tack, the downwind (leeward) boat has right of way.",
+            "A boat overtaking another must keep clear."
+          ]
+        }
+      ],
+      "related": [
+        "boating-safety-basics",
+        "buoys-and-markers",
+        "man-overboard"
+      ],
+      "photoQuery": [
+        "small sailboat dinghy sailing",
+        "sailing dinghy lake",
+        "sailboat lake"
+      ]
+    },
+    {
+      "id": "buoys-and-markers",
+      "title": "Reading buoys and channel markers",
+      "summary": "In Canada: red right returning. Keep red buoys on your right when heading upstream or coming in from open water.",
+      "tags": [
+        "buoy",
+        "marker",
+        "red right returning",
+        "channel",
+        "navigation aids"
+      ],
+      "problems": [
+        "which side of the buoy",
+        "channel markers",
+        "boat navigation"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Main buoys",
+          "list": [
+            "Red (pointed top, even numbers): keep on your RIGHT when going upstream or returning to harbour.",
+            "Green (flat top, odd numbers): keep on your LEFT when going upstream or returning.",
+            "Red and green bands: a junction. The top colour shows the preferred channel.",
+            "Red and white vertical stripes: safe water, pass on either side.",
+            "Cardinal buoys (black and yellow): the safe water lies to the named compass side (north, east, south, west) of the buoy.",
+            "White with orange diamond: danger (rocks, shoals). Orange circle: speed or other restriction. Orange diamond with cross: boats keep out."
+          ]
+        }
+      ],
+      "related": [
+        "sailing-basics",
+        "boating-safety-basics"
+      ],
+      "photoQuery": [
+        "red green channel marker buoy",
+        "lateral buoy",
+        "navigation buoy"
+      ]
+    },
+    {
+      "id": "storm-on-water",
+      "title": "Caught in a storm on the water",
+      "summary": "Head for the nearest safe shore early. If you can't, keep the bow into the waves, keep weight low and wear lifejackets.",
+      "tags": [
+        "storm",
+        "waves",
+        "lightning",
+        "wind",
+        "squall"
+      ],
+      "problems": [
+        "storm on lake",
+        "big waves",
+        "lightning on water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "high",
+      "steps": [
+        "Get off the water at the first sign of a storm: darkening sky, sudden wind shift, thunder.",
+        "Make sure everyone has a lifejacket done up.",
+        "Head into the waves at a slight angle. Do not let waves hit the side of the boat (broadside).",
+        "Keep everyone low and centred. Bail continuously.",
+        "If lightning is near and you cannot reach shore, stay low in the middle of the boat, away from metal, masts and the water."
+      ],
+      "related": [
+        "capsized-boat",
+        "boating-safety-basics"
+      ],
+      "photoQuery": [
+        "storm clouds over lake boat",
+        "thunderstorm over lake",
+        "rough water lake storm"
+      ]
+    }
+  ]
+}

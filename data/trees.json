@@ -1,0 +1,1240 @@
+{
+  "category": "trees",
+  "entries": [
+    {
+      "id": "paper-birch",
+      "title": "Paper birch (white birch)",
+      "summary": "The survival tree of the North: bark for fire and containers, sap to drink, and wood that burns hot.",
+      "tags": [
+        "birch",
+        "bark",
+        "tinder",
+        "sap",
+        "canoe"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "prairies",
+        "boreal",
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Betula papyrifera",
+        "identify": [
+          "White bark that peels in papery horizontal strips, marked with dark horizontal lines (lenticels).",
+          "Oval toothed leaves with pointed tips, yellow in fall.",
+          "Dark scars where branches fell off."
+        ],
+        "uses": [
+          "Bark: best natural fire starter, burns even when damp. Peel only from dead or fallen trees; peeling living trees can kill them.",
+          "Bark sheets make containers, cones for water filters, and can be folded into pots for boiling with hot stones.",
+          "Spring sap is drinkable and can be boiled into syrup.",
+          "Wood: good firewood when dry (but rots quickly on the ground). Carves well into spoons and bowls.",
+          "Chaga fungus (black, cracked growth) on birch is used for tea."
+        ],
+        "habitat": "Mixed and boreal forests across Canada, especially after fires.",
+        "when": "Year round"
+      },
+      "related": [
+        "natural-tinder",
+        "birch-sap"
+      ]
+    },
+    {
+      "id": "white-spruce",
+      "title": "White spruce",
+      "summary": "Canada's most widespread conifer. Shelter boughs, pitch for fire and wounds, and needle tea.",
+      "tags": [
+        "spruce",
+        "conifer",
+        "pitch",
+        "resin",
+        "boughs",
+        "roots",
+        "cordage"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "mountains",
+        "prairies",
+        "boreal",
+        "great-lakes",
+        "atlantic",
+        "arctic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Picea glauca",
+        "identify": [
+          "Sharp, square (four-sided) needles that roll between your fingers, attached singly on little woody pegs.",
+          "Crushed needles have a sharp, slightly skunky smell.",
+          "Cones 3 to 6 cm, slender, with smooth-edged scales; they fall in autumn.",
+          "Narrow pointed shape, branches to the ground in open areas."
+        ],
+        "uses": [
+          "Boughs: shelter roofs and thick insulating beds.",
+          "Pitch (resin): fire starter, wound sealant and glue when mixed with charcoal.",
+          "Fine roots: dug, split and soaked, they make strong cordage and lashing.",
+          "Needle tea and spring tips for vitamin C.",
+          "Dead lower twigs are some of the best kindling in wet weather."
+        ],
+        "habitat": "Boreal forest coast to coast, north to the treeline.",
+        "when": "Year round"
+      },
+      "related": [
+        "spruce-tips",
+        "spruce-pitch-salve",
+        "lean-to"
+      ]
+    },
+    {
+      "id": "black-spruce",
+      "title": "Black spruce",
+      "summary": "A small, spindly spruce of bogs and muskeg, often with a club-like crown. Same uses as white spruce.",
+      "tags": [
+        "spruce",
+        "bog",
+        "muskeg",
+        "conifer"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "boreal",
+        "atlantic",
+        "arctic",
+        "great-lakes"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Picea mariana",
+        "identify": [
+          "Short bluish-green square needles. Twigs covered in fine rusty hairs.",
+          "Small round purple-brown cones that stay on the tree for years, clustered near the top.",
+          "Often a narrow 'spire' with a dense clump at the top."
+        ],
+        "uses": [
+          "Same as white spruce: boughs, pitch, roots, needle tea.",
+          "Dead dry trees in bogs make good firewood and kindling.",
+          "Its presence means wet ground and often sphagnum moss, which is absorbent and was used as wound dressing and diaper material."
+        ],
+        "habitat": "Bogs, muskeg and cold wet soils across the boreal forest.",
+        "when": "Year round"
+      },
+      "related": [
+        "white-spruce",
+        "spruce-tips"
+      ]
+    },
+    {
+      "id": "balsam-fir",
+      "title": "Balsam fir",
+      "summary": "The classic Christmas tree. Soft flat needles make the best bough beds, and its resin blisters make great fire starter.",
+      "tags": [
+        "fir",
+        "balsam",
+        "Christmas tree",
+        "boughs",
+        "resin"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "boreal",
+        "great-lakes",
+        "atlantic",
+        "prairies"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Abies balsamea",
+        "identify": [
+          "Flat, soft needles with two white stripes underneath, attached directly to the twig by a little round 'suction cup'. 'Fir is friendly' (soft); 'spruce is spiky'.",
+          "Smooth grey bark with raised resin blisters that squirt sticky sap when popped.",
+          "Upright purple cones at the top that fall apart on the tree."
+        ],
+        "uses": [
+          "Boughs: softest, springiest bedding and shelter shingles.",
+          "Resin from blisters: fire starter, wound cover, and glue.",
+          "Needle tea (be certain it isn't yew).",
+          "Strong pleasant scent repels some insects when burned."
+        ],
+        "habitat": "Eastern and central boreal and mixed forests.",
+        "when": "Year round",
+        "lookalikes": [
+          {
+            "name": "Yew",
+            "id": "yew",
+            "note": "Also has flat needles but no resin blisters, no pleasant balsam smell, and red berry-like cones. Deadly."
+          }
+        ]
+      },
+      "related": [
+        "spruce-tips",
+        "yew"
+      ]
+    },
+    {
+      "id": "jack-pine",
+      "title": "Jack pine",
+      "summary": "A tough pine of sandy, burned land. Pitch-rich stumps make fatwood, and inner bark is emergency food.",
+      "tags": [
+        "pine",
+        "jack pine",
+        "fatwood",
+        "inner bark"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "boreal",
+        "great-lakes",
+        "prairies"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Pinus banksiana",
+        "identify": [
+          "Short (2 to 4 cm), twisted needles in bundles of 2.",
+          "Curved, lumpy cones that point toward the branch tip and may stay closed for years (they open after fire).",
+          "Often grows in pure stands on sandy or rocky ground."
+        ],
+        "uses": [
+          "Fatwood from old stumps: resin-soaked wood that lights easily even when wet.",
+          "Inner bark (cambium): emergency food, eaten raw, dried or boiled in spring.",
+          "Needle tea for vitamin C.",
+          "Wood: good firewood and building poles."
+        ],
+        "habitat": "Sandy soils and burned areas from Alberta to Nova Scotia.",
+        "when": "Year round"
+      },
+      "related": [
+        "natural-tinder",
+        "spruce-tips"
+      ]
+    },
+    {
+      "id": "white-pine",
+      "title": "Eastern white pine",
+      "summary": "Ontario's provincial tree. Soft needles in bundles of five, rich in vitamin C, with edible inner bark and seeds.",
+      "tags": [
+        "pine",
+        "white pine",
+        "needle tea",
+        "vitamin c"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Pinus strobus",
+        "identify": [
+          "Soft, slender needles 7 to 13 cm long in bundles of 5 ('W-H-I-T-E' has five letters).",
+          "Long, narrow, slightly curved cones with resin-tipped scales.",
+          "Tall tree with layered horizontal branches, often windswept."
+        ],
+        "uses": [
+          "Needle tea: one of the best sources of vitamin C in winter.",
+          "Inner bark: emergency food.",
+          "Seeds from cones (small, but edible).",
+          "Resin: fire starter, wound sealant, glue.",
+          "Soft straight wood for carving and building."
+        ],
+        "habitat": "Southern Ontario, Quebec and the Maritimes, on sandy and rocky soils.",
+        "when": "Year round"
+      },
+      "related": [
+        "spruce-tips",
+        "jack-pine"
+      ]
+    },
+    {
+      "id": "lodgepole-pine",
+      "title": "Lodgepole pine",
+      "summary": "The straight, tall pine of the western mountains, used for lodge poles and tipis.",
+      "tags": [
+        "pine",
+        "lodgepole",
+        "poles"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "mountains",
+        "pacific",
+        "boreal"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Pinus contorta",
+        "identify": [
+          "Needles in bundles of 2, 4 to 8 cm long, often twisted.",
+          "Small egg-shaped cones that may stay closed on the tree for years.",
+          "Very straight, slim trunk in dense stands."
+        ],
+        "uses": [
+          "Straight poles for shelters, travois and rafts.",
+          "Pitch for fire starting and waterproofing.",
+          "Inner bark and needle tea as with other pines.",
+          "Dead standing trees killed by pine beetle are abundant dry firewood in BC and Alberta."
+        ],
+        "habitat": "Rocky Mountains, interior BC, Yukon and coastal shore pine form.",
+        "when": "Year round"
+      },
+      "related": [
+        "jack-pine",
+        "spruce-tips"
+      ]
+    },
+    {
+      "id": "eastern-white-cedar",
+      "title": "Eastern white cedar",
+      "summary": "Called 'arborvitae', the tree of life, after Indigenous people used its vitamin C-rich tea to save Jacques Cartier's crew from scurvy in 1536.",
+      "tags": [
+        "cedar",
+        "arborvitae",
+        "cordage",
+        "bow drill",
+        "scurvy"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "boreal"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Thuja occidentalis",
+        "identify": [
+          "Flat, scale-like leaves in fan-shaped sprays (no needles).",
+          "Shredding, fibrous reddish-grey bark that peels in long strips.",
+          "Small upright cones about 1 cm long.",
+          "Strong pleasant smell when crushed."
+        ],
+        "uses": [
+          "Inner bark fibres make excellent cordage and tinder (rub into a fluffy nest).",
+          "Wood: rot-resistant, light, splits easily; good for bow-drill fire sets, paddles and shelters.",
+          "Tea from foliage was used against scurvy. Drink only small amounts; it contains thujone, which is toxic in large doses.",
+          "Boughs for shelter and bedding."
+        ],
+        "habitat": "Swamps, lakeshores and limestone areas from Manitoba to the Maritimes.",
+        "when": "Year round"
+      },
+      "related": [
+        "fire-without-matches",
+        "natural-tinder"
+      ],
+      "warnings": [
+        "Cedar tea should be weak and occasional. Avoid during pregnancy."
+      ]
+    },
+    {
+      "id": "western-red-cedar",
+      "title": "Western red cedar",
+      "summary": "BC's provincial tree and the 'tree of life' of coastal First Nations, providing wood, bark and fibre for almost everything.",
+      "tags": [
+        "cedar",
+        "western red cedar",
+        "cordage",
+        "BC"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "pacific",
+        "mountains"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Thuja plicata",
+        "identify": [
+          "Huge tree with a flared, buttressed base.",
+          "Flat sprays of scale-like leaves, drooping branches that curve upward at the tips.",
+          "Reddish, fibrous bark in long vertical strips."
+        ],
+        "uses": [
+          "Inner bark: cordage, mats, clothing and tinder.",
+          "Wood: splits straight, resists rot; for shelters, boats and fire boards.",
+          "Withes (young branches) twisted into strong rope."
+        ],
+        "habitat": "Wet coastal and interior rainforests of BC.",
+        "when": "Year round"
+      },
+      "related": [
+        "eastern-white-cedar",
+        "natural-tinder"
+      ]
+    },
+    {
+      "id": "tamarack",
+      "title": "Tamarack (larch)",
+      "summary": "The only Canadian conifer that turns gold and drops its needles in fall.",
+      "tags": [
+        "tamarack",
+        "larch",
+        "hackmatack"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "boreal",
+        "great-lakes",
+        "atlantic",
+        "prairies",
+        "arctic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Larix laricina",
+        "identify": [
+          "Soft needles in clusters of 10 to 20 on short knobs; bright green in summer, golden in fall, bare in winter.",
+          "Small upright cones 1 to 2 cm.",
+          "Grows in bogs and wet ground with black spruce."
+        ],
+        "uses": [
+          "Rot-resistant wood for posts and shelters.",
+          "Inner bark was used as a poultice for wounds and burns.",
+          "Roots used for sewing and lashing.",
+          "Sign of wet ground and bogs."
+        ],
+        "habitat": "Bogs and wet areas across the boreal forest to the Arctic treeline.",
+        "when": "Year round"
+      },
+      "related": [
+        "black-spruce"
+      ]
+    },
+    {
+      "id": "trembling-aspen",
+      "title": "Trembling aspen (poplar)",
+      "summary": "The most widespread tree in North America. Leaves shiver in the slightest breeze.",
+      "tags": [
+        "aspen",
+        "poplar",
+        "popple",
+        "bow drill"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "prairies",
+        "boreal",
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Populus tremuloides",
+        "identify": [
+          "Round leaves with flat stems that make them flutter and rattle.",
+          "Smooth, pale greenish-white bark with black scars; chalky white powder on the bark.",
+          "Grows in large clonal groves."
+        ],
+        "uses": [
+          "White powder on the bark has been used as a sunscreen.",
+          "Inner bark is edible and bitter (contains salicin, like willow).",
+          "Soft wood for bow-drill fire boards and spindles.",
+          "Firewood: burns fast with little smoke; good for quick heat, poor for overnight fires.",
+          "Rotten aspen ('punk') holds embers for carrying fire."
+        ],
+        "habitat": "Everywhere south of the treeline: parkland, burned areas, clearings.",
+        "when": "Year round"
+      },
+      "related": [
+        "willow-bark",
+        "fire-without-matches"
+      ]
+    },
+    {
+      "id": "balsam-poplar",
+      "title": "Balsam poplar",
+      "summary": "A big northern poplar with sticky, fragrant spring buds used for 'Balm of Gilead' salve.",
+      "tags": [
+        "poplar",
+        "balsam poplar",
+        "Balm of Gilead",
+        "salve"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "prairies",
+        "boreal",
+        "great-lakes",
+        "mountains",
+        "arctic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Populus balsamifera",
+        "identify": [
+          "Oval pointed leaves, rusty underneath. Strong sweet balsam smell in spring.",
+          "Large sticky resinous buds.",
+          "Furrowed grey bark on older trees."
+        ],
+        "uses": [
+          "Spring buds infused in warm fat or oil make a soothing salve for skin and sore muscles.",
+          "Wood for bow-drill sets and quick fires."
+        ],
+        "habitat": "River valleys and moist sites across the North and Prairies.",
+        "when": "Year round"
+      },
+      "related": [
+        "trembling-aspen"
+      ]
+    },
+    {
+      "id": "sugar-maple",
+      "title": "Sugar maple",
+      "summary": "The source of maple syrup and Canada's flag leaf. Also excellent, long-burning firewood.",
+      "tags": [
+        "maple",
+        "sugar maple",
+        "syrup",
+        "sap",
+        "firewood"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Acer saccharum",
+        "identify": [
+          "Leaves with 5 lobes and smooth rounded notches between them; brilliant orange and red in fall.",
+          "Opposite branching (buds and twigs in pairs).",
+          "Winged seeds ('helicopters') in pairs."
+        ],
+        "uses": [
+          "Sap: drink fresh or boil down (about 40 L of sap per litre of syrup).",
+          "Hardwood: one of the best firewoods; burns long and hot, good coals.",
+          "Young seeds can be roasted."
+        ],
+        "habitat": "Hardwood forests of southern Ontario, Quebec and the Maritimes.",
+        "when": "Year round"
+      },
+      "related": [
+        "birch-sap",
+        "red-maple"
+      ]
+    },
+    {
+      "id": "red-maple",
+      "title": "Red maple and Manitoba maple",
+      "summary": "Other maples that can also be tapped for sap, though with less sugar than sugar maple.",
+      "tags": [
+        "maple",
+        "red maple",
+        "Manitoba maple",
+        "box elder",
+        "sap"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "prairies",
+        "boreal"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Acer rubrum, Acer negundo",
+        "identify": [
+          "Red maple: 3-lobed leaves with toothed edges and sharp V-shaped notches; red twigs, buds and flowers.",
+          "Manitoba maple (box elder): compound leaves with 3 to 5 leaflets, green twigs; common in Prairie towns and river valleys."
+        ],
+        "uses": [
+          "Tap in late winter like sugar maple for sap and syrup.",
+          "Wood is decent firewood."
+        ],
+        "habitat": "Red maple: eastern forests. Manitoba maple: Prairies and southern Ontario.",
+        "when": "Year round"
+      },
+      "related": [
+        "sugar-maple",
+        "birch-sap"
+      ]
+    },
+    {
+      "id": "bur-oak",
+      "title": "Oaks (bur, red, Garry)",
+      "summary": "Acorns are a major food after leaching. Oak is also the best long-burning firewood.",
+      "tags": [
+        "oak",
+        "acorn",
+        "bur oak",
+        "red oak",
+        "Garry oak",
+        "firewood"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "prairies",
+        "pacific"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Quercus macrocarpa, Q. rubra, Q. garryana",
+        "identify": [
+          "Lobed leaves; acorns in a scaly cap.",
+          "Bur oak: deep 'waist' in the leaf and fringed acorn caps. Manitoba to New Brunswick.",
+          "Red oak: pointed, bristle-tipped lobes. Eastern Canada.",
+          "Garry oak: rounded lobes. Southern Vancouver Island only."
+        ],
+        "uses": [
+          "Acorns: leach and grind into flour (see Acorns).",
+          "Hardwood: excellent long-burning firewood and strong tool handles.",
+          "Bark tea is astringent; traditionally used as a wash for cuts and rashes."
+        ],
+        "habitat": "Southern Ontario, Quebec, the Maritimes, the Manitoba parklands and southern Vancouver Island.",
+        "when": "Year round"
+      },
+      "related": [
+        "acorns"
+      ]
+    },
+    {
+      "id": "basswood",
+      "title": "Basswood (linden)",
+      "summary": "Its inner bark makes some of the best natural cordage, and its wood is a classic for friction fire.",
+      "tags": [
+        "basswood",
+        "linden",
+        "cordage",
+        "bow drill",
+        "bast"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Tilia americana",
+        "identify": [
+          "Large heart-shaped, lopsided leaves with toothed edges.",
+          "Clusters of fragrant yellow flowers in summer, hanging from a leaf-like wing.",
+          "Grey furrowed bark, often several trunks from one base."
+        ],
+        "uses": [
+          "Inner bark: soak strips in water for a few weeks (retting), then separate the fibres and twist into strong rope, fishing line or nets.",
+          "Wood: soft and light; excellent for bow-drill boards and carving.",
+          "Young leaves are edible raw; flowers make a calming tea."
+        ],
+        "habitat": "Hardwood forests of southern Ontario, Quebec and New Brunswick.",
+        "when": "Year round"
+      },
+      "related": [
+        "fire-without-matches",
+        "improvised-fishing"
+      ]
+    },
+    {
+      "id": "alder",
+      "title": "Alder",
+      "summary": "Dense thickets along streams. Wood is used to smoke fish and meat.",
+      "tags": [
+        "alder",
+        "smoking fish",
+        "thicket"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "boreal",
+        "great-lakes",
+        "atlantic",
+        "arctic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Alnus species",
+        "identify": [
+          "Shrub or small tree in wet places, often in thickets.",
+          "Oval toothed leaves.",
+          "Tiny woody 'cones' that stay on all winter, plus dangling catkins."
+        ],
+        "uses": [
+          "Best wood for smoking fish and meat (especially on the BC coast).",
+          "Inner bark makes an orange dye; traditionally used as a wash for skin problems.",
+          "Its presence means water nearby."
+        ],
+        "habitat": "Stream banks, lakeshores and wet ground across Canada.",
+        "when": "Year round"
+      },
+      "related": [
+        "food-drying",
+        "cleaning-fish"
+      ]
+    },
+    {
+      "id": "willow-tree",
+      "title": "Willows",
+      "summary": "Over 50 kinds in Canada, from tall trees to tiny Arctic shrubs. Pain relief, cordage, shelter frames and baskets.",
+      "tags": [
+        "willow",
+        "pussy willow",
+        "baskets",
+        "cordage"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "prairies",
+        "boreal",
+        "great-lakes",
+        "atlantic",
+        "arctic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Salix species",
+        "identify": [
+          "Narrow, pointed leaves (most species), usually alternate.",
+          "Flexible twigs; fuzzy catkins ('pussy willows') in early spring.",
+          "Grows near water."
+        ],
+        "uses": [
+          "Inner bark contains salicin, the natural relative of aspirin.",
+          "Flexible shoots for baskets, fish traps, snowshoe frames and shelter frames.",
+          "Inner bark fibres make cordage.",
+          "Wood for bow-drill fire sets.",
+          "In the Arctic, willow is often the only woody fuel."
+        ],
+        "habitat": "Wet ground everywhere, including the Arctic tundra.",
+        "when": "Year round"
+      },
+      "related": [
+        "willow-bark",
+        "fish-trap"
+      ]
+    },
+    {
+      "id": "douglas-fir",
+      "title": "Douglas-fir",
+      "summary": "A giant of BC forests. Its thick bark burns hot, and its resin is a good fire starter.",
+      "tags": [
+        "Douglas fir",
+        "fir",
+        "BC"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "pacific",
+        "mountains"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Pseudotsuga menziesii",
+        "identify": [
+          "Soft flat needles all around the twig.",
+          "Distinctive cones with three-pointed 'mouse tail' bracts sticking out between the scales.",
+          "Very thick, deeply furrowed bark on old trees."
+        ],
+        "uses": [
+          "Thick bark chunks burn hot with long-lasting coals.",
+          "Pitch for fire starting and wound sealing.",
+          "Needle tea (with certain ID).",
+          "Wood: strong, for building."
+        ],
+        "habitat": "Coastal and interior BC and southwestern Alberta.",
+        "when": "Year round"
+      },
+      "related": [
+        "spruce-tips",
+        "natural-tinder"
+      ]
+    },
+    {
+      "id": "hemlock-tree",
+      "title": "Hemlock (tree)",
+      "summary": "Not related to deadly poison hemlock or water hemlock plants. Hemlock trees have edible inner bark and safe needle tea.",
+      "tags": [
+        "hemlock tree",
+        "Tsuga"
+      ],
+      "problems": [
+        "what tree is this",
+        "tree uses"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Tsuga canadensis, Tsuga heterophylla",
+        "identify": [
+          "Short, flat, soft needles with two white lines underneath, on tiny stalks.",
+          "Drooping top leader and small (2 cm) cones at branch tips.",
+          "Eastern hemlock in southern Ontario to the Maritimes; western hemlock on the BC coast."
+        ],
+        "uses": [
+          "Needle tea and inner bark as emergency food.",
+          "Bark was used for tanning hides.",
+          "Dense shade means dry ground beneath in light rain."
+        ],
+        "habitat": "Cool, moist forests in the east and on the BC coast.",
+        "when": "Year round",
+        "lookalikes": [
+          {
+            "name": "Poison hemlock and water hemlock",
+            "id": "water-hemlock",
+            "note": "These are deadly herbaceous plants in the carrot family, completely different from the hemlock tree. The shared name causes confusion."
+          }
+        ]
+      },
+      "related": [
+        "water-hemlock",
+        "poison-hemlock"
+      ]
+    },
+    {
+      "id": "region-guide-pacific",
+      "title": "What grows in your region: BC Coast",
+      "summary": "The most common and useful trees, plants and hazards in BC Coast, with links to each.",
+      "tags": [
+        "region",
+        "what grows here",
+        "BC Coast",
+        "common trees",
+        "common plants"
+      ],
+      "problems": [
+        "what plants are near me",
+        "what trees are here"
+      ],
+      "regions": [
+        "pacific"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Start with these",
+          "text": "Tap any topic below to learn how to identify it and what it's good for. Use the region filter at the top to see only topics for your area."
+        }
+      ],
+      "related": [
+        "western-red-cedar",
+        "douglas-fir",
+        "hemlock-tree",
+        "alder",
+        "lodgepole-pine",
+        "raspberry-blackberry",
+        "blueberry",
+        "fireweed",
+        "shellfish",
+        "usnea"
+      ],
+      "photoQuery": [
+        "temperate rainforest British Columbia",
+        "Pacific Rim rainforest",
+        "coastal rainforest"
+      ]
+    },
+    {
+      "id": "region-guide-mountains",
+      "title": "What grows in your region: Rockies and interior BC",
+      "summary": "The most common and useful trees, plants and hazards in Rockies and interior BC, with links to each.",
+      "tags": [
+        "region",
+        "what grows here",
+        "Rockies and interior BC",
+        "common trees",
+        "common plants"
+      ],
+      "problems": [
+        "what plants are near me",
+        "what trees are here"
+      ],
+      "regions": [
+        "mountains"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Start with these",
+          "text": "Tap any topic below to learn how to identify it and what it's good for. Use the region filter at the top to see only topics for your area."
+        }
+      ],
+      "related": [
+        "lodgepole-pine",
+        "douglas-fir",
+        "white-spruce",
+        "trembling-aspen",
+        "saskatoon",
+        "fireweed",
+        "death-camas",
+        "bears",
+        "avalanche"
+      ],
+      "photoQuery": [
+        "Rocky Mountains forest Alberta",
+        "Canadian Rockies forest",
+        "Banff forest"
+      ]
+    },
+    {
+      "id": "region-guide-prairies",
+      "title": "What grows in your region: Prairies",
+      "summary": "The most common and useful trees, plants and hazards in Prairies, with links to each.",
+      "tags": [
+        "region",
+        "what grows here",
+        "Prairies",
+        "common trees",
+        "common plants"
+      ],
+      "problems": [
+        "what plants are near me",
+        "what trees are here"
+      ],
+      "regions": [
+        "prairies"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Start with these",
+          "text": "Tap any topic below to learn how to identify it and what it's good for. Use the region filter at the top to see only topics for your area."
+        }
+      ],
+      "related": [
+        "trembling-aspen",
+        "bur-oak",
+        "red-maple",
+        "willow-tree",
+        "saskatoon",
+        "rose-hips",
+        "cattail",
+        "death-camas",
+        "rattlesnakes"
+      ],
+      "photoQuery": [
+        "Saskatchewan prairie",
+        "aspen parkland",
+        "prairie grassland Canada"
+      ]
+    },
+    {
+      "id": "region-guide-boreal",
+      "title": "What grows in your region: Boreal forest",
+      "summary": "The most common and useful trees, plants and hazards in Boreal forest, with links to each.",
+      "tags": [
+        "region",
+        "what grows here",
+        "Boreal forest",
+        "common trees",
+        "common plants"
+      ],
+      "problems": [
+        "what plants are near me",
+        "what trees are here"
+      ],
+      "regions": [
+        "boreal"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Start with these",
+          "text": "Tap any topic below to learn how to identify it and what it's good for. Use the region filter at the top to see only topics for your area."
+        }
+      ],
+      "related": [
+        "white-spruce",
+        "black-spruce",
+        "paper-birch",
+        "jack-pine",
+        "tamarack",
+        "balsam-fir",
+        "labrador-tea",
+        "cranberry",
+        "blueberry",
+        "rock-tripe",
+        "water-hemlock"
+      ],
+      "photoQuery": [
+        "boreal forest Canada",
+        "taiga forest",
+        "boreal forest"
+      ]
+    },
+    {
+      "id": "region-guide-great-lakes",
+      "title": "What grows in your region: Southern Ontario and Quebec",
+      "summary": "The most common and useful trees, plants and hazards in Southern Ontario and Quebec, with links to each.",
+      "tags": [
+        "region",
+        "what grows here",
+        "Southern Ontario and Quebec",
+        "common trees",
+        "common plants"
+      ],
+      "problems": [
+        "what plants are near me",
+        "what trees are here"
+      ],
+      "regions": [
+        "great-lakes"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Start with these",
+          "text": "Tap any topic below to learn how to identify it and what it's good for. Use the region filter at the top to see only topics for your area."
+        }
+      ],
+      "related": [
+        "sugar-maple",
+        "white-pine",
+        "bur-oak",
+        "basswood",
+        "eastern-white-cedar",
+        "wild-leek",
+        "fiddleheads",
+        "poison-ivy",
+        "giant-hogweed",
+        "ticks-lyme"
+      ],
+      "photoQuery": [
+        "Ontario forest autumn",
+        "Algonquin Park forest",
+        "maple forest Ontario"
+      ]
+    },
+    {
+      "id": "region-guide-atlantic",
+      "title": "What grows in your region: Atlantic Canada",
+      "summary": "The most common and useful trees, plants and hazards in Atlantic Canada, with links to each.",
+      "tags": [
+        "region",
+        "what grows here",
+        "Atlantic Canada",
+        "common trees",
+        "common plants"
+      ],
+      "problems": [
+        "what plants are near me",
+        "what trees are here"
+      ],
+      "regions": [
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Start with these",
+          "text": "Tap any topic below to learn how to identify it and what it's good for. Use the region filter at the top to see only topics for your area."
+        }
+      ],
+      "related": [
+        "balsam-fir",
+        "red-maple",
+        "paper-birch",
+        "white-spruce",
+        "fiddleheads",
+        "cranberry",
+        "blueberry",
+        "shellfish",
+        "caterpillars-and-blister-beetles"
+      ],
+      "photoQuery": [
+        "Nova Scotia forest coast",
+        "Newfoundland coast",
+        "Cape Breton Highlands"
+      ]
+    },
+    {
+      "id": "region-guide-arctic",
+      "title": "What grows in your region: North and Arctic",
+      "summary": "The most common and useful trees, plants and hazards in North and Arctic, with links to each.",
+      "tags": [
+        "region",
+        "what grows here",
+        "North and Arctic",
+        "common trees",
+        "common plants"
+      ],
+      "problems": [
+        "what plants are near me",
+        "what trees are here"
+      ],
+      "regions": [
+        "arctic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Start with these",
+          "text": "Tap any topic below to learn how to identify it and what it's good for. Use the region filter at the top to see only topics for your area."
+        }
+      ],
+      "related": [
+        "willow-tree",
+        "black-spruce",
+        "tamarack",
+        "rock-tripe",
+        "cranberry",
+        "labrador-tea",
+        "bears",
+        "snow-water",
+        "quinzhee"
+      ],
+      "photoQuery": [
+        "tundra Nunavut",
+        "Arctic tundra",
+        "Yukon tundra"
+      ]
+    }
+  ]
+}

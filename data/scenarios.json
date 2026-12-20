@@ -1,0 +1,892 @@
+{
+  "category": "scenarios",
+  "entries": [
+    {
+      "id": "car-in-water",
+      "title": "Car sinking in water or through ice",
+      "summary": "You have about a minute while the car floats. Seatbelt off, window open, children out first, then you. Do not wait for the car to fill.",
+      "tags": [
+        "car in water",
+        "sinking car",
+        "car through ice",
+        "drowning",
+        "window",
+        "escape"
+      ],
+      "problems": [
+        "car in water",
+        "car sinking",
+        "drove into lake",
+        "car through ice"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "SEATBELTS: Unbuckle right away. Don't call 911 yet; there is no time.",
+        "WINDOWS: Open the side window immediately while the electrics still work. If it won't open, break it: hit a lower corner of the side window hard with a window-breaking tool, headrest prongs, or a heavy object. Windshields will not break.",
+        "CHILDREN: Unbuckle children, oldest first (they can help themselves), and push them out the window ahead of you.",
+        "OUT: Climb out through the window and swim to the surface or onto the roof. Get to shore or solid ice, then call for help."
+      ],
+      "warnings": [
+        "Do not wait for the car to fill so the pressure equalises before opening a door. Doors are nearly impossible to open once water rises, and most people run out of breath.",
+        "Keep a seatbelt cutter and window breaker within reach of the driver's seat."
+      ],
+      "related": [
+        "cold-water-immersion",
+        "hypothermia",
+        "cpr",
+        "flash-flood"
+      ],
+      "photoQuery": [
+        "car submerged water",
+        "car in river flood",
+        "car under water"
+      ]
+    },
+    {
+      "id": "flash-flood",
+      "title": "Flash floods and spring flooding",
+      "summary": "Never walk or drive through moving water. 15 cm of fast water can knock you down; 30 cm can float a car.",
+      "tags": [
+        "flood",
+        "flash flood",
+        "spring melt",
+        "river rising",
+        "evacuation",
+        "high water"
+      ],
+      "problems": [
+        "flood",
+        "water rising",
+        "road flooded",
+        "house flooding"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "On foot",
+          "list": [
+            "Move to higher ground immediately. Don't wait for an order.",
+            "Avoid walking through moving water. If you must cross still water, use a stick to test depth and footing.",
+            "Stay away from riverbanks, culverts and storm drains."
+          ]
+        },
+        {
+          "heading": "In a car",
+          "list": [
+            "Turn around, don't drown. Never drive into water over a road; the road beneath may be gone.",
+            "If water rises around your stopped car, get out and to higher ground if you can do so safely.",
+            "If the car is swept into deep water, follow 'Car sinking in water'."
+          ]
+        },
+        {
+          "heading": "At home",
+          "list": [
+            "Move valuables, medicines and important papers upstairs.",
+            "Turn off electricity at the main panel if you can reach it from a dry spot. Never touch electrical equipment while standing in water.",
+            "If trapped by rising water, go to the highest floor or roof, not a closed attic where you could be trapped. Signal for help.",
+            "After a flood, treat all floodwater as contaminated with sewage. Boil water until authorities say it's safe."
+          ]
+        }
+      ],
+      "related": [
+        "car-in-water",
+        "boiling-water",
+        "landslide"
+      ],
+      "photoQuery": [
+        "flooded road",
+        "flash flood",
+        "flood water street"
+      ]
+    },
+    {
+      "id": "landslide",
+      "title": "Landslides and mudslides",
+      "summary": "Common in BC mountains and river valleys after heavy rain or snowmelt. Know the warning signs and move sideways out of the path.",
+      "tags": [
+        "landslide",
+        "mudslide",
+        "debris flow",
+        "rockslide",
+        "atmospheric river"
+      ],
+      "problems": [
+        "landslide",
+        "mudslide",
+        "hillside moving"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "spring",
+        "fall",
+        "winter"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Warning signs",
+          "list": [
+            "A sudden increase or decrease in creek water levels, or muddy water during heavy rain.",
+            "New cracks in the ground, roads or foundations; tilting trees, poles or fences.",
+            "Doors and windows that suddenly stick.",
+            "Rumbling sounds that grow louder, or trees cracking."
+          ]
+        }
+      ],
+      "steps": [
+        "Leave early when heavy rain is forecast for a slide-prone area. Don't drive through debris on roads.",
+        "If you hear a slide coming, move sideways out of its path, toward the closest high ground. Don't try to outrun it downhill.",
+        "If you cannot escape, curl into a tight ball and protect your head.",
+        "Afterwards, stay away from the slide area; more slides and flooding often follow."
+      ],
+      "related": [
+        "flash-flood",
+        "avalanche"
+      ],
+      "photoQuery": [
+        "landslide British Columbia",
+        "landslide road",
+        "mudslide"
+      ]
+    },
+    {
+      "id": "avalanche",
+      "title": "Avalanches",
+      "summary": "Avoid avalanche terrain unless trained and equipped. If caught, fight to stay on top, and make an air space before the snow stops.",
+      "tags": [
+        "avalanche",
+        "snow slide",
+        "backcountry",
+        "skiing",
+        "snowmobile",
+        "buried"
+      ],
+      "problems": [
+        "avalanche",
+        "buried in snow",
+        "caught in avalanche"
+      ],
+      "regions": [
+        "mountains",
+        "pacific",
+        "arctic"
+      ],
+      "seasons": [
+        "winter",
+        "spring"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "Avoid",
+          "list": [
+            "Most avalanches start on slopes of 30 to 45 degrees, often after new snow, wind loading or rapid warming.",
+            "Check the avalanche forecast before backcountry travel. Carry a transceiver, probe and shovel, and know how to use them.",
+            "Cross slopes one at a time; stay out of gullies below open slopes."
+          ]
+        }
+      ],
+      "steps": [
+        "If caught, shout, then try to move sideways off the moving snow. Grab a tree if you can.",
+        "Get rid of skis or poles if possible. Swim hard to stay near the surface.",
+        "As the snow slows, push one arm up toward the surface and cup your other hand in front of your face to make an air pocket.",
+        "Take a deep breath to expand your chest before the snow sets like concrete.",
+        "Rescuers: watch the victim and mark the last-seen point. Search immediately; survival drops sharply after 15 minutes. Do not leave to get help unless help is very close."
+      ],
+      "related": [
+        "hypothermia",
+        "cpr",
+        "signaling-rescue"
+      ],
+      "photoQuery": [
+        "avalanche",
+        "avalanche slope",
+        "avalanche debris"
+      ]
+    },
+    {
+      "id": "car-rollover",
+      "title": "Car rollover",
+      "summary": "Stay buckled while rolling. Afterwards, brace yourself before unbuckling so you don't fall on your head.",
+      "tags": [
+        "rollover",
+        "car crash",
+        "upside down",
+        "accident"
+      ],
+      "problems": [
+        "car flipped",
+        "car upside down",
+        "rolled the car"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "During the roll: keep your seatbelt on, hands on the wheel or crossed over your chest, and head against the headrest.",
+        "When the car stops, turn off the engine. Check yourself and others.",
+        "If upside down: brace one hand on the roof and push your feet against the floor or dash before releasing the seatbelt, then lower yourself.",
+        "Get out through a window or door if the car is unstable, smoking or on fire. Otherwise, stay calm and wait for help.",
+        "Don't move anyone with neck or back pain unless there is fire or other danger."
+      ],
+      "related": [
+        "severe-bleeding",
+        "shock",
+        "fractures-splinting"
+      ],
+      "photoQuery": [
+        "overturned car",
+        "car rollover",
+        "rolled car accident"
+      ]
+    },
+    {
+      "id": "tire-blowout",
+      "title": "Tire blowout while driving",
+      "summary": "Don't slam the brakes. Hold the wheel firmly, ease off the gas, steer straight, and let the car slow down on its own.",
+      "tags": [
+        "blowout",
+        "flat tire",
+        "driving",
+        "highway"
+      ],
+      "problems": [
+        "tire blew out",
+        "flat tire on highway"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Grip the wheel firmly with both hands. The car will pull toward the blown tire.",
+        "Ease off the accelerator. A brief gentle press on the gas can help keep the car stable for a moment.",
+        "Do not brake hard or jerk the wheel.",
+        "Once below about 50 km/h, brake gently, signal, and steer onto the shoulder well away from traffic.",
+        "Turn on hazards. In winter, stay in the car if traffic is heavy and visibility poor."
+      ],
+      "related": [
+        "stuck-in-car-winter",
+        "car-stuck-snow"
+      ],
+      "photoQuery": [
+        "tire blowout",
+        "burst tyre",
+        "flat tire"
+      ]
+    },
+    {
+      "id": "car-stuck-snow",
+      "title": "Getting a car unstuck from snow or mud",
+      "summary": "Spinning the wheels digs you deeper. Clear, add traction, and rock gently.",
+      "tags": [
+        "stuck",
+        "snow",
+        "mud",
+        "ditch",
+        "traction",
+        "rocking"
+      ],
+      "problems": [
+        "car stuck",
+        "wheels spinning",
+        "stuck in snow",
+        "stuck in mud"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Clear snow from around the tires, under the car and behind the exhaust pipe.",
+        "Put sand, kitty litter, gravel, floor mats or spruce boughs in front of the drive wheels.",
+        "Straighten the front wheels. Use the lowest gear and the gentlest pressure on the gas.",
+        "Rock the car: drive forward a little, then reverse, building momentum. Stop if the wheels just spin.",
+        "Turn off traction control if your car has it; it can cut power when you need wheelspin to rock free."
+      ],
+      "warnings": [
+        "If you will be in the car with the engine running, keep the tailpipe clear to prevent carbon monoxide poisoning."
+      ],
+      "related": [
+        "stuck-in-car-winter",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "car stuck snow",
+        "car stuck in snow",
+        "car stuck mud"
+      ]
+    },
+    {
+      "id": "closing-wounds",
+      "title": "Closing a gaping wound",
+      "summary": "Most wounds are safer left open and dressed. Close only clean, fresh cuts, preferably with tape strips. Stitch only as a last resort.",
+      "tags": [
+        "stitches",
+        "sutures",
+        "butterfly strips",
+        "gaping wound",
+        "deep cut",
+        "close wound"
+      ],
+      "problems": [
+        "gaping wound",
+        "deep cut",
+        "need stitches",
+        "cut won't close"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Do NOT close",
+          "list": [
+            "Animal or human bites.",
+            "Puncture wounds.",
+            "Dirty wounds or wounds older than about 6 to 8 hours (24 hours on the face).",
+            "Wounds that may still have dirt, wood or glass in them.",
+            "Anything already showing signs of infection."
+          ]
+        }
+      ],
+      "steps": [
+        "Stop the bleeding first, then flush the wound with lots of clean water.",
+        "Tape strips (best option): cut narrow strips of tape. Stick one side down, gently pull the wound edges together, and stick down the other side. Space strips a few millimetres apart. Duct tape strips with a non-sticky centre work as homemade butterflies.",
+        "Cover with a clean dressing. Keep it dry and check daily for infection.",
+        "Stitching (last resort, when help is days away and tape won't hold): boil a needle and strong thread (dental floss or fishing line work) for 10 minutes.",
+        "Put each stitch in separately: enter about 5 mm from the edge, cross under the wound, come out 5 mm from the other edge. Tie snugly so the edges just touch, without puckering. Space stitches about 5 to 10 mm apart.",
+        "Remove stitches after 5 days on the face, 7 to 10 days elsewhere, 14 days over joints."
+      ],
+      "warnings": [
+        "If redness spreads, pus forms or fever starts, remove some stitches or strips to let the wound drain."
+      ],
+      "related": [
+        "wound-care",
+        "severe-bleeding"
+      ],
+      "photoQuery": [
+        "sutures wound",
+        "skin stitches",
+        "butterfly stitches wound"
+      ]
+    },
+    {
+      "id": "heart-attack",
+      "title": "Heart attack",
+      "summary": "Chest pain or pressure lasting more than a few minutes, possibly spreading to the arm, jaw or back. Call 911, chew an aspirin if safe, and rest.",
+      "tags": [
+        "heart attack",
+        "chest pain",
+        "aspirin",
+        "cardiac"
+      ],
+      "problems": [
+        "chest pain",
+        "heart attack",
+        "pain in left arm",
+        "short of breath and sweating"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "Signs",
+          "list": [
+            "Chest pain, pressure, squeezing or heaviness.",
+            "Pain spreading to the arms, neck, jaw, shoulders or back.",
+            "Shortness of breath, sweating, nausea, light-headedness.",
+            "Women, older people and people with diabetes may have only shortness of breath, nausea or unusual tiredness."
+          ]
+        }
+      ],
+      "steps": [
+        "Call 911 or get any emergency help possible. Do not drive yourself.",
+        "Chew and swallow one regular aspirin (325 mg) or two low-dose (81 mg) tablets, unless allergic or told by a doctor not to take it.",
+        "Sit down and rest in the most comfortable position, usually sitting up with knees bent. Loosen tight clothing.",
+        "If the person has prescribed nitroglycerin, help them take it as directed.",
+        "If they become unresponsive and stop breathing normally, start CPR."
+      ],
+      "warnings": [
+        "'Cough CPR' is not a reliable treatment for a heart attack. Call for help and rest instead."
+      ],
+      "related": [
+        "cpr",
+        "shock"
+      ],
+      "photoQuery": [
+        "category:Aspirin",
+        "category:Myocardial infarction",
+        "aspirin tablets",
+        "aspirin",
+        "chest pain"
+      ]
+    },
+    {
+      "id": "choking-alone",
+      "title": "Choking when you are alone",
+      "summary": "Give yourself abdominal thrusts with your fist, or by throwing your belly against the back of a chair.",
+      "tags": [
+        "choking",
+        "alone",
+        "self heimlich",
+        "airway"
+      ],
+      "problems": [
+        "choking alone",
+        "can't breathe alone"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "If you can, call 911 even if you can't speak; dispatchers can trace or send help.",
+        "Make a fist and place it just above your belly button. Grab it with your other hand.",
+        "Thrust inward and upward sharply, several times.",
+        "Or lean over the back of a sturdy chair, counter edge or railing and thrust your upper belly down onto it hard.",
+        "Repeat until the object comes out."
+      ],
+      "related": [
+        "choking",
+        "cpr"
+      ],
+      "photoQuery": [
+        "category:Heimlich maneuver",
+        "category:Choking",
+        "abdominal thrusts chair",
+        "Heimlich maneuver",
+        "choking"
+      ]
+    },
+    {
+      "id": "chemical-spill",
+      "title": "Chemical spill or toxic gas release",
+      "summary": "Get uphill, upwind and upstream, or shelter inside with doors and windows sealed if told to.",
+      "tags": [
+        "chemical spill",
+        "hazmat",
+        "train derailment",
+        "toxic gas",
+        "ammonia",
+        "chlorine",
+        "shelter in place"
+      ],
+      "problems": [
+        "chemical spill",
+        "strange smell",
+        "gas leak",
+        "train derailment"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Move away from the spill: uphill, upwind and upstream. Don't walk through liquid, mist or smoke.",
+        "If told to shelter in place: go indoors, close all doors and windows, turn off furnace, air conditioner and fans, and go to an inside room. Seal gaps with wet towels and tape.",
+        "If you were exposed: remove outer clothing (cut it off rather than pulling over the head), bag it, and wash skin with lots of soap and water.",
+        "Flush eyes with clean water for 15 minutes.",
+        "Listen to radio or emergency alerts for instructions."
+      ],
+      "related": [
+        "carbon-monoxide",
+        "emergency-radios"
+      ],
+      "photoQuery": [
+        "hazmat team",
+        "chemical spill",
+        "hazmat suit"
+      ]
+    },
+    {
+      "id": "nuclear-emergency",
+      "title": "Nuclear or radiation emergency",
+      "summary": "Get inside, stay inside, stay tuned. Thick walls and distance from outside surfaces are your best protection from fallout.",
+      "tags": [
+        "nuclear",
+        "radiation",
+        "fallout",
+        "reactor",
+        "shelter",
+        "potassium iodide"
+      ],
+      "problems": [
+        "nuclear emergency",
+        "radiation",
+        "fallout"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Get inside the nearest solid building right away: a basement or the middle of a large brick or concrete building is best.",
+        "If you were outside when fallout arrived, remove outer clothing and bag it, then shower or wash with soap and water. Gently blow your nose and wipe eyelids and ears.",
+        "Stay inside for at least 24 hours unless officials tell you otherwise. Radiation from fallout drops quickly in the first days.",
+        "Close windows, turn off ventilation that draws in outside air.",
+        "Eat and drink food and water that was sealed or indoors.",
+        "Take potassium iodide (KI) pills only if public health officials say to. They protect only the thyroid and only against radioactive iodine."
+      ],
+      "related": [
+        "chemical-spill",
+        "emergency-radios",
+        "water-storage"
+      ],
+      "photoQuery": [
+        "fallout shelter sign",
+        "radiation warning sign",
+        "Geiger counter"
+      ]
+    },
+    {
+      "id": "pandemic",
+      "title": "Pandemic and infectious disease",
+      "summary": "Slow the spread, keep the sick separate, and care for them at home with fluids and rest, watching for danger signs.",
+      "tags": [
+        "pandemic",
+        "flu",
+        "influenza",
+        "outbreak",
+        "isolation",
+        "infection",
+        "virus"
+      ],
+      "problems": [
+        "pandemic",
+        "flu outbreak",
+        "family member sick",
+        "fever"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Wash hands often with soap and water for 20 seconds. Cough and sneeze into your elbow.",
+        "Keep sick people in a separate room if possible, with one caregiver. Open windows for fresh air.",
+        "Wear masks around sick people and clean shared surfaces often.",
+        "Care at home: rest, plenty of fluids, oral rehydration solution if vomiting or diarrhea, and fever reducers (acetaminophen or ibuprofen) as directed.",
+        "Keep a written log of temperature, fluids and symptoms."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs: seek help",
+          "list": [
+            "Trouble breathing, chest pain, bluish lips.",
+            "Confusion or very hard to wake.",
+            "Not drinking or not urinating.",
+            "Fever that improves and then returns worse.",
+            "Babies who are limp, not feeding, or have a fever under 3 months of age."
+          ]
+        }
+      ],
+      "related": [
+        "dehydration-diarrhea",
+        "willow-bark"
+      ],
+      "photoQuery": [
+        "hand washing soap",
+        "face mask pandemic",
+        "hand washing"
+      ]
+    },
+    {
+      "id": "leave-trail-for-rescuers",
+      "title": "Leaving a trail for rescuers",
+      "summary": "If you must leave your spot, leave notes and markers so searchers know where you went and when.",
+      "tags": [
+        "trail markers",
+        "note",
+        "rescue",
+        "lost",
+        "search and rescue",
+        "cairn"
+      ],
+      "problems": [
+        "have to move",
+        "lost",
+        "leaving camp"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Stay put if you can. Move only if staying is more dangerous or you are sure no one will come.",
+        "At your starting point, leave a note: names, date and time, condition of the group, and the direction you are heading. Put it somewhere obvious, in a bag or under a rock.",
+        "Mark your route every 20 to 50 m: arrows of sticks or stones, small rock piles (cairns), bright cloth tied at eye level, broken branches bent in the direction of travel.",
+        "On snow, stamp large arrows. Walk in a straight line where possible.",
+        "Leave something with your scent (a sock or glove) at the start; search dogs can use it.",
+        "Stop and make camp well before dark. Repeat the note at each stop."
+      ],
+      "related": [
+        "stop-method",
+        "signaling-rescue",
+        "ground-to-air-signals"
+      ],
+      "photoQuery": [
+        "cairn trail",
+        "trail cairn",
+        "trail marker"
+      ]
+    },
+    {
+      "id": "useful-knots",
+      "title": "Six useful knots",
+      "summary": "A few simple knots cover nearly every survival need: loops, hitches, joining ropes and tensioning tarps.",
+      "tags": [
+        "knots",
+        "rope",
+        "bowline",
+        "clove hitch",
+        "taut-line hitch",
+        "square knot",
+        "sheet bend"
+      ],
+      "problems": [
+        "tie rope",
+        "tie tarp",
+        "join two ropes",
+        "rescue loop"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "The knots",
+          "list": [
+            "Bowline (fixed loop that won't slip; rescue loop): make a small loop in the standing part, pass the end up through it, around behind the standing part, and back down through the small loop. 'The rabbit comes out of the hole, around the tree, and back down the hole.'",
+            "Clove hitch (tie to a pole or tree quickly): wrap the rope around the post, cross over itself, wrap again, and tuck the end under the second wrap.",
+            "Taut-line hitch (adjustable tension for tent and tarp lines): wrap the end around the post, then twice around the standing line inside the loop, then once more around the standing line outside, and pull tight. Slide it to adjust.",
+            "Square (reef) knot (tie bandages and bundles): right over left and under, then left over right and under. Don't use it to join ropes under load.",
+            "Sheet bend (join two ropes, even different thicknesses): make a bend in the thicker rope, pass the thinner rope up through it, around both legs, and tuck it under itself.",
+            "Figure-eight loop (strong loop for climbing or hauling): tie a figure eight in a doubled rope."
+          ]
+        }
+      ],
+      "related": [
+        "tarp-shelter",
+        "lean-to"
+      ],
+      "photoQuery": [
+        "bowline knot",
+        "knots rope",
+        "clove hitch"
+      ]
+    },
+    {
+      "id": "last-resort-water",
+      "title": "Last-resort drinking water at home and outdoors",
+      "summary": "There is more clean water around you than you think. Some liquids, though, make you worse.",
+      "tags": [
+        "emergency water",
+        "toilet tank",
+        "hot water tank",
+        "urine",
+        "seawater",
+        "alcohol"
+      ],
+      "problems": [
+        "no water",
+        "taps dry",
+        "out of water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Safe sources",
+          "list": [
+            "Hot water tank (150 to 250 L): turn off power or gas, let it cool, open the drain valve at the bottom.",
+            "Water in pipes: open the highest tap in the house to let air in, then drain from the lowest tap.",
+            "Toilet tank (not the bowl), if no cleaning tablets are in it. Treat before drinking.",
+            "Ice cubes, canned fruit and vegetable liquid.",
+            "Outdoors: rain, snow, dew, and birch or maple sap in spring."
+          ]
+        },
+        {
+          "heading": "Never drink",
+          "list": [
+            "Seawater: the salt dehydrates you faster.",
+            "Urine: it is full of waste your body is trying to remove.",
+            "Alcohol: it dehydrates you and lowers body temperature.",
+            "Water from radiators or car cooling systems: antifreeze is poisonous.",
+            "Floodwater without boiling."
+          ]
+        }
+      ],
+      "related": [
+        "water-sources",
+        "boiling-water",
+        "birch-sap",
+        "water-storage"
+      ],
+      "photoQuery": [
+        "water heater tank",
+        "hot water tank",
+        "water heater"
+      ]
+    },
+    {
+      "id": "downed-power-lines",
+      "title": "Downed power lines",
+      "summary": "Treat every fallen wire as live and deadly, even if it isn't sparking. Stay at least 10 metres away.",
+      "tags": [
+        "power line",
+        "electrocution",
+        "ice storm",
+        "wire down",
+        "hydro line"
+      ],
+      "problems": [
+        "power line down",
+        "wire on car",
+        "electrical wire on ground"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Stay at least 10 metres (about two bus lengths) back from a fallen wire and anything it touches: fences, puddles, cars, trees.",
+        "Call 911 or your power company. Keep others and pets away.",
+        "If you feel a tingle in your feet, the ground is energized. Shuffle away with tiny steps, feet together and never lifting them."
+      ],
+      "sections": [
+        {
+          "heading": "If a wire falls on your car",
+          "list": [
+            "Stay inside. The car protects you as long as you don't touch it and the ground at the same time.",
+            "Call 911 and warn people not to come near.",
+            "Only get out if the car is on fire: open the door, cross your arms, and jump clear with both feet together so you never touch the car and ground at once. Then shuffle away."
+          ]
+        },
+        {
+          "heading": "Helping someone",
+          "text": "Don't touch a person who is in contact with a wire. You'll be electrocuted too. Wait for the power company to cut it."
+        }
+      ],
+      "warnings": [
+        "Ice storms bring down lines for days. Look up and around before walking near trees or poles."
+      ],
+      "related": [
+        "power-outage-home",
+        "winter-storms",
+        "cpr"
+      ],
+      "photoQuery": [
+        "downed power line",
+        "fallen power lines ice storm",
+        "power line down"
+      ]
+    },
+    {
+      "id": "trapped-in-elevator",
+      "title": "Trapped in an elevator",
+      "summary": "Elevators are built to stop safely. You have plenty of air. Call for help and wait.",
+      "tags": [
+        "elevator",
+        "trapped",
+        "outage",
+        "stuck"
+      ],
+      "problems": [
+        "stuck in elevator",
+        "elevator stopped",
+        "power outage elevator"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Stay calm. Elevators have safety brakes and are not airtight.",
+        "Press the alarm or emergency phone button. Use your phone to call 911 or building security if it has signal.",
+        "Bang on the door and shout at intervals to let people know you are there.",
+        "Wait for firefighters or a technician."
+      ],
+      "warnings": [
+        "Don't try to force the doors open or climb out through the roof hatch. The car can move suddenly, and the shaft is a deadly drop.",
+        "In a power outage or fire, use the stairs instead of elevators."
+      ],
+      "related": [
+        "power-outage-home",
+        "house-fire"
+      ],
+      "photoQuery": [
+        "elevator doors",
+        "elevator emergency button",
+        "elevator"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "category": "power",
+  "entries": [
+    {
+      "id": "phone-battery",
+      "title": "Making your phone battery last",
+      "summary": "With care, a phone can last many days. Turn off radios, dim the screen, and only turn it on when needed.",
+      "tags": [
+        "battery",
+        "phone",
+        "save battery",
+        "low power mode",
+        "airplane mode"
+      ],
+      "problems": [
+        "phone dying",
+        "low battery",
+        "no power"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Turn on low power / battery saver mode.",
+        "Turn on airplane mode when you don't need signal. Searching for a tower drains the battery fast.",
+        "Turn screen brightness down and use dark mode.",
+        "Close apps and turn off Bluetooth, Wi-Fi, background refresh and vibration.",
+        "Power the phone off completely between uses if you need it to last for weeks.",
+        "Keep it warm: cold batteries lose charge quickly. Carry it in an inside pocket and warm it before charging below 0°C."
+      ],
+      "related": [
+        "solar-charging",
+        "phone-navigation-offline"
+      ],
+      "photoQuery": [
+        "smartphone low battery",
+        "phone battery",
+        "smartphone battery"
+      ]
+    },
+    {
+      "id": "solar-charging",
+      "title": "Charging a phone with solar or other power",
+      "summary": "Small folding solar panels, power banks, car batteries and hand-crank chargers can keep a phone running.",
+      "tags": [
+        "solar",
+        "solar panel",
+        "charge phone",
+        "power bank",
+        "car charger",
+        "hand crank"
+      ],
+      "problems": [
+        "charge phone",
+        "no power",
+        "dead battery"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Solar panels",
+          "list": [
+            "A folding USB panel of 15 to 30 watts can charge a phone in a few hours of good sun.",
+            "Point the panel directly at the sun and adjust it every hour. Partial shade can cut output to almost nothing.",
+            "Charge a power bank from the panel during the day, then charge the phone from the power bank. This is more reliable than charging the phone directly.",
+            "In winter in Canada the days are short and the sun is low. Expect a quarter or less of summer output. Clear snow off the panel and angle it steeply."
+          ]
+        },
+        {
+          "heading": "Other sources",
+          "list": [
+            "Car: a 12 V USB adapter charges phones. Run the engine periodically so you do not drain the car battery, outdoors only.",
+            "Hand-crank radios often include a USB port; cranking gives a small emergency charge.",
+            "Laptops can charge phones over USB."
+          ]
+        }
+      ],
+      "warnings": [
+        "Do not leave phones or power banks in hot sun or on a dashboard; heat damages batteries.",
+        "Never run a car in a closed garage to charge devices."
+      ],
+      "related": [
+        "phone-battery",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "portable solar panel phone charging",
+        "portable solar panel",
+        "solar charger phone"
+      ]
+    },
+    {
+      "id": "usb-power-basics",
+      "title": "USB power basics: what a phone needs",
+      "summary": "A phone charges from 5 volts DC through USB. Almost any power source can charge it if you bring the voltage to a steady 5 V.",
+      "tags": [
+        "USB",
+        "5 volts",
+        "voltage",
+        "buck converter",
+        "charging",
+        "DC"
+      ],
+      "problems": [
+        "charge phone",
+        "make a charger"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Key facts",
+          "list": [
+            "USB supplies 5 volts DC. A phone draws about 0.5 to 2 amps (2.5 to 10 watts) while charging.",
+            "A typical phone battery holds 10 to 20 watt-hours. A 10,000 mAh power bank holds about 37 watt-hours, enough for 2 to 3 phone charges.",
+            "A 'buck converter' (step-down DC-DC converter) or a car USB adapter turns 6 to 30 volts into a clean 5 V. This is the key part for almost every DIY charger. Car adapters accept about 12 to 24 V.",
+            "Never connect a phone directly to an unregulated source (a bare motor, solar cell or battery above 5 V). Voltage spikes can destroy it.",
+            "Charging into a power bank first, then charging the phone from the bank, protects the phone and stores energy for later."
+          ]
+        },
+        {
+          "heading": "Basic wiring rules",
+          "list": [
+            "Red is usually positive (+), black negative (−). Check with a multimeter if you have one.",
+            "Twist wires together, then wrap with tape; solder if you can.",
+            "Add a fuse (a few amps) close to any battery, especially car and lithium batteries. Short circuits start fires."
+          ]
+        }
+      ],
+      "related": [
+        "salvage-electronics",
+        "diy-12v-battery-charger",
+        "solar-charging"
+      ],
+      "photoQuery": [
+        "USB charger",
+        "USB cable charger",
+        "USB power"
+      ]
+    },
+    {
+      "id": "salvage-electronics",
+      "title": "What to salvage from electronic waste",
+      "summary": "Old electronics are full of useful parts: batteries, motors, magnets, wire, LEDs, chargers and solar cells. Know what's useful and what's dangerous.",
+      "tags": [
+        "e-waste",
+        "salvage",
+        "scavenge",
+        "electronic garbage",
+        "parts",
+        "recycle",
+        "motors",
+        "magnets",
+        "LED",
+        "wire"
+      ],
+      "problems": [
+        "electronic garbage",
+        "what to salvage",
+        "scavenge parts"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Most useful parts",
+          "list": [
+            "USB car chargers, wall chargers and power banks: ready-made 5 V regulators. The single most useful thing to collect.",
+            "Car and truck parts: 12 V batteries, 12 V-to-USB adapters, lights, wiring, fuses, cigarette lighter sockets, alternators.",
+            "Laptop battery packs: contain 18650 lithium cells (see the warning).",
+            "Garden solar lights: small solar panels, a rechargeable AA cell and an LED. Several panels wired together can trickle-charge a power bank.",
+            "Motors: DC motors from treadmills, printers, cordless drills, toys and fans work as generators when spun. Treadmill motors are especially good.",
+            "Stepper motors from printers and scanners also generate power when turned (needs a rectifier).",
+            "Magnets: from hard drives (very strong), speakers and motors. Useful for compasses and generators.",
+            "Wire: copper from extension cords and appliance cables; thin enamelled wire from motors, transformers and speakers (for coils and radios).",
+            "LEDs and LED strips: very efficient light from a little power.",
+            "Diodes, capacitors and small circuit boards from power supplies; germanium diodes from old radios for crystal sets.",
+            "Lenses from cameras, projectors and DVD drives: fire starting and magnifying.",
+            "Heat sinks and fans from computers; switches and battery holders from toys and flashlights.",
+            "Microwave ovens: the turntable motor is a slow, useful low-speed generator."
+          ]
+        },
+        {
+          "heading": "Tools that help",
+          "list": [
+            "Screwdrivers (including small Phillips and Torx), wire cutters and strippers, pliers, electrical tape.",
+            "A multimeter, if you can find one, makes everything much easier and safer."
+          ]
+        }
+      ],
+      "warnings": [
+        "Microwave ovens, old CRT TVs and camera flashes contain capacitors that can hold a deadly charge long after unplugging. Don't open them unless you know how to discharge them.",
+        "Lithium batteries (phones, laptops, vapes, power tools) catch fire if punctured, crushed, shorted or overcharged. Never cut into them; store them away from things that burn.",
+        "Never open or salvage parts from devices while plugged in."
+      ],
+      "related": [
+        "usb-power-basics",
+        "salvaged-lithium-cells",
+        "diy-motor-generator"
+      ],
+      "photoQuery": [
+        "electronic waste",
+        "e-waste circuit boards",
+        "electronic scrap"
+      ]
+    },
+    {
+      "id": "salvaged-lithium-cells",
+      "title": "Using salvaged lithium (18650) cells safely",
+      "summary": "Laptop and power-tool batteries contain reusable cells, but lithium mishandling causes fierce fires.",
+      "tags": [
+        "18650",
+        "lithium",
+        "battery pack",
+        "laptop battery",
+        "BMS",
+        "power bank"
+      ],
+      "problems": [
+        "build a power bank",
+        "reuse batteries"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Only use cells that are not swollen, dented, rusted or leaking.",
+        "Measure voltage: healthy cells read 3.0 to 4.2 V. Discard cells below about 2.5 V; they can be unstable.",
+        "Only charge lithium cells with a proper lithium charger or protection board (TP4056 boards from old power banks, or a BMS). Never connect them straight to a solar panel or car battery.",
+        "The simplest safe route: put good cells into a cheap 'DIY power bank' case or reuse a power bank's own circuit board.",
+        "Wire cells in parallel (+ to +) for more capacity at 3.7 V; only connect cells at nearly the same voltage.",
+        "Charge on a non-flammable surface (stone, metal tray), never unattended or overnight indoors."
+      ],
+      "warnings": [
+        "A lithium fire can't easily be put out with water and gives off toxic smoke. If a cell starts hissing, smoking or swelling, get it outside onto dirt or into a metal bucket of sand, and stay away."
+      ],
+      "related": [
+        "salvage-electronics",
+        "usb-power-basics"
+      ],
+      "photoQuery": [
+        "18650 battery",
+        "18650 cells",
+        "lithium ion cells"
+      ]
+    },
+    {
+      "id": "diy-12v-battery-charger",
+      "title": "Phone power from a 12 V car battery",
+      "summary": "The easiest big power source after a disaster. One car battery can charge a phone dozens of times.",
+      "tags": [
+        "car battery",
+        "12 volt",
+        "lead acid",
+        "USB adapter",
+        "battery bank"
+      ],
+      "problems": [
+        "charge phone",
+        "no power"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Use a car USB adapter in a 12 V socket, or wire a cigarette-lighter socket to the battery with a fuse.",
+        "Connect positive (red, +) first and negative (black, −) last. Disconnect in reverse.",
+        "A car battery holds about 500 to 700 watt-hours, but only use up to half to avoid damaging it (stop around 12.1 V if you can measure).",
+        "Recharge the battery from the running car, a solar panel through a charge controller, or a generator.",
+        "Spare batteries from abandoned vehicles, boats, ATVs and UPS backup boxes all work the same way."
+      ],
+      "warnings": [
+        "Car batteries can deliver huge currents. A wrench across the terminals can weld itself and burn you; remove rings and watches.",
+        "Charging lead-acid batteries releases hydrogen gas. Charge in a ventilated area away from flames and sparks.",
+        "Run cars only outdoors to recharge, never in a garage."
+      ],
+      "related": [
+        "usb-power-basics",
+        "diy-solar-panel-setup",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "car battery",
+        "12 V battery",
+        "automotive battery"
+      ]
+    },
+    {
+      "id": "diy-solar-panel-setup",
+      "title": "A simple solar charging station",
+      "summary": "A 50 to 100 W panel, a charge controller and a 12 V battery can keep phones, radios and lights running indefinitely.",
+      "tags": [
+        "solar",
+        "solar panel",
+        "charge controller",
+        "off grid",
+        "12 volt system"
+      ],
+      "problems": [
+        "charge phone",
+        "off grid power",
+        "solar power"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Panel: any 12 V-nominal solar panel (from RVs, sheds, cabins, road signs, boats). Its open-circuit voltage will read about 18 to 22 V.",
+        "Charge controller: connects between the panel and the battery and prevents overcharging. Salvage from RVs, cabins and road signs. Connect the battery to the controller first, then the panel.",
+        "Battery: a 12 V car, deep-cycle or golf-cart battery.",
+        "Load: plug USB adapters or 12 V lights into the controller's load output or a fused socket on the battery.",
+        "Face panels south, tilted steeply (about your latitude, steeper in winter), and keep them clear of snow and shade."
+      ],
+      "sections": [
+        {
+          "heading": "Realistic output in Canada",
+          "list": [
+            "Summer: a 100 W panel gives roughly 300 to 500 watt-hours a day; enough for many phones, a radio and LED lights.",
+            "Winter: often under 100 watt-hours a day, less in the North. Plan to use less, and add panels."
+          ]
+        },
+        {
+          "heading": "Small garden lights",
+          "text": "Solar garden lights each make only a tiny trickle. Ten or more wired together in parallel, through a diode and into a power bank's input, can slowly add charge on sunny days. Useful but slow."
+        }
+      ],
+      "related": [
+        "solar-charging",
+        "diy-12v-battery-charger",
+        "usb-power-basics"
+      ],
+      "photoQuery": [
+        "solar charge controller",
+        "solar panel battery charge controller",
+        "off grid solar battery"
+      ]
+    },
+    {
+      "id": "diy-motor-generator",
+      "title": "Bicycle or hand-crank generator from a motor",
+      "summary": "Spinning a DC motor turns it into a generator. With a regulator, a bicycle can charge phones and batteries.",
+      "tags": [
+        "generator",
+        "bicycle generator",
+        "hand crank",
+        "DC motor",
+        "treadmill motor",
+        "pedal power",
+        "dynamo"
+      ],
+      "problems": [
+        "make electricity",
+        "charge phone without sun",
+        "generator"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Choose a permanent-magnet DC motor: treadmill motors and cordless drill motors work well. Spin it by hand while measuring; you want 12 V or more at a comfortable speed.",
+        "Mount the bike on a stand (or flip it upside down) and press the motor shaft against the rear tire, or drive it with a belt from the wheel.",
+        "Wire a diode (a 'blocking diode', from a power supply) in the positive line so the motor can't run backward off the battery.",
+        "Feed the output into a 12 V battery through a charge controller or into a buck converter set to 5 V for USB. A capacitor across the output smooths it.",
+        "Pedalling steadily produces about 50 to 100 watts for a fit adult: an hour can charge several phones or top up a battery.",
+        "Bicycle hub dynamos (front wheel generators) produce about 6 V AC; use a rectifier and USB regulator made for dynamos."
+      ],
+      "warnings": [
+        "Never connect a spinning motor directly to a phone. Speed changes cause voltage swings that can damage it."
+      ],
+      "related": [
+        "usb-power-basics",
+        "diy-wind-water-power",
+        "salvage-electronics"
+      ],
+      "photoQuery": [
+        "bicycle generator",
+        "pedal generator",
+        "hand crank generator"
+      ]
+    },
+    {
+      "id": "diy-wind-water-power",
+      "title": "Small wind and water generators",
+      "summary": "Wind and moving water can turn a salvaged motor all day and night, unlike solar.",
+      "tags": [
+        "wind turbine",
+        "water wheel",
+        "micro hydro",
+        "stream power",
+        "generator"
+      ],
+      "problems": [
+        "make electricity",
+        "power at night",
+        "charge battery"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Wind",
+          "list": [
+            "Mount a treadmill or stepper motor on a pole at least a few metres above obstacles, with blades cut from PVC pipe (a 15 cm pipe cut lengthwise into 3 blades works) or wood.",
+            "Add a tail fin so it turns into the wind.",
+            "Feed through a diode and charge controller into a 12 V battery.",
+            "Most places in Canada have unreliable light wind near the ground; expect modest results except on coasts, lakeshores, open Prairie and hilltops."
+          ]
+        },
+        {
+          "heading": "Water",
+          "list": [
+            "A small stream with a drop gives steady power day and night.",
+            "Direct water through a pipe or channel onto a paddle wheel or a Pelton-style wheel made of spoons or cut plastic cups attached to a hub, connected to the motor.",
+            "More drop (head) matters more than more water. Even a 1 to 2 m drop through a pipe can make useful power.",
+            "In winter, streams may freeze; keep intakes below ice."
+          ]
+        }
+      ],
+      "warnings": [
+        "Secure poles and blades well. Spinning blades that come loose can injure people."
+      ],
+      "related": [
+        "diy-motor-generator",
+        "usb-power-basics"
+      ],
+      "photoQuery": [
+        "small wind turbine",
+        "homemade wind turbine",
+        "micro hydro"
+      ]
+    },
+    {
+      "id": "diy-thermoelectric",
+      "title": "Power from heat (thermoelectric/Peltier)",
+      "summary": "A Peltier module from a computer cooler or mini fridge makes a little electricity when one side is hot and the other cold. Perfect for a wood stove in winter.",
+      "tags": [
+        "Peltier",
+        "thermoelectric",
+        "TEG",
+        "wood stove",
+        "heat power"
+      ],
+      "problems": [
+        "charge phone in winter",
+        "power from stove"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Salvage Peltier modules (thin square ceramic tiles with two wires) from mini fridges, beverage coolers and some CPU coolers.",
+        "Press the hot side against a stove top or a metal plate near the fire (keep below about 150 to 200°C for most modules; check that it doesn't overheat).",
+        "Cool the other side with a large heat sink, a fan, or a pot of snow or water. The bigger the temperature difference, the more power.",
+        "One module gives about 1 to 5 V at low current. Wire several in series and feed through a boost or buck converter to make steady 5 V USB.",
+        "Commercial camp-stove chargers work the same way."
+      ],
+      "related": [
+        "usb-power-basics",
+        "salvage-electronics"
+      ],
+      "photoQuery": [
+        "category:Peltier elements",
+        "thermoelectric generator",
+        "Peltier module",
+        "thermoelectric module"
+      ]
+    },
+    {
+      "id": "diy-lighting",
+      "title": "Light without the grid",
+      "summary": "Efficient light makes long nights safer and saves batteries.",
+      "tags": [
+        "light",
+        "LED",
+        "lamp",
+        "oil lamp",
+        "candle",
+        "flashlight"
+      ],
+      "problems": [
+        "no light",
+        "dark",
+        "power outage"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Options",
+          "list": [
+            "LED headlamps and lanterns: the most efficient. Rechargeable ones run on USB.",
+            "12 V LED strips or car interior bulbs wired to a car battery through a fuse light a whole room on a few watts.",
+            "Solar garden lights: bring them inside at night.",
+            "A headlamp strapped to a full water jug, facing in, spreads light like a lantern.",
+            "Fat lamp: animal fat or cooking oil in a can or shell with a cotton or cattail-fluff wick. Smoky but reliable.",
+            "Candles: keep in a stable holder away from curtains; never leave burning unattended."
+          ]
+        }
+      ],
+      "warnings": [
+        "Fuel lanterns and candles cause many fires and CO problems during outages. Never use fuel-burning lanterns inside tents or closed rooms."
+      ],
+      "related": [
+        "power-outage-home",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "LED lantern",
+        "oil lamp",
+        "candle lantern"
+      ]
+    },
+    {
+      "id": "generator-safety",
+      "title": "Generator safety",
+      "summary": "Generators save lives in long outages, and kill families every winter through carbon monoxide. Outdoors only.",
+      "tags": [
+        "generator",
+        "carbon monoxide",
+        "backfeed",
+        "fuel",
+        "outage"
+      ],
+      "problems": [
+        "using a generator",
+        "generator indoors",
+        "power outage"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Run it outdoors only, at least 6 metres (20 feet) from doors, windows and vents, with the exhaust pointing away from buildings.",
+        "Never run it in the house, garage, basement, shed or under a carport, even with the door open.",
+        "Put working CO alarms on every floor and near bedrooms.",
+        "Plug appliances into the generator with heavy outdoor extension cords, not into the house wiring.",
+        "Turn it off and let it cool before refuelling. Store fuel in approved cans away from the house and any flame.",
+        "Keep it dry. Run it under an open canopy in rain or snow, never with wet hands."
+      ],
+      "sections": [
+        {
+          "heading": "Never 'backfeed' the house",
+          "text": "Plugging a generator into a wall outlet (a 'suicide cord') sends power back out through the lines. It can electrocute line workers fixing the grid and neighbours, and start fires. To power house circuits, have an electrician install a transfer switch."
+        },
+        {
+          "heading": "Battery power stations",
+          "text": "Battery stations give off no fumes and are safe indoors, but follow their charging and load limits, and keep them away from heat and water."
+        }
+      ],
+      "warnings": [
+        "Headache, dizziness and nausea while a generator runs nearby means carbon monoxide. Get everyone into fresh air at once."
+      ],
+      "related": [
+        "carbon-monoxide",
+        "power-outage-home",
+        "solar-charging"
+      ],
+      "photoQuery": [
+        "portable generator outdoor",
+        "portable generator",
+        "gasoline generator"
+      ]
+    }
+  ]
+}

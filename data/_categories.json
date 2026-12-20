@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "title": "Offline Survival Guide: Canada",
+  "contentVersion": "0.4.0",
+  "featured": [
+    "emergency-numbers-canada",
+    "severe-bleeding",
+    "cpr",
+    "house-fire",
+    "stroke",
+    "hypothermia",
+    "stop-method",
+    "cold-water-immersion",
+    "carbon-monoxide",
+    "stuck-in-car-winter",
+    "boiling-water"
+  ],
+  "categories": [
+    {
+      "id": "emergency",
+      "name": "Emergency first steps",
+      "icon": "🚨",
+      "order": 1,
+      "description": "What to do first when things go wrong: priorities, staying calm, getting found."
+    },
+    {
+      "id": "first-aid",
+      "name": "First aid",
+      "icon": "🩹",
+      "order": 3,
+      "description": "Bleeding, breathing, burns, breaks, and illness when no doctor is coming."
+    },
+    {
+      "id": "cold",
+      "name": "Cold & weather",
+      "icon": "❄️",
+      "order": 5,
+      "description": "Hypothermia, frostbite, ice, storms and staying warm in a Canadian winter."
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "icon": "💧",
+      "order": 6,
+      "description": "Finding water and making it safe to drink."
+    },
+    {
+      "id": "fire",
+      "name": "Fire",
+      "icon": "🔥",
+      "order": 7,
+      "description": "Starting, keeping and using fire safely."
+    },
+    {
+      "id": "shelter",
+      "name": "Shelter",
+      "icon": "⛺",
+      "order": 8,
+      "description": "Building and choosing shelter in every season."
+    },
+    {
+      "id": "plants",
+      "name": "Edible plants",
+      "icon": "🌿",
+      "order": 9,
+      "description": "Wild plants found in Canada that are safe to eat, and how to tell them apart from dangerous lookalikes."
+    },
+    {
+      "id": "medicinal",
+      "name": "Medicinal plants",
+      "icon": "🌱",
+      "order": 11,
+      "description": "Traditional plant remedies for common problems, with their limits."
+    },
+    {
+      "id": "poisonous",
+      "name": "Dangerous plants",
+      "icon": "☠️",
+      "order": 12,
+      "description": "Plants and fungi that can kill or injure you. Learn these first."
+    },
+    {
+      "id": "fishing",
+      "name": "Fishing",
+      "icon": "🎣",
+      "order": 13,
+      "description": "Catching fish with improvised gear, through ice, and cleaning them."
+    },
+    {
+      "id": "hunting",
+      "name": "Hunting & trapping",
+      "icon": "🦌",
+      "order": 14,
+      "description": "Small game, snares, and preparing meat."
+    },
+    {
+      "id": "food",
+      "name": "Food safety & storage",
+      "icon": "🥫",
+      "order": 15,
+      "description": "Cooking, preserving and storing food without power."
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation & signals",
+      "icon": "🧭",
+      "order": 18,
+      "description": "Finding direction without GPS and signaling for rescue."
+    },
+    {
+      "id": "wildlife",
+      "name": "Dangerous wildlife",
+      "icon": "🐻",
+      "order": 20,
+      "description": "Bears, cougars, moose, wolves, ticks and other animal hazards."
+    },
+    {
+      "id": "power",
+      "name": "Power, electronics & phone",
+      "icon": "🔋",
+      "order": 17,
+      "description": "Keeping phones alive, salvaging electronics, and DIY projects to make electricity and charge USB devices."
+    },
+    {
+      "id": "insects",
+      "name": "Insects & bugs",
+      "icon": "🐝",
+      "order": 21,
+      "description": "Bee and wasp nests, swarms, biting flies, spiders, leeches and other small but serious hazards."
+    },
+    {
+      "id": "boating",
+      "name": "Boating & sailing",
+      "icon": "⛵",
+      "order": 22,
+      "description": "Canoes, small boats and sailing basics, capsizing, buoys and rules of the water."
+    },
+    {
+      "id": "signals",
+      "name": "Radio, flags & Morse",
+      "icon": "📻",
+      "order": 19,
+      "description": "Distress signals, nautical flags, Morse code, emergency radio calls and building a simple receiver."
+    },
+    {
+      "id": "scenarios",
+      "name": "Worst-case scenarios",
+      "icon": "⚠️",
+      "order": 23,
+      "description": "Floods, sinking cars, avalanches, landslides, heart attacks, spills and other sudden emergencies."
+    },
+    {
+      "id": "numbers",
+      "name": "Emergency phone numbers",
+      "icon": "☎️",
+      "order": 2,
+      "description": "Canada-wide and provincial emergency, poison, health, crisis, search and rescue and wildfire numbers. Checked December 2026."
+    },
+    {
+      "id": "medications",
+      "name": "Medications",
+      "icon": "💊",
+      "order": 4,
+      "description": "Common prescriptions, over-the-counter medicines, dangerous combinations, storing medicines and coming off them safely when supplies run out."
+    },
+    {
+      "id": "trees",
+      "name": "Trees & regional guides",
+      "icon": "🌲",
+      "order": 10,
+      "description": "Canada's most common trees and what each is good for, plus a guide to what grows in each region."
+    },
+    {
+      "id": "diy",
+      "name": "DIY projects",
+      "icon": "🛠️",
+      "order": 16,
+      "description": "Practical things to build and make: stoves, toilets, soap, cold storage, rope, snowshoes, stretchers, gardens, and more."
+    }
+  ],
+  "regions": [
+    {
+      "id": "all",
+      "name": "All of Canada"
+    },
+    {
+      "id": "pacific",
+      "name": "BC Coast"
+    },
+    {
+      "id": "mountains",
+      "name": "Rockies & interior BC"
+    },
+    {
+      "id": "prairies",
+      "name": "Prairies"
+    },
+    {
+      "id": "boreal",
+      "name": "Boreal forest"
+    },
+    {
+      "id": "great-lakes",
+      "name": "Southern Ontario & Quebec"
+    },
+    {
+      "id": "atlantic",
+      "name": "Atlantic Canada"
+    },
+    {
+      "id": "arctic",
+      "name": "North & Arctic"
+    }
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "fall",
+    "winter"
+  ]
+}

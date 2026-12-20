@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111412">
+<title>Offline Survival Guide: Canada</title>
+<meta name="claude:search" content="An offline survival reference for Canada with over 100 topics on first aid, cold weather, water, fire, shelter, edible and dangerous plants, fishing, hunting and wildlife. Search in plain words, browse categories, or pick a problem to see step-by-step instructions. Dark, phone-first layout with a bottom tab bar, like a field guide app.">
+<style>
+  :root {
+    --bg: #111412; --panel: #1b201c; --panel2: #232a25; --text: #e8ece6; --muted: #9aa69c;
+    --accent: #7fbf6a; --border: #2e3730; --danger: #ff6b5e; --danger-bg: #3a1d1a;
+    --warn: #f2c14e; --warn-bg: #3a321a; --link: #9fd38c; --fs: 17px;
+  }
+  body.light {
+    --bg: #f6f5ef; --panel: #ffffff; --panel2: #eeede4; --text: #1d211e; --muted: #5d665f;
+    --accent: #3f7d2c; --border: #d9d8cc; --danger: #b3261e; --danger-bg: #fbe4e1;
+    --warn: #8a6100; --warn-bg: #fbf1d4; --link: #2f6b1f;
+  }
+  body.big { --fs: 21px; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { font: var(--fs)/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding-bottom: 64px; }
+  a { color: var(--link); text-decoration: none; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--border); padding: calc(10px + env(safe-area-inset-top)) 14px 10px; }
+  .bar { display: flex; gap: 8px; align-items: center; max-width: 760px; margin: 0 auto; }
+  .home { font-size: 1.5em; line-height: 1; padding: 4px 6px; background: none; border: 0; }
+  #q { flex: 1; min-width: 0; font: inherit; padding: 10px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  #q:focus { outline: 2px solid var(--accent); }
+  .filters { display: flex; gap: 8px; max-width: 760px; margin: 8px auto 0; flex-wrap: wrap; }
+  .filters select, .filters button { font-size: 0.85em; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  main { max-width: 760px; margin: 0 auto; padding: 14px; }
+  h1 { font-size: 1.45em; margin: 0.2em 0 0.3em; line-height: 1.25; }
+  h2 { font-size: 1.1em; margin: 1.3em 0 0.5em; }
+  h3 { font-size: 1em; margin: 1em 0 0.3em; }
+  .muted { color: var(--muted); }
+  .small { font-size: 0.85em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+  .tile { display: block; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px; color: var(--text); }
+  .tile .ico { font-size: 1.7em; display: block; }
+  .tile b { display: block; margin-top: 4px; }
+  .tile span.n { font-size: 0.8em; color: var(--muted); }
+  .sos { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
+  .sos a { background: var(--danger-bg); color: var(--text); border: 1px solid var(--danger); border-radius: 12px; padding: 10px 12px; font-weight: 600; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { background: var(--panel2); border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; font-size: 0.9em; color: var(--text); }
+  .list a.item { display: block; background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; color: var(--text); }
+  .item .t { font-weight: 600; }
+  .item .s { color: var(--muted); font-size: 0.9em; }
+  .badge { display: inline-block; font-size: 0.7em; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; border-radius: 6px; padding: 1px 7px; margin-left: 6px; vertical-align: middle; }
+  .b-critical { background: var(--danger); color: #fff; }
+  .b-high { background: var(--warn); color: #000; }
+  .warnbox { background: var(--danger-bg); border-left: 4px solid var(--danger); border-radius: 8px; padding: 10px 14px; margin: 12px 0; }
+  .warnbox ul { margin: 4px 0; padding-left: 20px; }
+  .plantbox { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 4px 14px 10px; margin: 12px 0; }
+  .lookalike { background: var(--warn-bg); border-left: 4px solid var(--warn); border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
+  ol.steps { padding-left: 0; list-style: none; counter-reset: s; }
+  ol.steps li { counter-increment: s; position: relative; padding: 8px 0 8px 44px; border-bottom: 1px solid var(--border); }
+  ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 8px; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: #000; font-weight: 700; display: flex; align-items: center; justify-content: center; font-size: 0.9em; }
+  ul.plain { padding-left: 20px; }
+  ul.plain li { margin: 4px 0; }
+  .meta { font-size: 0.85em; color: var(--muted); margin: 4px 0 8px; }
+  .star { background: none; border: 1px solid var(--border); border-radius: 10px; padding: 4px 10px; float: right; }
+  .crumbs { font-size: 0.85em; margin-bottom: 6px; }
+  footer { max-width: 760px; margin: 30px auto 0; padding: 0 14px; font-size: 0.8em; color: var(--muted); }
+  nav.tabs { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: var(--panel); border-top: 1px solid var(--border); padding-bottom: env(safe-area-inset-bottom); z-index: 5; }
+  nav.tabs a { flex: 1; text-align: center; padding: 8px 0; font-size: 0.75em; color: var(--muted); }
+  nav.tabs a.on { color: var(--accent); }
+  nav.tabs a span { display: block; font-size: 1.4em; }
+  .list a.item.has-img { display: flex; gap: 12px; align-items: center; }
+  .item.has-img > div { flex: 1; min-width: 0; }
+  .item.has-img img { width: 64px; height: 64px; object-fit: cover; border-radius: 10px; flex: none; background: var(--panel2); }
+  .gallery { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 10px -14px; padding: 0 14px; }
+  .gallery figure { margin: 0; flex: 0 0 min(86%, 420px); scroll-snap-align: start; }
+  .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block; background: var(--panel2); }
+  .gallery figcaption { font-size: 0.85em; margin-top: 4px; }
+  .gallery .credit { font-size: 0.72em; color: var(--muted); }
+  .credits li { margin: 6px 0; font-size: 0.85em; }
+  mark { background: var(--warn-bg); color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <button class="home" id="homeBtn" aria-label="Home">🧭</button>
+    <input id="q" type="search" placeholder="Search: burn, cattail, find water…" autocomplete="off" enterkeyhint="search">
+  </div>
+  <div class="filters">
+    <select id="region" aria-label="Region"></select>
+    <select id="season" aria-label="Season"></select>
+    <button id="theme" type="button">☀️ Light</button>
+    <button id="size" type="button">A+ Text</button>
+  </div>
+</header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<nav class="tabs">
+  <a href="#/" data-tab="home"><span>🏠</span>Home</a>
+  <a href="#/sos" data-tab="sos"><span>🚨</span>Emergency</a>
+  <a href="#/problems" data-tab="problems"><span>❓</span>Problems</a>
+  <a href="#/saved" data-tab="saved"><span>⭐</span>Saved</a>
+</nav>
+
+<!-- The knowledge base. Built from data/*.json by tools/build.py -->
+<script src="kb.bundle.js"></script>
+<script>
+(function () {
+  "use strict";
+  const KB = window.SURVIVAL_KB;
+  const app = document.getElementById("app");
+  if (!KB) {
+    app.textContent = "Knowledge base not found. Run: python3 tools/build.py";
+    return;
+  }
+
+  // ---------- helpers ----------
+  const byId = new Map(KB.entries.map(e => [e.id, e]));
+  const cats = [...KB.categories].sort((a, b) => a.order - b.order);
+  const catById = new Map(cats.map(c => [c.id, c]));
+  const regionName = new Map(KB.regions.map(r => [r.id, r.name]));
+  const PRI = { critical: 0, high: 1, normal: 2 };
+
+  function el(tag, attrs, ...kids) {
+    const n = document.createElement(tag);
+    if (attrs) for (const [k, v] of Object.entries(attrs)) {
+      if (v == null || v === false) continue;
+      if (k === "class") n.className = v;
+      else if (k === "text") n.textContent = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+      else n.setAttribute(k, v);
+    }
+    for (const k of kids.flat()) if (k != null && k !== false) n.append(k.nodeType ? k : document.createTextNode(String(k)));
+    return n;
+  }
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem("sg." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem("sg." + k, JSON.stringify(v)); } catch {} }
+  };
+
+  // ---------- settings ----------
+  const state = {
+    region: store.get("region", "all"),
+    season: store.get("season", "any"),
+    saved: new Set(store.get("saved", []))
+  };
+  if (store.get("light", false)) document.body.classList.add("light");
+  if (store.get("big", false)) document.body.classList.add("big");
+
+  const regionSel = document.getElementById("region");
+  regionSel.append(...KB.regions.map(r => el("option", { value: r.id, text: r.id === "all" ? "📍 Anywhere in Canada" : "📍 " + r.name })));
+  regionSel.value = state.region;
+  regionSel.addEventListener("change", () => { state.region = regionSel.value; store.set("region", state.region); route(); });
+
+  const seasonSel = document.getElementById("season");
+  seasonSel.append(el("option", { value: "any", text: "🗓 Any season" }), ...KB.seasons.map(s => el("option", { value: s, text: "🗓 " + s[0].toUpperCase() + s.slice(1) })));
+  seasonSel.value = state.season;
+  seasonSel.addEventListener("change", () => { state.season = seasonSel.value; store.set("season", state.season); route(); });
+
+  const themeBtn = document.getElementById("theme");
+  const sizeBtn = document.getElementById("size");
+  function syncButtons() {
+    themeBtn.textContent = document.body.classList.contains("light") ? "🌙 Dark" : "☀️ Light";
+    sizeBtn.textContent = document.body.classList.contains("big") ? "A− Text" : "A+ Text";
+  }
+  themeBtn.addEventListener("click", () => { store.set("light", document.body.classList.toggle("light")); syncButtons(); });
+  sizeBtn.addEventListener("click", () => { store.set("big", document.body.classList.toggle("big")); syncButtons(); });
+  syncButtons();
+
+  function matchesFilters(e) {
+    const r = state.region === "all" || e.regions.includes("all") || e.regions.includes(state.region);
+    const s = state.season === "any" || e.seasons.includes("all") || e.seasons.includes(state.season);
+    return r && s;
+  }
+  const filtersOn = () => state.region !== "all" || state.season !== "any";
+  const sortEntries = list => list.sort((a, b) => (PRI[a.priority] - PRI[b.priority]) || a.title.localeCompare(b.title));
+
+  // ---------- search ----------
+  const STOP = new Set(["a", "an", "the", "to", "of", "in", "on", "for", "is", "it", "my", "i", "how", "do", "what", "can", "and", "or", "with", "be", "are", "you", "there", "this", "that"]);
+  const SYN = { // tiny synonym table for plain-language searches
+    bleed: ["bleeding", "blood"], blood: ["bleeding"], cold: ["hypothermia", "freezing"], freezing: ["hypothermia", "frostbite"],
+    eat: ["edible", "food"], food: ["edible"], drink: ["water"], thirsty: ["water"], lost: ["navigation", "signal"],
+    warm: ["fire", "shelter", "hypothermia"], heat: ["fire"], sick: ["poisoning", "diarrhea"], poop: ["diarrhea"],
+    pain: ["willow", "headache"], rash: ["poison ivy", "itch"], berry: ["berries"], berries: ["berry"], mushroom: ["mushrooms", "fungi"],
+    fish: ["fishing"], hunt: ["hunting", "snare"], rabbit: ["hare", "snare"], broken: ["fracture"], fever: ["willow", "yarrow"],
+    phone: ["battery", "solar"], charge: ["solar", "battery"], tea: ["tea"], medicine: ["medicinal", "remedy"]
+  };
+  const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  function entryIndex(e) {
+    if (e._idx) return e._idx;
+    const body = [];
+    (e.steps || []).forEach(x => body.push(x));
+    (e.warnings || []).forEach(x => body.push(x));
+    (e.sections || []).forEach(s => { body.push(s.heading || "", s.text || ""); (s.list || []).forEach(x => body.push(x)); });
+    if (e.plant) {
+      const p = e.plant;
+      body.push(p.latin || "", p.habitat || "", p.when || "");
+      ["identify", "edibleParts", "uses"].forEach(k => (p[k] || []).forEach(x => body.push(x)));
+      (p.lookalikes || []).forEach(l => body.push(l.name, l.note));
+    }
+    e._idx = {
+      title: norm(e.title),
+      keys: norm([...(e.tags || []), ...(e.problems || [])].join(" | ")),
+      summary: norm(e.summary),
+      body: norm(body.join(" "))
+    };
+    return e._idx;
+  }
+  function search(q) {
+    const raw = norm(q).replace(/[^a-z0-9' ]+/g, " ").split(/\s+/).filter(t => t && !STOP.has(t));
+    if (!raw.length) return [];
+    const groups = raw.map(t => [t, ...(SYN[t] || []), t.endsWith("s") && t.length > 3 ? t.slice(0, -1) : null].filter(Boolean));
+    const phrase = norm(q).trim();
+    const out = [];
+    for (const e of KB.entries) {
+      const ix = entryIndex(e);
+      let score = 0, hitGroups = 0;
+      for (const g of groups) {
+        let best = 0;
+        for (const t of g) {
+          if (ix.title.includes(t)) best = Math.max(best, 10);
+          else if (ix.keys.includes(t)) best = Math.max(best, 7);
+          else if (ix.summary.includes(t)) best = Math.max(best, 3);
+          else if (ix.body.includes(t)) best = Math.max(best, 1);
+        }
+        if (best) hitGroups++;
+        score += best;
+      }
+      if (!score) continue;
+      if (hitGroups === groups.length) score *= 2;      // every word matched
+      if (ix.title.includes(phrase) || ix.keys.includes(phrase)) score += 15;
+      if (ix.keys.split(" | ").includes(phrase)) score += 20;   // exact tag match
+      if (e.priority === "critical") score += 2;
+      out.push({ e, score });
+    }
+    return out.sort((a, b) => b.score - a.score).map(x => x.e);
+  }
+
+  // ---------- views ----------
+  function itemLink(e) {
+    const c = catById.get(e.category);
+    const img = e.images && e.images[0];
+    const text = el("div", {},
+      el("div", { class: "t" }, (c && !img ? c.icon + " " : "") + e.title,
+        e.priority !== "normal" ? el("span", { class: "badge b-" + e.priority, text: e.priority }) : null),
+      el("div", { class: "s", text: e.summary }));
+    return el("a", { class: img ? "item has-img" : "item", href: "#/e/" + e.id },
+      img ? el("img", { src: img.file, alt: "", loading: "lazy" }) : null, text);
+  }
+  function filterNote(hidden) {
+    if (!filtersOn() || !hidden) return null;
+    return el("p", { class: "muted small" }, `${hidden} more hidden by your region/season filter. `,
+      el("a", { href: "javascript:void 0", onclick: () => { state.region = "all"; state.season = "any"; regionSel.value = "all"; seasonSel.value = "any"; store.set("region", "all"); store.set("season", "any"); route(); } }, "Show all"));
+  }
+
+  function viewHome() {
+    const crit = (KB.featured || []).map(id => byId.get(id)).filter(Boolean);
+    return [
+      el("h1", { text: KB.title }),
+      el("p", { class: "muted" }, `${KB.entries.length} topics, fully offline. Search above, or pick a topic.`),
+      el("h2", { text: "🚨 Right now" }),
+      el("div", { class: "sos" }, crit.map(e => el("a", { href: "#/e/" + e.id, text: e.title }))),
+      el("h2", { text: "Browse" }),
+      el("div", { class: "grid" }, cats.map(c => {
+        const n = KB.entries.filter(e => e.category === c.id && matchesFilters(e)).length;
+        return el("a", { class: "tile", href: "#/c/" + c.id }, el("span", { class: "ico", text: c.icon }), el("b", { text: c.name }), el("span", { class: "n", text: n + " topics" }));
+      })),
+      el("h2", { text: "❓ I have a problem…" }),
+      problemChips(14),
+      el("p", {}, el("a", { href: "#/problems", text: "See all problems →" }))
+    ];
+  }
+
+  function problemIndex() {
+    const m = new Map();
+    for (const e of KB.entries) for (const p of e.problems || []) {
+      const k = p.toLowerCase();
+      if (!m.has(k)) m.set(k, []);
+      m.get(k).push(e);
+    }
+    return m;
+  }
+  function problemChips(limit) {
+    let list = [...problemIndex().entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+    if (limit) list = list.slice(0, limit);
+    return el("div", { class: "chips" }, list.map(([p]) => el("a", { class: "chip", href: "#/p/" + encodeURIComponent(p), text: p })));
+  }
+  function viewProblems() {
+    const all = [...problemIndex().keys()].sort();
+    return [el("h1", { text: "❓ What's the problem?" }),
+      el("p", { class: "muted", text: "Tap the one that fits best." }),
+      el("div", { class: "chips" }, all.map(p => el("a", { class: "chip", href: "#/p/" + encodeURIComponent(p), text: p })))];
+  }
+  function viewProblem(p) {
+    const list = sortEntries((problemIndex().get(p) || []).slice());
+    const shown = list.filter(matchesFilters);
+    return [el("div", { class: "crumbs" }, el("a", { href: "#/problems", text: "← All problems" })),
+      el("h1", { text: "“" + p + "”" }),
+      el("div", { class: "list" }, shown.map(itemLink)), filterNote(list.length - shown.length)];
+  }
+  function viewSOS() {
+    const list = sortEntries(KB.entries.filter(e => e.priority === "critical"));
+    return [el("h1", { text: "🚨 Emergency topics" }), el("p", { class: "muted", text: "Life-threatening situations, most urgent first." }),
+      el("div", { class: "list" }, list.map(itemLink))];
+  }
+  function viewCategory(id) {
+    const c = catById.get(id);
+    if (!c) return viewNotFound();
+    const list = sortEntries(KB.entries.filter(e => e.category === id));
+    const shown = list.filter(matchesFilters);
+    return [el("div", { class: "crumbs" }, el("a", { href: "#/", text: "← Home" })),
+      el("h1", { text: c.icon + " " + c.name }), el("p", { class: "muted", text: c.description }),
+      el("div", { class: "list" }, shown.map(itemLink)), filterNote(list.length - shown.length)];
+  }
+  function viewSearch(q) {
+    const res = search(q);
+    const shown = res.filter(matchesFilters);
+    return [el("h1", { text: `Results for “${q}”` }),
+      shown.length ? el("div", { class: "list" }, shown.slice(0, 40).map(itemLink))
+        : el("p", { class: "muted" }, "Nothing found. Try a simpler word like ", el("b", { text: "water" }), ", ", el("b", { text: "fire" }), " or ", el("b", { text: "berries" }), "."),
+      filterNote(res.length - shown.length)];
+  }
+  function viewSaved() {
+    const list = [...state.saved].map(id => byId.get(id)).filter(Boolean);
+    return [el("h1", { text: "⭐ Saved" }),
+      list.length ? el("div", { class: "list" }, list.map(itemLink)) : el("p", { class: "muted", text: "Tap ☆ Save on any topic to keep it here." })];
+  }
+  function list(items) { return el("ul", { class: "plain" }, items.map(x => el("li", { text: x }))); }
+
+  function viewEntry(id) {
+    const e = byId.get(id);
+    if (!e) return viewNotFound();
+    const c = catById.get(e.category);
+    const isSaved = state.saved.has(id);
+    const star = el("button", { class: "star", type: "button", onclick: () => {
+      state.saved.has(id) ? state.saved.delete(id) : state.saved.add(id);
+      store.set("saved", [...state.saved]); route();
+    } }, isSaved ? "★ Saved" : "☆ Save");
+    const out = [
+      el("div", { class: "crumbs" }, el("a", { href: "#/c/" + e.category, text: "← " + (c ? c.icon + " " + c.name : "Back") })),
+      star,
+      el("h1", {}, e.title, e.priority !== "normal" ? el("span", { class: "badge b-" + e.priority, text: e.priority }) : null),
+      el("div", { class: "meta" },
+        "📍 " + (e.regions.includes("all") ? "All of Canada" : e.regions.map(r => regionName.get(r) || r).join(", ")) +
+        "   🗓 " + (e.seasons.includes("all") ? "All year" : e.seasons.join(", "))),
+      e.images && e.images.length ? el("div", { class: "gallery" }, e.images.map(im => el("figure", {},
+        el("img", { src: im.file, alt: im.caption || e.title, loading: "lazy" }),
+        im.caption ? el("figcaption", { text: im.caption }) : null,
+        el("div", { class: "credit", text: "Photo: " + im.credit + " · " + im.license })))) : null,
+      el("p", { text: e.summary })
+    ];
+    if (e.warnings && e.warnings.length)
+      out.push(el("div", { class: "warnbox" }, el("b", { text: "⚠️ Warning" }), list(e.warnings)));
+
+    if (e.plant) {
+      const p = e.plant;
+      const box = el("div", { class: "plantbox" });
+      if (p.latin) box.append(el("p", { class: "muted small" }, el("i", { text: p.latin })));
+      if (p.identify) box.append(el("h3", { text: "🔍 How to identify" }), list(p.identify));
+      if (p.edibleParts && p.edibleParts.length) box.append(el("h3", { text: "🍽 What to eat and how" }), list(p.edibleParts));
+      if (p.uses && p.uses.length) box.append(el("h3", { text: "🌱 Uses" }), list(p.uses));
+      if (p.habitat) box.append(el("p", {}, el("b", { text: "Where: " }), p.habitat));
+      if (p.when) box.append(el("p", {}, el("b", { text: "When: " }), p.when));
+      out.push(box);
+      if (p.lookalikes && p.lookalikes.length) {
+        out.push(el("h2", { text: "⚠️ Dangerous lookalikes" }));
+        for (const l of p.lookalikes) out.push(el("div", { class: "lookalike" },
+          l.id && byId.has(l.id) ? el("a", { href: "#/e/" + l.id }, el("b", { text: l.name })) : el("b", { text: l.name }),
+          el("div", { text: l.note })));
+      }
+    }
+    if (e.steps && e.steps.length)
+      out.push(el("h2", { text: "What to do" }), el("ol", { class: "steps" }, e.steps.map(s => el("li", { text: s }))));
+    for (const s of e.sections || []) {
+      out.push(el("h2", { text: s.heading }));
+      if (s.text) out.push(el("p", { text: s.text }));
+      if (s.list) out.push(list(s.list));
+    }
+    const rel = (e.related || []).map(r => byId.get(r)).filter(Boolean);
+    if (rel.length) out.push(el("h2", { text: "Related" }), el("div", { class: "list" }, rel.map(itemLink)));
+    return out;
+  }
+  function viewCredits() {
+    const rows = [];
+    for (const e of KB.entries) for (const im of e.images || []) rows.push([e, im]);
+    return [el("h1", { text: "Photo credits" }),
+      el("p", { class: "muted", text: "Photos are used under open licences from Wikimedia Commons. Thank you to the photographers." }),
+      el("ul", { class: "credits" }, rows.map(([e, im]) => el("li", {},
+        el("a", { href: "#/e/" + e.id, text: e.title }), ": " + im.credit + ", " + im.license + (im.source ? " (" + im.source + ")" : ""))))];
+  }
+  function viewNotFound() { return [el("h1", { text: "Not found" }), el("p", {}, el("a", { href: "#/", text: "Go home" }))]; }
+
+  // ---------- router ----------
+  const q = document.getElementById("q");
+  let typing;
+  q.addEventListener("input", () => {
+    clearTimeout(typing);
+    typing = setTimeout(() => {
+      const v = q.value.trim();
+      const target = v ? "#/s/" + encodeURIComponent(v) : "#/";
+      if (location.hash !== target) history.replaceState(null, "", target);
+      route(true);
+    }, 150);
+  });
+  q.addEventListener("keydown", ev => { if (ev.key === "Enter") q.blur(); });
+  document.getElementById("homeBtn").addEventListener("click", () => { q.value = ""; location.hash = "#/"; });
+
+  function route(fromTyping) {
+    const h = location.hash.replace(/^#\/?/, "");
+    const [kind, ...rest] = h.split("/");
+    const arg = decodeURIComponent(rest.join("/"));
+    let view, tab = "";
+    switch (kind) {
+      case "e": view = viewEntry(arg); break;
+      case "c": view = viewCategory(arg); break;
+      case "s": view = viewSearch(arg); if (!fromTyping) q.value = arg; break;
+      case "p": view = viewProblem(arg); tab = "problems"; break;
+      case "problems": view = viewProblems(); tab = "problems"; break;
+      case "sos": view = viewSOS(); tab = "sos"; break;
+      case "credits": view = viewCredits(); break;
+      case "saved": view = viewSaved(); tab = "saved"; break;
+      default: view = viewHome(); tab = "home";
+    }
+    if (kind !== "s" && !fromTyping) q.value = "";
+    app.replaceChildren(...[].concat(view).filter(Boolean));
+    document.querySelectorAll("nav.tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
+    if (!fromTyping) window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", () => route(false));
+
+  document.getElementById("foot").append(
+    el("p", {}, el("b", { text: "Important: " }),
+      "This guide is general information for emergencies when professional help is not available. It is not a substitute for medical care or training. " +
+      "Never eat a wild plant or mushroom unless you are completely certain of its identity. If you can reach 911, call 911."),
+    el("p", {}, `Content v${KB.contentVersion} · ${KB.entries.length} topics · works with no internet · `, el("a", { href: "#/credits", text: "Photo credits" }))
+  );
+  route(false);
+})();
+</script>
+</body>
+</html>

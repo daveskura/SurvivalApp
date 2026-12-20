@@ -1,0 +1,663 @@
+{
+  "category": "emergency",
+  "entries": [
+    {
+      "id": "survival-priorities",
+      "title": "Survival priorities: the rule of threes",
+      "summary": "Deal with the thing that will kill you fastest first. Air, then shelter from cold, then water, then food.",
+      "tags": [
+        "priorities",
+        "rule of three",
+        "what first",
+        "lost",
+        "stranded"
+      ],
+      "problems": [
+        "lost",
+        "panic",
+        "where do I start",
+        "stranded"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "The rule of threes (rough guide)",
+          "list": [
+            "About 3 minutes without air or with severe bleeding.",
+            "About 3 hours exposed to harsh cold or wet without shelter.",
+            "About 3 days without water.",
+            "About 3 weeks without food."
+          ]
+        },
+        {
+          "heading": "What this means in Canada",
+          "text": "Cold is the biggest killer in most Canadian emergencies. In winter, getting dry and sheltered beats everything except stopping serious bleeding. Food is rarely the first problem, even though hunger feels urgent."
+        }
+      ],
+      "steps": [
+        "Stop any serious bleeding and make sure everyone is breathing.",
+        "Get out of wind, wet and cold. Put on dry layers. Insulate yourself from the ground.",
+        "Make fire if you can (warmth, boiling water, signaling, morale).",
+        "Secure safe water.",
+        "Make yourself easy to find (signals, stay put if someone knows where you are).",
+        "Only then worry about food."
+      ],
+      "related": [
+        "stop-method",
+        "hypothermia",
+        "severe-bleeding",
+        "boiling-water",
+        "signaling-rescue"
+      ],
+      "photoQuery": [
+        "wilderness survival shelter fire",
+        "survival kit wilderness",
+        "wilderness survival"
+      ]
+    },
+    {
+      "id": "stop-method",
+      "title": "Lost? Use S.T.O.P.",
+      "summary": "Stop, Think, Observe, Plan. Panic wastes energy and leads people further from help.",
+      "tags": [
+        "lost",
+        "panic",
+        "STOP",
+        "calm",
+        "decision"
+      ],
+      "problems": [
+        "lost",
+        "panic",
+        "fear",
+        "don't know where I am"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "STOP: As soon as you realise you are lost, stop moving. Sit down, drink some water, breathe slowly.",
+        "THINK: How did you get here? When were you last sure of your location? Does anyone know your route and return time?",
+        "OBSERVE: Look at the terrain, the sun, the weather, the time until dark, your supplies and your group's condition.",
+        "PLAN: If someone will search for you, staying put is usually best. Build shelter, make a fire and signals. Only move if you are certain of the way, or if staying is clearly more dangerous."
+      ],
+      "warnings": [
+        "Most lost people who die do so because they kept moving, became exhausted and wet, and moved away from searchers.",
+        "Do not walk at night."
+      ],
+      "related": [
+        "survival-priorities",
+        "signaling-rescue",
+        "debris-hut"
+      ],
+      "photoQuery": [
+        "hiker map compass forest",
+        "lost hiker forest",
+        "hiker forest trail"
+      ]
+    },
+    {
+      "id": "home-emergency-kit",
+      "title": "72-hour home emergency kit",
+      "summary": "Canadian government guidance is to be ready to take care of yourself for at least 72 hours. Here is what to keep at home.",
+      "tags": [
+        "kit",
+        "preparedness",
+        "72 hours",
+        "grid down",
+        "outage",
+        "go bag"
+      ],
+      "problems": [
+        "power outage",
+        "prepare",
+        "internet down",
+        "storm coming"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Basics",
+          "list": [
+            "Water: at least 2 litres per person per day for drinking, plus more for cooking and washing (aim for 4 L).",
+            "Food that does not need cooking or refrigeration, and a manual can opener.",
+            "Flashlight or headlamp and spare batteries; hand-crank or solar radio.",
+            "First aid kit and a supply of any prescription medication.",
+            "Warm clothing, blankets or sleeping bags for each person.",
+            "Cash in small bills (cards and ATMs fail when networks are down).",
+            "Copies of ID and important papers, a paper map of your area.",
+            "Phone power bank and a small solar panel, matches or lighters, a whistle.",
+            "Pet food and supplies, baby supplies if needed."
+          ]
+        },
+        {
+          "heading": "Make a plan",
+          "text": "Decide where your household will meet if you are separated and cannot call each other: one place near home and one outside your neighbourhood. Write important phone numbers on paper."
+        },
+        {
+          "heading": "Also useful",
+          "list": [
+            "A written list of medicines and doses, and copies of prescriptions.",
+            "Garbage bags, toilet paper, wet wipes and hand sanitizer.",
+            "Supplies for babies, elderly family members or anyone with a disability.",
+            "Leash, carrier and medicine for pets."
+          ]
+        },
+        {
+          "heading": "Keep it fresh",
+          "text": "Check your kit twice a year. Replace water, food, batteries and medicines that are past their date."
+        }
+      ],
+      "related": [
+        "power-outage-home",
+        "phone-battery",
+        "water-storage",
+        "family-emergency-plan",
+        "vehicle-emergency-kit"
+      ],
+      "photoQuery": [
+        "emergency preparedness kit",
+        "72 hour emergency kit",
+        "emergency kit supplies"
+      ]
+    },
+    {
+      "id": "power-outage-home",
+      "title": "Long power outage at home",
+      "summary": "How to stay safe and warm at home when the grid is down for days, especially in winter.",
+      "tags": [
+        "outage",
+        "grid down",
+        "blackout",
+        "heat",
+        "carbon monoxide",
+        "ice storm"
+      ],
+      "problems": [
+        "no power",
+        "house cold",
+        "blackout",
+        "food spoiling"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Pick one small room to heat and live in. Close doors to other rooms, hang blankets over windows and doorways.",
+        "Wear layers and a hat, including to bed. Share body heat.",
+        "Keep the fridge and freezer closed. A full freezer stays frozen about 48 hours, half full about 24.",
+        "In winter, if the house will freeze, shut off the main water valve and drain pipes to prevent bursting.",
+        "Unplug electronics to protect them from surges when power returns. Leave one light switched on so you know.",
+        "Check on neighbours, especially elderly people living alone."
+      ],
+      "warnings": [
+        "NEVER run a generator, barbecue, camp stove, or charcoal indoors or in a garage. Carbon monoxide has no smell and kills whole families during ice storms.",
+        "Headache, dizziness, nausea and sleepiness in several people at once means carbon monoxide. Get everyone into fresh air immediately.",
+        "Candles cause many house fires during outages. Use flashlights where possible.",
+        "Never heat your home with an oven, gas range or barbecue, or a propane heater that isn't certified for indoor use.",
+        "If your home is getting dangerously cold, go to a warming centre or someone else's heated home before anyone becomes hypothermic."
+      ],
+      "related": [
+        "carbon-monoxide",
+        "food-cold-storage",
+        "home-emergency-kit",
+        "phone-battery",
+        "generator-safety",
+        "medical-equipment-outage",
+        "downed-power-lines",
+        "trapped-in-elevator",
+        "heat-illness"
+      ],
+      "photoQuery": [
+        "power outage candle house",
+        "blackout city night",
+        "power outage"
+      ],
+      "sections": [
+        {
+          "heading": "First 10 minutes",
+          "list": [
+            "Look outside: are the neighbours and streetlights out too? If it's only your house, check the electrical panel, but only if it's dry and safe. Don't touch a panel that is hot, sparking or smells burnt.",
+            "Report the outage to your power company.",
+            "Turn off or unplug electronics and appliances. Leave one light switched on so you know when power returns.",
+            "Keep the fridge and freezer closed.",
+            "Use flashlights, not candles.",
+            "Check on neighbours who are elderly, disabled or use medical equipment."
+          ]
+        },
+        {
+          "heading": "Food in the fridge and freezer",
+          "list": [
+            "A closed fridge keeps food cold for about 4 hours.",
+            "A full closed freezer holds about 48 hours; half full about 24.",
+            "Fridge food should stay at 4°C or colder. Throw out meat, dairy, eggs and leftovers that have been warmer than that for 2 hours or more.",
+            "Freezer food that still has ice crystals, or is at 4°C or colder, can be refrozen.",
+            "Never taste food to check if it's safe. When in doubt, throw it out."
+          ]
+        },
+        {
+          "heading": "Water and toilets",
+          "list": [
+            "If you have a well, the pump stops when the power does. Fill containers and the bathtub when a storm is coming.",
+            "Follow any boil-water advisory. Treat water from tanks, pools or rain barrels before drinking.",
+            "If toilets can't flush, pour a bucket of grey water into the bowl, or use a bucket toilet with a bag and some sawdust or cat litter.",
+            "Don't flush at all if the city tells you the sewers are overloaded."
+          ]
+        },
+        {
+          "heading": "In summer heat",
+          "list": [
+            "Close curtains on sunny windows by day; open windows at night when it's cooler outside.",
+            "Stay on the lowest floor and rest during the hottest hours.",
+            "Drink regularly. Go to a cooling centre, library or mall if your home gets dangerously hot.",
+            "Check on babies, elderly people, the sick and pets."
+          ]
+        },
+        {
+          "heading": "Getting around",
+          "list": [
+            "Avoid elevators. If you get stuck in one, see 'Trapped in an elevator'.",
+            "Learn how to open your garage door or gate by hand before you need to.",
+            "Keep doors locked and stay away from downed power lines."
+          ]
+        },
+        {
+          "heading": "When the power comes back",
+          "list": [
+            "Turn appliances, the furnace and air conditioner back on one at a time, a few minutes apart.",
+            "Check food temperatures and throw out anything unsafe.",
+            "Check medical devices, reset alarms and clocks.",
+            "Refill your water, batteries and fuel, and restock what you used.",
+            "Report damaged poles or wires; don't go near them."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carbon-monoxide",
+      "title": "Carbon monoxide poisoning",
+      "summary": "An invisible, odourless gas from burning fuel. A leading cause of death during winter outages.",
+      "tags": [
+        "CO",
+        "carbon monoxide",
+        "generator",
+        "heater",
+        "poisoning",
+        "headache"
+      ],
+      "problems": [
+        "headache",
+        "dizzy",
+        "nausea",
+        "confused",
+        "sleepy",
+        "everyone feels sick"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter",
+        "fall"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "Signs",
+          "list": [
+            "Headache, dizziness, weakness, nausea or vomiting.",
+            "Confusion, blurred vision, sleepiness.",
+            "Several people or pets sick at the same time, feeling better when away from the building."
+          ]
+        }
+      ],
+      "steps": [
+        "Get everyone outside into fresh air right away. Do not stop to open windows first.",
+        "Turn off the fuel-burning appliance only if you can do it on the way out.",
+        "Anyone unconscious or confused needs emergency care. Keep them warm and lying on their side if breathing.",
+        "Do not go back in until the space has been aired out for a long time and the source is removed."
+      ],
+      "warnings": [
+        "Snow can block furnace and dryer vents and cause CO to build up indoors. Keep exterior vents clear.",
+        "Never warm up a car in a closed garage, or sit in a running car whose tailpipe is buried in snow."
+      ],
+      "related": [
+        "power-outage-home",
+        "stuck-in-car-winter"
+      ],
+      "photoQuery": [
+        "carbon monoxide detector",
+        "CO alarm",
+        "carbon monoxide alarm"
+      ]
+    },
+    {
+      "id": "stuck-in-car-winter",
+      "title": "Stranded in a car in winter",
+      "summary": "Usually the safest place is inside the car. Stay with it, stay warm, and keep the tailpipe clear.",
+      "tags": [
+        "car",
+        "vehicle",
+        "snowstorm",
+        "blizzard",
+        "stranded",
+        "highway"
+      ],
+      "problems": [
+        "car stuck",
+        "stranded",
+        "blizzard",
+        "snowed in"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Stay in the vehicle. It is shelter, and easier for rescuers to find than a person walking.",
+        "Clear snow from the tailpipe before running the engine, and check it often.",
+        "Run the engine about 10 minutes every hour for heat, with a window opened slightly on the side away from the wind.",
+        "Turn on the dome light or hazard lights when the engine is running so you can be seen.",
+        "Exercise your arms and legs to keep blood moving. Huddle together. Use floor mats or newspaper as extra insulation.",
+        "Tie bright cloth to the antenna. Keep watch in shifts so everyone does not fall asleep at once."
+      ],
+      "warnings": [
+        "Do not leave the car to walk for help in a blizzard. People get lost metres from their vehicle in whiteout conditions."
+      ],
+      "related": [
+        "carbon-monoxide",
+        "hypothermia",
+        "signaling-rescue"
+      ],
+      "photoQuery": [
+        "car buried in snow",
+        "car stuck snowstorm",
+        "car snowstorm"
+      ]
+    },
+    {
+      "id": "house-fire",
+      "title": "House fire",
+      "summary": "Get out, stay out, call from outside. Seconds matter: a house can fill with smoke in 3 minutes.",
+      "tags": [
+        "fire",
+        "house fire",
+        "smoke",
+        "escape",
+        "smoke alarm"
+      ],
+      "problems": [
+        "house on fire",
+        "smoke alarm going off",
+        "trapped by fire",
+        "kitchen fire"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Shout to wake everyone and get out right away. Don't stop for belongings.",
+        "Crawl low under smoke; the cleanest air is near the floor.",
+        "Before opening a door, feel it with the back of your hand. If it's hot, use another way out.",
+        "Close doors behind you to slow the fire.",
+        "Call 911 from outside. Meet at your agreed spot and count heads.",
+        "Never go back in. Tell firefighters if someone is missing."
+      ],
+      "sections": [
+        {
+          "heading": "If you are trapped",
+          "list": [
+            "Close the door between you and the fire. Stuff towels or clothes in the gaps.",
+            "Call 911 and tell them exactly which room you are in.",
+            "Signal from a window with a light or bright cloth. Open the window only if smoke isn't coming in."
+          ]
+        },
+        {
+          "heading": "Small kitchen fires",
+          "list": [
+            "Grease fire in a pan: turn off the heat and slide a lid over it. NEVER use water; it explodes into a fireball.",
+            "Fire inside the oven or microwave: keep the door shut and turn it off.",
+            "If it isn't out in seconds, get out and call 911."
+          ]
+        },
+        {
+          "heading": "Clothes on fire",
+          "text": "Stop, drop to the ground, cover your face and roll."
+        },
+        {
+          "heading": "Prevention",
+          "list": [
+            "Smoke alarms on every floor and outside bedrooms; test them monthly.",
+            "Plan two ways out of every room and practise with the family.",
+            "During outages, use flashlights instead of candles, and never leave a flame unattended."
+          ]
+        }
+      ],
+      "warnings": [
+        "Smoke kills more people than flames. Don't stay to fight a fire that is spreading."
+      ],
+      "related": [
+        "burns",
+        "fire-safety",
+        "family-emergency-plan",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "category:House fires",
+        "category:Smoke detectors",
+        "house fire firefighters",
+        "smoke alarm",
+        "burning house"
+      ]
+    },
+    {
+      "id": "family-emergency-plan",
+      "title": "Family emergency plan",
+      "summary": "Agree on the basics before anything happens, write them down, and keep a paper copy in your kit.",
+      "tags": [
+        "plan",
+        "family",
+        "meeting place",
+        "preparedness",
+        "contacts"
+      ],
+      "problems": [
+        "make a plan",
+        "family separated",
+        "prepare",
+        "where do we meet"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Write down",
+          "list": [
+            "A meeting place near home (a neighbour's door, a big tree).",
+            "A meeting place outside your neighbourhood (a school, community centre, relative's house).",
+            "An out-of-area contact everyone checks in with. Long-distance calls and texts often work when local lines are jammed.",
+            "Two other emergency contacts with phone numbers.",
+            "Your home address and nearest major intersection (kids should know these).",
+            "Everyone's medical conditions, allergies and medicines, and where the medicine list is.",
+            "Your power company's outage number, gas emergency number, police non-emergency number, pharmacy and doctor.",
+            "Where the main water shut-off, electrical panel and gas shut-off are, and how to work them.",
+            "How to open the garage door or gate by hand when the power is off."
+          ]
+        },
+        {
+          "heading": "Make sure everyone knows",
+          "list": [
+            "How to call 911 and what to say.",
+            "Where the emergency kit is.",
+            "Two ways out of each room, and where to meet outside.",
+            "Who picks up the kids from school if you can't.",
+            "The plan for pets and for anyone who needs help moving."
+          ]
+        },
+        {
+          "heading": "Twice a year",
+          "text": "When the clocks change, test smoke and CO alarms, update phone numbers and medicine lists, and replace stored water, food and batteries that are past their date."
+        }
+      ],
+      "related": [
+        "home-emergency-kit",
+        "vehicle-emergency-kit",
+        "emergency-numbers-canada",
+        "house-fire"
+      ],
+      "photoQuery": [
+        "family emergency plan",
+        "family preparedness",
+        "emergency plan checklist"
+      ]
+    },
+    {
+      "id": "vehicle-emergency-kit",
+      "title": "Car emergency kit",
+      "summary": "A winter breakdown on a Canadian highway can turn deadly. Keep these in every vehicle.",
+      "tags": [
+        "car",
+        "vehicle",
+        "kit",
+        "winter driving",
+        "roadside"
+      ],
+      "problems": [
+        "prepare car",
+        "car kit",
+        "winter driving",
+        "breakdown"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Keep in the car",
+          "list": [
+            "Warm blanket or sleeping bag, spare hat, mitts, socks and boots.",
+            "Flashlight or headlamp with spare batteries.",
+            "First aid kit.",
+            "Booster cables or a jump starter pack.",
+            "Small shovel, sand or kitty litter for traction, ice scraper and snow brush.",
+            "Reflective triangles or flares, and a high-visibility vest.",
+            "Phone charger cable and a charged power bank.",
+            "Water and high-energy snacks (granola bars, nuts).",
+            "Basic tools, duct tape, and a paper road map.",
+            "Candle in a tin can with matches, for a little heat and light (with a window cracked)."
+          ]
+        },
+        {
+          "heading": "At the roadside",
+          "list": [
+            "Pull as far off the road as you can and turn on your hazard lights.",
+            "Call 911 for injuries, a crash blocking the road or any danger.",
+            "If it's safe, stay in the vehicle; it is shelter and easier to find.",
+            "Keep the tailpipe clear of snow before running the engine, and never run it in a garage."
+          ]
+        }
+      ],
+      "warnings": [
+        "Keep the gas tank at least half full in winter. It's your heat if you get stuck."
+      ],
+      "related": [
+        "stuck-in-car-winter",
+        "car-stuck-snow",
+        "home-emergency-kit",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "car emergency kit",
+        "winter car kit",
+        "roadside emergency kit"
+      ]
+    },
+    {
+      "id": "medical-equipment-outage",
+      "title": "Medical equipment and medicines in a power outage",
+      "summary": "CPAP, oxygen, dialysis, power wheelchairs and fridge medicines need a plan before the power fails.",
+      "tags": [
+        "CPAP",
+        "oxygen",
+        "dialysis",
+        "medical device",
+        "insulin",
+        "outage",
+        "battery"
+      ],
+      "problems": [
+        "CPAP no power",
+        "oxygen concentrator stopped",
+        "medicine needs fridge",
+        "power outage medical"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Ask your equipment supplier and doctor now: how long does the battery last, is there a backup or manual option, and what should you do in a long outage?",
+        "Register with your power company's medical or critical-care customer list if it has one. It doesn't guarantee power, but they may call you first.",
+        "Keep spare charged batteries, and know which devices can run from a car (12 V adapter) or a battery power station.",
+        "Keep oxygen tanks as a backup to a concentrator. Know how long each tank lasts at your flow rate.",
+        "Fridge medicines (insulin, some eye drops, biologics): keep them in a cooler with ice packs, never directly on ice. Check the label for how long they keep at room temperature.",
+        "Keep a written list of all medicines, doses, your pharmacy and doctor numbers, and a supply of medicines in your kit.",
+        "If a device stops and the person is struggling to breathe or in distress, call 911 or get to a hospital or warming centre with power."
+      ],
+      "warnings": [
+        "Keep candles, stoves and any flame far away from oxygen equipment. Oxygen makes things burn explosively.",
+        "Don't change medicine doses because of an outage without advice from a pharmacist or doctor."
+      ],
+      "related": [
+        "power-outage-home",
+        "diabetes-meds",
+        "meds-storage-expired",
+        "diy-12v-battery-charger"
+      ],
+      "photoQuery": [
+        "CPAP machine",
+        "oxygen concentrator",
+        "home oxygen tank"
+      ]
+    }
+  ]
+}

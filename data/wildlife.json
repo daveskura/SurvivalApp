@@ -1,0 +1,241 @@
+{
+  "category": "wildlife",
+  "entries": [
+    {
+      "id": "bears",
+      "title": "Bear encounters",
+      "summary": "Most encounters end without harm. Stay calm, do not run, and know the difference between a defensive and a predatory bear.",
+      "tags": [
+        "bear",
+        "black bear",
+        "grizzly",
+        "polar bear",
+        "bear spray",
+        "attack"
+      ],
+      "problems": [
+        "bear",
+        "bear nearby",
+        "bear attack",
+        "bear in camp"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "high",
+      "steps": [
+        "Avoid surprising bears: make noise in thick brush and near streams, travel in groups, watch for tracks, scat and diggings.",
+        "If you see a bear at a distance, back away slowly and give it space. Do not run; bears can outrun any human.",
+        "If it approaches, stay calm, talk in a low firm voice, make yourself look big, and get bear spray ready.",
+        "Use bear spray when the bear is about 5 to 10 m away, aiming low at its face in a short burst."
+      ],
+      "sections": [
+        {
+          "heading": "If a bear makes contact",
+          "list": [
+            "Defensive attack (surprised bear, mother with cubs, usually a grizzly): play dead. Lie on your stomach, legs apart, hands clasped behind your neck, pack on. Stay still until the bear leaves.",
+            "Predatory attack (bear stalks you, follows you, or attacks at night or in your tent, often a black bear): FIGHT BACK with everything you have. Hit the face and nose.",
+            "Polar bears: always treat as predatory. Fight back."
+          ]
+        },
+        {
+          "heading": "Telling them apart",
+          "text": "Grizzlies have a shoulder hump, a dished face and short round ears. Black bears have no hump, a straight face profile and taller ears. Colour is not reliable; black bears can be brown or cinnamon."
+        }
+      ],
+      "related": [
+        "bear-proof-food",
+        "cougars"
+      ]
+    },
+    {
+      "id": "cougars",
+      "title": "Cougar encounters",
+      "summary": "Rare but serious. Never run. Face it, look big, and fight back if attacked.",
+      "tags": [
+        "cougar",
+        "mountain lion",
+        "puma",
+        "big cat"
+      ],
+      "problems": [
+        "cougar",
+        "big cat",
+        "being stalked"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "prairies"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Pick up small children immediately.",
+        "Never run or turn your back. Back away slowly, facing it.",
+        "Make yourself look as large as possible: raise arms, open your jacket. Shout and throw things.",
+        "If it attacks, fight back with rocks, sticks, a knife, anything. Protect your neck. Do not play dead."
+      ],
+      "related": [
+        "bears",
+        "wolves-coyotes"
+      ]
+    },
+    {
+      "id": "moose",
+      "title": "Moose",
+      "summary": "Moose injure more people than bears in many areas. Give them lots of room, especially cows with calves and bulls in fall.",
+      "tags": [
+        "moose",
+        "elk",
+        "deer",
+        "charge",
+        "rut"
+      ],
+      "problems": [
+        "moose",
+        "moose charging"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Warning signs: ears laid back, hackles (neck hair) raised, licking lips, stomping.",
+        "If a moose charges, run and get behind a tree, car or other solid object. Unlike with bears, running from a moose is fine; they usually do not chase far.",
+        "If knocked down, curl into a ball, protect your head, and stay still until it moves away."
+      ],
+      "warnings": [
+        "Moose on roads at night cause serious crashes. Slow down at dusk and dawn."
+      ],
+      "related": [
+        "bears"
+      ]
+    },
+    {
+      "id": "wolves-coyotes",
+      "title": "Wolves and coyotes",
+      "summary": "Attacks are rare. Be aggressive and do not run.",
+      "tags": [
+        "wolf",
+        "coyote",
+        "dog",
+        "pack"
+      ],
+      "problems": [
+        "wolf",
+        "coyote",
+        "wolves nearby"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Do not run. Stand tall, wave arms, shout and throw objects.",
+        "Back away slowly while facing the animal. Keep children and pets close.",
+        "If attacked, fight back. Climb a tree if you can.",
+        "A fire and keeping food away from camp discourages them at night."
+      ],
+      "warnings": [
+        "Any wild animal that is unusually tame, aggressive, staggering or foaming may have rabies. Avoid it, and wash any bite with soap and running water for 15 minutes."
+      ],
+      "related": [
+        "cougars"
+      ]
+    },
+    {
+      "id": "ticks-lyme",
+      "title": "Ticks and Lyme disease",
+      "summary": "Blacklegged ticks spread Lyme disease in southern Canada. Check your body every day and remove ticks promptly.",
+      "tags": [
+        "tick",
+        "lyme disease",
+        "bullseye rash",
+        "deer tick"
+      ],
+      "problems": [
+        "tick bite",
+        "rash after tick",
+        "found a tick"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "prairies",
+        "pacific"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Check your whole body, hair and clothing daily, especially armpits, groin, behind knees and ears.",
+        "Remove a tick with fine tweezers: grab it as close to the skin as possible and pull straight up slowly and steadily. Do not twist or crush it.",
+        "Wash the area and your hands.",
+        "Watch for a spreading red rash (often bullseye-shaped), fever, chills, fatigue or joint pain over the next 30 days."
+      ],
+      "warnings": [
+        "Do not burn ticks, or smother them in petroleum jelly or nail polish; it can make them inject more."
+      ],
+      "related": [
+        "insect-stings"
+      ]
+    },
+    {
+      "id": "rattlesnakes",
+      "title": "Rattlesnake bites",
+      "summary": "Found only in parts of southern BC, Alberta, Saskatchewan and Ontario. Bites are rarely fatal with calm care.",
+      "tags": [
+        "rattlesnake",
+        "snake bite",
+        "venom",
+        "massasauga"
+      ],
+      "problems": [
+        "snake bite",
+        "rattlesnake"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "prairies",
+        "great-lakes"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Move away from the snake. Keep the person calm and still to slow the spread of venom.",
+        "Remove rings, watches and tight clothing before swelling.",
+        "Keep the bitten limb at about heart level and immobilise it like a fracture.",
+        "Get to medical care for antivenom. Carry the person if possible."
+      ],
+      "warnings": [
+        "Do NOT cut the bite, suck out venom, apply a tourniquet, or apply ice."
+      ],
+      "related": [
+        "fractures-splinting",
+        "shock"
+      ]
+    }
+  ]
+}

@@ -1,62 +1,92 @@
-# Offline Survival Guide: Canada (prototype)
+# Offline Survival Guide: Canada
 
-A survival knowledge base stored as plain JSON files, plus a single HTML page that
-reads it with no internet. The goal is to turn this into a free Android and iPhone app.
+A survival knowledge base stored as plain JSON files, with a single-page app that works with no internet.
+Goal: a free Android and iPhone app.
 
-## Try it
+## Files
 
-- **Easiest:** open `dist/survival-guide.html`. It is one self-contained file (about 145 KB)
-  with the viewer and all content inside. Copy it to a phone and open it in the browser,
-  or double-click it on a computer.
-- **While editing content:** open `index.html` (it loads `kb.bundle.js` next to it).
+| File | What it is |
+|---|---|
+| `index.html` | **The app.** Viewer, all content and all photos in one file. Open it anywhere, host it on GitHub Pages, or copy it to a phone. Generated: don't edit it by hand. |
+| `app.html` | The editing copy of the viewer (loads `kb.bundle.js`). Change the look and behaviour here. |
+| `data/*.json` | The content, one file per category. `data/_categories.json` lists categories, regions and the featured emergency topics. |
+| `images/` | Photos, named after topic ids, plus `images/credits.csv`. |
+| `images-needed.csv` | Every topic that still has no photo, with the file name to use. |
+| `tools/build.py` | Checks everything and rebuilds `index.html`, `kb.bundle.js` and `dist/kb.json`. |
 
-After changing anything in `data/`, rebuild:
+After any change, run:
 
 ```
 python3 tools/build.py
 ```
 
-The build checks every file (required fields, valid regions and seasons, no duplicate ids,
-every "related" and "lookalike" link points to a real entry) and refuses to write output if
-anything is wrong. It produces:
+It needs Python 3. For automatic photo shrinking, also run `pip install pillow` once.
+The build refuses to write anything if it finds a mistake (a missing field, a broken link between topics, a duplicate id) and tells you where.
 
-| File | What it is |
-|---|---|
-| `kb.bundle.js` | Data as a script, used by `index.html` |
-| `dist/kb.json` | All content in one JSON file. This is what the mobile app will ship. |
-| `dist/survival-guide.html` | Viewer and data in one file |
+## Adding photos
 
-## Folder layout
+1. Open `images-needed.csv`. The first column is the file name to use, for example `water-hemlock.jpg`.
+2. Save your photo into `images/` with that name. JPG, PNG or WebP, any size. The build shrinks it to 480 px automatically (into `images/_small/`).
+3. For more than one photo of a topic, add `-2`, `-3`: `water-hemlock-2.jpg`. They show in that order.
+4. Add a line to `images/credits.csv`:
 
-```
-data/_categories.json   categories, regions, seasons, featured emergency topics
-data/<category>.json    one file per category, each holding a list of entries
-tools/build.py          validator and bundler (Python 3, no packages needed)
-index.html              the viewer
-```
+   ```
+   file,caption,credit,license,source
+   water-hemlock-2.jpg,Chambered root of water hemlock,Jane Smith,CC BY-SA 4.0,https://commons.wikimedia.org/wiki/File:...
+   ```
 
-## Entry format
+   For your own photos, put your name and something like "Own work" or "CC BY 4.0".
+5. Run the build. The photo appears on its page, as a thumbnail in lists, and on the Photo credits page.
 
-Every entry lives in its category file under `"entries"`:
+To replace a photo, delete the old file and add the new one with the same name.
+
+**Licences:** only use photos you took yourself, or ones with an open licence (CC0, public domain, CC BY, CC BY-SA). Avoid "NC" (non-commercial) and "ND" (no derivatives) if the app might ever be sold or modified. Wikimedia Commons and iNaturalist (filter by licence) are good sources.
+
+**For plants:** show the features people need to check: leaves, flowers, berries, stems, roots. A second photo of the key difference from a dangerous lookalike is very valuable.
+
+## Finding photos automatically (Windows)
+
+`tools/fetch_photos.py` looks up openly licensed photos for every topic that has none, saves them into `images/` with the right names, and fills in `images/credits.csv`. Plants, trees and animals come from iNaturalist (searched by scientific name). Everything else comes from Wikimedia Commons, then Pixabay, then Openverse. It only accepts CC0, public domain, CC BY, CC BY-SA and Pixabay-licence photos.
+
+**One-time setup**
+1. Install Python from https://www.python.org/downloads/ . On the first installer screen, tick **"Add python.exe to PATH"**.
+2. Open the `SurvivalApp` folder in File Explorer, click the address bar, type `cmd` and press Enter. A command window opens in that folder.
+3. Type `pip install pillow` and press Enter.
+4. Recommended: get a free Pixabay key. Sign up at https://pixabay.com, open https://pixabay.com/api/docs/ while logged in, and copy the key shown there. Save it as the only line in `tools\pixabay-key.txt`. Git ignores that file, so the key stays private.
+
+**Each time**
+1. In that command window, type `python tools\fetch_photos.py` and press Enter. It downloads up to 6 choices per topic into a `photo-candidates` folder (try `--limit 10` first). Wikimedia allows only about one search every half minute, so the script paces itself. Openverse allows only 10 searches a day without an account. Add `--redo` to also offer new choices for topics whose photo is a `.jpg` (the hand-checked `.webp` photos are left alone).
+2. When it finishes, the picking page opens in your browser by itself. Click the best photo for each topic, up to 3 (photo 1 is the main one). If none fit, press **None of these**. For plants and mushrooms, only pick a photo if you're sure it's the right species.
+3. Press **Save my picks** whenever you like. The photos go into `images\`, `images\credits.csv` is updated and `index.html` is rebuilt automatically. Leave the command window open while you pick, and press Ctrl+C in it when you're done.
+4. Run `python tools\fetch_photos.py` again later for topics you skipped or marked "None of these". Rejected photos are never offered again.
+
+To reopen the picking page without searching, run `python tools\fetch_photos.py --pick`. (Without the script running, you can still open `pick-photos.html` directly: Save then downloads `picks.json`, which `python tools\fetch_photos.py --apply` reads from your Downloads folder.)
+
+**Steering the search:** each topic in `data\*.json` has a `photoQuery` list of search terms, most specific first, e.g. `"photoQuery": ["rocket stove cooking", "rocket stove"]`. Edit them and run `python tools\fetch_photos.py --only rocket-stove` to get new choices for one topic. Plants and animals are searched on iNaturalist by scientific name instead, unless they have a `photoQuery`.
+
+Other options: `--choices 10` for more choices per topic, `--refresh` to search again for topics that already have choices, and `--auto` to skip picking and take the first photo found. Topics with no choices stay in `images-needed.csv` for you to fill by hand.
+
+## Adding or editing content
+
+Each topic is an entry in its category file:
 
 ```json
 {
-  "id": "cattail",                       // unique, lowercase-with-dashes, used in links
+  "id": "cattail",                       // unique, lowercase-with-dashes; also the photo file name
   "title": "Cattail",
   "summary": "One or two plain sentences.",
   "tags": ["cattail", "wetland"],        // search words
-  "problems": ["hungry", "need tinder"], // plain-language problems; power the "I have a problem" screen
+  "problems": ["hungry", "need tinder"], // plain-language problems for the "I have a problem" screen
   "regions": ["all"],                    // ids from _categories.json
   "seasons": ["all"],                    // spring | summer | fall | winter | all
   "priority": "critical | high | normal",
   "steps": ["Numbered instructions, in order."],
   "sections": [{ "heading": "...", "text": "...", "list": ["..."] }],
   "warnings": ["Shown in a red box at the top."],
-  "related": ["other-entry-id"],
-
-  "plant": {                             // optional, for plant and fungus entries
+  "related": ["other-topic-id"],
+  "plant": {                             // optional, for plants, trees and fungi
     "latin": "Typha latifolia",
-    "identify": ["Key features to check"],
+    "identify": ["Key features"],
     "edibleParts": ["What to eat and how"],
     "uses": ["Medicinal or other uses"],
     "habitat": "Where it grows",
@@ -67,29 +97,14 @@ Every entry lives in its category file under `"entries"`:
 ```
 
 Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are required.
-Everything else is optional, so a new entry can start small.
-
-## What the viewer does
-
-- Search with plain words ("stop bleeding", "charge phone", "fell through ice"), with a small synonym list.
-- Browse 15 categories; "I have a problem" list built from the `problems` field.
-- Emergency tab with every critical topic.
-- Region and season filters (remembered on the device).
-- Dark mode by default (saves battery on OLED phones), large-text option, saved topics.
-- Plant pages show identification, edible parts, and dangerous lookalikes linked to their own pages.
 
 ## Content status
 
-106 starter topics written from general survival and first-aid knowledge. **They have not been
-reviewed by a medical professional, a botanist or a wilderness instructor.** Before a public
-release, each topic should be checked by a qualified reviewer, and plant entries need photos or
-drawings, since identification from text alone is risky.
+231 topics in 23 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
+**Nothing has been reviewed by a doctor, pharmacist, botanist or wilderness instructor yet.** That review is essential before a public release, especially for Medications, First aid and the plant pages.
 
 ## Path to a phone app
 
-1. Keep growing and reviewing `data/`.
-2. Add plant photos (stored locally, compressed) and a `"images"` field.
-3. Wrap the viewer as an app. Two good options:
-   - **Capacitor** (wraps this same HTML into real Android and iOS apps; least rework).
-   - **PWA** (installable from a website, works offline after first visit; no app store needed, but iPhone support is weaker).
-4. Ship `dist/kb.json` inside the app so nothing needs downloading after install.
+1. Keep adding content and photos, and get expert review.
+2. Wrap the app with **Capacitor** (turns this same HTML into Android and iOS apps) or publish as a **PWA** (installable website that works offline).
+3. Ship `dist/kb.json` and the `images/_small/` photos inside the app.

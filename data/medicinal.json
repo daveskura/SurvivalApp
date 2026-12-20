@@ -1,0 +1,522 @@
+{
+  "category": "medicinal",
+  "entries": [
+    {
+      "id": "medicinal-caution",
+      "title": "Using plant remedies safely",
+      "summary": "Plant remedies can ease minor problems. They do not replace real medicine for serious illness or injury.",
+      "tags": [
+        "herbal",
+        "remedy",
+        "medicine",
+        "safety",
+        "traditional"
+      ],
+      "problems": [
+        "no medicine",
+        "herbal remedy"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Identify the plant with complete certainty. See the Dangerous plants section.",
+        "Start with small amounts. Stop if you feel worse or get a rash.",
+        "Avoid internal plant remedies during pregnancy and breastfeeding, for young children, and with prescription medicines.",
+        "Use plants on the outside of the body (poultices, washes) when possible; it is safer than drinking them."
+      ],
+      "sections": [
+        {
+          "heading": "Basic preparations",
+          "list": [
+            "Tea (infusion): steep leaves or flowers in just-boiled water, covered, for 10 to 15 minutes.",
+            "Decoction: simmer roots or bark in water for 20 minutes or more.",
+            "Poultice: crush or chew fresh leaves and place on the skin, held with a cloth.",
+            "Wash: a cooled tea used to clean skin or wounds."
+          ]
+        },
+        {
+          "heading": "Respect",
+          "text": "Many of these uses come from the knowledge of First Nations, Inuit and Métis peoples, who have lived on this land for thousands of years. If you can, learn from local Indigenous knowledge keepers in your area."
+        }
+      ],
+      "related": [
+        "foraging-rules"
+      ],
+      "photoQuery": [
+        "dried medicinal herbs",
+        "herbal medicine",
+        "medicinal plants"
+      ]
+    },
+    {
+      "id": "plantain",
+      "title": "Broadleaf plantain",
+      "summary": "A common lawn 'weed' used as a poultice for stings, bites, scrapes and splinters. Leaves are also edible.",
+      "tags": [
+        "plantain",
+        "poultice",
+        "sting",
+        "bite",
+        "wound",
+        "splinter",
+        "itch"
+      ],
+      "problems": [
+        "insect bite",
+        "bee sting",
+        "itch",
+        "scrape",
+        "splinter",
+        "minor wound"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Plantago major, P. lanceolata",
+        "identify": [
+          "Rosette of oval leaves (broadleaf) or narrow leaves (ribwort), growing flat from the ground.",
+          "3 to 7 strong parallel veins running the length of the leaf. Tear a leaf: stringy veins pull out like threads.",
+          "Thin spikes of tiny greenish flowers or seeds."
+        ],
+        "edibleParts": [
+          "Young leaves raw or cooked. Seeds."
+        ],
+        "uses": [
+          "Chew or crush a fresh leaf and press onto stings, bites, nettle rash, minor cuts and scrapes. Replace when dry.",
+          "Traditionally used as a drawing poultice for splinters."
+        ],
+        "habitat": "Lawns, paths, roadsides, disturbed ground.",
+        "when": "Spring to fall",
+        "lookalikes": []
+      },
+      "related": [
+        "insect-stings",
+        "wound-care",
+        "yarrow"
+      ]
+    },
+    {
+      "id": "yarrow",
+      "title": "Yarrow",
+      "summary": "Feathery leaves and flat white flower clusters. Traditionally used to help stop minor bleeding.",
+      "tags": [
+        "yarrow",
+        "bleeding",
+        "wound",
+        "fever",
+        "poultice"
+      ],
+      "problems": [
+        "minor bleeding",
+        "cut",
+        "nosebleed",
+        "fever",
+        "cold"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Achillea millefolium",
+        "identify": [
+          "Leaves finely divided into many tiny segments, like a feather or fern ('thousand-leaf').",
+          "Flat-topped clusters of many tiny white (sometimes pink) flowers, each with 5 'petals' and a yellowish centre.",
+          "Strong, pleasant, sharp herbal smell when crushed. Stems fuzzy and solid, not hollow."
+        ],
+        "uses": [
+          "Crushed fresh leaves applied to minor cuts to help slow bleeding.",
+          "Tea of flowers and leaves traditionally used for colds and to induce sweating with fever."
+        ],
+        "habitat": "Fields, meadows, roadsides across Canada.",
+        "when": "Summer flowers; leaves spring to fall",
+        "lookalikes": [
+          {
+            "name": "Water hemlock and poison hemlock",
+            "id": "water-hemlock",
+            "note": "DEADLY members of the carrot family also have flat white flower clusters. They have hollow stems and leaves that are not feathery. Yarrow leaves are distinctive: if the leaves aren't finely feathery and aromatic, don't use it."
+          }
+        ]
+      },
+      "warnings": [
+        "Never use yarrow instead of pressure for serious bleeding.",
+        "Avoid in pregnancy and if allergic to ragweed or daisies."
+      ],
+      "related": [
+        "wound-care",
+        "severe-bleeding",
+        "water-hemlock",
+        "poison-hemlock"
+      ]
+    },
+    {
+      "id": "willow-bark",
+      "title": "Willow bark for pain and fever",
+      "summary": "Willow inner bark contains salicin, the natural relative of aspirin.",
+      "tags": [
+        "willow",
+        "pain",
+        "fever",
+        "headache",
+        "aspirin",
+        "inflammation"
+      ],
+      "problems": [
+        "pain",
+        "headache",
+        "fever",
+        "sore muscles",
+        "toothache",
+        "no painkillers"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Salix species",
+        "identify": [
+          "Shrubs or trees near water.",
+          "Long narrow leaves, usually alternate.",
+          "Fuzzy catkins ('pussy willows') in early spring.",
+          "Bitter-tasting inner bark."
+        ],
+        "uses": [
+          "Peel thin young branches and scrape the green inner bark. Simmer about a teaspoon to tablespoon in a cup of water for 10 to 15 minutes. Drink up to 3 cups a day.",
+          "Chewing the inner bark of a twig also works, slowly."
+        ],
+        "habitat": "Riverbanks, lake shores, wetlands across Canada.",
+        "when": "Year round; strongest in spring",
+        "lookalikes": []
+      },
+      "warnings": [
+        "Do not use if allergic to aspirin, if pregnant, with blood thinners, or for children and teens (risk of Reye's syndrome).",
+        "Can upset the stomach. Effect is slower and weaker than aspirin."
+      ],
+      "related": [
+        "medicinal-caution"
+      ],
+      "photoQuery": [
+        "willow bark",
+        "Salix bark",
+        "willow branch bark"
+      ]
+    },
+    {
+      "id": "blackberry-raspberry-leaf",
+      "title": "Raspberry and blackberry leaf tea for diarrhea",
+      "summary": "The leaves are rich in tannins, which are traditionally used to calm mild diarrhea.",
+      "tags": [
+        "diarrhea",
+        "raspberry leaf",
+        "blackberry leaf",
+        "tea",
+        "stomach"
+      ],
+      "problems": [
+        "diarrhea",
+        "upset stomach",
+        "sore throat"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Rubus species",
+        "identify": [
+          "See Wild raspberries."
+        ],
+        "uses": [
+          "Steep a small handful of dried leaves (or fresh leaves) in hot water for 10 minutes. Drink 2 to 3 cups a day.",
+          "Cooled tea as a gargle for sore throats."
+        ],
+        "habitat": "Clearings and forest edges.",
+        "when": "Spring to fall",
+        "lookalikes": []
+      },
+      "warnings": [
+        "Use fully dried or fresh leaves, not wilted ones.",
+        "Still replace fluids with oral rehydration solution."
+      ],
+      "related": [
+        "dehydration-diarrhea",
+        "raspberry-blackberry"
+      ],
+      "photoQuery": [
+        "category:Rubus idaeus (leaves)"
+      ]
+    },
+    {
+      "id": "jewelweed",
+      "title": "Jewelweed for poison ivy and nettle rash",
+      "summary": "Often grows near poison ivy and stinging nettle. Its juicy stem is a traditional skin soother.",
+      "tags": [
+        "jewelweed",
+        "touch-me-not",
+        "poison ivy",
+        "rash",
+        "itch",
+        "nettle"
+      ],
+      "problems": [
+        "poison ivy",
+        "rash",
+        "itch",
+        "nettle sting"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "boreal",
+        "prairies",
+        "pacific"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Impatiens capensis",
+        "identify": [
+          "Tall (to 1.5 m), juicy, translucent stems in moist shady places.",
+          "Oval toothed leaves; water beads on them and looks silvery underwater.",
+          "Orange trumpet-shaped spotted flowers hanging like jewels.",
+          "Ripe seed pods burst when touched ('touch-me-not')."
+        ],
+        "uses": [
+          "Crush the stem and rub the juice on skin right after contact with poison ivy or nettle, and on the rash."
+        ],
+        "habitat": "Stream banks, wet woods, ditches.",
+        "when": "Summer",
+        "lookalikes": []
+      },
+      "related": [
+        "poison-ivy"
+      ]
+    },
+    {
+      "id": "spruce-pitch-salve",
+      "title": "Spruce pitch for wounds and splinters",
+      "summary": "Spruce resin has been used as an antiseptic dressing for cuts, burns and splinters.",
+      "tags": [
+        "spruce gum",
+        "pitch",
+        "resin",
+        "salve",
+        "antiseptic",
+        "wound"
+      ],
+      "problems": [
+        "cut",
+        "minor wound",
+        "splinter",
+        "chapped skin"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Picea species",
+        "identify": [
+          "Clear to amber sticky resin oozing from wounds in spruce bark. Hardened pitch is gum-like."
+        ],
+        "uses": [
+          "Soft fresh pitch can be applied in a thin layer over a cleaned minor wound to seal it.",
+          "Make a salve: gently melt pitch with animal fat or oil, strain through cloth, cool.",
+          "Hardened spruce gum can be chewed."
+        ],
+        "habitat": "Spruce forests across Canada.",
+        "when": "Year round",
+        "lookalikes": []
+      },
+      "warnings": [
+        "Clean the wound well first; sealing in dirt causes infection.",
+        "Some people are allergic to tree resin."
+      ],
+      "related": [
+        "wound-care",
+        "natural-tinder"
+      ],
+      "photoQuery": [
+        "spruce resin",
+        "spruce pitch",
+        "conifer resin bark"
+      ]
+    },
+    {
+      "id": "labrador-tea",
+      "title": "Labrador tea",
+      "summary": "A widely used traditional tea of the boreal forest. Use only weak, in small amounts.",
+      "tags": [
+        "labrador tea",
+        "muskeg tea",
+        "boreal",
+        "tea",
+        "colds"
+      ],
+      "problems": [
+        "cold",
+        "cough",
+        "warm drink"
+      ],
+      "regions": [
+        "boreal",
+        "arctic",
+        "atlantic",
+        "pacific",
+        "mountains"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Rhododendron groenlandicum (formerly Ledum)",
+        "identify": [
+          "Low evergreen shrub in bogs and wet conifer forests.",
+          "Leathery narrow leaves with edges rolled under.",
+          "Dense rusty-orange fuzz on leaf undersides (white on young leaves).",
+          "Rounded clusters of small white flowers. Spicy smell when crushed."
+        ],
+        "uses": [
+          "Steep a few leaves in hot water (do not boil long) for a mild tea, traditionally used for colds and coughs."
+        ],
+        "habitat": "Bogs, muskeg, wet spruce forest.",
+        "when": "Year round",
+        "lookalikes": [
+          {
+            "name": "Bog laurel and bog rosemary",
+            "note": "Toxic. Grow in the same bogs. They have no rusty fuzz under the leaves (bog laurel is whitish underneath; bog rosemary is waxy bluish-white)."
+          }
+        ]
+      },
+      "warnings": [
+        "Contains compounds that are toxic in large doses. Only drink weak tea, occasionally. Never boil for long periods.",
+        "Avoid during pregnancy."
+      ],
+      "related": [
+        "medicinal-caution"
+      ]
+    },
+    {
+      "id": "mint",
+      "title": "Wild mint",
+      "summary": "Square stems and a clear mint smell. Tea helps with an upset stomach and nausea.",
+      "tags": [
+        "mint",
+        "tea",
+        "stomach",
+        "nausea",
+        "digestion"
+      ],
+      "problems": [
+        "upset stomach",
+        "nausea",
+        "indigestion"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Mentha arvensis",
+        "identify": [
+          "Square stem.",
+          "Opposite toothed leaves.",
+          "Small pale purple flowers in clusters where the leaves meet the stem.",
+          "Strong mint smell. No smell = not mint."
+        ],
+        "uses": [
+          "Steep a handful of leaves in hot water for a soothing tea.",
+          "Leaves are also edible raw."
+        ],
+        "habitat": "Damp ground, stream banks, wet meadows.",
+        "when": "Spring to fall",
+        "lookalikes": []
+      },
+      "related": []
+    },
+    {
+      "id": "usnea",
+      "title": "Old man's beard (Usnea) lichen",
+      "summary": "A pale green hanging lichen with a white elastic core, traditionally used as a wound dressing.",
+      "tags": [
+        "usnea",
+        "old man's beard",
+        "lichen",
+        "wound dressing",
+        "tinder"
+      ],
+      "problems": [
+        "need bandage",
+        "minor wound",
+        "need tinder"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Usnea species",
+        "identify": [
+          "Pale greenish-grey hair-like lichen hanging from tree branches.",
+          "Gently pull a strand apart: a white elastic thread inside stretches. That central cord is the key feature."
+        ],
+        "uses": [
+          "Dry Usnea can be packed on a minor wound as an absorbent dressing.",
+          "Excellent dry tinder."
+        ],
+        "habitat": "Trees in humid forests, especially conifers.",
+        "when": "Year round",
+        "lookalikes": [
+          {
+            "name": "Other hair lichens (Bryoria, Alectoria)",
+            "note": "Lack the white elastic core. Not dangerous on skin, but not useful the same way."
+          }
+        ]
+      },
+      "related": [
+        "natural-tinder",
+        "wound-care"
+      ]
+    }
+  ]
+}

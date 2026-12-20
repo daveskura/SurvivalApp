@@ -1,0 +1,252 @@
+{
+  "category": "shelter",
+  "entries": [
+    {
+      "id": "shelter-basics",
+      "title": "Choosing a shelter site",
+      "summary": "A good site is dry, out of the wind, near fuel and water, and safe from falling trees and flooding.",
+      "tags": [
+        "shelter",
+        "campsite",
+        "site",
+        "location"
+      ],
+      "problems": [
+        "need shelter",
+        "where to camp"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Look up: avoid dead trees and hanging branches ('widowmakers').",
+        "Avoid valley bottoms on cold nights (cold air sinks) and dry creek beds (flash floods).",
+        "Stay out of the wind: use the lee side of hills, rocks or thick evergreens.",
+        "Pick a spot near firewood and water, but at least 60 m from water to avoid bugs and animals coming to drink.",
+        "Make the shelter small. A smaller space is easier to keep warm.",
+        "Insulate from the ground: lie on a thick layer of boughs, leaves or grass at least 15 to 30 cm deep (compressed)."
+      ],
+      "warnings": [
+        "You lose more heat to the cold ground than to the air. Never sleep directly on the ground or snow."
+      ],
+      "related": [
+        "debris-hut",
+        "lean-to",
+        "quinzhee",
+        "tarp-shelter"
+      ],
+      "photoQuery": [
+        "wilderness shelter",
+        "bushcraft shelter",
+        "survival shelter"
+      ]
+    },
+    {
+      "id": "debris-hut",
+      "title": "Debris hut",
+      "summary": "A small, well-insulated shelter made entirely from sticks and leaves. Needs no tools.",
+      "tags": [
+        "debris hut",
+        "leaves",
+        "no tools",
+        "emergency shelter"
+      ],
+      "problems": [
+        "need shelter",
+        "no tarp",
+        "cold night"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Find a sturdy ridgepole about one and a half times your height.",
+        "Prop one end on a stump, rock or forked stick about waist high. The other end rests on the ground.",
+        "Lean sticks along both sides to make a narrow ribbed tent. It should be barely bigger than your body.",
+        "Pile leaves, needles, grass and boughs over the frame at least an arm's length (60 to 90 cm) thick.",
+        "Stuff the inside with dry leaves for a mattress and blanket.",
+        "Pull a pile of leaves into the doorway behind you, or plug it with your pack."
+      ],
+      "related": [
+        "shelter-basics",
+        "lean-to"
+      ],
+      "photoQuery": [
+        "debris hut",
+        "debris shelter",
+        "leaf hut shelter"
+      ]
+    },
+    {
+      "id": "lean-to",
+      "title": "Lean-to with a fire",
+      "summary": "An open shelter that reflects fire heat back at you. Fast to build in forests.",
+      "tags": [
+        "lean-to",
+        "boughs",
+        "reflector",
+        "open shelter"
+      ],
+      "problems": [
+        "need shelter",
+        "shelter with fire"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Lash or rest a crossbar between two trees about chest high.",
+        "Lean poles against it at about 45 degrees, with the back facing the wind.",
+        "Weave spruce or fir boughs into the poles from the bottom up, like shingles, so rain runs off.",
+        "Build a fire about one metre in front of the opening.",
+        "Stack logs or rocks behind the fire as a reflector wall to bounce heat into the shelter."
+      ],
+      "related": [
+        "fire-basics",
+        "shelter-basics"
+      ],
+      "photoQuery": [
+        "lean-to shelter",
+        "lean-to",
+        "bushcraft lean-to"
+      ]
+    },
+    {
+      "id": "tarp-shelter",
+      "title": "Tarp shelters",
+      "summary": "A tarp and some cord make a fast, dry shelter. One of the best items to carry.",
+      "tags": [
+        "tarp",
+        "a-frame",
+        "cord",
+        "rain"
+      ],
+      "problems": [
+        "rain",
+        "need shelter"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "A-frame: tie a ridgeline tight between two trees, drape the tarp over, and stake the edges low on the windy side.",
+        "Lean-to: tie one edge of the tarp to the ridgeline and stake the other edge to the ground, angled away from the wind.",
+        "Pitch it with a slope so rain runs off and does not pool.",
+        "A large garbage bag can work as an emergency poncho or bivy."
+      ],
+      "related": [
+        "shelter-basics"
+      ],
+      "photoQuery": [
+        "tarp shelter",
+        "tarp camping",
+        "tarp tent"
+      ]
+    },
+    {
+      "id": "quinzhee",
+      "title": "Quinzhee (snow shelter)",
+      "summary": "A hollowed-out snow pile. Snow is an excellent insulator; inside can stay near 0°C when it's -30 outside.",
+      "tags": [
+        "snow shelter",
+        "quinzhee",
+        "igloo",
+        "snow cave",
+        "winter shelter"
+      ],
+      "problems": [
+        "shelter in winter",
+        "very cold night",
+        "snow"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "high",
+      "steps": [
+        "Pile snow into a mound about 2 m high and 3 m across. Mix the layers as you pile.",
+        "Push 30 cm long sticks into the mound all over, pointing toward the centre.",
+        "Wait at least 1 to 2 hours for the snow to settle and harden ('sinter').",
+        "Dig a low entrance on the downwind side, then hollow out the inside until you reach the ends of the sticks. That leaves walls about 30 cm thick.",
+        "Make the sleeping platform higher than the entrance so cold air drains out.",
+        "Poke a fist-sized vent hole in the roof at an angle. Keep it clear.",
+        "Smooth the ceiling so drips run down the walls."
+      ],
+      "warnings": [
+        "Always have a ventilation hole. Never use a stove or candle in a snow shelter without ventilation.",
+        "Keep a shovel or digging tool inside in case of collapse. Avoid digging alone if possible."
+      ],
+      "related": [
+        "hypothermia",
+        "shelter-basics",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "quinzhee",
+        "snow shelter",
+        "snow cave"
+      ]
+    },
+    {
+      "id": "tree-well-shelter",
+      "title": "Tree well shelter",
+      "summary": "In deep snow, the space under a big spruce's lower branches can be dug into a quick shelter.",
+      "tags": [
+        "tree well",
+        "snow",
+        "spruce",
+        "emergency"
+      ],
+      "problems": [
+        "shelter in winter",
+        "deep snow"
+      ],
+      "regions": [
+        "boreal",
+        "mountains",
+        "pacific"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Find a large evergreen with branches reaching the snow.",
+        "Dig down around the trunk to make a pit, using cut boughs to line the floor.",
+        "Use the branches above as a roof, adding boughs to fill gaps."
+      ],
+      "warnings": [
+        "Tree wells can be deadly traps for skiers who fall in head first. Approach carefully and never alone."
+      ],
+      "related": [
+        "quinzhee"
+      ],
+      "photoQuery": [
+        "tree well snow",
+        "spruce tree deep snow",
+        "snow spruce"
+      ]
+    }
+  ]
+}

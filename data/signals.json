@@ -1,0 +1,469 @@
+{
+  "category": "signals",
+  "entries": [
+    {
+      "id": "morse-code",
+      "title": "Morse code and SOS",
+      "summary": "SOS is three short, three long, three short: · · · — — — · · ·. Send it with a flashlight, whistle, mirror or by tapping.",
+      "tags": [
+        "morse",
+        "SOS",
+        "code",
+        "flashlight",
+        "whistle",
+        "tapping"
+      ],
+      "problems": [
+        "send SOS",
+        "signal for help",
+        "no phone"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Timing",
+          "list": [
+            "A dot is short. A dash is three times as long as a dot.",
+            "Leave a short gap between parts of a letter, a longer gap (three dots) between letters, and a long gap (seven dots) between words.",
+            "SOS is sent as one run with no letter gaps: · · · — — — · · ·, then pause and repeat."
+          ]
+        },
+        {
+          "heading": "Alphabet",
+          "list": [
+            "A ·—    B —···    C —·—·    D —··",
+            "E ·    F ··—·    G ——·    H ····",
+            "I ··    J ·———    K —·—    L ·—··",
+            "M ——    N —·    O ———    P ·——·",
+            "Q ——·—    R ·—·    S ···    T —",
+            "U ··—    V ···—    W ·——    X —··—",
+            "Y —·——    Z ——··"
+          ]
+        },
+        {
+          "heading": "Numbers",
+          "list": [
+            "1 ·————  2 ··———  3 ···——  4 ····—  5 ·····",
+            "6 —····  7 ——···  8 ———··  9 ————·  0 —————"
+          ]
+        }
+      ],
+      "related": [
+        "signaling-rescue",
+        "maritime-distress-signals",
+        "emergency-radio-calls"
+      ],
+      "photoQuery": [
+        "Morse code",
+        "Morse key telegraph",
+        "telegraph key"
+      ]
+    },
+    {
+      "id": "maritime-distress-signals",
+      "title": "Distress signals on the water",
+      "summary": "Internationally recognised ways to say 'I need help' from a boat, even without a radio.",
+      "tags": [
+        "distress",
+        "flares",
+        "SOS",
+        "boat",
+        "mayday",
+        "signals",
+        "orange smoke"
+      ],
+      "problems": [
+        "boat in trouble",
+        "need rescue on water",
+        "signal boat"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Recognised distress signals",
+          "list": [
+            "Red flares (hand-held or parachute) and orange smoke.",
+            "Slowly and repeatedly raising and lowering both arms outstretched to the sides.",
+            "SOS by light or sound (· · · — — — · · ·).",
+            "'Mayday' spoken on a radio.",
+            "A continuous sound from a horn or whistle.",
+            "Code flags N over C.",
+            "A square flag with a ball (or anything ball-shaped) above or below it.",
+            "Flames on the vessel (for example a burning oily rag in a metal bucket).",
+            "An activated EPIRB or personal locator beacon."
+          ]
+        }
+      ],
+      "warnings": [
+        "Using distress signals when there is no emergency is illegal and diverts rescuers from real emergencies."
+      ],
+      "related": [
+        "nautical-flags",
+        "emergency-radio-calls",
+        "morse-code",
+        "capsized-boat"
+      ],
+      "photoQuery": [
+        "distress flare",
+        "red hand flare",
+        "marine flare"
+      ]
+    },
+    {
+      "id": "nautical-flags",
+      "title": "Nautical code flags: the ones that matter",
+      "summary": "Each code flag stands for a letter and also carries a message when flown alone. These are the most important for safety.",
+      "tags": [
+        "flags",
+        "nautical flags",
+        "signal flags",
+        "code flags",
+        "diver down"
+      ],
+      "problems": [
+        "what does this flag mean",
+        "signal flags"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Safety meanings",
+          "list": [
+            "N over C (blue-and-white checkerboard above blue-white-red-white-blue stripes): I am in distress and need immediate help.",
+            "V (white with red diagonal cross): I require assistance.",
+            "W (blue border, white square, red centre): I require medical assistance.",
+            "O (diagonal red and yellow halves): Person overboard.",
+            "A (white and blue swallowtail): I have a diver down; keep well clear at slow speed.",
+            "B (solid red swallowtail): I am carrying or handling dangerous cargo.",
+            "U (red and white quarters): You are running into danger.",
+            "Red flag with a white diagonal stripe: the recreational 'diver down' flag used in North America."
+          ]
+        }
+      ],
+      "related": [
+        "maritime-distress-signals"
+      ],
+      "photoQuery": [
+        "international maritime signal flags",
+        "signal flags ship",
+        "code flags"
+      ]
+    },
+    {
+      "id": "ground-to-air-signals",
+      "title": "Ground-to-air signals",
+      "summary": "Large symbols on the ground tell aircraft what you need. Make them at least 3 m tall, in high contrast.",
+      "tags": [
+        "ground signal",
+        "aircraft",
+        "helicopter",
+        "search plane",
+        "V",
+        "X",
+        "SOS"
+      ],
+      "problems": [
+        "plane overhead",
+        "signal aircraft",
+        "need rescue"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Symbols",
+          "list": [
+            "V: Require assistance.",
+            "X: Require medical assistance.",
+            "N: No (negative).",
+            "Y: Yes (affirmative).",
+            "Arrow: Proceeding in this direction.",
+            "SOS: Help."
+          ]
+        },
+        {
+          "heading": "Body signals to aircraft",
+          "list": [
+            "Both arms raised in a Y: Yes, we need help / pick us up.",
+            "One arm raised, one down (diagonal): No, we don't need help.",
+            "Lying on your back with arms above your head: Need medical help."
+          ]
+        }
+      ],
+      "steps": [
+        "Use logs, rocks, spruce boughs on snow, tramped snow lines, or bright clothing on a dark background.",
+        "Make lines straight with sharp angles; nature rarely makes straight lines.",
+        "Build in the largest open area nearby: a clearing, frozen lake, beach or ridge."
+      ],
+      "related": [
+        "signaling-rescue",
+        "leave-trail-for-rescuers"
+      ],
+      "photoQuery": [
+        "category:SOS",
+        "SOS sign ground",
+        "SOS on beach",
+        "SOS"
+      ]
+    },
+    {
+      "id": "emergency-radio-calls",
+      "title": "Making an emergency radio call (Mayday)",
+      "summary": "On a marine VHF radio, use channel 16. Say Mayday three times, who you are, where you are, and what is wrong.",
+      "tags": [
+        "mayday",
+        "VHF",
+        "channel 16",
+        "pan-pan",
+        "radio",
+        "marine radio"
+      ],
+      "problems": [
+        "call for help on radio",
+        "mayday",
+        "boat emergency"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Turn the radio to VHF channel 16 (156.8 MHz) on high power.",
+        "Press the button, wait a second, then speak slowly and clearly.",
+        "Say: 'MAYDAY, MAYDAY, MAYDAY. This is [boat name] [boat name] [boat name].'",
+        "Say: 'MAYDAY [boat name]. My position is [latitude and longitude, or distance and direction from a known landmark].'",
+        "Say what is wrong (sinking, fire, injured person), what help you need, how many people are aboard, and anything else that helps (boat description, liferaft).",
+        "End with 'OVER' and release the button to listen. Repeat every few minutes if no answer.",
+        "If your radio has a red DSC distress button and is connected to GPS, holding it sends an automatic distress alert with your position."
+      ],
+      "sections": [
+        {
+          "heading": "Other calls",
+          "list": [
+            "PAN-PAN (said three times): urgent but not life-threatening, such as engine failure drifting toward rocks.",
+            "SÉCURITÉ (said three times): safety warning to others, such as a floating log or storm."
+          ]
+        },
+        {
+          "heading": "Licences",
+          "text": "In Canada, operating a marine VHF radio normally requires a Restricted Operator Certificate (Maritime). In a genuine life-threatening emergency, anyone may use any radio to call for help."
+        }
+      ],
+      "related": [
+        "maritime-distress-signals",
+        "emergency-radios"
+      ],
+      "photoQuery": [
+        "VHF marine radio",
+        "marine VHF radio",
+        "VHF radio boat"
+      ]
+    },
+    {
+      "id": "emergency-radios",
+      "title": "Which radios work when phones don't",
+      "summary": "Two-way radios, CB, ham radio and weather radio keep working without the internet or cell towers.",
+      "tags": [
+        "radio",
+        "FRS",
+        "GMRS",
+        "walkie-talkie",
+        "CB",
+        "ham",
+        "amateur radio",
+        "weather radio",
+        "Weatheradio"
+      ],
+      "problems": [
+        "no phone service",
+        "communicate without internet",
+        "talk to family nearby"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Listening only",
+          "list": [
+            "AM/FM radio: emergency alerts and news. AM signals travel farther, especially at night. Keep a battery, crank or solar radio.",
+            "Weatheradio Canada: Environment Canada weather warnings broadcast on 162.400 to 162.550 MHz. Many emergency radios have a 'weather' band."
+          ]
+        },
+        {
+          "heading": "Two-way, no licence needed in Canada",
+          "list": [
+            "FRS/GMRS handheld radios ('walkie-talkies'): cheap, licence-free in Canada. Realistic range 1 to 3 km, more from hilltops. Agree on a channel and check-in times with your family in advance.",
+            "CB radio (27 MHz): licence-free. Channel 9 is the traditional emergency channel; channel 19 is used by truckers on highways. Range a few km to tens of km."
+          ]
+        },
+        {
+          "heading": "Two-way, licence needed",
+          "list": [
+            "Amateur (ham) radio: a Basic qualification from the federal government lets you transmit. Handheld radios reach repeaters that cover huge areas, and HF radio can reach across the country. 146.520 MHz is the common 2-metre calling frequency in North America.",
+            "Marine VHF: for boats; see Mayday calls."
+          ]
+        },
+        {
+          "heading": "Tips",
+          "list": [
+            "Agree on a family radio plan now: which radio, which channel, and listening times (for example on the hour for 10 minutes) to save batteries.",
+            "Higher is better. Antenna height matters more than power.",
+            "Keep spare batteries and a way to charge them."
+          ]
+        }
+      ],
+      "related": [
+        "emergency-radio-calls",
+        "crystal-radio",
+        "solar-charging"
+      ],
+      "photoQuery": [
+        "category:Handheld transceivers",
+        "walkie-talkie",
+        "two-way radio handheld",
+        "hand crank radio"
+      ]
+    },
+    {
+      "id": "crystal-radio",
+      "title": "Building a simple radio receiver (crystal radio)",
+      "summary": "A crystal radio picks up strong AM stations with no batteries at all, using a long wire, a coil, a diode and an earphone.",
+      "tags": [
+        "crystal radio",
+        "foxhole radio",
+        "build radio",
+        "receiver",
+        "AM radio",
+        "no batteries",
+        "diode"
+      ],
+      "problems": [
+        "build a radio",
+        "no radio",
+        "need news",
+        "no batteries"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "What you need",
+          "list": [
+            "Antenna: 15 to 30 m of any wire, strung as high as possible between trees or buildings, insulated from them with plastic or dry rope.",
+            "Ground: a wire to a metal water pipe, or a metal rod pushed deep into damp earth.",
+            "Coil: about 100 turns of thin insulated wire wound tightly around a cardboard tube or bottle (5 to 8 cm across). Scrape a narrow strip of insulation off along one side so you can touch different turns.",
+            "Detector: a germanium diode (such as a 1N34A, found in old electronics) works best. In an emergency a 'foxhole' detector works: a blued razor blade or rusty steel with a pencil lead or safety pin lightly touching it.",
+            "Earphone: a high-impedance 'crystal' earpiece works best. Ordinary earbuds are very quiet but can work with strong stations."
+          ]
+        }
+      ],
+      "steps": [
+        "Connect the antenna wire to the top end of the coil and the ground wire to the bottom end.",
+        "Connect one side of the diode to a sliding contact (a bent paper clip) that can touch any bare turn of the coil.",
+        "Connect the other side of the diode to one wire of the earphone, and the earphone's other wire to the ground end.",
+        "Slide the contact along the coil while listening. Different positions tune different stations.",
+        "With a foxhole detector, gently move the pencil lead or pin point across the blade until you find a sensitive spot."
+      ],
+      "warnings": [
+        "Never put up an antenna near power lines, and disconnect it during thunderstorms."
+      ],
+      "related": [
+        "emergency-radios"
+      ],
+      "photoQuery": [
+        "category:Crystal radios",
+        "crystal radio",
+        "crystal set radio",
+        "homemade crystal radio"
+      ]
+    },
+    {
+      "id": "radio-transmitter",
+      "title": "Can I build a radio transmitter?",
+      "summary": "Building a useful transmitter from scrap is hard and usually illegal. Getting a cheap radio and the right licence ahead of time works far better.",
+      "tags": [
+        "transmitter",
+        "build transmitter",
+        "radio",
+        "ham",
+        "broadcast"
+      ],
+      "problems": [
+        "build a transmitter",
+        "send a radio message"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Why it's not practical",
+          "list": [
+            "A homemade transmitter needs parts (oscillator crystals, transistors, tuned circuits) and skills most people don't have in an emergency.",
+            "A crude transmitter spreads noise across many frequencies and can block the very emergency channels rescuers are using.",
+            "In Canada, transmitting without a licence or certified equipment is illegal, except to call for help when life is in danger."
+          ]
+        },
+        {
+          "heading": "What works instead",
+          "list": [
+            "Buy a pair of FRS/GMRS radios now. They are inexpensive and licence-free.",
+            "Get your amateur (ham) radio Basic qualification. The study material is free and local radio clubs help. Licensed hams run emergency networks during disasters.",
+            "A personal locator beacon (PLB) or satellite messenger sends a distress signal with your location from anywhere in Canada.",
+            "Use visual and sound signals: mirror, fire, smoke, whistle, SOS."
+          ]
+        }
+      ],
+      "related": [
+        "emergency-radios",
+        "signaling-rescue",
+        "morse-code"
+      ],
+      "photoQuery": [
+        "amateur radio station",
+        "ham radio",
+        "amateur radio"
+      ]
+    }
+  ]
+}

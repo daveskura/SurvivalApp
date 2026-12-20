@@ -1,0 +1,220 @@
+{
+  "category": "food",
+  "entries": [
+    {
+      "id": "food-cold-storage",
+      "title": "Keeping food safe without a fridge",
+      "summary": "Bacteria grow fastest between 4°C and 60°C. In winter, the outdoors is your freezer.",
+      "tags": [
+        "fridge",
+        "freezer",
+        "spoilage",
+        "outage",
+        "cold storage",
+        "danger zone"
+      ],
+      "problems": [
+        "fridge not working",
+        "food spoiling",
+        "power outage"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Keep fridge and freezer doors closed. Eat perishable food from the fridge first, then the freezer, then shelf-stable food.",
+        "In winter, store food outside in a sealed cooler or bin in the shade, safe from animals.",
+        "In summer, put food in a sealed container in a cold lake or stream, or in a hole dug in shaded ground.",
+        "Throw out meat, dairy, eggs and leftovers that have been above 4°C for more than 2 hours.",
+        "Thawed food that still has ice crystals can be refrozen."
+      ],
+      "warnings": [
+        "When in doubt, throw it out. Food poisoning is far more dangerous when there is no medical care."
+      ],
+      "related": [
+        "power-outage-home",
+        "food-drying"
+      ],
+      "photoQuery": [
+        "cooler ice food",
+        "cooler box food camping",
+        "cold storage food"
+      ]
+    },
+    {
+      "id": "food-drying",
+      "title": "Drying meat, fish and berries",
+      "summary": "Drying removes the water bacteria need. Dried food is light and lasts for months.",
+      "tags": [
+        "drying",
+        "jerky",
+        "dehydrate",
+        "preserve",
+        "smoking",
+        "dried fish"
+      ],
+      "problems": [
+        "preserve food",
+        "too much meat",
+        "store food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Cut lean meat or fish into thin strips, about 5 mm thick, against the grain. Remove fat, which spoils.",
+        "Optional: rub with salt to speed drying and add protection.",
+        "Hang on a rack in sun and wind, or over a low smoky fire (not hot enough to cook) for 1 to 3 days. Smoke keeps flies away.",
+        "Done when strips are dry and crack when bent, but do not snap like glass.",
+        "Berries: spread on bark or cloth in the sun, or mash into thin cakes and dry.",
+        "Store in a dry, breathable bag away from moisture and animals."
+      ],
+      "warnings": [
+        "To reduce parasite risk, cook or heat wild meat strips before or after drying."
+      ],
+      "related": [
+        "pemmican",
+        "cleaning-fish",
+        "field-dressing"
+      ],
+      "photoQuery": [
+        "jerky drying rack",
+        "dried fish racks",
+        "drying meat"
+      ]
+    },
+    {
+      "id": "pemmican",
+      "title": "Pemmican",
+      "summary": "A traditional Indigenous food of dried meat, fat and berries. It provides complete energy and keeps for months or years.",
+      "tags": [
+        "pemmican",
+        "survival food",
+        "fat",
+        "dried meat",
+        "berries",
+        "Métis"
+      ],
+      "problems": [
+        "preserve food",
+        "high energy food",
+        "travel food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Dry lean meat until brittle, then pound or grind it into a powder.",
+        "Render fat: heat chopped animal fat slowly until it melts, then strain out the solids.",
+        "Optional: add dried berries such as saskatoons or blueberries.",
+        "Mix roughly equal weights of meat powder and melted fat. Press into cakes or pack into bags.",
+        "Store cool and dry."
+      ],
+      "related": [
+        "food-drying",
+        "saskatoon",
+        "rabbit-starvation"
+      ],
+      "photoQuery": [
+        "category:Pemmican",
+        "category:Jerky",
+        "pemmican",
+        "dried meat berries fat",
+        "bison pemmican"
+      ]
+    },
+    {
+      "id": "cooking-without-power",
+      "title": "Cooking without power",
+      "summary": "Camp stoves, barbecues and wood fires all work, but only outdoors.",
+      "tags": [
+        "cooking",
+        "no power",
+        "camp stove",
+        "barbecue",
+        "rocket stove"
+      ],
+      "problems": [
+        "can't cook",
+        "power outage",
+        "no stove"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Use barbecues and camp stoves outside only, away from doors and windows.",
+        "A fireplace or wood stove can be used indoors if the chimney is clean and working.",
+        "Make a simple 'rocket stove' from a few bricks or a large can to cook with small sticks efficiently.",
+        "Save fuel: soak beans and grains overnight, keep lids on pots, and wrap a pot that has just boiled in blankets to finish cooking ('hay box' method)."
+      ],
+      "warnings": [
+        "Never use outdoor stoves, barbecues, or charcoal indoors. Carbon monoxide kills."
+      ],
+      "related": [
+        "carbon-monoxide",
+        "fire-basics"
+      ],
+      "photoQuery": [
+        "camp stove cooking",
+        "cooking over campfire pot",
+        "camping stove"
+      ]
+    },
+    {
+      "id": "bear-proof-food",
+      "title": "Storing food away from bears and animals",
+      "summary": "Hang food or store it far from where you sleep. A fed bear becomes a dangerous bear.",
+      "tags": [
+        "bear hang",
+        "food storage",
+        "camp",
+        "animals"
+      ],
+      "problems": [
+        "animals getting food",
+        "camping in bear country"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Cook and store food at least 50 to 100 m downwind from your sleeping area.",
+        "Hang food bags at least 4 m off the ground and 1.5 m out from the trunk, between two trees if possible.",
+        "Store garbage, toothpaste and anything with a smell along with the food.",
+        "Never keep food in your tent or shelter."
+      ],
+      "related": [
+        "bears"
+      ],
+      "photoQuery": [
+        "bear hang food bag tree",
+        "bear canister",
+        "food cache bear"
+      ]
+    }
+  ]
+}

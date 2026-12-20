@@ -1,0 +1,1124 @@
+{
+  "category": "medications",
+  "entries": [
+    {
+      "id": "meds-read-first",
+      "title": "Medications when help is scarce (read first)",
+      "summary": "Running out of medicine is a real danger in a long emergency. Plan ahead, know which medicines must never be stopped suddenly, and stretch supplies safely.",
+      "tags": [
+        "medication",
+        "medicine",
+        "prescription",
+        "pharmacy",
+        "drugs",
+        "running out"
+      ],
+      "problems": [
+        "running out of medication",
+        "no pharmacy",
+        "medicine shortage",
+        "can't get prescription"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Write down every medicine each person takes: name, strength, dose, what it's for, and who prescribed it. Keep the list with your emergency kit.",
+        "Keep at least a 2 to 4 week extra supply where possible. Ask your doctor or pharmacist about early refills before storms or travel.",
+        "If a pharmacy is open but you can't reach your doctor, ask the pharmacist. Pharmacists in every province can provide emergency supplies or renewals of many ongoing prescriptions.",
+        "Check the list 'Medicines you must never stop suddenly' before cutting back anything.",
+        "Never take someone else's prescription medicine unless there is truly no alternative and you know exactly what it is and the risks.",
+        "Keep medicines in original labelled containers, dry, and away from heat and children."
+      ],
+      "warnings": [
+        "This guide gives general information for when no professional can be reached. It cannot account for your full medical history. Whenever any doctor, nurse or pharmacist can be reached, ask them first.",
+        "Doses given are typical adult label doses. Children's doses depend on weight; use the child's product and its label."
+      ],
+      "related": [
+        "meds-never-stop-suddenly",
+        "meds-stretching-supply",
+        "meds-storage-expired",
+        "otc-pain-fever"
+      ],
+      "photoQuery": [
+        "pharmacy shelves medicines",
+        "pharmacist pharmacy",
+        "pharmacy"
+      ]
+    },
+    {
+      "id": "meds-never-stop-suddenly",
+      "title": "Medicines you must never stop suddenly",
+      "summary": "Stopping some medicines abruptly can cause seizures, heart problems, or life-threatening crises. If supply is running out, reduce them slowly instead.",
+      "tags": [
+        "withdrawal",
+        "taper",
+        "stop medication",
+        "seizure",
+        "benzodiazepine",
+        "steroid",
+        "beta blocker",
+        "clonidine"
+      ],
+      "problems": [
+        "running out of medication",
+        "stopping medication",
+        "withdrawal"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "Dangerous to stop suddenly",
+          "list": [
+            "Benzodiazepines (lorazepam, clonazepam, diazepam, alprazolam) and sleeping pills like zopiclone: withdrawal can cause seizures and delirium.",
+            "Seizure medicines (levetiracetam, lamotrigine, carbamazepine, valproate, phenytoin, others): stopping can trigger continuous seizures.",
+            "Corticosteroids taken for more than about 3 weeks (prednisone, dexamethasone, hydrocortisone): the body stops making its own, and sudden stopping can cause adrenal crisis.",
+            "Beta blockers (metoprolol, bisoprolol, atenolol, propranolol): stopping can cause fast heart rate, chest pain or heart attack.",
+            "Clonidine: rebound high blood pressure can be severe within 1 to 2 days.",
+            "Baclofen: stopping can cause seizures, high fever and confusion.",
+            "Parkinson's medicines (levodopa/carbidopa): stopping can cause rigidity, high fever and a dangerous reaction similar to neuroleptic malignant syndrome.",
+            "Insulin for type 1 diabetes: stopping causes diabetic ketoacidosis within a day or two. It is never optional.",
+            "Alcohol in a heavy daily drinker: withdrawal can cause seizures and delirium tremens."
+          ]
+        },
+        {
+          "heading": "Unpleasant but usually not dangerous to stop",
+          "list": [
+            "Antidepressants (SSRIs, SNRIs, especially paroxetine and venlafaxine): dizziness, 'brain zaps', flu-like feeling, mood crash. Taper if possible.",
+            "Opioid painkillers: withdrawal is miserable (sweating, diarrhea, aches, anxiety) but rarely life-threatening in healthy adults. Taper to reduce suffering.",
+            "Gabapentin and pregabalin: anxiety, insomnia, pain; rarely seizures at high doses. Taper.",
+            "Proton pump inhibitors (omeprazole, pantoprazole): rebound heartburn for a few weeks."
+          ]
+        }
+      ],
+      "related": [
+        "meds-tapering",
+        "benzodiazepines",
+        "prednisone-steroids",
+        "diabetes-meds",
+        "seizure-meds"
+      ],
+      "photoQuery": [
+        "prescription pill bottles",
+        "prescription medicine bottles",
+        "pill bottles"
+      ]
+    },
+    {
+      "id": "meds-tapering",
+      "title": "How to taper a medicine when supply is short",
+      "summary": "Reduce slowly in small steps and stay at each step until you feel stable. Slower is safer, especially after long-term use.",
+      "tags": [
+        "taper",
+        "wean",
+        "reduce dose",
+        "withdrawal",
+        "running out"
+      ],
+      "problems": [
+        "running out of medication",
+        "how to come off medication",
+        "withdrawal"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Count exactly how many doses you have left and how many days until more might arrive. Plan the taper to end before you run out, not on the last day.",
+        "Benzodiazepines: reduce by about 10% of the current dose every 1 to 2 weeks. After years of use, go slower (5% steps, 2 to 4 weeks each). Hold the dose if withdrawal symptoms are strong.",
+        "Antidepressants (SSRI/SNRI): reduce by about 25% every 2 to 4 weeks, with smaller steps near the end. Fluoxetine is the easiest to stop because it leaves the body slowly.",
+        "Opioids: reduce by about 10% of the original dose each week. Treat symptoms: loperamide for diarrhea, fluids, rest.",
+        "Beta blockers: reduce by about half every 3 to 4 days over 1 to 2 weeks. Avoid heavy exertion during the taper.",
+        "Clonidine: reduce gradually over at least 2 to 4 days; watch blood pressure and headache.",
+        "Prednisone after more than 3 weeks: reduce by 5 to 10 mg every few days down to 5 to 7.5 mg per day, then much more slowly (1 mg steps every 1 to 2 weeks). See the steroid page for warning signs.",
+        "Seizure medicines: do not taper unless forced to. If you must, reduce over many weeks, one medicine at a time, and avoid sleep loss, alcohol and flashing lights.",
+        "Pill cutters split scored tablets. Do not split extended-release (XR, SR, ER, CR), enteric-coated or capsule medicines; it can release the whole dose at once."
+      ],
+      "warnings": [
+        "Seizures, confusion, hallucinations, chest pain or very high fever during a taper are emergencies. Go back to the last dose that was safe if you have any left."
+      ],
+      "related": [
+        "meds-never-stop-suddenly",
+        "meds-stretching-supply"
+      ],
+      "photoQuery": [
+        "pill cutter",
+        "tablet splitter",
+        "pill splitter"
+      ]
+    },
+    {
+      "id": "meds-stretching-supply",
+      "title": "Which medicines can be stretched or paused",
+      "summary": "Some medicines prevent problems years from now and can be paused for a while. Others keep you alive this week and must be protected.",
+      "tags": [
+        "ration",
+        "stretch supply",
+        "skip doses",
+        "priority medicines"
+      ],
+      "problems": [
+        "running out of medication",
+        "ration medicine"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Protect these: keep taking as prescribed",
+          "list": [
+            "Insulin (type 1 always; type 2 if on insulin).",
+            "Seizure medicines.",
+            "Blood thinners for an artificial heart valve, recent clot or recent stent.",
+            "Transplant (anti-rejection) medicines and HIV medicines.",
+            "Steroids taken long term (taper, never stop).",
+            "Asthma rescue inhalers and epinephrine auto-injectors.",
+            "Heart failure medicines and heart rhythm medicines.",
+            "Lithium and antipsychotics for serious mental illness (relapse can be dangerous)."
+          ]
+        },
+        {
+          "heading": "Usually OK to pause for weeks or months if forced",
+          "list": [
+            "Cholesterol medicines (statins such as atorvastatin, rosuvastatin).",
+            "Vitamins and most supplements.",
+            "Osteoporosis medicines (alendronate).",
+            "Medicines for enlarged prostate (tamsulosin), unless you can't urinate without it.",
+            "Acid reducers (taper slowly to avoid rebound)."
+          ]
+        },
+        {
+          "heading": "In between",
+          "list": [
+            "Blood pressure medicines: many people can reduce if eating less salt and losing weight, but stopping can cause dangerous highs. Never stop beta blockers or clonidine suddenly. Check blood pressure if you can.",
+            "Thyroid hormone (levothyroxine): it lasts a long time in the body, so missing a few days is not dangerous. Taking it every other day will slowly cause symptoms (tiredness, cold, weight gain) over weeks.",
+            "Metformin for type 2 diabetes: reducing is less dangerous than with insulin. Eat fewer carbohydrates and stay active to keep sugar down."
+          ]
+        }
+      ],
+      "related": [
+        "meds-tapering",
+        "meds-never-stop-suddenly",
+        "diabetes-meds"
+      ],
+      "photoQuery": [
+        "weekly pill organizer",
+        "pill organizer",
+        "pill box"
+      ]
+    },
+    {
+      "id": "meds-storage-expired",
+      "title": "Storing medicines without power, and expired medicines",
+      "summary": "Most pills stay useful well past their expiry date if kept cool and dry. A few medicines lose strength or become unsafe.",
+      "tags": [
+        "expired",
+        "expiry date",
+        "storage",
+        "heat",
+        "fridge",
+        "potency"
+      ],
+      "problems": [
+        "expired medicine",
+        "store medicine without fridge",
+        "medicine got hot"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Store medicines in a cool, dark, dry place: not the bathroom, car or a sunny window.",
+        "Keep them in sealed containers with the original labels. Add a silica gel packet if you have one.",
+        "Most tablets and capsules keep most of their strength for years past the expiry date when stored well. When nothing else is available, an expired tablet is usually better than none.",
+        "Throw out any medicine that has changed colour, smells strange, has crumbled or become sticky."
+      ],
+      "sections": [
+        {
+          "heading": "Do not rely on these once expired or overheated",
+          "list": [
+            "Insulin (see Diabetes medicines for storage).",
+            "Nitroglycerin tablets and sprays (lose strength fast once opened).",
+            "Epinephrine auto-injectors (use an expired one if it's all you have; it is far better than nothing).",
+            "Liquid antibiotics and other mixed liquids.",
+            "Eye drops once opened (contamination).",
+            "Old tetracycline antibiotics (rarely, can harm kidneys).",
+            "Vaccines and biologic injections."
+          ]
+        }
+      ],
+      "related": [
+        "diabetes-meds",
+        "meds-read-first"
+      ],
+      "photoQuery": [
+        "medicine cabinet",
+        "expired medicines",
+        "medicine storage"
+      ]
+    },
+    {
+      "id": "diabetes-meds",
+      "title": "Diabetes medicines and insulin",
+      "summary": "Insulin keeps people with type 1 diabetes alive. Protect it from heat and freezing, keep taking basal insulin, and know the signs of high and low sugar.",
+      "tags": [
+        "diabetes",
+        "insulin",
+        "metformin",
+        "blood sugar",
+        "hypoglycemia",
+        "DKA",
+        "gliclazide"
+      ],
+      "problems": [
+        "diabetes",
+        "insulin without fridge",
+        "low blood sugar",
+        "high blood sugar",
+        "running out of insulin"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "Storing insulin without power",
+          "list": [
+            "Unopened insulin keeps longest in a fridge (2 to 8°C). Never let it freeze; frozen insulin is ruined.",
+            "Insulin in use is fine at room temperature (below about 25 to 30°C) for about 28 days for most types. Check your product's label.",
+            "In summer, keep it cool by evaporation: wrap the vial or pen in a damp cloth inside a clay pot, or in a cooling wallet, in the shade. A sealed container in a cold stream also works.",
+            "In winter, keep it inside your clothing so it doesn't freeze.",
+            "Cloudy, clumped or discoloured clear insulin should not be used."
+          ]
+        },
+        {
+          "heading": "Low blood sugar (hypoglycemia)",
+          "list": [
+            "Signs: shaky, sweaty, pale, hungry, confused, irritable, strange behaviour. Can lead to seizures and unconsciousness.",
+            "Treat with 15 g of fast sugar: 3 to 4 glucose tablets, 3/4 cup of juice or regular pop, or 1 tablespoon of sugar or honey. Recheck in 15 minutes and repeat if needed, then eat a snack.",
+            "Never put food in the mouth of an unconscious person. Use glucagon if available, and place them on their side."
+          ]
+        },
+        {
+          "heading": "High blood sugar and ketoacidosis (DKA)",
+          "list": [
+            "Signs: very thirsty, urinating a lot, tired, nausea, vomiting, belly pain, fruity breath, deep fast breathing.",
+            "In type 1 diabetes, keep taking long-acting (basal) insulin even if not eating. Missing it can cause DKA within 1 to 2 days.",
+            "Drink plenty of water. DKA is life-threatening and needs medical care."
+          ]
+        }
+      ],
+      "steps": [
+        "If eating much less, ask whether your meal-time insulin or pills like gliclazide or glyburide should be reduced: they can cause low sugar when you aren't eating.",
+        "Metformin: stop temporarily during vomiting, diarrhea or dehydration (sick-day rule), and restart when eating and drinking normally.",
+        "SGLT2 medicines (empagliflozin, dapagliflozin, canagliflozin): stop during illness, dehydration or very low food intake; they can cause ketoacidosis even with normal sugar.",
+        "Keep sugar or glucose tablets with anyone on insulin or sulfonylureas at all times."
+      ],
+      "related": [
+        "meds-stretching-supply",
+        "meds-storage-expired",
+        "dehydration-diarrhea"
+      ],
+      "photoQuery": [
+        "insulin pen",
+        "insulin vial syringe",
+        "blood glucose meter"
+      ]
+    },
+    {
+      "id": "blood-pressure-heart-meds",
+      "title": "Blood pressure and heart medicines",
+      "summary": "Common heart medicines, what to watch for, and which are dangerous to stop.",
+      "tags": [
+        "blood pressure",
+        "hypertension",
+        "ramipril",
+        "lisinopril",
+        "amlodipine",
+        "metoprolol",
+        "diuretic",
+        "hydrochlorothiazide",
+        "furosemide",
+        "nitroglycerin",
+        "heart failure"
+      ],
+      "problems": [
+        "blood pressure medicine",
+        "heart medicine",
+        "dizzy on standing",
+        "swollen ankles"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Common types",
+          "list": [
+            "ACE inhibitors (ramipril, perindopril, lisinopril) and ARBs (candesartan, telmisartan, losartan): side effects include dry cough (ACE), dizziness, high potassium. Hold during vomiting, diarrhea or dehydration because they can harm the kidneys.",
+            "Calcium channel blockers (amlodipine, diltiazem): ankle swelling, flushing, headache.",
+            "Beta blockers (metoprolol, bisoprolol, atenolol, carvedilol): tiredness, slow pulse, cold hands. NEVER stop suddenly.",
+            "Diuretics or 'water pills' (hydrochlorothiazide, chlorthalidone, furosemide): frequent urination, dehydration, low potassium, cramps. Hold during dehydration or heat illness.",
+            "Nitroglycerin spray or tablets under the tongue: for chest pain (angina). Sit down first; it can cause fainting. Never use within 24 to 48 hours of sildenafil (Viagra) or tadalafil (Cialis)."
+          ]
+        },
+        {
+          "heading": "Sick day rule",
+          "text": "When someone can't keep fluids down, temporarily hold diuretics, ACE inhibitors, ARBs, metformin, SGLT2 diabetes pills and NSAID pain relievers. Restart once eating and drinking normally for 24 to 48 hours."
+        }
+      ],
+      "warnings": [
+        "Dizziness when standing, fainting, or a pulse under 50 can mean the dose is too strong, especially in heat or when eating little. Sit or lie down and drink fluids."
+      ],
+      "related": [
+        "meds-never-stop-suddenly",
+        "heart-attack",
+        "dangerous-interactions"
+      ],
+      "photoQuery": [
+        "blood pressure monitor",
+        "blood pressure measurement",
+        "sphygmomanometer"
+      ]
+    },
+    {
+      "id": "blood-thinners",
+      "title": "Blood thinners",
+      "summary": "Warfarin, apixaban, rivaroxaban and others prevent clots but make bleeding harder to stop. Avoid injuries and NSAIDs.",
+      "tags": [
+        "blood thinner",
+        "anticoagulant",
+        "warfarin",
+        "Coumadin",
+        "apixaban",
+        "Eliquis",
+        "rivaroxaban",
+        "Xarelto",
+        "dabigatran",
+        "clopidogrel",
+        "aspirin"
+      ],
+      "problems": [
+        "on blood thinners",
+        "bleeding on warfarin",
+        "running out of blood thinner"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Avoid ibuprofen, naproxen and aspirin (unless prescribed) while on blood thinners. Use acetaminophen for pain.",
+        "Apply firm pressure to any cut for at least 10 to 15 minutes, longer than usual.",
+        "Warfarin: big changes in leafy green vegetables (vitamin K), alcohol, and many antibiotics change its effect. Keep diet steady.",
+        "If you run out: the risk of a clot depends on why you take it. A mechanical heart valve or a clot within the last 3 months is the highest risk; protect that supply first.",
+        "Do not double up on a missed dose of apixaban, rivaroxaban or dabigatran; take the next dose as scheduled."
+      ],
+      "sections": [
+        {
+          "heading": "Get help for",
+          "list": [
+            "Black or bloody stool, vomiting blood or 'coffee grounds'.",
+            "A severe headache or any head injury (bleeding inside the skull).",
+            "Bleeding that won't stop with pressure.",
+            "Sudden leg swelling and pain, or sudden chest pain and shortness of breath (a clot)."
+          ]
+        }
+      ],
+      "related": [
+        "severe-bleeding",
+        "dangerous-interactions",
+        "otc-pain-fever"
+      ],
+      "photoQuery": [
+        "category:Warfarin",
+        "category:Apixaban",
+        "category:Rivaroxaban",
+        "warfarin tablets",
+        "warfarin",
+        "anticoagulant tablets"
+      ]
+    },
+    {
+      "id": "antidepressants-mental-health",
+      "title": "Antidepressants and mental health medicines",
+      "summary": "Most antidepressants cause discontinuation symptoms if stopped suddenly. Lithium can become toxic with dehydration.",
+      "tags": [
+        "antidepressant",
+        "SSRI",
+        "sertraline",
+        "citalopram",
+        "escitalopram",
+        "fluoxetine",
+        "venlafaxine",
+        "lithium",
+        "quetiapine",
+        "antipsychotic",
+        "mood stabilizer"
+      ],
+      "problems": [
+        "running out of antidepressant",
+        "brain zaps",
+        "lithium",
+        "mental health medication"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Antidepressants (SSRIs, SNRIs)",
+          "list": [
+            "Sertraline, citalopram, escitalopram, fluoxetine, paroxetine, venlafaxine, duloxetine, others.",
+            "Stopping suddenly can cause dizziness, electric 'zaps', nausea, flu-like feelings, irritability and low mood for 1 to 4 weeks. Not dangerous in itself, but mood can crash. Taper if possible (see tapering).",
+            "Do not combine with tramadol, dextromethorphan (DM cough syrups) in high doses, St. John's wort or MAOI medicines: risk of serotonin syndrome (agitation, sweating, fever, muscle jerks, fast heart)."
+          ]
+        },
+        {
+          "heading": "Lithium",
+          "list": [
+            "Dehydration, heavy sweating, vomiting, diarrhea, low-salt diets, ibuprofen, naproxen, and diuretics can push lithium to toxic levels.",
+            "Signs of toxicity: vomiting, diarrhea, shaky hands getting worse, unsteady walking, confusion, slurred speech. Stop lithium and drink fluids; this is an emergency.",
+            "Stopping lithium suddenly increases the risk of mania relapse. Taper if supply is ending."
+          ]
+        },
+        {
+          "heading": "Antipsychotics (quetiapine, olanzapine, risperidone, aripiprazole)",
+          "list": [
+            "Relapse of serious illness after stopping can be dangerous for the person and others. Protect the supply.",
+            "Stopping suddenly can also cause insomnia, nausea and restlessness. Taper if forced to."
+          ]
+        },
+        {
+          "heading": "Looking after mental health in a crisis",
+          "list": [
+            "Keep a routine: sleep, meals, daylight, movement.",
+            "Stay connected with others; check on people who live alone.",
+            "Watch for anyone talking about suicide, giving things away, or withdrawing. Stay with them, remove means of harm, and call or text 988 if phones work."
+          ]
+        }
+      ],
+      "related": [
+        "meds-tapering",
+        "dangerous-interactions",
+        "emergency-numbers-canada"
+      ],
+      "photoQuery": [
+        "category:Sertraline",
+        "category:Escitalopram",
+        "category:Fluoxetine",
+        "sertraline tablets",
+        "antidepressant tablets",
+        "sertraline"
+      ]
+    },
+    {
+      "id": "benzodiazepines",
+      "title": "Benzodiazepines, sleeping pills and opioids",
+      "summary": "These must be reduced slowly. Combined with each other or with alcohol, they can stop breathing.",
+      "tags": [
+        "benzodiazepine",
+        "lorazepam",
+        "Ativan",
+        "clonazepam",
+        "diazepam",
+        "alprazolam",
+        "zopiclone",
+        "opioid",
+        "oxycodone",
+        "hydromorphone",
+        "morphine",
+        "codeine",
+        "naloxone",
+        "overdose"
+      ],
+      "problems": [
+        "running out of benzodiazepine",
+        "opioid withdrawal",
+        "overdose",
+        "not breathing after pills"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Never stop a benzodiazepine suddenly after more than a few weeks of daily use. Withdrawal can cause seizures. Taper (see tapering).",
+        "Never mix opioids, benzodiazepines, sleeping pills, gabapentin/pregabalin and alcohol. Together they slow breathing more than any one alone.",
+        "Opioid overdose signs: very sleepy or unresponsive, slow or no breathing, blue lips, tiny pupils, gurgling or snoring sounds.",
+        "If overdose: shout and rub the breastbone hard. Give naloxone (nasal spray into one nostril, or injection into the thigh). Give rescue breaths or CPR if not breathing. Repeat naloxone after 2 to 3 minutes if no response. Stay with them; naloxone can wear off before the opioid does.",
+        "Free naloxone kits are available from most Canadian pharmacies without a prescription. Keep one in your kit if anyone in the household uses opioids."
+      ],
+      "related": [
+        "meds-tapering",
+        "cpr",
+        "recovery-position",
+        "dangerous-interactions"
+      ],
+      "photoQuery": [
+        "category:Naloxone",
+        "category:Lorazepam",
+        "category:Diazepam",
+        "naloxone kit",
+        "naloxone",
+        "lorazepam tablets"
+      ]
+    },
+    {
+      "id": "seizure-meds",
+      "title": "Seizure medicines and seizure first aid",
+      "summary": "Never stop seizure medicines suddenly. During a seizure, protect the person from injury and time it.",
+      "tags": [
+        "seizure",
+        "epilepsy",
+        "convulsion",
+        "levetiracetam",
+        "lamotrigine",
+        "carbamazepine",
+        "valproate",
+        "phenytoin"
+      ],
+      "problems": [
+        "seizure",
+        "convulsion",
+        "running out of seizure medicine"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "During a seizure: move hard objects away, cushion the head, loosen anything tight around the neck. Do not hold them down or put anything in their mouth.",
+        "Time the seizure. Once jerking stops, roll them onto their side (recovery position) and stay until they are fully awake.",
+        "A seizure lasting more than 5 minutes, or seizures back to back without waking, is a life-threatening emergency.",
+        "If prescribed rescue medicine (such as midazolam nasal spray), give it as directed.",
+        "To prevent seizures when supplies are short: keep taking medicine at the same times, protect sleep, avoid alcohol, eat regularly, and treat fevers."
+      ],
+      "warnings": [
+        "Carbamazepine and phenytoin interact with many medicines, including birth control pills (making them fail). Valproate is dangerous in pregnancy."
+      ],
+      "related": [
+        "meds-never-stop-suddenly",
+        "recovery-position",
+        "meds-tapering"
+      ],
+      "photoQuery": [
+        "epilepsy medication",
+        "anticonvulsant tablets",
+        "epilepsy"
+      ]
+    },
+    {
+      "id": "prednisone-steroids",
+      "title": "Prednisone and other steroid pills",
+      "summary": "After about 3 weeks of steroid pills, the body stops making its own cortisol. Stopping suddenly or getting very sick can cause adrenal crisis.",
+      "tags": [
+        "prednisone",
+        "steroid",
+        "dexamethasone",
+        "hydrocortisone",
+        "adrenal crisis",
+        "corticosteroid"
+      ],
+      "problems": [
+        "running out of prednisone",
+        "steroid withdrawal",
+        "adrenal crisis"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Adrenal crisis signs",
+          "list": [
+            "Severe weakness, dizziness or fainting, low blood pressure.",
+            "Vomiting, belly pain, confusion.",
+            "Can be fatal. Give the usual steroid dose (or a double dose) if any is left, keep warm and lying down, give salty fluids, get help."
+          ]
+        },
+        {
+          "heading": "Side effects of long-term steroids",
+          "list": [
+            "High blood sugar, raised blood pressure, mood changes and insomnia, stomach irritation, weaker immune system and slow healing, thinning bones and skin."
+          ]
+        }
+      ],
+      "steps": [
+        "If you've taken steroid pills for less than 3 weeks, they can usually be stopped without a taper.",
+        "After longer use, taper slowly (see tapering) and watch for fatigue, aches, dizziness and nausea, which mean you are going too fast.",
+        "'Sick day' rule: people on long-term steroids or with adrenal insufficiency usually need to double their dose for a few days during fever or serious illness.",
+        "Take with food to protect the stomach."
+      ],
+      "related": [
+        "meds-tapering",
+        "meds-never-stop-suddenly"
+      ],
+      "photoQuery": [
+        "category:Prednisone",
+        "category:Prednisolone",
+        "prednisone tablets",
+        "prednisone",
+        "prednisolone tablets"
+      ]
+    },
+    {
+      "id": "asthma-inhalers",
+      "title": "Asthma and COPD inhalers",
+      "summary": "Rescue inhalers (blue, salbutamol) open airways fast. Controller inhalers prevent attacks. Good technique makes each puff count.",
+      "tags": [
+        "asthma",
+        "inhaler",
+        "puffer",
+        "salbutamol",
+        "Ventolin",
+        "COPD",
+        "spacer",
+        "wheezing"
+      ],
+      "problems": [
+        "asthma attack",
+        "wheezing",
+        "can't breathe",
+        "running out of inhaler"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Asthma attack: sit upright, stay calm. Take 1 puff of the rescue inhaler every 30 to 60 seconds, up to 10 puffs, ideally through a spacer.",
+        "If not better, or lips are blue, or the person can't speak in sentences, this is an emergency. Repeat puffs every 20 minutes while getting help.",
+        "Make a spacer from a plastic bottle: cut a hole in the bottom the size of the inhaler mouthpiece and seal it around with tape. Breathe through the bottle's neck.",
+        "Use proper technique: shake, breathe out fully, puff as you start a slow deep breath, hold your breath for 10 seconds.",
+        "Keep away from smoke (wildfire, wood stoves) and cold air: breathe through a scarf in winter.",
+        "If supplies are short, keep the controller going: it reduces how often rescue puffs are needed."
+      ],
+      "related": [
+        "allergic-reaction",
+        "fire-safety"
+      ],
+      "photoQuery": [
+        "asthma inhaler spacer",
+        "asthma inhaler",
+        "inhaler"
+      ]
+    },
+    {
+      "id": "antibiotics",
+      "title": "Antibiotics: when they help and when they don't",
+      "summary": "Antibiotics treat bacterial infections, not colds, flu or most sore throats. Misuse wastes scarce supplies and causes harm.",
+      "tags": [
+        "antibiotic",
+        "amoxicillin",
+        "cephalexin",
+        "doxycycline",
+        "infection",
+        "fish antibiotics",
+        "penicillin allergy"
+      ],
+      "problems": [
+        "infection",
+        "need antibiotics",
+        "infected wound",
+        "leftover antibiotics"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Antibiotics do NOT help",
+          "list": [
+            "Colds, flu, COVID and most coughs and sore throats (viruses).",
+            "Most diarrhea (it usually clears with fluids)."
+          ]
+        },
+        {
+          "heading": "Infections that are dangerous and may need antibiotics",
+          "list": [
+            "A wound with spreading redness, red streaks or fever.",
+            "Pneumonia: fever, cough, fast breathing, chest pain.",
+            "Kidney infection: fever, back pain and painful urination.",
+            "Severe tooth abscess with facial swelling."
+          ]
+        },
+        {
+          "heading": "If antibiotics are scarce",
+          "list": [
+            "Save them for the serious infections above, especially in children, elderly and people with diabetes.",
+            "Take the full course as prescribed; stopping early can let the infection return.",
+            "Check for allergies first. People allergic to penicillin may react to amoxicillin and sometimes cephalexin.",
+            "Doxycycline: take with a full glass of water and stay upright for 30 minutes; avoid in pregnancy and young children; causes sun sensitivity.",
+            "Antibiotics sold for fish or animals are not tested for human use and may have wrong doses or contents. Treat them as a last resort only."
+          ]
+        }
+      ],
+      "related": [
+        "wound-care",
+        "pandemic"
+      ],
+      "photoQuery": [
+        "amoxicillin capsules",
+        "antibiotic capsules",
+        "amoxicillin"
+      ]
+    },
+    {
+      "id": "other-common-meds",
+      "title": "Other common prescriptions: what to know",
+      "summary": "Quick facts about thyroid pills, cholesterol pills, acid reducers, birth control, ADHD medicines, gout and allergy injectors.",
+      "tags": [
+        "levothyroxine",
+        "Synthroid",
+        "statin",
+        "atorvastatin",
+        "omeprazole",
+        "birth control",
+        "contraceptive",
+        "ADHD",
+        "methylphenidate",
+        "allopurinol",
+        "EpiPen"
+      ],
+      "problems": [
+        "thyroid medication",
+        "missed birth control",
+        "running out of medication"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Facts",
+          "list": [
+            "Levothyroxine (thyroid): take on an empty stomach, apart from iron, calcium and antacids. Long-lasting: a few missed days aren't dangerous.",
+            "Statins (cholesterol): safe to pause for weeks. Muscle pain with dark urine is a rare serious side effect; stop the statin.",
+            "Proton pump inhibitors (omeprazole, pantoprazole): taper by taking every other day for 1 to 2 weeks to avoid rebound heartburn. Antacids help in between.",
+            "Birth control pills: a missed pill reduces protection. Use condoms for 7 days after missing 2 or more. Emergency contraception (levonorgestrel) is available without a prescription in Canada and works best within 72 hours.",
+            "ADHD stimulants (methylphenidate, lisdexamfetamine): can be stopped without danger, though focus and mood will change. Don't share; they are controlled drugs.",
+            "Allopurinol (gout): don't start or stop it during a gout attack.",
+            "Epinephrine auto-injectors: keep at room temperature, away from freezing and heat. An expired one is better than none in anaphylaxis."
+          ]
+        }
+      ],
+      "related": [
+        "meds-stretching-supply",
+        "allergic-reaction"
+      ],
+      "photoQuery": [
+        "prescription tablets",
+        "assorted tablets",
+        "tablets"
+      ]
+    },
+    {
+      "id": "otc-pain-fever",
+      "title": "Over-the-counter pain and fever medicines",
+      "summary": "Acetaminophen (Tylenol) and ibuprofen (Advil, Motrin) are the safest choices for most people. Know the maximum dose and who should avoid each.",
+      "tags": [
+        "acetaminophen",
+        "Tylenol",
+        "ibuprofen",
+        "Advil",
+        "Motrin",
+        "naproxen",
+        "Aleve",
+        "aspirin",
+        "ASA",
+        "pain",
+        "fever",
+        "headache"
+      ],
+      "problems": [
+        "pain",
+        "fever",
+        "headache",
+        "toothache",
+        "back pain",
+        "sore muscles"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Acetaminophen (Tylenol)",
+          "list": [
+            "Adult dose: 500 to 1,000 mg every 4 to 6 hours. Maximum 4,000 mg in 24 hours; 3,000 mg for older adults, regular drinkers, or people with liver disease.",
+            "Gentle on the stomach and safe with blood thinners and in pregnancy.",
+            "DANGER: it is hidden in many cold, flu and sleep products and some prescription painkillers. Add them all up. Overdose destroys the liver, often with no symptoms for a day."
+          ]
+        },
+        {
+          "heading": "Ibuprofen (Advil, Motrin)",
+          "list": [
+            "Adult dose: 200 to 400 mg every 4 to 6 hours with food. Maximum 1,200 mg per day without medical advice.",
+            "Good for inflammation: sprains, toothache, menstrual cramps, back pain.",
+            "Avoid with stomach ulcers or bleeding, kidney disease, heart failure, blood thinners, the last 3 months of pregnancy, dehydration, or if aspirin makes your asthma worse."
+          ]
+        },
+        {
+          "heading": "Naproxen (Aleve)",
+          "list": [
+            "Adult dose: 220 mg every 8 to 12 hours, maximum 660 mg per day without medical advice. Lasts longer than ibuprofen; same cautions."
+          ]
+        },
+        {
+          "heading": "Aspirin (ASA)",
+          "list": [
+            "Not for children or teenagers with fever or viral illness (risk of Reye's syndrome).",
+            "Thins blood. Main emergency use: chewing one 325 mg tablet (or two 81 mg) at the start of a suspected heart attack."
+          ]
+        },
+        {
+          "heading": "Combining",
+          "text": "Acetaminophen and ibuprofen can be taken together or alternated for better pain control, staying within each one's limits. Never take two NSAIDs (ibuprofen, naproxen, aspirin) together."
+        }
+      ],
+      "related": [
+        "willow-bark",
+        "heart-attack",
+        "blood-thinners",
+        "otc-other"
+      ],
+      "photoQuery": [
+        "acetaminophen tablets",
+        "ibuprofen tablets",
+        "paracetamol tablets"
+      ]
+    },
+    {
+      "id": "otc-other",
+      "title": "Other useful over-the-counter medicines",
+      "summary": "What's on the pharmacy shelf for allergies, stomach troubles, colds, sleep, motion sickness and skin, and when not to use it.",
+      "tags": [
+        "over the counter",
+        "OTC",
+        "antihistamine",
+        "cetirizine",
+        "Reactine",
+        "loratadine",
+        "Claritin",
+        "diphenhydramine",
+        "Benadryl",
+        "loperamide",
+        "Imodium",
+        "Gravol",
+        "dimenhydrinate",
+        "famotidine",
+        "Pepto-Bismol",
+        "laxative",
+        "hydrocortisone",
+        "clotrimazole",
+        "pseudoephedrine",
+        "dextromethorphan"
+      ],
+      "problems": [
+        "allergy",
+        "diarrhea",
+        "heartburn",
+        "constipation",
+        "nausea",
+        "motion sickness",
+        "cough",
+        "can't sleep",
+        "rash",
+        "athlete's foot",
+        "stuffy nose"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Allergies and itching",
+          "list": [
+            "Cetirizine (Reactine) 10 mg or loratadine (Claritin) 10 mg once daily: non-drowsy, for hay fever, hives and itchy bites.",
+            "Diphenhydramine (Benadryl) 25 to 50 mg every 6 hours: works fast but causes drowsiness. Avoid in older adults (confusion, falls) and with alcohol or other sedatives.",
+            "Antihistamines do NOT replace epinephrine in severe allergic reactions."
+          ]
+        },
+        {
+          "heading": "Stomach",
+          "list": [
+            "Loperamide (Imodium) for diarrhea: 4 mg, then 2 mg after each loose stool, maximum 8 mg per day. Do NOT use with fever, bloody stool, or in young children.",
+            "Bismuth (Pepto-Bismol): for upset stomach and diarrhea. Turns stool and tongue black (harmless). Contains a salicylate; avoid with aspirin allergy, blood thinners, and in children and teens.",
+            "Antacids (Tums, Gaviscon) and famotidine (Pepcid) 10 to 20 mg for heartburn.",
+            "Polyethylene glycol (Lax-A-Day, RestoraLAX) 17 g daily in water for constipation; gentle and safe. Drink plenty of fluids.",
+            "Dimenhydrinate (Gravol) 50 to 100 mg every 4 to 6 hours (maximum 400 mg per day) for nausea and motion sickness. Causes drowsiness."
+          ]
+        },
+        {
+          "heading": "Colds and coughs",
+          "list": [
+            "Most colds clear in 7 to 10 days. Rest, fluids, honey (not for babies under 1) and steam help as much as medicine.",
+            "Pseudoephedrine (Sudafed) for stuffy nose: avoid with high blood pressure, heart disease, glaucoma or enlarged prostate.",
+            "Dextromethorphan (DM) for dry cough: avoid with SSRI antidepressants and MAOIs.",
+            "Saline nose spray or rinse: safe for everyone."
+          ]
+        },
+        {
+          "heading": "Skin",
+          "list": [
+            "Hydrocortisone 0.5% to 1% cream: itchy rashes, bug bites, poison ivy. Not on infected skin or the face for long periods.",
+            "Clotrimazole or miconazole cream: athlete's foot, jock itch, yeast infections.",
+            "Antibiotic ointment (Polysporin): small cuts and scrapes after cleaning.",
+            "Zinc oxide cream: diaper rash and chafing."
+          ]
+        },
+        {
+          "heading": "Sleep",
+          "list": [
+            "Melatonin 1 to 5 mg at bedtime: mild, non-habit forming.",
+            "Avoid regular use of 'PM' products with diphenhydramine, especially in older adults."
+          ]
+        },
+        {
+          "heading": "Also available without a prescription in Canada",
+          "list": [
+            "Naloxone kits (free at most pharmacies).",
+            "Emergency contraception (levonorgestrel).",
+            "Nicotine replacement (patches, gum, lozenges)."
+          ]
+        }
+      ],
+      "related": [
+        "otc-pain-fever",
+        "dehydration-diarrhea",
+        "allergic-reaction",
+        "dangerous-interactions"
+      ],
+      "photoQuery": [
+        "pharmacy shelf over the counter",
+        "pharmacy shelf",
+        "medicine shelf"
+      ]
+    },
+    {
+      "id": "dangerous-interactions",
+      "title": "Dangerous medicine combinations",
+      "summary": "Some common combinations cause bleeding, stop breathing, poison the liver or cause serotonin syndrome. Check this list before mixing.",
+      "tags": [
+        "drug interactions",
+        "interactions",
+        "combination",
+        "mixing medicines",
+        "serotonin syndrome",
+        "grapefruit",
+        "alcohol"
+      ],
+      "problems": [
+        "can I take these together",
+        "mixing medicines",
+        "drug interaction"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Combinations to avoid",
+          "list": [
+            "Opioids + benzodiazepines + sleeping pills + alcohol + gabapentin/pregabalin: breathing can stop.",
+            "More than one acetaminophen-containing product at once: liver failure.",
+            "Blood thinners (warfarin, apixaban, rivaroxaban, clopidogrel) + ibuprofen, naproxen or aspirin: serious bleeding.",
+            "Two NSAIDs together (ibuprofen + naproxen, or + aspirin): stomach bleeding, kidney damage.",
+            "SSRI/SNRI antidepressants + tramadol, dextromethorphan, St. John's wort, triptans in high doses, or MAOIs: serotonin syndrome.",
+            "Lithium + ibuprofen, naproxen, diuretics or dehydration: lithium poisoning.",
+            "ACE inhibitors or ARBs + potassium supplements, salt substitutes (potassium chloride) or spironolactone: dangerously high potassium.",
+            "ACE inhibitor or ARB + diuretic + NSAID (the 'triple whammy'): acute kidney failure, especially when dehydrated.",
+            "Nitroglycerin + sildenafil (Viagra), tadalafil (Cialis) or vardenafil: blood pressure can crash.",
+            "Grapefruit juice + some statins (simvastatin, atorvastatin), some blood pressure pills (felodipine, nifedipine) and many others: drug levels rise.",
+            "Sedating antihistamines (diphenhydramine, dimenhydrinate) + alcohol or other sedatives: heavy sedation, falls.",
+            "Metformin + heavy alcohol use: lactic acidosis.",
+            "Carbamazepine, phenytoin or rifampin + birth control pills: contraception can fail."
+          ]
+        }
+      ],
+      "related": [
+        "otc-pain-fever",
+        "blood-thinners",
+        "antidepressants-mental-health",
+        "benzodiazepines"
+      ],
+      "photoQuery": [
+        "assorted pills",
+        "pills capsules",
+        "pills"
+      ]
+    }
+  ]
+}

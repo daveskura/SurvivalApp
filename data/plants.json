@@ -1,0 +1,897 @@
+{
+  "category": "plants",
+  "entries": [
+    {
+      "id": "foraging-rules",
+      "title": "Foraging safety rules (read first)",
+      "summary": "Never eat a wild plant unless you are 100% sure what it is. A few Canadian plants can kill you in hours.",
+      "tags": [
+        "foraging",
+        "safety",
+        "identify",
+        "rules",
+        "wild food",
+        "edibility test"
+      ],
+      "problems": [
+        "is this plant safe",
+        "hungry",
+        "what can I eat"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Be 100% sure of identification. Check every feature in the guide, not just one. 'Looks like' is not enough.",
+        "Learn the deadly plants first: water hemlock, poison hemlock, death camas, baneberry, yew and deadly mushrooms.",
+        "Avoid anything in the carrot/parsley family (umbrella-shaped clusters of small white flowers, hollow stems) unless you are an expert. It contains Canada's deadliest plants.",
+        "Avoid white and yellow berries, which are usually poisonous in Canada. Plants with milky sap, almond smell, or three-part leaves need extra caution.",
+        "Avoid foraging near roads, railways, farms, power lines and industrial sites (chemicals and sprays).",
+        "Try a small amount of a new food first and wait several hours before eating more.",
+        "Never eat wild mushrooms unless an experienced local expert has confirmed them."
+      ],
+      "sections": [
+        {
+          "heading": "About the 'universal edibility test'",
+          "text": "Taste-testing an unknown plant is risky and should only be a last resort. Some deadly plants (water hemlock, death cap) give no warning until it is too late. In Canada, starvation takes weeks; you have time to find known foods like cattail, berries, fish and small game."
+        }
+      ],
+      "related": [
+        "water-hemlock",
+        "death-camas",
+        "deadly-mushrooms",
+        "baneberry",
+        "poison-hemlock"
+      ],
+      "photoQuery": [
+        "foraging wild plants",
+        "foraging basket berries",
+        "foraging"
+      ]
+    },
+    {
+      "id": "cattail",
+      "title": "Cattail",
+      "summary": "The 'supermarket of the swamp'. Almost every part is edible at some time of year, and it grows in wetlands across Canada.",
+      "tags": [
+        "cattail",
+        "bulrush",
+        "wetland",
+        "starch",
+        "roots",
+        "marsh"
+      ],
+      "problems": [
+        "hungry",
+        "need food",
+        "need tinder",
+        "wetland food"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "prairies",
+        "boreal",
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall",
+        "winter"
+      ],
+      "priority": "high",
+      "plant": {
+        "latin": "Typha latifolia, Typha angustifolia",
+        "identify": [
+          "Grows in shallow water and marshes, 1 to 3 m tall, in dense stands.",
+          "Long flat sword-like leaves that wrap around each other at the base.",
+          "Distinctive brown sausage-shaped seed head on a stiff stalk in summer and fall.",
+          "Fluffy seed heads remain through winter."
+        ],
+        "edibleParts": [
+          "Spring: young shoots. Peel to the white tender core and eat raw or cooked (taste like cucumber).",
+          "Early summer: green flower spikes, boiled and eaten like corn on the cob.",
+          "Summer: yellow pollen from the top spike, shaken into a bag and used as flour.",
+          "Fall to spring: starchy rhizomes (roots). Wash, peel, crush in water to release the starch, let it settle, pour off water, and use the starch for flour or porridge."
+        ],
+        "habitat": "Marshes, ditches, pond and lake edges across southern Canada and into the boreal forest.",
+        "when": "Year round",
+        "lookalikes": [
+          {
+            "name": "Iris (blue flag)",
+            "id": "blue-flag-iris",
+            "note": "Poisonous. Leaves look similar but are flat and fan out from one point, with no brown seed head. Check for old cattail heads nearby. Iris roots have no starchy core."
+          }
+        ]
+      },
+      "warnings": [
+        "Do not harvest from polluted water: cattails absorb pollutants. Cook roots and shoots from questionable water."
+      ],
+      "related": [
+        "natural-tinder",
+        "foraging-rules",
+        "blue-flag-iris"
+      ]
+    },
+    {
+      "id": "dandelion",
+      "title": "Dandelion",
+      "summary": "Easy to recognise and entirely edible: leaves, flowers and roots.",
+      "tags": [
+        "dandelion",
+        "greens",
+        "salad",
+        "root",
+        "tea"
+      ],
+      "problems": [
+        "hungry",
+        "need greens",
+        "vitamins"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Taraxacum officinale",
+        "identify": [
+          "Leaves grow in a rosette from the ground, with deep jagged 'teeth' pointing back toward the centre.",
+          "Hairless leaves. A single bright yellow flower on a hollow stalk with milky sap.",
+          "Each stalk carries only one flower, turning into a round white puffball."
+        ],
+        "edibleParts": [
+          "Young leaves raw or cooked (older leaves are bitter; boil and change the water).",
+          "Flowers raw, or dipped in batter and fried.",
+          "Roots roasted until dark and ground for a coffee substitute, or boiled."
+        ],
+        "habitat": "Lawns, fields, roadsides, clearings everywhere.",
+        "when": "Spring to fall; best in early spring",
+        "lookalikes": [
+          {
+            "name": "Cat's ear, hawkweeds, sow thistle",
+            "note": "Similar, mostly harmless. Cat's ear has hairy leaves and branched stems."
+          }
+        ]
+      },
+      "related": [
+        "foraging-rules"
+      ]
+    },
+    {
+      "id": "blueberry",
+      "title": "Wild blueberries",
+      "summary": "Common across Canada's forests and rock barrens. One of the safest wild foods to identify.",
+      "tags": [
+        "blueberry",
+        "berries",
+        "fruit",
+        "huckleberry"
+      ],
+      "problems": [
+        "hungry",
+        "need food",
+        "vitamins"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Vaccinium angustifolium, V. myrtilloides and others",
+        "identify": [
+          "Low shrub (lowbush, 10 to 60 cm) or taller bush (highbush and huckleberries in BC).",
+          "Small oval leaves. Bell-shaped white or pink flowers in spring.",
+          "Blue to almost black berries with a five-pointed 'crown' (star) on the end opposite the stem.",
+          "Many tiny soft seeds inside."
+        ],
+        "edibleParts": [
+          "Berries raw, cooked or dried. Leaves can be made into tea."
+        ],
+        "habitat": "Sunny rocky areas, burned areas, jack pine forests, bogs, open woods.",
+        "when": "July to September",
+        "lookalikes": [
+          {
+            "name": "Bog laurel and other heaths",
+            "note": "Grow in the same bogs but do not have blue berries. Their leaves are toxic; don't make tea from unknown leaves."
+          }
+        ]
+      },
+      "related": [
+        "food-drying"
+      ]
+    },
+    {
+      "id": "raspberry-blackberry",
+      "title": "Wild raspberries, blackberries and thimbleberries",
+      "summary": "Aggregate berries made of many small round beads. No poisonous lookalikes in Canada.",
+      "tags": [
+        "raspberry",
+        "blackberry",
+        "thimbleberry",
+        "salmonberry",
+        "berries",
+        "fruit"
+      ],
+      "problems": [
+        "hungry",
+        "need food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Rubus species",
+        "identify": [
+          "Arching canes, usually with prickles (thimbleberry has none).",
+          "Leaves in groups of 3 or 5 with toothed edges (thimbleberry has large maple-like leaves).",
+          "Berries made of many small juicy beads. Raspberries come off the stem hollow like a thimble."
+        ],
+        "edibleParts": [
+          "Berries raw or cooked.",
+          "Young peeled shoots in spring.",
+          "Leaves dried for tea (see medicinal uses)."
+        ],
+        "habitat": "Clearings, forest edges, burned areas, roadsides. Salmonberry and thimbleberry on the BC coast.",
+        "when": "July to September",
+        "lookalikes": []
+      },
+      "related": [
+        "blackberry-raspberry-leaf"
+      ]
+    },
+    {
+      "id": "wild-strawberry",
+      "title": "Wild strawberry",
+      "summary": "Tiny, intensely flavoured strawberries found in meadows across Canada.",
+      "tags": [
+        "strawberry",
+        "berries",
+        "fruit"
+      ],
+      "problems": [
+        "hungry"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Fragaria virginiana, F. vesca",
+        "identify": [
+          "Low plants with leaves in groups of three, toothed edges.",
+          "White flowers with five petals and yellow centres.",
+          "Small red berries with seeds on the outside, drooping from the stem."
+        ],
+        "edibleParts": [
+          "Berries raw.",
+          "Leaves for tea (use fresh or fully dried, not wilted)."
+        ],
+        "habitat": "Meadows, clearings, roadsides, open woods.",
+        "when": "June to July",
+        "lookalikes": [
+          {
+            "name": "Mock strawberry",
+            "note": "Yellow flowers, upright bland fruit. Not dangerous, just tasteless."
+          }
+        ]
+      },
+      "related": []
+    },
+    {
+      "id": "saskatoon",
+      "title": "Saskatoon berry (serviceberry)",
+      "summary": "A Prairie and western staple, traditionally dried into cakes and mixed into pemmican.",
+      "tags": [
+        "saskatoon",
+        "serviceberry",
+        "juneberry",
+        "berries",
+        "pemmican"
+      ],
+      "problems": [
+        "hungry",
+        "need food"
+      ],
+      "regions": [
+        "prairies",
+        "mountains",
+        "boreal",
+        "pacific",
+        "great-lakes"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Amelanchier alnifolia",
+        "identify": [
+          "Shrub or small tree 1 to 8 m tall with smooth grey bark.",
+          "Oval leaves toothed only on the top half.",
+          "White star-shaped flowers in early spring.",
+          "Purple to dark blue berries with a crown on the end, like a blueberry, sweet with soft seeds."
+        ],
+        "edibleParts": [
+          "Berries raw, cooked or dried."
+        ],
+        "habitat": "Coulees, forest edges, river banks, hillsides.",
+        "when": "July",
+        "lookalikes": [
+          {
+            "name": "Buckthorn",
+            "note": "Black berries in clusters that cause severe diarrhea. Buckthorn has no crown on the berry and has a thorn at the branch tip."
+          }
+        ]
+      },
+      "related": [
+        "pemmican"
+      ]
+    },
+    {
+      "id": "rose-hips",
+      "title": "Wild rose hips",
+      "summary": "Extremely high in vitamin C and available into winter. Remove the hairy seeds.",
+      "tags": [
+        "rose",
+        "rose hips",
+        "vitamin c",
+        "tea",
+        "winter food"
+      ],
+      "problems": [
+        "vitamins",
+        "scurvy",
+        "winter food",
+        "hungry"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Rosa acicularis (Alberta's floral emblem) and others",
+        "identify": [
+          "Prickly shrubs with compound leaves of 5 to 9 toothed leaflets.",
+          "Pink five-petalled flowers.",
+          "Red to orange round or oval fruit (hips) with a dried flower 'tail' on the end."
+        ],
+        "edibleParts": [
+          "Hip flesh raw, cooked or dried. Split and scrape out the seeds and hairs first.",
+          "Whole hips steeped for tea (strain through cloth).",
+          "Petals raw."
+        ],
+        "habitat": "Open forests, clearings, prairies, roadsides.",
+        "when": "Late summer through winter (often sweeter after frost)",
+        "lookalikes": []
+      },
+      "warnings": [
+        "The hairs around the seeds irritate the mouth and gut. Remove them or strain tea through cloth."
+      ],
+      "related": [
+        "spruce-tips"
+      ]
+    },
+    {
+      "id": "spruce-tips",
+      "title": "Spruce, fir and pine needles and tips",
+      "summary": "Needle tea is a source of vitamin C year round. Fresh spring tips are tangy and edible.",
+      "tags": [
+        "spruce",
+        "pine",
+        "fir",
+        "needle tea",
+        "vitamin c",
+        "tips"
+      ],
+      "problems": [
+        "vitamins",
+        "scurvy",
+        "winter food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Picea, Abies, Pinus species",
+        "identify": [
+          "Spruce: sharp square needles that roll between your fingers, attached singly.",
+          "Fir: flat soft needles, attached singly, with resin blisters on the bark.",
+          "Pine: needles in bundles of 2, 3 or 5.",
+          "Spring tips: bright green soft new growth at the end of branches."
+        ],
+        "edibleParts": [
+          "Chop a handful of green needles and steep in hot (not boiling) water for 10 minutes.",
+          "Young spring tips raw.",
+          "Inner bark of pine (the white layer) can be eaten raw, boiled or dried in an emergency."
+        ],
+        "habitat": "Across Canada.",
+        "when": "Year round; tips in May to June",
+        "lookalikes": [
+          {
+            "name": "Yew",
+            "id": "yew",
+            "note": "DEADLY. Flat dark needles with a pale underside, no resin smell, red cup-shaped berries. Do not make tea from flat-needled trees unless you are sure it is fir."
+          }
+        ]
+      },
+      "related": [
+        "yew",
+        "rose-hips"
+      ]
+    },
+    {
+      "id": "birch-sap",
+      "title": "Birch and maple sap",
+      "summary": "In early spring, birch and maple trees can be tapped for a sweet, safe drink.",
+      "tags": [
+        "sap",
+        "birch",
+        "maple",
+        "syrup",
+        "spring",
+        "water"
+      ],
+      "problems": [
+        "need water",
+        "need sugar",
+        "spring food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Betula papyrifera, Acer saccharum and other maples",
+        "identify": [
+          "Paper birch: white peeling bark with dark horizontal marks.",
+          "Maples: opposite branching, lobed leaves (look at last year's fallen leaves)."
+        ],
+        "edibleParts": [
+          "Sap: drink fresh within a day or two, or boil down. Maple takes about 40 L of sap for 1 L of syrup."
+        ],
+        "habitat": "Mixed forests across southern Canada; birch throughout the boreal.",
+        "when": "Late winter to early spring, when nights freeze and days thaw, until leaf buds open",
+        "lookalikes": []
+      },
+      "steps": [
+        "Drill or cut a small hole about 3 to 5 cm deep at a slight upward angle into the trunk at waist height.",
+        "Insert a hollow stick, tube or carved spout and hang a container beneath.",
+        "Plug the hole with a wooden peg when finished."
+      ],
+      "related": [
+        "water-sources"
+      ],
+      "photoQuery": [
+        "birch sap tapping",
+        "tapping birch",
+        "maple sap bucket"
+      ]
+    },
+    {
+      "id": "fireweed",
+      "title": "Fireweed",
+      "summary": "Tall plant with spikes of pink-purple flowers that fills burned areas and clearings. Young shoots are edible.",
+      "tags": [
+        "fireweed",
+        "greens",
+        "shoots",
+        "Yukon"
+      ],
+      "problems": [
+        "hungry",
+        "need greens"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Chamerion angustifolium",
+        "identify": [
+          "Grows 1 to 2 m tall in dense patches.",
+          "Narrow willow-like leaves arranged in a spiral, with veins that join in loops near the edge rather than running to the edge.",
+          "Spike of bright magenta four-petalled flowers.",
+          "Yukon's floral emblem."
+        ],
+        "edibleParts": [
+          "Young shoots in spring, cooked like asparagus.",
+          "Young leaves raw or cooked, and dried for tea.",
+          "Flowers raw."
+        ],
+        "habitat": "Burned areas, clearings, roadsides across Canada.",
+        "when": "Shoots in spring; flowers in summer",
+        "lookalikes": [
+          {
+            "name": "Dogbane, young milkweed",
+            "note": "Shoots can look similar before flowering. Dogbane and milkweed have milky sap and opposite leaves; fireweed has clear sap and alternate leaves."
+          }
+        ]
+      },
+      "related": []
+    },
+    {
+      "id": "lambs-quarters",
+      "title": "Lamb's quarters (wild spinach)",
+      "summary": "A common weed that is one of the most nutritious wild greens.",
+      "tags": [
+        "lamb's quarters",
+        "goosefoot",
+        "wild spinach",
+        "greens"
+      ],
+      "problems": [
+        "hungry",
+        "need greens"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Chenopodium album",
+        "identify": [
+          "Leaves shaped like a goose foot, with a white powdery coating especially on new growth and undersides (water beads off).",
+          "Grows in disturbed soil, gardens and fields, up to 1.5 m tall.",
+          "No strong smell."
+        ],
+        "edibleParts": [
+          "Leaves and tender tops raw in small amounts, or cooked like spinach.",
+          "Seeds can be collected in fall and cooked like quinoa (rinse well)."
+        ],
+        "habitat": "Gardens, farmland, disturbed ground.",
+        "when": "Late spring to summer",
+        "lookalikes": []
+      },
+      "warnings": [
+        "Contains oxalates like spinach. Cook it if eating large amounts."
+      ],
+      "related": []
+    },
+    {
+      "id": "fiddleheads",
+      "title": "Fiddleheads (ostrich fern)",
+      "summary": "A spring delicacy in the Maritimes and Quebec. Must be cleaned and boiled to avoid food poisoning.",
+      "tags": [
+        "fiddleheads",
+        "ostrich fern",
+        "spring greens",
+        "New Brunswick"
+      ],
+      "problems": [
+        "hungry",
+        "spring food"
+      ],
+      "regions": [
+        "atlantic",
+        "great-lakes",
+        "boreal"
+      ],
+      "seasons": [
+        "spring"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Matteuccia struthiopteris",
+        "identify": [
+          "Tightly coiled green fronds 2 to 5 cm across, in clusters from a crown.",
+          "Brown papery scales covering the coil, which rub off easily.",
+          "A deep U-shaped groove on the inside of the smooth stem, like celery."
+        ],
+        "edibleParts": [
+          "Coiled fronds only, before they unroll."
+        ],
+        "habitat": "Riverbanks and floodplains, rich moist woods.",
+        "when": "Late April to early June",
+        "lookalikes": [
+          {
+            "name": "Bracken fern and other ferns",
+            "note": "Bracken has fuzzy stems without the U-groove and is carcinogenic. Only eat ostrich fern."
+          }
+        ]
+      },
+      "steps": [
+        "Rub off the brown scales and wash well in several changes of water.",
+        "Boil in plenty of water for 15 minutes (or steam 10 to 12 minutes). Throw out the cooking water.",
+        "Never eat raw or lightly sautéed."
+      ],
+      "related": [
+        "foraging-rules"
+      ]
+    },
+    {
+      "id": "clover",
+      "title": "Clover",
+      "summary": "Common in fields and lawns. Flowers and leaves are edible in moderation.",
+      "tags": [
+        "clover",
+        "flowers",
+        "greens",
+        "tea"
+      ],
+      "problems": [
+        "hungry"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Trifolium pratense, T. repens",
+        "identify": [
+          "Three round leaflets, often with a pale V-shaped band.",
+          "Round pink, red or white flower heads made of tiny tubular flowers."
+        ],
+        "edibleParts": [
+          "Flower heads raw or dried for tea.",
+          "Leaves cooked, in moderation (raw leaves can cause bloating)."
+        ],
+        "habitat": "Lawns, fields, roadsides.",
+        "when": "Spring to summer",
+        "lookalikes": []
+      },
+      "warnings": [
+        "Only use fresh or fully dried clover. Wilted or mouldy clover can affect blood clotting."
+      ],
+      "related": []
+    },
+    {
+      "id": "acorns",
+      "title": "Acorns",
+      "summary": "A major calorie-rich food once the bitter tannins are leached out with water.",
+      "tags": [
+        "acorn",
+        "oak",
+        "nuts",
+        "flour",
+        "calories"
+      ],
+      "problems": [
+        "hungry",
+        "need calories",
+        "fall food"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "prairies",
+        "pacific"
+      ],
+      "seasons": [
+        "fall"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Quercus species (bur oak, red oak, white oak, Garry oak)",
+        "identify": [
+          "Nut sitting in a scaly cap.",
+          "Oak trees with lobed leaves."
+        ],
+        "edibleParts": [
+          "Nut meat after leaching."
+        ],
+        "habitat": "Southern Ontario and Quebec, the Maritimes, Manitoba, and Garry oak on southern Vancouver Island.",
+        "when": "September to October",
+        "lookalikes": [
+          {
+            "name": "Horse chestnut / buckeye",
+            "note": "Poisonous. Shiny brown nut in a spiky or leathery husk, no scaly cap."
+          }
+        ]
+      },
+      "steps": [
+        "Discard acorns with holes (worms). Shell and crush or grind the nuts.",
+        "Cold leach: put the meal in a cloth bag in a running stream, or soak in water and change it several times a day for several days.",
+        "Hot leach: boil, change water when brown, repeat until no longer bitter.",
+        "Taste: stop when no bitterness remains. Dry the meal and use it as flour or porridge."
+      ],
+      "related": []
+    },
+    {
+      "id": "cranberry",
+      "title": "Wild cranberries and lingonberries",
+      "summary": "Tart red berries of bogs and boreal forest that stay on the plant through winter.",
+      "tags": [
+        "cranberry",
+        "lingonberry",
+        "partridgeberry",
+        "bog",
+        "winter food"
+      ],
+      "problems": [
+        "hungry",
+        "winter food",
+        "vitamins"
+      ],
+      "regions": [
+        "boreal",
+        "atlantic",
+        "arctic",
+        "great-lakes",
+        "pacific"
+      ],
+      "seasons": [
+        "fall",
+        "winter"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Vaccinium oxycoccos, V. vitis-idaea",
+        "identify": [
+          "Bog cranberry: thin creeping vines with tiny pointed leaves on sphagnum moss, red berries on thread-like stems.",
+          "Lingonberry (partridgeberry in Newfoundland): low evergreen shrub with glossy oval leaves dotted underneath, clusters of red berries."
+        ],
+        "edibleParts": [
+          "Berries raw or cooked. Very tart. Often sweeter after frost."
+        ],
+        "habitat": "Bogs, boreal forest floors, barrens.",
+        "when": "September through winter",
+        "lookalikes": [
+          {
+            "name": "Baneberry (red form)",
+            "id": "baneberry",
+            "note": "Grows as an upright leafy plant in forests, not a creeping shrub. Berries on thick red stalks, each with a dark dot."
+          },
+          {
+            "name": "Bearberry (kinnikinnick)",
+            "note": "Mealy and bland but not poisonous."
+          }
+        ]
+      },
+      "related": [
+        "baneberry"
+      ]
+    },
+    {
+      "id": "rock-tripe",
+      "title": "Rock tripe (emergency lichen)",
+      "summary": "A lichen that grows on rocks across the Canadian Shield and Arctic. Survival food when nothing else is available.",
+      "tags": [
+        "lichen",
+        "rock tripe",
+        "emergency food",
+        "arctic",
+        "shield"
+      ],
+      "problems": [
+        "starving",
+        "no food",
+        "winter food"
+      ],
+      "regions": [
+        "boreal",
+        "arctic",
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Umbilicaria species",
+        "identify": [
+          "Leathery, dark brown to black lichen attached to rock by a single central point, like a little umbrella.",
+          "Crisp when dry, rubbery when wet."
+        ],
+        "edibleParts": [
+          "Whole lichen after soaking and boiling."
+        ],
+        "habitat": "Boulders and rock faces.",
+        "when": "Year round",
+        "lookalikes": []
+      },
+      "steps": [
+        "Soak for several hours, changing the water, to remove bitter acids.",
+        "Boil for 1 hour or more until it forms a jelly-like thickener. Use in soups."
+      ],
+      "warnings": [
+        "Low in calories and can upset the stomach. Only a starvation food."
+      ],
+      "related": [
+        "foraging-rules"
+      ]
+    },
+    {
+      "id": "wild-leek",
+      "title": "Wild leek (ramps)",
+      "summary": "Strong garlic-onion smell is the key test. Harvest sparingly; protected in Quebec.",
+      "tags": [
+        "wild leek",
+        "ramps",
+        "wild garlic",
+        "onion",
+        "spring"
+      ],
+      "problems": [
+        "hungry",
+        "spring food"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic"
+      ],
+      "seasons": [
+        "spring"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Allium tricoccum",
+        "identify": [
+          "One to three broad smooth leaves from a white bulb, with purplish stems.",
+          "STRONG onion/garlic smell when a leaf is crushed. No smell = do not eat."
+        ],
+        "edibleParts": [
+          "Leaves and bulbs raw or cooked."
+        ],
+        "habitat": "Rich hardwood forests (maple, beech) in spring before trees leaf out.",
+        "when": "April to May",
+        "lookalikes": [
+          {
+            "name": "Lily of the valley",
+            "id": "lily-of-the-valley",
+            "note": "Deadly heart poison. No onion smell."
+          },
+          {
+            "name": "False hellebore",
+            "id": "false-hellebore",
+            "note": "Highly toxic. Pleated, heavily ribbed leaves, no onion smell."
+          }
+        ]
+      },
+      "warnings": [
+        "Your hands will smell of onion after the first plant, giving false positives. Crush each leaf individually and smell fresh air between.",
+        "Harvesting is banned for sale in Quebec; take one leaf per plant, never whole patches."
+      ],
+      "related": [
+        "lily-of-the-valley",
+        "false-hellebore",
+        "death-camas"
+      ]
+    }
+  ]
+}

@@ -25,3 +25,13 @@ replay_pid*
 
 # Kotlin Gradle plugin data, see https://kotlinlang.org/docs/whatsnew20.html#new-directory-for-kotlin-data-in-gradle-projects
 .kotlin/
+
+# Survival guide: working files the scripts recreate, and the local backup
+_old-backup/
+photo-candidates/
+pick-photos.html
+photo-review.html
+picks.json
+tools/pixabay-key.txt
+images/_small/
+__pycache__/

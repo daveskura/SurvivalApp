@@ -1,0 +1,256 @@
+{
+  "category": "fire",
+  "entries": [
+    {
+      "id": "fire-basics",
+      "title": "Building a fire that works",
+      "summary": "Fire needs heat, fuel and air. Gather everything before you light it: tinder, kindling and fuel wood.",
+      "tags": [
+        "fire",
+        "tinder",
+        "kindling",
+        "start fire",
+        "campfire",
+        "teepee"
+      ],
+      "problems": [
+        "need fire",
+        "cold",
+        "fire won't start",
+        "fire keeps going out"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Choose a spot sheltered from wind, away from overhanging branches, on mineral soil, rock or a platform of green logs (on snow).",
+        "Gather far more than you think you need: two big handfuls of tinder, an armful of pencil-to-thumb-thick kindling, and a pile of wrist-thick and larger fuel.",
+        "Make a loose nest of tinder. Light it from the upwind side.",
+        "Add the thinnest kindling in a teepee shape, letting air in. Do not smother it.",
+        "Add gradually thicker sticks as each size catches.",
+        "Keep a supply of dry wood under cover near the fire overnight."
+      ],
+      "sections": [
+        {
+          "heading": "Rule of thumb",
+          "text": "Collect dead wood that snaps cleanly. If it bends, it is too wet or green. Dead branches still on standing trees (especially low dead spruce twigs) are drier than wood on the ground."
+        }
+      ],
+      "related": [
+        "natural-tinder",
+        "fire-without-matches",
+        "wet-weather-fire",
+        "fire-safety"
+      ],
+      "photoQuery": [
+        "campfire teepee kindling",
+        "campfire wood",
+        "campfire"
+      ]
+    },
+    {
+      "id": "natural-tinder",
+      "title": "Natural tinder in Canada",
+      "summary": "Birch bark, spruce twigs and pitch, cattail fluff and dry grass are excellent fire starters.",
+      "tags": [
+        "tinder",
+        "birch bark",
+        "pitch",
+        "resin",
+        "cattail",
+        "fatwood",
+        "old man's beard"
+      ],
+      "problems": [
+        "need tinder",
+        "fire won't start"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Best tinder",
+          "list": [
+            "Birch bark: burns even when damp because of its oils. Peel loose outer bark from dead or fallen birch rather than living trees. Shred it fine.",
+            "Spruce and pine pitch (sap): sticky resin from wounds on trees burns hot and long. Smear on kindling.",
+            "Fatwood: resin-soaked wood from old pine stumps. Smells strongly of turpentine.",
+            "Dead spruce twigs on the lower trunk of living trees: pencil-lead-thin, snap crisply, catch fast.",
+            "Cattail seed fluff: catches sparks instantly but burns out fast. Mix with other tinder.",
+            "Old man's beard lichen (Usnea) and dry grass.",
+            "Dry inner bark of cedar, rubbed into a fluffy nest."
+          ]
+        },
+        {
+          "heading": "Carry it",
+          "text": "Pack dry tinder in a sealed bag. Cotton balls smeared with petroleum jelly are a cheap, very reliable fire starter."
+        }
+      ],
+      "related": [
+        "fire-basics",
+        "cattail",
+        "wet-weather-fire"
+      ],
+      "photoQuery": [
+        "birch bark tinder",
+        "tinder fire starting"
+      ]
+    },
+    {
+      "id": "fire-without-matches",
+      "title": "Starting a fire without matches",
+      "summary": "Ferro rod, batteries, lenses and friction methods, from easiest to hardest.",
+      "tags": [
+        "ferro rod",
+        "flint",
+        "bow drill",
+        "battery",
+        "steel wool",
+        "magnifying glass",
+        "friction"
+      ],
+      "problems": [
+        "no matches",
+        "no lighter",
+        "need fire"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Ferro rod (fire steel)",
+          "text": "Hold the striker still on the tinder and pull the rod back sharply so sparks land in the tinder. Works wet. The best fire tool to carry."
+        },
+        {
+          "heading": "Battery and steel wool",
+          "text": "Touch both terminals of a 9-volt battery to fine steel wool (or a strip of gum wrapper foil cut thin in the middle across a AA battery). It glows instantly. Have tinder ready."
+        },
+        {
+          "heading": "Lens",
+          "text": "On a sunny day, focus sunlight through a magnifying glass, eyeglasses, or a clear water-filled bag onto dark tinder until it smoulders. Hold steady."
+        },
+        {
+          "heading": "Bow drill (hard)",
+          "list": [
+            "Use dry, soft, non-resinous wood like cedar, willow, poplar or basswood for the board and spindle.",
+            "Carve a notch in the board next to a shallow hole. Place bark under the notch.",
+            "Wrap the bow string once around the spindle, press down with a handhold, and saw back and forth with long steady strokes.",
+            "When smoke pours and black dust fills the notch, keep going 10 more strokes, then gently tip the ember into a tinder nest and blow softly."
+          ]
+        }
+      ],
+      "warnings": [
+        "Friction fire takes practice and lots of energy. Practise at home before you need it."
+      ],
+      "related": [
+        "fire-basics",
+        "natural-tinder"
+      ],
+      "photoQuery": [
+        "bow drill fire",
+        "ferro rod sparks",
+        "fire by friction"
+      ]
+    },
+    {
+      "id": "wet-weather-fire",
+      "title": "Fire in rain and snow",
+      "summary": "Look for dry fuel inside things: under logs, inside dead standing trees, and under spruce canopies.",
+      "tags": [
+        "wet wood",
+        "rain",
+        "snow",
+        "damp",
+        "fire"
+      ],
+      "problems": [
+        "wood is wet",
+        "fire in rain",
+        "fire on snow"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Find dead twigs under the canopy of dense spruce and fir; they stay dry.",
+        "Split wet wood with a knife or axe: the inside is often dry.",
+        "Use birch bark and pitch, which burn when damp.",
+        "Make feather sticks: shave thin curls down a dry stick, leaving them attached.",
+        "Build on a platform of green logs or rocks when on snow or wet ground.",
+        "Shelter the fire with a tarp high above or your body while starting. Dry the next batch of wood next to the fire."
+      ],
+      "related": [
+        "fire-basics",
+        "natural-tinder"
+      ],
+      "photoQuery": [
+        "category:Feather sticks",
+        "category:Campfires",
+        "feather stick",
+        "campfire in rain",
+        "fire in snow"
+      ]
+    },
+    {
+      "id": "fire-safety",
+      "title": "Fire safety and wildfires",
+      "summary": "Keep fires small and contained. In dry seasons, an escaped campfire can start a wildfire.",
+      "tags": [
+        "wildfire",
+        "forest fire",
+        "smoke",
+        "evacuation",
+        "campfire safety"
+      ],
+      "problems": [
+        "wildfire",
+        "smoke",
+        "forest fire nearby",
+        "evacuation"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "high",
+      "steps": [
+        "Clear a 3 m circle of debris around your fire. Keep water or dirt nearby.",
+        "Never leave a fire unattended. Drown it, stir it and drown it again until cold to the touch.",
+        "If a wildfire threatens: evacuate early, away from the fire and across the wind direction, not uphill.",
+        "If trapped, go to a large burned area, a lake, a river, a gravel bar or a road. Lie face down, cover your skin and breathe close to the ground."
+      ],
+      "warnings": [
+        "Wildfire smoke harms lungs. Stay indoors with windows closed and use a damp cloth or N95 mask if you must be outside."
+      ],
+      "related": [
+        "fire-basics"
+      ],
+      "photoQuery": [
+        "wildfire Canada",
+        "forest fire British Columbia",
+        "forest fire"
+      ]
+    }
+  ]
+}

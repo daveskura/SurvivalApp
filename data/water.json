@@ -1,0 +1,325 @@
+{
+  "category": "water",
+  "entries": [
+    {
+      "id": "boiling-water",
+      "title": "Making water safe by boiling",
+      "summary": "A rolling boil for 1 minute kills the germs that cause illness. The most reliable method without equipment.",
+      "tags": [
+        "boil",
+        "purify",
+        "drinking water",
+        "giardia",
+        "beaver fever",
+        "safe water"
+      ],
+      "problems": [
+        "unsafe water",
+        "need drinking water",
+        "lake water",
+        "boil water advisory"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "If the water is cloudy, let it settle and pour off the clear water, or strain it through cloth first.",
+        "Bring it to a full rolling boil (big bubbles that do not stop when stirred) for at least 1 minute.",
+        "Above about 2,000 m elevation, boil for 2 minutes.",
+        "Let it cool covered. Pour between two clean containers a few times to improve the flat taste."
+      ],
+      "sections": [
+        {
+          "heading": "No pot?",
+          "text": "Heat stones in a fire for 30 minutes and drop them into water held in a bark container, a hole lined with a tarp, or a hollow log. Avoid stones from rivers or wet places; trapped water can make them explode. Metal cans, and even a plastic bottle suspended over coals so flames do not touch it, can work in a pinch."
+        }
+      ],
+      "warnings": [
+        "Boiling does not remove chemicals, fuel or heavy metals. Avoid water near mines, farms, factories or roads with spills."
+      ],
+      "related": [
+        "water-sources",
+        "chemical-treatment",
+        "filter-improvised",
+        "snow-water"
+      ],
+      "photoQuery": [
+        "boiling water pot campfire",
+        "boiling water pot",
+        "boiling water"
+      ]
+    },
+    {
+      "id": "chemical-treatment",
+      "title": "Treating water with bleach or tablets",
+      "summary": "Unscented household bleach can disinfect clear water when you cannot boil.",
+      "tags": [
+        "bleach",
+        "chlorine",
+        "tablets",
+        "iodine",
+        "purify"
+      ],
+      "problems": [
+        "unsafe water",
+        "can't boil water",
+        "no fuel"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Use plain unscented bleach with 5 to 6% sodium hypochlorite. No scented, splash-less or colour-safe kinds.",
+        "Filter or settle cloudy water first.",
+        "Add 2 drops of bleach per litre of clear water (4 drops if cloudy or very cold).",
+        "Stir and wait at least 30 minutes. It should have a slight chlorine smell. If not, repeat and wait another 15 minutes.",
+        "For purification tablets, follow the package directions exactly."
+      ],
+      "warnings": [
+        "Chlorine and iodine do not reliably kill Cryptosporidium. Boiling is better when possible.",
+        "Pregnant people and people with thyroid problems should avoid iodine."
+      ],
+      "related": [
+        "boiling-water",
+        "water-storage"
+      ],
+      "photoQuery": [
+        "category:Water purification tablets",
+        "category:Bleach bottles",
+        "water purification tablets",
+        "bleach bottle",
+        "water treatment tablets"
+      ]
+    },
+    {
+      "id": "water-sources",
+      "title": "Finding water",
+      "summary": "Canada has plenty of water, but almost all surface water should be treated before drinking.",
+      "tags": [
+        "find water",
+        "stream",
+        "lake",
+        "rain",
+        "dew",
+        "spring"
+      ],
+      "problems": [
+        "no water",
+        "need water",
+        "thirsty"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Best to worst sources",
+          "list": [
+            "Rainwater collected directly into clean containers or a tarp.",
+            "Springs where water flows out of the ground.",
+            "Fast-moving streams, upstream from camps, animals and beaver dams.",
+            "Large lakes, away from shore and inflows.",
+            "Small ponds and stagnant water: last resort, filter and boil."
+          ]
+        },
+        {
+          "heading": "Other sources",
+          "list": [
+            "Morning dew: drag a clean cloth through wet grass and wring it out.",
+            "Snow and ice (melt first, then treat).",
+            "In spring, birch and maple sap can be tapped and drunk.",
+            "At home: the hot water tank holds 150 to 250 litres of clean water. Turn off power or gas first, then drain from the valve at the bottom."
+          ]
+        },
+        {
+          "heading": "Signs of water nearby",
+          "list": [
+            "Green vegetation, willows, cattails and alders",
+            "Animal trails converging and heading downhill",
+            "Insects and birds at dawn and dusk",
+            "Valley bottoms and the base of cliffs"
+          ]
+        }
+      ],
+      "related": [
+        "boiling-water",
+        "snow-water",
+        "rain-collection",
+        "birch-sap"
+      ],
+      "photoQuery": [
+        "forest stream",
+        "spring water source",
+        "creek forest"
+      ]
+    },
+    {
+      "id": "snow-water",
+      "title": "Getting water from snow and ice",
+      "summary": "Melt snow before drinking. Eating snow lowers your core temperature and wastes energy.",
+      "tags": [
+        "snow",
+        "ice",
+        "melt",
+        "winter water"
+      ],
+      "problems": [
+        "no water in winter",
+        "thirsty in winter"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Ice gives more water for less fuel than snow. Use it when you can.",
+        "Put a little water in the pot first, then add snow gradually. Heating dry snow alone can scorch the pot and make water taste burnt.",
+        "Pack a cloth bag or sock of snow and hang it near (not over) the fire with a container underneath.",
+        "Treat melted snow like any other water if it may be contaminated (near trails, animals or towns)."
+      ],
+      "warnings": [
+        "Avoid yellow, pink or dirty snow.",
+        "Sea ice that is old and blue is mostly fresh; new grey sea ice is salty."
+      ],
+      "related": [
+        "boiling-water",
+        "hypothermia"
+      ],
+      "photoQuery": [
+        "melting snow pot",
+        "snow melting stove",
+        "melting snow"
+      ]
+    },
+    {
+      "id": "filter-improvised",
+      "title": "Improvised water filter",
+      "summary": "A layered filter makes water clearer but does NOT make it safe. Always boil or disinfect after.",
+      "tags": [
+        "filter",
+        "sand",
+        "charcoal",
+        "cloudy water"
+      ],
+      "problems": [
+        "muddy water",
+        "cloudy water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Cut the bottom off a plastic bottle, or use a sock or birch-bark cone. Turn it upside down.",
+        "Plug the neck with cloth or grass.",
+        "Add layers from bottom to top: crushed charcoal from your fire (not ash), fine sand, coarse sand, small gravel.",
+        "Pour water through slowly. Discard the first batch.",
+        "Boil or treat the filtered water."
+      ],
+      "related": [
+        "boiling-water",
+        "chemical-treatment"
+      ],
+      "photoQuery": [
+        "water filter sand charcoal",
+        "homemade water filter",
+        "biosand filter"
+      ]
+    },
+    {
+      "id": "rain-collection",
+      "title": "Collecting rainwater",
+      "summary": "Rain is usually the cleanest natural water. Set up collection before you need it.",
+      "tags": [
+        "rain",
+        "tarp",
+        "collect",
+        "catchment"
+      ],
+      "problems": [
+        "need water",
+        "store water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Tie a tarp or plastic sheet at an angle so it funnels into a pot or bottle.",
+        "Let the first few minutes of rain rinse the tarp, then collect.",
+        "Wrap a cloth around a tree trunk with one end hanging into a container to catch water running down the bark.",
+        "Treat it if collected from roofs, which carry bird droppings."
+      ],
+      "related": [
+        "water-sources",
+        "water-storage"
+      ],
+      "photoQuery": [
+        "rain barrel",
+        "rainwater harvesting",
+        "rainwater tank"
+      ]
+    },
+    {
+      "id": "water-storage",
+      "title": "Storing water at home",
+      "summary": "Store at least 2 litres per person per day for drinking, and more for cooking and hygiene.",
+      "tags": [
+        "store water",
+        "emergency water",
+        "containers"
+      ],
+      "problems": [
+        "prepare",
+        "outage",
+        "store water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Use food-grade containers or clean pop bottles. Not milk jugs (hard to clean) or containers that held chemicals.",
+        "Clean containers with a teaspoon of bleach in a litre of water, then rinse.",
+        "Fill with tap water, cap tightly, label with the date.",
+        "Store in a cool, dark place. Replace every 6 months.",
+        "Before a storm, fill bathtubs and pots for washing and flushing toilets."
+      ],
+      "related": [
+        "home-emergency-kit",
+        "chemical-treatment"
+      ],
+      "photoQuery": [
+        "water jugs",
+        "water storage containers",
+        "water bottles storage"
+      ]
+    }
+  ]
+}

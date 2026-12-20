@@ -1,0 +1,163 @@
+{
+  "category": "navigation",
+  "entries": [
+    {
+      "id": "direction-without-compass",
+      "title": "Finding north without a compass",
+      "summary": "Use the sun, the North Star and an analog watch. Moss and tree signs are unreliable.",
+      "tags": [
+        "north",
+        "direction",
+        "compass",
+        "sun",
+        "north star",
+        "polaris",
+        "watch"
+      ],
+      "problems": [
+        "lost",
+        "which way is north",
+        "no compass",
+        "no GPS"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Sun",
+          "list": [
+            "The sun rises roughly in the east and sets roughly in the west.",
+            "At midday in Canada, the sun is due south and your shadow points north."
+          ]
+        },
+        {
+          "heading": "Shadow stick",
+          "list": [
+            "Push a straight stick upright into flat ground. Mark the tip of its shadow with a stone.",
+            "Wait 15 to 20 minutes and mark the new shadow tip.",
+            "A line from the first mark to the second points roughly east. North is to the left when facing east."
+          ]
+        },
+        {
+          "heading": "North Star (Polaris)",
+          "list": [
+            "Find the Big Dipper. The two stars at the outer edge of the 'cup' point to Polaris.",
+            "Follow that line about five times the distance between those two stars.",
+            "Polaris sits almost exactly above true north."
+          ]
+        },
+        {
+          "heading": "Analog watch",
+          "text": "Point the hour hand at the sun. Halfway between the hour hand and the 12 is south (use the 1 instead of 12 during daylight saving time)."
+        }
+      ],
+      "related": [
+        "stop-method",
+        "phone-navigation-offline"
+      ],
+      "photoQuery": [
+        "Big Dipper Polaris",
+        "Ursa Major Polaris",
+        "Big Dipper"
+      ]
+    },
+    {
+      "id": "signaling-rescue",
+      "title": "Signaling for rescue",
+      "summary": "Make yourself big, bright and different from nature. Three of anything means distress.",
+      "tags": [
+        "signal",
+        "rescue",
+        "SOS",
+        "whistle",
+        "mirror",
+        "smoke",
+        "ground signal"
+      ],
+      "problems": [
+        "need rescue",
+        "lost",
+        "plane overhead",
+        "help"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Three blasts on a whistle, three fires in a triangle, or three of anything is an international distress signal.",
+        "Signal mirror (or phone screen, CD, foil): aim the reflected sunlight flash at aircraft or distant searchers. Visible for many kilometres.",
+        "Smoke: add green boughs or wet leaves to a hot fire for white smoke (shows against dark forest); add rubber or oil for black smoke (shows against snow).",
+        "Ground signals: make a large 'SOS' or 'X' (need medical help) or 'V' (need help) at least 3 m tall in an open area, using logs, rocks, boughs or tramped snow. Make it contrast with the ground.",
+        "Spread bright clothing or a tarp in a clearing.",
+        "At night, a flashlight flashing 3 times, or a fire, can be seen from far away."
+      ],
+      "sections": [
+        {
+          "heading": "Phones",
+          "text": "Even with no cell service, 911 calls may connect through any carrier's tower. Many newer phones support emergency texts by satellite; check your phone's settings. Text messages often get through when calls fail."
+        }
+      ],
+      "related": [
+        "stop-method",
+        "phone-battery"
+      ],
+      "photoQuery": [
+        "category:Heliographs",
+        "category:Distress signals",
+        "category:Smoke signals",
+        "signal mirror",
+        "rescue signal fire smoke",
+        "signal mirror rescue"
+      ]
+    },
+    {
+      "id": "phone-navigation-offline",
+      "title": "Using your phone for navigation offline",
+      "summary": "GPS works without cell service or internet. Download offline maps before you need them.",
+      "tags": [
+        "GPS",
+        "offline maps",
+        "phone",
+        "navigation",
+        "airplane mode"
+      ],
+      "problems": [
+        "no internet",
+        "no cell service",
+        "lost",
+        "need map"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Your phone's GPS receives satellite signals directly. It works in airplane mode with location turned on.",
+        "Download offline maps of your region ahead of time (Google Maps offline areas, Organic Maps, Gaia GPS, OsmAnd and similar apps).",
+        "Note your location coordinates and write them down in case your battery dies.",
+        "Use airplane mode with only GPS on to save battery."
+      ],
+      "related": [
+        "phone-battery",
+        "direction-without-compass"
+      ],
+      "photoQuery": [
+        "smartphone GPS map hiking",
+        "smartphone map",
+        "GPS smartphone"
+      ]
+    }
+  ]
+}

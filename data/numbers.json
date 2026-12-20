@@ -1,0 +1,691 @@
+{
+  "category": "numbers",
+  "entries": [
+    {
+      "id": "emergency-numbers-canada",
+      "title": "Emergency numbers: Canada-wide",
+      "summary": "911 works everywhere in Canada except most of Nunavut. These national lines work from anywhere.",
+      "tags": [
+        "911",
+        "phone numbers",
+        "emergency numbers",
+        "poison",
+        "crisis line",
+        "988",
+        "Kids Help Phone",
+        "211"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number",
+        "emergency number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "National numbers",
+          "list": [
+            "911: police, fire, ambulance in every province, Yukon and the NWT. NOT in most of Nunavut (see Nunavut).",
+            "Poison centre (Canada-wide): 1-844-POISON-X (1-844-764-7669), routes to your regional centre",
+            "Quebec Poison Centre: 1-800-463-5060",
+            "Suicide crisis helpline: call or text 9-8-8, 24 hours",
+            "Kids Help Phone: 1-800-668-6868, or text CONNECT to 686868",
+            "Hope for Wellness Helpline (First Nations, Inuit and Métis): 1-855-242-3310",
+            "Health advice from a nurse: 811 in most provinces and territories (see your province)",
+            "Community and social services information: 211",
+            "Marine emergency: VHF radio channel 16, or *16 on a cell phone where available",
+            "Municipal services (non-emergency city info, where offered): 311"
+          ]
+        },
+        {
+          "heading": "Tips when calling",
+          "list": [
+            "Say where you are first: address and unit, nearest intersection, highway, direction and kilometre marker, or GPS coordinates from your phone. Don't assume a cell phone sends your exact location.",
+            "Say what happened, whether anyone is still in danger, how many people are hurt and what their injuries are.",
+            "Give a callback number, stay on the line and do what the dispatcher says. Don't hang up until they tell you to.",
+            "If you call 911 by accident, stay on the line and explain, so they don't send police to check.",
+            "Text messages often get through when calls fail. Some areas support Text with 9-1-1 for registered deaf, hard of hearing or speech-impaired people.",
+            "You can call 911 from a phone with no plan or SIM card; it will use any carrier's tower.",
+            "Write these numbers on paper. Phones die."
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "signaling-rescue",
+        "phone-battery"
+      ]
+    },
+    {
+      "id": "numbers-bc",
+      "title": "Emergency numbers: British Columbia",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for British Columbia.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "BC",
+        "British Columbia",
+        "HealthLinkBC"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre: 604-682-5050 or 1-800-567-8911 (or 1-844-764-7669)",
+            "Health advice (HealthLinkBC): 811",
+            "Report a wildfire: 1-800-663-5555, or *5555 from a cell phone",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Victoria: 1-800-567-5111 or 250-413-8933 (#727 on some cell phones)",
+            "Marine emergency: VHF channel 16, or *16 on a cell phone where available"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-yukon",
+      "title": "Emergency numbers: Yukon",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Yukon.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Yukon",
+        "Whitehorse"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre (BC and Yukon): 1-800-567-8911 (or 1-844-764-7669)",
+            "Health advice (Yukon HealthLine): 811",
+            "Report a wildfire: 911",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Victoria: 1-800-567-5111 or 250-413-8933 (#727 on some cell phones)",
+            "Marine emergency: VHF channel 16, or *16 on a cell phone where available"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-alberta",
+      "title": "Emergency numbers: Alberta",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Alberta.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Alberta",
+        "Calgary",
+        "Edmonton",
+        "Health Link"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre (Alberta and NWT): 403-944-1414 or 1-800-332-1414 (or 1-844-764-7669)",
+            "Health advice (Health Link): 811",
+            "Report a wildfire in a forested area: 310-FIRE (310-3473)",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-nwt",
+      "title": "Emergency numbers: Northwest Territories",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Northwest Territories.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "NWT",
+        "Northwest Territories",
+        "Yellowknife"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911 (territory-wide since 2019)",
+            "Poison centre (Alberta and NWT): 1-800-332-1414 (or 1-844-764-7669)",
+            "Health advice: 811",
+            "Report a wildfire: 911",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-nunavut",
+      "title": "Emergency numbers: Nunavut",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Nunavut.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Nunavut",
+        "Iqaluit",
+        "no 911"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "THERE IS NO 911 IN MOST OF NUNAVUT. For RCMP in an emergency, dial your community's 3-digit phone prefix followed by 1111 (for example Iqaluit RCMP: 979-1111).",
+            "Fire and ambulance numbers are different in every community. Learn yours and write it down.",
+            "Poison: call 1-844-764-7669, or your local health centre",
+            "Health centres: Qikiqtani General Hospital (Iqaluit) 867-975-4800, Cambridge Bay 867-983-4500, Rankin Inlet 867-645-8300",
+            "Kamatsiaqtut Help Line (crisis, counselling): 867-979-3333 or 1-800-265-3333",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-saskatchewan",
+      "title": "Emergency numbers: Saskatchewan",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Saskatchewan.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Saskatchewan",
+        "Regina",
+        "Saskatoon",
+        "HealthLine"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre: 1-866-454-1212 (or 1-844-764-7669)",
+            "Health advice (HealthLine): 811",
+            "Report a wildfire: 911",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-manitoba",
+      "title": "Emergency numbers: Manitoba",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Manitoba.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Manitoba",
+        "Winnipeg",
+        "Health Links"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre: 1-855-776-4766 (or 1-844-764-7669)",
+            "Health advice (Health Links - Info Santé): 1-888-315-9257",
+            "Report a wildfire: 911 or 1-800-782-0076",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-ontario",
+      "title": "Emergency numbers: Ontario",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Ontario.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Ontario",
+        "Toronto",
+        "Ottawa",
+        "Health811"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre: 416-813-5900 or 1-800-268-9017 (or 1-844-764-7669)",
+            "Health advice (Health811): 811",
+            "Report a forest fire: 310-FIRE (310-3473) north of the French and Mattawa rivers; 911 south of them",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-quebec",
+      "title": "Emergency numbers: Quebec",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Quebec.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Quebec",
+        "Québec",
+        "Montreal",
+        "Info-Santé"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre (Centre antipoison du Québec): 1-800-463-5060 (or 1-844-764-7669)",
+            "Health advice (Info-Santé): 811",
+            "Report a forest fire (SOPFEU): 1-800-463-3389 (1-800-463-FEUX)",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Halifax: 1-800-565-1582 or 902-427-8200",
+            "Marine emergency: VHF channel 16, or *16 on a cell phone where available"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-new-brunswick",
+      "title": "Emergency numbers: New Brunswick",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for New Brunswick.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "New Brunswick",
+        "NB",
+        "Tele-Care"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison: call 911 (New Brunswick routes poison calls through 911), or 1-844-764-7669",
+            "Health advice (Tele-Care): 811",
+            "Report a wildfire: 911",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Halifax: 1-800-565-1582 or 902-427-8200",
+            "Marine emergency: VHF channel 16, or *16 on a cell phone where available"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-nova-scotia",
+      "title": "Emergency numbers: Nova Scotia",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Nova Scotia.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Nova Scotia",
+        "NS",
+        "Halifax"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre (Atlantic Canada): 902-470-8161 or 1-800-565-8161 (or 1-844-764-7669)",
+            "Health advice (HealthLink): 811",
+            "Report a wildfire: 1-800-565-2224 or 911",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Halifax: 1-800-565-1582 or 902-427-8200",
+            "Marine emergency: VHF channel 16, or *16 on a cell phone where available"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-pei",
+      "title": "Emergency numbers: Prince Edward Island",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Prince Edward Island.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "PEI",
+        "Prince Edward Island",
+        "Charlottetown"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre (Atlantic Canada): 1-800-565-8161 (or 1-844-764-7669)",
+            "Health advice: 811",
+            "Report a wildfire: 911",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Joint Rescue Coordination Centre Halifax: 1-800-565-1582 or 902-427-8200",
+            "Marine emergency: VHF channel 16, or *16 on a cell phone where available"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    },
+    {
+      "id": "numbers-newfoundland",
+      "title": "Emergency numbers: Newfoundland and Labrador",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Newfoundland and Labrador.",
+      "tags": [
+        "phone numbers",
+        "emergency numbers",
+        "Newfoundland",
+        "Labrador",
+        "NL",
+        "St. John's"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Numbers",
+          "list": [
+            "Police, fire, ambulance: 911",
+            "Poison centre: 709-722-1110 or 1-866-727-1110, or Atlantic Canada 1-800-565-8161 (or 1-844-764-7669)",
+            "Health advice (HealthLine): 811",
+            "Report a wildfire: 911",
+            "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Search and rescue (air and marine)",
+          "list": [
+            "Search and rescue (Newfoundland and Labrador): 1-800-563-2444 or 709-772-5151",
+            "Marine emergency: VHF channel 16, or *16 on a cell phone where available"
+          ]
+        }
+      ],
+      "warnings": [
+        "Numbers checked against official sources in December 2026. They can change; if one fails, try 911 or the Canada-wide number."
+      ],
+      "related": [
+        "emergency-numbers-canada"
+      ]
+    }
+  ]
+}

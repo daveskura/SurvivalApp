@@ -1,0 +1,229 @@
+{
+  "category": "fishing",
+  "entries": [
+    {
+      "id": "improvised-fishing",
+      "title": "Fishing with improvised gear",
+      "summary": "A hook, line and bait can be made from everyday items. Fish are among the most reliable wild foods in Canada.",
+      "tags": [
+        "fishing",
+        "hook",
+        "line",
+        "bait",
+        "improvised",
+        "gorge hook"
+      ],
+      "problems": [
+        "hungry",
+        "need food",
+        "no fishing gear"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Hooks",
+          "list": [
+            "Safety pins, bent paper clips, sewing needles heated and bent, or thorns from hawthorn.",
+            "Gorge hook: a 2 to 3 cm sliver of bone or hardwood sharpened at both ends, tied in the middle. Bury it lengthwise in bait; when the fish swallows, a tug turns it sideways and it lodges."
+          ]
+        },
+        {
+          "heading": "Line",
+          "list": [
+            "Dental floss, thread from clothing, paracord inner strands.",
+            "Twisted inner bark of willow, basswood or cedar, or nettle fibres."
+          ]
+        },
+        {
+          "heading": "Bait",
+          "list": [
+            "Worms, grubs from rotten logs, grasshoppers, crayfish.",
+            "Fish guts and eyes from the first catch.",
+            "Small pieces of bright cloth or foil as lures."
+          ]
+        }
+      ],
+      "steps": [
+        "Fish early morning and evening, in shade, near drop-offs, fallen logs, weed beds, inflows and deep pools below rapids.",
+        "Set several lines on stakes along the bank (set lines) and check them every few hours to multiply your chances.",
+        "Move to new spots if nothing bites within 30 minutes."
+      ],
+      "related": [
+        "cleaning-fish",
+        "fish-trap",
+        "ice-fishing"
+      ]
+    },
+    {
+      "id": "fish-trap",
+      "title": "Fish traps and weirs",
+      "summary": "A trap catches fish while you do other work.",
+      "tags": [
+        "fish trap",
+        "weir",
+        "funnel trap",
+        "bottle trap"
+      ],
+      "problems": [
+        "need food",
+        "catch fish without hook"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Bottle trap for minnows: cut the top off a plastic bottle and invert it into the base as a funnel. Add bait and sink it near shore.",
+        "Stream weir: in a shallow stream, build a V-shaped wall of stones or stakes pointing downstream, ending in a small enclosed pool. Fish swim in and struggle to find the narrow way out.",
+        "Check traps often and close them when not in use."
+      ],
+      "warnings": [
+        "Fish traps and weirs are illegal under normal fishing regulations. They are for genuine emergencies only."
+      ],
+      "related": [
+        "improvised-fishing",
+        "cleaning-fish"
+      ],
+      "photoQuery": [
+        "fish weir",
+        "fish trap basket",
+        "fish trap"
+      ]
+    },
+    {
+      "id": "ice-fishing",
+      "title": "Ice fishing",
+      "summary": "Fish are still active under the ice all winter. Check ice thickness first.",
+      "tags": [
+        "ice fishing",
+        "winter fishing",
+        "tip-up",
+        "jigging"
+      ],
+      "problems": [
+        "winter food",
+        "need food in winter"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Check ice: at least 10 cm of clear blue ice to walk on. Test as you go with an axe or pole.",
+        "Cut a hole about 20 cm across. An axe, chisel or sharpened pole works without an auger.",
+        "Jig: drop the hook near the bottom and lift it a few centimetres every few seconds, then let it flutter down.",
+        "Tip-up: tie the line to a stick across the hole with a flag or bright cloth that tips when a fish pulls.",
+        "Fish in 3 to 10 m of water near drop-offs and weed edges. Perch, pike and walleye are common targets.",
+        "Clear the hole of new ice regularly."
+      ],
+      "related": [
+        "cold-water-immersion",
+        "improvised-fishing",
+        "frostbite"
+      ]
+    },
+    {
+      "id": "cleaning-fish",
+      "title": "Cleaning and cooking fish",
+      "summary": "Gut fish soon after catching. Cook freshwater fish thoroughly to kill parasites.",
+      "tags": [
+        "clean fish",
+        "gut",
+        "fillet",
+        "cook fish",
+        "parasites",
+        "smoke fish"
+      ],
+      "problems": [
+        "prepare fish",
+        "cook fish"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Kill the fish quickly with a hard blow to the top of the head.",
+        "Scale it if needed by scraping from tail to head with the back of a knife.",
+        "Cut from the vent (small hole near the tail) up the belly to the gills. Pull out the guts and scrape out the dark blood line along the spine.",
+        "Cook until the flesh is opaque and flakes easily. Roast on a stick over coals, wrap in wet leaves or bark and bake in coals, or boil in soup.",
+        "Eat the whole fish where you can, including skin and liver (except from large predatory fish). Boil bones and heads for broth."
+      ],
+      "warnings": [
+        "Do not eat raw freshwater fish; tapeworms and other parasites are common.",
+        "Avoid fish from water near mines, mills or with visible pollution. Throw out any fish that smells bad or has cloudy, sunken eyes."
+      ],
+      "related": [
+        "food-drying",
+        "improvised-fishing"
+      ],
+      "photoQuery": [
+        "filleting fish",
+        "gutting fish",
+        "cleaning fish knife"
+      ]
+    },
+    {
+      "id": "shellfish",
+      "title": "Shellfish on the coasts",
+      "summary": "Clams, mussels and oysters can contain deadly 'red tide' toxins that cooking does not destroy.",
+      "tags": [
+        "shellfish",
+        "mussels",
+        "clams",
+        "red tide",
+        "PSP",
+        "coast"
+      ],
+      "problems": [
+        "coastal food",
+        "is shellfish safe"
+      ],
+      "regions": [
+        "pacific",
+        "atlantic"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Risk",
+          "text": "Paralytic shellfish poisoning (PSP) causes tingling lips and tongue, numbness, and can stop breathing within hours. It is invisible, has no taste, and is not destroyed by cooking. Without official closure notices, there is no safe way to tell."
+        },
+        {
+          "heading": "Safer coastal foods",
+          "list": [
+            "Fish caught by line.",
+            "Seaweeds such as kelp, dulse and sea lettuce from clean water (rinse and cook or dry). No seaweeds in Canada are deadly, but eat small amounts at first."
+          ]
+        }
+      ],
+      "warnings": [
+        "If anyone gets tingling or numbness after eating shellfish, keep them calm and still, and be ready to give rescue breaths: breathing can stop."
+      ],
+      "related": [
+        "improvised-fishing",
+        "cpr"
+      ]
+    }
+  ]
+}

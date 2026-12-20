@@ -1,0 +1,179 @@
+{
+  "category": "hunting",
+  "entries": [
+    {
+      "id": "small-game-snares",
+      "title": "Snaring rabbits and hares",
+      "summary": "Snowshoe hares are common across Canada and easy to snare along their trails, especially in winter.",
+      "tags": [
+        "snare",
+        "rabbit",
+        "hare",
+        "snowshoe hare",
+        "trap",
+        "wire"
+      ],
+      "problems": [
+        "need food",
+        "need meat",
+        "winter food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Find hare runs: narrow packed trails through brush, with droppings (small round pellets) and chewed twigs. Easiest to see in snow.",
+        "Make a loop of thin snare wire (or strong cord) about the size of your fist (10 cm), with a sliding noose.",
+        "Hang it across the trail with the bottom of the loop about 10 cm (a fist height) above the ground or snow.",
+        "Tie the other end firmly to a solid stick or tree. Use twigs to narrow the trail and guide the animal into the loop.",
+        "Set many snares (10 or more). Check them at least once a day, ideally at dawn."
+      ],
+      "warnings": [
+        "Snaring is regulated and often requires a licence. In a true emergency, survival comes first, but know your local laws in normal times.",
+        "Rabbit meat alone is very lean. Eating only lean meat for weeks causes 'rabbit starvation'. Add fat from fish, other animals, nuts or stored food."
+      ],
+      "related": [
+        "field-dressing",
+        "rabbit-starvation"
+      ]
+    },
+    {
+      "id": "rabbit-starvation",
+      "title": "Protein poisoning ('rabbit starvation')",
+      "summary": "Eating only very lean meat without fat or carbohydrates makes you sick, even when you have plenty.",
+      "tags": [
+        "rabbit starvation",
+        "lean meat",
+        "fat",
+        "protein poisoning",
+        "nutrition"
+      ],
+      "problems": [
+        "sick from eating only meat",
+        "diarrhea and weakness",
+        "nutrition"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "What to do",
+          "list": [
+            "Eat fat: bone marrow, organ meats, fatty fish, beaver tail, bear fat, porcupine.",
+            "Add carbohydrates: cattail root starch, acorns, berries, stored grains.",
+            "Boil bones to extract fat and nutrients."
+          ]
+        }
+      ],
+      "related": [
+        "small-game-snares",
+        "pemmican"
+      ],
+      "photoQuery": "snowshoe hare"
+    },
+    {
+      "id": "field-dressing",
+      "title": "Field dressing and skinning game",
+      "summary": "Gut animals quickly and cool the meat to prevent spoilage.",
+      "tags": [
+        "field dressing",
+        "gutting",
+        "skinning",
+        "butchering",
+        "deer",
+        "moose",
+        "rabbit"
+      ],
+      "problems": [
+        "prepare meat",
+        "butcher animal"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Wear gloves if possible. Avoid cutting into the bladder or intestines.",
+        "Small game (hare, squirrel): pinch the skin on the back, cut a slit, and pull the skin apart toward head and feet. Cut off head and feet. Open the belly and remove the guts.",
+        "Large game: lay on its back. Cut through the skin from the breastbone to the pelvis with the blade facing up, guiding with two fingers to avoid puncturing the guts. Cut around the anus, free the windpipe, and roll the organs out.",
+        "Keep the heart and liver if they look healthy (firm, uniform colour, no spots or cysts).",
+        "Prop the body cavity open to cool it. Hang meat in shade, off the ground, in a cloth bag to keep flies off."
+      ],
+      "warnings": [
+        "Do not eat animals that acted sick or strange, or organs with spots, cysts or worms.",
+        "Wild hares can carry tularemia (rabbit fever): wear gloves, avoid animals that move sluggishly, and cook thoroughly.",
+        "Bear, cougar and wild pig meat often carries trichinella parasites. Cook all wild meat thoroughly to 71°C (no pink).",
+        "Chronic wasting disease is present in deer and elk in parts of Alberta and Saskatchewan. Avoid deer that look thin or ill, and do not eat the brain or spinal cord."
+      ],
+      "related": [
+        "food-drying",
+        "small-game-snares"
+      ],
+      "photoQuery": [
+        "field dressing deer",
+        "deer hunting hunter",
+        "white-tailed deer hunter"
+      ]
+    },
+    {
+      "id": "survival-game-sources",
+      "title": "Easy animal foods people overlook",
+      "summary": "Insects, crayfish, frogs and grouse are easier to catch than large game and often more reliable.",
+      "tags": [
+        "insects",
+        "grubs",
+        "crayfish",
+        "frogs",
+        "grouse",
+        "ptarmigan",
+        "porcupine",
+        "eggs"
+      ],
+      "problems": [
+        "need food",
+        "need protein",
+        "no weapons"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Good options",
+          "list": [
+            "Grubs and ant larvae in rotten logs, grasshoppers and crickets. Cook insects to kill parasites; remove legs and wings.",
+            "Crayfish under rocks in streams and lakes. Boil until red.",
+            "Frogs (cook well; avoid toads, which have bumpy dry skin and toxic glands).",
+            "Spruce grouse ('fool hens') and ptarmigan often let people get very close. They can be taken with a thrown stick.",
+            "Porcupine: slow-moving and can be killed with a club. Traditionally reserved as emergency food. Very high fat.",
+            "Bird eggs in spring."
+          ]
+        }
+      ],
+      "warnings": [
+        "Avoid brightly coloured insects, hairy caterpillars and anything that smells bad."
+      ],
+      "related": [
+        "small-game-snares",
+        "field-dressing"
+      ],
+      "photoQuery": "spruce grouse"
+    }
+  ]
+}

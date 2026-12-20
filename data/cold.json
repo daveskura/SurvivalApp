@@ -1,0 +1,336 @@
+{
+  "category": "cold",
+  "entries": [
+    {
+      "id": "hypothermia",
+      "title": "Hypothermia",
+      "summary": "Dangerous drop in body temperature. It can happen well above freezing when you are wet and in wind.",
+      "tags": [
+        "hypothermia",
+        "cold",
+        "shivering",
+        "wet",
+        "rewarming"
+      ],
+      "problems": [
+        "shivering",
+        "can't stop shivering",
+        "cold and confused",
+        "stumbling",
+        "slurred speech"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "Signs: the 'umbles'",
+          "list": [
+            "Mild: shivering, cold hands, clumsy fingers, still thinking clearly.",
+            "Moderate: stumbles, mumbles, fumbles, grumbles. Confusion, poor judgment, slurred speech. Shivering may be violent.",
+            "Severe: shivering stops, very drowsy or unresponsive, slow breathing. A medical emergency."
+          ]
+        }
+      ],
+      "steps": [
+        "Get them out of wind and wet. Shelter first.",
+        "Replace wet clothing with dry layers. If dry clothing is not available, wrap them in a plastic or vapour barrier to stop evaporation.",
+        "Insulate from the ground: pine boughs, pads, packs.",
+        "Wrap in a 'hypothermia burrito': sleeping bag or blankets, then a tarp or plastic outside, with the head covered.",
+        "Put warm (not hot) water bottles wrapped in cloth on the chest, armpits and back.",
+        "If they are awake and can swallow, give warm sweet drinks and high-energy food.",
+        "Handle severe cases very gently and keep them lying flat. Rough movement can trigger a fatal heart rhythm."
+      ],
+      "warnings": [
+        "Do not rub limbs or give alcohol.",
+        "Do not put a severely hypothermic person in a hot bath or shower.",
+        "Someone who stops shivering while still cold is getting worse, not better."
+      ],
+      "related": [
+        "frostbite",
+        "cold-water-immersion",
+        "layering",
+        "quinzhee",
+        "survival-priorities"
+      ],
+      "photoQuery": [
+        "hypothermia treatment blanket",
+        "emergency space blanket person",
+        "survival blanket"
+      ]
+    },
+    {
+      "id": "frostbite",
+      "title": "Frostbite",
+      "summary": "Frozen skin and tissue, usually fingers, toes, ears, nose and cheeks. Rewarm only if it will not refreeze.",
+      "tags": [
+        "frostbite",
+        "frostnip",
+        "numb",
+        "white skin",
+        "fingers",
+        "toes"
+      ],
+      "problems": [
+        "numb fingers",
+        "white waxy skin",
+        "can't feel toes",
+        "frozen skin"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Signs",
+          "list": [
+            "Frostnip: red then pale skin, tingling. Reverses fully with warming.",
+            "Frostbite: white, grey or waxy skin that feels hard or numb. Blisters appear after rewarming."
+          ]
+        }
+      ],
+      "steps": [
+        "Treat hypothermia first if present.",
+        "Frostnip: warm the area with body heat (hands in armpits, warm palm on face).",
+        "Frostbite: only rewarm if there is no risk of it freezing again. Refreezing causes far worse damage.",
+        "Rewarm in warm water, about 37 to 39°C (comfortably warm on the inside of your wrist), for 15 to 30 minutes until skin is soft and colour returns. It will hurt.",
+        "Pad loosely with dry clean cloth, put cotton or gauze between fingers or toes. Do not break blisters.",
+        "Avoid walking on thawed frostbitten feet if possible."
+      ],
+      "warnings": [
+        "Never rub frostbite or rub snow on it.",
+        "Do not use a fire, stove or heater to rewarm; numb skin burns easily."
+      ],
+      "related": [
+        "hypothermia",
+        "layering"
+      ],
+      "photoQuery": [
+        "frostbite fingers",
+        "frostbitten toes",
+        "frostbite"
+      ]
+    },
+    {
+      "id": "cold-water-immersion",
+      "title": "Falling through ice or into cold water",
+      "summary": "1-10-1: about 1 minute to control breathing, 10 minutes of useful movement, about 1 hour before unconsciousness from hypothermia.",
+      "tags": [
+        "ice",
+        "fall through ice",
+        "cold water",
+        "drowning",
+        "1-10-1",
+        "lake",
+        "river"
+      ],
+      "problems": [
+        "fell through ice",
+        "fell in cold water",
+        "capsized",
+        "someone in water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter",
+        "spring",
+        "fall"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Do not panic. The cold shock gasping passes in about a minute. Keep your head above water and focus on slowing your breathing.",
+        "Turn toward the direction you came from; that ice held you before.",
+        "Put your arms flat on the ice. Kick your legs hard to bring your body horizontal, and pull and kick yourself onto the ice like a seal.",
+        "Once out, do not stand up. Roll away from the hole, spreading your weight, until you reach solid ice or shore.",
+        "Get to shelter, remove wet clothes and treat for hypothermia immediately."
+      ],
+      "sections": [
+        {
+          "heading": "Rescuing someone else",
+          "text": "Reach, throw, don't go. Call to them, then reach with a long branch, rope, or ladder while lying flat on shore or strong ice. Do not walk out onto ice that just broke."
+        },
+        {
+          "heading": "Ice thickness guide (clear blue ice)",
+          "list": [
+            "Under 10 cm: stay off",
+            "10 cm: one person walking",
+            "20 cm: snowmobile",
+            "30 cm or more: small car",
+            "White or grey ice is about half as strong. Avoid ice near moving water, inflows, pressure ridges and in spring."
+          ]
+        }
+      ],
+      "related": [
+        "hypothermia",
+        "cpr",
+        "ice-fishing"
+      ],
+      "photoQuery": [
+        "ice rescue training",
+        "fell through ice rescue",
+        "ice rescue"
+      ]
+    },
+    {
+      "id": "layering",
+      "title": "Dressing for cold: layering",
+      "summary": "Stay dry. Wear layers you can add and remove: a base layer, insulation, and a wind and waterproof shell.",
+      "tags": [
+        "clothing",
+        "layers",
+        "wool",
+        "cotton",
+        "dry",
+        "warm"
+      ],
+      "problems": [
+        "cold",
+        "sweating",
+        "wet clothes",
+        "what to wear"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "The layers",
+          "list": [
+            "Base: wool or synthetic against the skin. Moves sweat away.",
+            "Middle: fleece, wool or down for insulation. Add more for more warmth.",
+            "Outer: windproof and waterproof shell."
+          ]
+        },
+        {
+          "heading": "Rules",
+          "list": [
+            "'Cotton kills': cotton jeans, hoodies and socks hold water and lose all insulation when wet.",
+            "Remove layers before you sweat when working hard; add them as soon as you stop.",
+            "Cover your head, neck and hands. Keep spare dry socks and mitts in a sealed bag.",
+            "Mitts are warmer than gloves.",
+            "Dry damp clothes by the fire or inside your sleeping bag overnight."
+          ]
+        }
+      ],
+      "related": [
+        "hypothermia",
+        "frostbite"
+      ],
+      "photoQuery": [
+        "winter clothing layers",
+        "parka mittens winter",
+        "dressed for extreme cold"
+      ]
+    },
+    {
+      "id": "winter-storms",
+      "title": "Blizzards and extreme cold",
+      "summary": "Shelter in place, conserve heat, and avoid travel during whiteouts and extreme wind chill.",
+      "tags": [
+        "blizzard",
+        "storm",
+        "wind chill",
+        "whiteout",
+        "extreme cold"
+      ],
+      "problems": [
+        "blizzard",
+        "whiteout",
+        "extreme cold warning"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Wind chill and frostbite risk",
+          "list": [
+            "-10 to -27: uncomfortable, risk of hypothermia with long exposure",
+            "-28 to -39: exposed skin can freeze in 10 to 30 minutes",
+            "-40 to -47: skin can freeze in 5 to 10 minutes",
+            "-48 and colder: skin can freeze in under 5 minutes"
+          ]
+        }
+      ],
+      "steps": [
+        "Stay indoors or in your shelter. If you must go out, cover all skin and go with a partner.",
+        "In whiteouts, tie a rope between your shelter and anything you must reach.",
+        "Eat and drink regularly; your body needs fuel to make heat.",
+        "Watch each other's faces for white patches of frostnip."
+      ],
+      "related": [
+        "stuck-in-car-winter",
+        "frostbite",
+        "quinzhee"
+      ],
+      "photoQuery": [
+        "blizzard whiteout road",
+        "snowstorm city blizzard",
+        "blizzard"
+      ]
+    },
+    {
+      "id": "heat-illness",
+      "title": "Heat exhaustion and heat stroke",
+      "summary": "Canadian summers and wildfire seasons can be dangerously hot. Heat stroke is a life-threatening emergency.",
+      "tags": [
+        "heat",
+        "heat stroke",
+        "sun",
+        "summer",
+        "hot",
+        "heat dome"
+      ],
+      "problems": [
+        "overheated",
+        "hot and confused",
+        "stopped sweating",
+        "dizzy in heat"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "high",
+      "steps": [
+        "Heat exhaustion (heavy sweating, weakness, headache, nausea): move to shade, loosen clothes, sip water, cool with wet cloths.",
+        "Heat stroke (hot skin, confusion, collapse, possibly no sweating): cool them immediately and aggressively. Immerse in cool water if possible, or soak them and fan hard.",
+        "Put cold packs or wet cloths on the neck, armpits and groin."
+      ],
+      "warnings": [
+        "Older adults living alone in hot apartments were most of the deaths in the 2021 BC heat dome. Check on them."
+      ],
+      "related": [
+        "dehydration-diarrhea"
+      ],
+      "photoQuery": [
+        "category:Heat stroke",
+        "heat exhaustion first aid",
+        "sun heat stroke shade water",
+        "heat wave thermometer"
+      ]
+    }
+  ]
+}

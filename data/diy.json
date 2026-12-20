@@ -1,0 +1,551 @@
+{
+  "category": "diy",
+  "entries": [
+    {
+      "id": "rocket-stove",
+      "title": "Rocket stove",
+      "summary": "A simple insulated stove that cooks a meal with a handful of sticks and very little smoke.",
+      "tags": [
+        "rocket stove",
+        "stove",
+        "cooking",
+        "fuel efficient",
+        "bricks",
+        "cans"
+      ],
+      "problems": [
+        "cook without power",
+        "save firewood"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Make an L-shaped tube: 12 to 16 bricks stacked into a short horizontal fuel opening and a tall vertical chimney (about 3 times as tall as the opening is wide), or use a large can with a smaller can for the burn chamber.",
+        "Insulate around the chimney with sand, ash, dirt or crushed perlite. Insulation is what makes it burn hot and clean.",
+        "Put a small shelf or grate in the fuel opening so air flows under the sticks.",
+        "Feed thumb-thick dry sticks in the side; push them in as they burn.",
+        "Set the pot on stones or a grate on top, leaving a 1 to 2 cm gap for gases to escape."
+      ],
+      "warnings": [
+        "Use outdoors only."
+      ],
+      "related": [
+        "cooking-without-power",
+        "fire-basics"
+      ],
+      "photoQuery": [
+        "rocket stove cooking",
+        "improvised rocket stove",
+        "rocket stove"
+      ]
+    },
+    {
+      "id": "latrine-sanitation",
+      "title": "Toilets and sanitation without plumbing",
+      "summary": "Human waste spreads deadly diarrheal disease. Keep it away from water and food, and wash hands.",
+      "tags": [
+        "latrine",
+        "toilet",
+        "outhouse",
+        "bucket toilet",
+        "sanitation",
+        "sewage",
+        "cathole"
+      ],
+      "problems": [
+        "toilet not working",
+        "no plumbing",
+        "where to go to the bathroom"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "At home when toilets don't flush",
+          "list": [
+            "If water is off but sewer works, flush by pouring a bucket of water (any grey water) quickly into the bowl.",
+            "If sewers are backed up, line the toilet or a bucket with two garbage bags. Cover each use with sawdust, ash, soil, or kitty litter. Tie off and store sealed bags away from living areas.",
+            "Two-bucket system: one for urine (can be diluted and poured onto soil away from water), one for solids with cover material."
+          ]
+        },
+        {
+          "heading": "Outdoors",
+          "list": [
+            "Cathole: dig 15 to 20 cm deep, at least 60 m (70 big steps) from water, trails and camp. Cover well.",
+            "Group latrine: a trench 30 cm wide, 60 to 90 cm deep, downhill and downwind of camp and water. Cover after each use with soil and ash. Fill in when 30 cm from the top.",
+            "Put a hand-washing station next to every toilet."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never let waste near wells, streams or lakes.",
+        "Diarrhea spreads through hands. Washing with soap after the toilet and before food is one of the most life-saving habits in a disaster."
+      ],
+      "related": [
+        "handwashing-station",
+        "dehydration-diarrhea"
+      ],
+      "photoQuery": [
+        "category:Outhouses",
+        "category:Bucket toilets",
+        "pit latrine",
+        "outhouse wooden",
+        "composting toilet bucket"
+      ]
+    },
+    {
+      "id": "handwashing-station",
+      "title": "Hands-free washing station (tippy tap)",
+      "summary": "A jug on a stick lets people wash with very little water and without touching a dirty tap.",
+      "tags": [
+        "tippy tap",
+        "hand washing",
+        "hygiene",
+        "soap",
+        "jug"
+      ],
+      "problems": [
+        "wash hands without running water",
+        "hygiene"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Make a small hole near the top of a plastic jug's side, opposite the handle.",
+        "Hang the jug by its handle from a horizontal stick between two forked posts, so tipping it pours water from the hole.",
+        "Tie a string from the jug's neck to a foot-pedal stick on the ground. Stepping on it tips the jug.",
+        "Hang soap in a mesh bag or old stocking from the crossbar.",
+        "Put gravel underneath to soak up the water."
+      ],
+      "related": [
+        "latrine-sanitation",
+        "soap-making"
+      ],
+      "photoQuery": [
+        "tippy tap handwashing",
+        "tippy tap",
+        "handwashing station jerrycan"
+      ]
+    },
+    {
+      "id": "soap-making",
+      "title": "Making soap from fat and wood ash",
+      "summary": "Lye from hardwood ash and animal fat make a basic soap for washing hands, clothes and wounds' surroundings.",
+      "tags": [
+        "soap",
+        "lye",
+        "wood ash",
+        "tallow",
+        "lard",
+        "cleaning"
+      ],
+      "problems": [
+        "no soap",
+        "make soap"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Collect white ash from hardwoods (maple, oak, birch). Softwood ash is weaker.",
+        "Make lye water: put ash in a bucket with small holes in the bottom, lined with straw. Pour rainwater through slowly and collect the brown liquid. Pour it through again to strengthen it.",
+        "Test: a fresh chicken feather should start to dissolve, or a small potato should float with a coin-sized area showing.",
+        "Render fat (tallow from deer, beef or bear, or lard) by heating slowly and straining.",
+        "Heat the fat and slowly stir in lye water, about equal volumes, for an hour or more until it thickens like pudding ('trace').",
+        "Pour into a mould or leave as soft soap. Let it cure for several weeks before use on skin."
+      ],
+      "warnings": [
+        "Lye burns skin and eyes. Wear gloves and eye protection; keep vinegar and lots of water nearby. Use wood, enamel or stainless steel containers, never aluminium."
+      ],
+      "related": [
+        "handwashing-station"
+      ],
+      "photoQuery": [
+        "homemade lye soap bars",
+        "soap making",
+        "homemade soap"
+      ]
+    },
+    {
+      "id": "cold-storage-root-cellar",
+      "title": "Root cellars and natural cold storage",
+      "summary": "Keep vegetables, preserves and water from freezing in winter and cool in summer, without power.",
+      "tags": [
+        "root cellar",
+        "cold storage",
+        "storage",
+        "vegetables",
+        "potatoes",
+        "clamp",
+        "zeer pot"
+      ],
+      "problems": [
+        "store food without fridge",
+        "keep food cool"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Options",
+          "list": [
+            "Basement corner: insulate a corner room from the furnace, vent it to the outside. Aim for 0 to 5°C and humid.",
+            "Buried container: a clean garbage can or cooler buried in the ground, lid at surface level, covered with straw or leaves and a tarp.",
+            "Vegetable clamp: pile root vegetables on straw, cover with 20 to 30 cm of straw, then 15 cm of soil, with a straw-filled vent at the top.",
+            "Zeer (pot-in-pot) cooler for summer: put a clay pot inside a bigger clay pot, fill the gap with wet sand, cover with a wet cloth. Evaporation keeps the inside 10 to 15°C cooler in dry weather. Good for medicines like insulin.",
+            "Spring house: a box set in a cold stream or spring keeps food and drinks cool all summer."
+          ]
+        },
+        {
+          "heading": "What keeps longest",
+          "list": [
+            "Potatoes, carrots, beets, turnips, cabbage, onions, squash and apples can last months.",
+            "Keep apples away from potatoes and carrots; the gas they release speeds spoiling."
+          ]
+        }
+      ],
+      "related": [
+        "food-cold-storage",
+        "diabetes-meds"
+      ],
+      "photoQuery": [
+        "root cellar",
+        "root cellar door hillside",
+        "potatoes stored cellar"
+      ]
+    },
+    {
+      "id": "charcoal-making",
+      "title": "Making charcoal",
+      "summary": "Charcoal burns hotter and cleaner than wood and is useful for water filters, forging, cooking and smoke-free indoor-chimney fires.",
+      "tags": [
+        "charcoal",
+        "retort",
+        "water filter",
+        "forge"
+      ],
+      "problems": [
+        "make charcoal",
+        "water filter"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Pack dry hardwood pieces tightly into a metal can or barrel with a small hole in the lid.",
+        "Seal the lid and put the can in a hot fire.",
+        "Smoke and flames will come from the hole as gases burn off. When they stop, remove the can and plug the hole.",
+        "Let it cool completely before opening (opening hot charcoal lets air in and it bursts into flame).",
+        "For water filters, crush charcoal into pea-sized pieces and rinse."
+      ],
+      "warnings": [
+        "Charcoal gives off carbon monoxide when burning. Never burn it indoors without a working chimney."
+      ],
+      "related": [
+        "filter-improvised",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "charcoal kiln",
+        "charcoal making pit",
+        "lump charcoal"
+      ]
+    },
+    {
+      "id": "cordage-making",
+      "title": "Making rope and cord from plants",
+      "summary": "Two-ply twisted cord from inner bark, nettle or grass is strong enough for snares, lashing and fishing line.",
+      "tags": [
+        "cordage",
+        "rope",
+        "string",
+        "twine",
+        "nettle",
+        "basswood",
+        "cedar bark",
+        "reverse wrap"
+      ],
+      "problems": [
+        "need rope",
+        "no string",
+        "make fishing line"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Gather fibres: inner bark of basswood, cedar, willow or dead fireweed and stinging nettle stalks (crush and peel the outer fibres), long grasses or cattail leaves.",
+        "Take a bundle and twist it until it kinks in the middle.",
+        "Hold the kink. Twist the top strand away from you, then lay it over the bottom strand toward you. Repeat, swapping strands (the 'reverse wrap').",
+        "Splice in new fibres before a strand runs out by overlapping them.",
+        "Two thin cords twisted together the same way make stronger rope."
+      ],
+      "related": [
+        "basswood",
+        "eastern-white-cedar",
+        "useful-knots",
+        "small-game-snares"
+      ],
+      "photoQuery": [
+        "natural fibre cordage twisted",
+        "bark cordage",
+        "hand made rope plant fibre"
+      ]
+    },
+    {
+      "id": "improvised-snowshoes",
+      "title": "Improvised snowshoes",
+      "summary": "Walking in deep snow without snowshoes exhausts you quickly. Spruce boughs or bent saplings make a pair in an hour.",
+      "tags": [
+        "snowshoes",
+        "deep snow",
+        "winter travel",
+        "boughs"
+      ],
+      "problems": [
+        "deep snow",
+        "walking in snow"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Bough snowshoes: cut two thick spruce or fir boughs about 1 m long. Tie the stem end up under your toe so the branches spread out behind and under you.",
+        "Frame snowshoes: bend a green willow or alder sapling into a teardrop about 1 m long and 30 cm wide; tie the ends together at the tail.",
+        "Lash 3 or 4 crosspieces across the frame and weave cord, rawhide or strips of cloth across to make a deck.",
+        "Tie your boot to the front crosspiece at the toe only, so your heel lifts as you walk."
+      ],
+      "related": [
+        "cordage-making",
+        "willow-tree"
+      ],
+      "photoQuery": [
+        "traditional snowshoes",
+        "wooden snowshoes",
+        "snowshoes"
+      ]
+    },
+    {
+      "id": "improvised-stretcher",
+      "title": "Improvised stretcher",
+      "summary": "Carry an injured person with two poles and jackets or a tarp.",
+      "tags": [
+        "stretcher",
+        "carry injured",
+        "evacuate",
+        "litter",
+        "travois"
+      ],
+      "problems": [
+        "carry injured person",
+        "can't walk"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Find two strong poles about 2 to 2.5 m long.",
+        "Jacket method: zip or button 2 to 3 jackets, turn the sleeves inside, and slide the poles through the sleeves.",
+        "Tarp or blanket method: lay the tarp flat, put one pole a third of the way in, fold the tarp over it, put the second pole on the fold, and fold the rest back over. The person's weight holds it closed.",
+        "Test with a healthy person first. Carry feet first, with 4 bearers if possible, switching often.",
+        "A travois (two poles crossed at one end and dragged) lets one person pull an injured person over snow or level ground."
+      ],
+      "related": [
+        "fractures-splinting",
+        "shock"
+      ],
+      "photoQuery": [
+        "improvised stretcher",
+        "stretcher carry rescue",
+        "rescue stretcher"
+      ]
+    },
+    {
+      "id": "growing-food-quickly",
+      "title": "Growing food quickly",
+      "summary": "Some crops are ready in weeks. Save seeds from each harvest.",
+      "tags": [
+        "garden",
+        "grow food",
+        "seeds",
+        "sprouts",
+        "potatoes",
+        "cold frame"
+      ],
+      "problems": [
+        "food running out",
+        "grow food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Fast crops",
+          "list": [
+            "Sprouts (lentils, beans, alfalfa, mustard): ready in 3 to 5 days indoors in a jar, any season. Rinse twice a day.",
+            "Radishes: 25 to 30 days.",
+            "Lettuce and spinach: 30 to 45 days for leaves.",
+            "Bush beans: 50 to 60 days; high protein.",
+            "Potatoes: about 90 days; plant pieces of sprouting store-bought potatoes with an 'eye'.",
+            "Kale and turnips: tolerate frost, good for northern and fall gardens."
+          ]
+        },
+        {
+          "heading": "Extend the season",
+          "list": [
+            "A cold frame (a box with an old window on top) lets you start plants 4 to 6 weeks earlier in spring.",
+            "Plant against a south-facing wall for warmth.",
+            "Cover plants with sheets on frosty nights."
+          ]
+        }
+      ],
+      "related": [
+        "cold-storage-root-cellar"
+      ],
+      "photoQuery": [
+        "vegetable garden raised beds",
+        "backyard vegetable garden",
+        "lettuce radish garden"
+      ]
+    },
+    {
+      "id": "emergency-childbirth",
+      "title": "Emergency childbirth",
+      "summary": "Most births go well on their own. Keep the mother comfortable, support the baby, keep it warm, and don't pull.",
+      "tags": [
+        "childbirth",
+        "birth",
+        "labour",
+        "delivery",
+        "baby",
+        "pregnancy"
+      ],
+      "problems": [
+        "baby coming",
+        "labour",
+        "giving birth"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Wash your hands well. Lay down clean sheets or towels, and have more ready for the baby.",
+        "Let the mother choose a comfortable position. Encourage her to push only with contractions when she feels the urge.",
+        "As the head comes out, support it gently. Don't pull. If the cord is around the neck, gently loop it over the head.",
+        "The shoulders usually follow with the next push: guide the baby gently down, then up. Babies are slippery; hold securely.",
+        "Dry the baby right away and place it skin-to-skin on the mother's chest, covered with a blanket, including the head. Rubbing the back usually starts crying and breathing.",
+        "If the baby doesn't breathe within a minute of drying and rubbing, give gentle rescue breaths covering the nose and mouth.",
+        "No need to cut the cord quickly. Wait at least a few minutes. If you cut it, tie it tightly with clean string in two places about 10 cm and 15 cm from the baby, and cut between with a boiled blade.",
+        "The placenta usually comes out within 30 minutes. Don't pull on the cord. Breastfeeding and rubbing the lower belly firmly help the womb contract and reduce bleeding."
+      ],
+      "warnings": [
+        "Heavy bleeding after birth (soaking more than a pad or towel in 15 minutes) is life-threatening: firmly massage the lower belly, breastfeed, keep her warm and lying down with legs raised, and get help.",
+        "Get help urgently for: the baby's bottom or feet coming first, the cord coming out before the baby, very early labour, fever, or seizures."
+      ],
+      "related": [
+        "shock",
+        "cpr",
+        "emergency-numbers-canada"
+      ],
+      "photoQuery": [
+        "newborn baby wrapped",
+        "newborn baby skin to skin",
+        "newborn baby"
+      ]
+    },
+    {
+      "id": "handling-a-death",
+      "title": "When someone dies and help isn't coming",
+      "summary": "Caring for the body respectfully and safely protects the living from disease and distress.",
+      "tags": [
+        "death",
+        "body",
+        "burial",
+        "grief",
+        "deceased"
+      ],
+      "problems": [
+        "someone died",
+        "what to do with a body"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Check for signs of life carefully: no breathing, no pulse for a full minute, pupils fixed. In cold-water and cold-weather cases, warm the person before deciding.",
+        "Record the person's name, the date, time and place, and the cause if known. Keep their ID and belongings for family and authorities.",
+        "Wear gloves if available. Close the eyes and mouth, straighten the limbs before stiffening (within a few hours), and wrap the body in a sheet or tarp.",
+        "Keep the body in the coolest place available, away from living areas, water sources and animals.",
+        "If burial is necessary, choose a spot at least 30 m from any water source and well, and dig at least 1 m deep. Mark the grave clearly and record its location so the person can be found by family later.",
+        "Allow people to grieve and say goodbye. Keeping routines and looking after each other helps survivors."
+      ],
+      "warnings": [
+        "Bodies of people who died from injuries are not usually an infection risk, but people who died of infectious disease (cholera, severe diarrhea, some fevers) can be. Wash hands thoroughly and keep away from water."
+      ],
+      "related": [
+        "antidepressants-mental-health",
+        "latrine-sanitation"
+      ],
+      "photoQuery": [
+        "memorial candles flowers",
+        "grave cross flowers",
+        "cemetery"
+      ]
+    }
+  ]
+}

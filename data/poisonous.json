@@ -1,0 +1,560 @@
+{
+  "category": "poisonous",
+  "entries": [
+    {
+      "id": "plant-poisoning",
+      "title": "Someone ate a poisonous plant or mushroom",
+      "summary": "Act fast. Keep a sample of what was eaten and get any medical help you can.",
+      "tags": [
+        "poisoning",
+        "ate plant",
+        "ate mushroom",
+        "toxic",
+        "vomiting"
+      ],
+      "problems": [
+        "ate something poisonous",
+        "poisoned",
+        "seizure after eating plant",
+        "sick after eating wild food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Remove any remaining plant from the mouth. Rinse the mouth.",
+        "Keep a sample of the plant or mushroom (and any vomit) to help identify it.",
+        "Do not make the person vomit unless a medical professional tells you to.",
+        "If they are unconscious but breathing, place them in the recovery position. If not breathing, start CPR.",
+        "During seizures (water hemlock), move hard objects away and do not hold them down or put anything in their mouth.",
+        "If any phone or radio works, call 911 or your Poison Centre (1-844-POISON-X, which is 1-844-764-7669, in most provinces)."
+      ],
+      "warnings": [
+        "Deadly mushroom poisoning often feels better after a day or so, then destroys the liver. Anyone who ate an unknown mushroom and got sick needs a hospital, even if they recover."
+      ],
+      "related": [
+        "recovery-position",
+        "cpr",
+        "water-hemlock",
+        "deadly-mushrooms"
+      ],
+      "photoQuery": [
+        "poisonous plants",
+        "poisonous berries",
+        "toxic plants"
+      ]
+    },
+    {
+      "id": "water-hemlock",
+      "title": "Water hemlock: Canada's deadliest plant",
+      "summary": "A piece of root the size of a thumb can kill an adult within hours. Grows in wet places across Canada.",
+      "tags": [
+        "water hemlock",
+        "cicuta",
+        "deadly",
+        "carrot family",
+        "wetland",
+        "white flowers"
+      ],
+      "problems": [
+        "is this plant safe",
+        "white umbrella flowers",
+        "wild carrot"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "critical",
+      "plant": {
+        "latin": "Cicuta maculata, C. douglasii, C. virosa",
+        "identify": [
+          "Grows in wet areas: ditches, marshes, stream banks, wet meadows. 1 to 2 m tall.",
+          "Umbrella-shaped clusters (umbels) of tiny white flowers.",
+          "Smooth, hollow stems, often streaked or blotched with purple, no hairs.",
+          "Leaves divided 2 to 3 times into narrow toothed leaflets. KEY: leaf veins run to the notches between teeth, not to the tips.",
+          "Base of the stem and root cut open lengthwise shows hollow chambers separated by walls and oozes yellowish oily liquid with a carrot smell."
+        ],
+        "habitat": "Wet places across Canada.",
+        "when": "Most dangerous in spring when roots are full and plants resemble edible shoots"
+      },
+      "warnings": [
+        "Causes violent seizures, usually within an hour. Often fatal.",
+        "Do not touch your mouth after handling it. Wash hands well.",
+        "Looks like wild carrot (Queen Anne's lace), cow parsnip, water parsnip, angelica and wild parsley. Unless you are an expert, do not eat any carrot-family plant."
+      ],
+      "related": [
+        "poison-hemlock",
+        "plant-poisoning",
+        "foraging-rules",
+        "giant-hogweed"
+      ]
+    },
+    {
+      "id": "poison-hemlock",
+      "title": "Poison hemlock",
+      "summary": "Deadly carrot-family plant that looks like wild carrot. Purple-spotted, hairless stem and a mousy smell.",
+      "tags": [
+        "poison hemlock",
+        "conium",
+        "deadly",
+        "carrot family",
+        "white flowers"
+      ],
+      "problems": [
+        "is this plant safe",
+        "white umbrella flowers",
+        "wild carrot"
+      ],
+      "regions": [
+        "pacific",
+        "great-lakes",
+        "atlantic",
+        "prairies",
+        "mountains"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "critical",
+      "plant": {
+        "latin": "Conium maculatum",
+        "identify": [
+          "Tall (up to 3 m), with fern-like, finely divided leaves (like carrot or parsley).",
+          "Smooth, hairless, hollow stems with purple or reddish blotches.",
+          "Unpleasant musty, 'mousy' smell when crushed.",
+          "Umbrella clusters of small white flowers."
+        ],
+        "habitat": "Roadsides, ditches, field edges, waste ground.",
+        "when": "Spring to fall"
+      },
+      "warnings": [
+        "All parts are deadly; causes paralysis and stops breathing.",
+        "Wild carrot (Queen Anne's lace) has a HAIRY stem and smells like carrot. 'The Queen has hairy legs.' Still, do not risk it unless you are sure."
+      ],
+      "related": [
+        "water-hemlock",
+        "plant-poisoning",
+        "foraging-rules"
+      ]
+    },
+    {
+      "id": "death-camas",
+      "title": "Death camas",
+      "summary": "Grass-like leaves and a bulb like a wild onion, but with no onion smell. Deadly.",
+      "tags": [
+        "death camas",
+        "toxicoscordion",
+        "zigadenus",
+        "bulb",
+        "onion lookalike",
+        "deadly"
+      ],
+      "problems": [
+        "is this plant safe",
+        "wild onion"
+      ],
+      "regions": [
+        "prairies",
+        "mountains",
+        "pacific",
+        "boreal"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "critical",
+      "plant": {
+        "latin": "Toxicoscordion (Zigadenus) venenosum, T. elegans, T. gramineum",
+        "identify": [
+          "Grass-like leaves with a V-shaped fold, from an onion-like bulb.",
+          "Cluster of small cream-white or greenish six-petalled flowers along a stalk.",
+          "NO onion smell."
+        ],
+        "habitat": "Grasslands, meadows, open slopes, especially in the West.",
+        "when": "Spring and early summer"
+      },
+      "warnings": [
+        "Only eat wild onions and camas that smell strongly of onion (wild onion) or have been identified in flower as blue camas. When in doubt, do not eat bulbs."
+      ],
+      "related": [
+        "wild-leek",
+        "plant-poisoning"
+      ]
+    },
+    {
+      "id": "baneberry",
+      "title": "Baneberry",
+      "summary": "Shiny red or white berries in forests across Canada. Very poisonous; a few berries can seriously harm a child.",
+      "tags": [
+        "baneberry",
+        "actaea",
+        "red berries",
+        "white berries",
+        "doll's eyes",
+        "poisonous berries"
+      ],
+      "problems": [
+        "is this berry safe",
+        "red berries",
+        "white berries"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer",
+        "fall"
+      ],
+      "priority": "critical",
+      "plant": {
+        "latin": "Actaea rubra",
+        "identify": [
+          "Leafy upright plant 30 to 90 cm tall in shady forests.",
+          "Large leaves divided into many toothed leaflets.",
+          "Cluster of shiny round red (or white) berries, each with a small dark dot, on a stalk.",
+          "White berries on thick red stalks are called 'doll's eyes'."
+        ],
+        "habitat": "Moist, shady forests across Canada.",
+        "when": "Berries mid to late summer"
+      },
+      "warnings": [
+        "Causes burning mouth, vomiting, dizziness and heart problems. Teach children never to eat berries without checking with an adult."
+      ],
+      "related": [
+        "cranberry",
+        "foraging-rules"
+      ]
+    },
+    {
+      "id": "yew",
+      "title": "Yew",
+      "summary": "Evergreen with flat needles and red berry-like cones. Almost all of it is deadly, including the seed inside the red flesh.",
+      "tags": [
+        "yew",
+        "taxus",
+        "deadly",
+        "needle tea",
+        "red berry",
+        "evergreen"
+      ],
+      "problems": [
+        "is this tree safe",
+        "needle tea",
+        "red berry"
+      ],
+      "regions": [
+        "pacific",
+        "great-lakes",
+        "atlantic",
+        "boreal"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "plant": {
+        "latin": "Taxus brevifolia (Pacific yew), T. canadensis (Canada yew)",
+        "identify": [
+          "Flat, pointed needles, dark green on top and paler yellow-green underneath, in two flat rows.",
+          "No resin blisters, no strong piney smell when crushed.",
+          "Bright red fleshy cup with a dark seed visible in the open end.",
+          "Canada yew is a low sprawling shrub in eastern forests; Pacific yew a small tree. Also a very common ornamental hedge in towns."
+        ],
+        "habitat": "Forest understories; gardens and hedges in towns.",
+        "when": "Year round"
+      },
+      "warnings": [
+        "Needles, bark and seeds can stop the heart. Never make needle tea from a tree you cannot positively identify as spruce, pine or fir."
+      ],
+      "related": [
+        "spruce-tips",
+        "plant-poisoning"
+      ]
+    },
+    {
+      "id": "lily-of-the-valley",
+      "title": "Lily of the valley",
+      "summary": "Garden plant that escapes into woods. Leaves look like wild leek but contain a heart poison.",
+      "tags": [
+        "lily of the valley",
+        "convallaria",
+        "ramps lookalike",
+        "garden"
+      ],
+      "problems": [
+        "is this plant safe",
+        "wild leek"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "prairies",
+        "pacific"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "high",
+      "plant": {
+        "latin": "Convallaria majalis",
+        "identify": [
+          "Two to three broad leaves wrapped around each other at the base.",
+          "Small white fragrant bell-shaped flowers along one side of a stalk.",
+          "Red-orange berries later.",
+          "No onion smell."
+        ],
+        "habitat": "Gardens, shady spots, escaped into woods near towns.",
+        "when": "Spring"
+      },
+      "related": [
+        "wild-leek"
+      ]
+    },
+    {
+      "id": "false-hellebore",
+      "title": "False hellebore",
+      "summary": "Large pleated leaves in wet meadows and woods. Highly toxic; mistaken for wild leek and other spring greens.",
+      "tags": [
+        "false hellebore",
+        "veratrum",
+        "corn lily",
+        "toxic"
+      ],
+      "problems": [
+        "is this plant safe",
+        "wild leek"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "great-lakes",
+        "atlantic",
+        "boreal"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "high",
+      "plant": {
+        "latin": "Veratrum viride",
+        "identify": [
+          "Large oval leaves with strong parallel veins and deep pleats, spiralling up a thick stalk.",
+          "Grows up to 2 m tall with greenish flowers on branched spikes.",
+          "No onion smell."
+        ],
+        "habitat": "Wet meadows, swamps, moist woods, avalanche slopes.",
+        "when": "Spring"
+      },
+      "warnings": [
+        "Causes vomiting, slow heart rate and dangerously low blood pressure."
+      ],
+      "related": [
+        "wild-leek"
+      ]
+    },
+    {
+      "id": "blue-flag-iris",
+      "title": "Blue flag iris",
+      "summary": "Wetland plant with flat sword-like leaves easily confused with young cattail. Poisonous.",
+      "tags": [
+        "iris",
+        "blue flag",
+        "cattail lookalike",
+        "wetland"
+      ],
+      "problems": [
+        "is this plant safe",
+        "cattail"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "boreal",
+        "prairies"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "high",
+      "plant": {
+        "latin": "Iris versicolor",
+        "identify": [
+          "Flat sword leaves arranged in a fan (like an open hand of cards), joined edge to edge.",
+          "Large purple-blue flowers in early summer.",
+          "No cattail seed head; no round spongy leaf base."
+        ],
+        "habitat": "Marshes, wet meadows, shorelines.",
+        "when": "Spring to summer"
+      },
+      "related": [
+        "cattail"
+      ]
+    },
+    {
+      "id": "poison-ivy",
+      "title": "Poison ivy",
+      "summary": "'Leaves of three, let it be.' The oil causes an itchy blistering rash that can last weeks.",
+      "tags": [
+        "poison ivy",
+        "rash",
+        "leaves of three",
+        "itch",
+        "urushiol"
+      ],
+      "problems": [
+        "rash",
+        "itchy blisters",
+        "touched poison ivy"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "prairies",
+        "boreal",
+        "mountains",
+        "pacific"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "plant": {
+        "latin": "Toxicodendron radicans, T. rydbergii",
+        "identify": [
+          "Leaves of three leaflets; the middle one has a longer stalk.",
+          "Leaflet edges smooth or with a few large irregular teeth. Often glossy. Red in fall.",
+          "Grows as a low ground cover, shrub or climbing hairy vine.",
+          "Clusters of whitish berries."
+        ],
+        "habitat": "Forest edges, trails, sand dunes, riverbanks.",
+        "when": "Spring to fall (oil remains on dead stems in winter)"
+      },
+      "steps": [
+        "Wash skin with soap and cold water within 30 minutes of contact.",
+        "Wash clothing, tools and pets that touched it.",
+        "Cool compresses and jewelweed juice soothe the rash. Do not scratch."
+      ],
+      "warnings": [
+        "Never burn poison ivy. Smoke carries the oil into the lungs and can be very dangerous."
+      ],
+      "related": [
+        "jewelweed"
+      ]
+    },
+    {
+      "id": "giant-hogweed",
+      "title": "Giant hogweed and wild parsnip",
+      "summary": "Sap plus sunlight causes severe burns and blisters. Avoid touching these huge carrot-family plants.",
+      "tags": [
+        "giant hogweed",
+        "wild parsnip",
+        "cow parsnip",
+        "burn",
+        "sap",
+        "blister"
+      ],
+      "problems": [
+        "burn from plant",
+        "blisters after touching plant",
+        "rash in sun"
+      ],
+      "regions": [
+        "great-lakes",
+        "atlantic",
+        "pacific",
+        "prairies"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "high",
+      "plant": {
+        "latin": "Heracleum mantegazzianum, Pastinaca sativa",
+        "identify": [
+          "Giant hogweed: 2 to 5 m tall, umbrella-shaped white flower heads up to 1 m across, huge jagged leaves, purple-blotched hairy stems.",
+          "Wild parsnip: 1 to 1.5 m, flat-topped clusters of yellow flowers, grooved stem, found along roadsides."
+        ],
+        "habitat": "Roadsides, ditches, stream banks, abandoned lots.",
+        "when": "Spring to summer"
+      },
+      "steps": [
+        "If sap gets on skin, wash immediately with soap and water and keep the area out of the sun for 48 hours.",
+        "If sap gets in eyes, rinse with water and protect from light."
+      ],
+      "related": [
+        "water-hemlock",
+        "burns"
+      ]
+    },
+    {
+      "id": "deadly-mushrooms",
+      "title": "Deadly mushrooms",
+      "summary": "Amanitas such as the death cap and destroying angel cause most mushroom deaths. Do not eat wild mushrooms unless an expert confirms them.",
+      "tags": [
+        "mushroom",
+        "fungi",
+        "amanita",
+        "death cap",
+        "destroying angel",
+        "poison"
+      ],
+      "problems": [
+        "is this mushroom safe",
+        "ate mushroom"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer",
+        "fall"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "Amanita warning signs",
+          "list": [
+            "White gills underneath the cap.",
+            "A ring (skirt) on the stem.",
+            "A cup-like sac (volva) at the base of the stem, often hidden underground. Dig up the whole mushroom to see it.",
+            "Destroying angels are all white and look clean and edible."
+          ]
+        },
+        {
+          "heading": "Why mushrooms are different",
+          "text": "Many deadly mushrooms taste good and have no smell. There are no reliable 'rules' like silver spoons or peeling. Mushrooms also provide very few calories, so the survival benefit is not worth the risk."
+        }
+      ],
+      "warnings": [
+        "Death cap is now established in BC and spreading. Symptoms start 6 to 24 hours after eating, seem to improve, then cause liver failure."
+      ],
+      "related": [
+        "plant-poisoning",
+        "foraging-rules"
+      ],
+      "photoQuery": [
+        "Amanita phalloides",
+        "Amanita virosa",
+        "death cap"
+      ]
+    }
+  ]
+}
