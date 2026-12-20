@@ -271,7 +271,8 @@
       ],
       "related": [
         "filter-improvised",
-        "carbon-monoxide"
+        "carbon-monoxide",
+        "fuel-substitutes"
       ],
       "photoQuery": [
         "charcoal kiln",
@@ -447,7 +448,9 @@
         }
       ],
       "related": [
-        "cold-storage-root-cellar"
+        "cold-storage-root-cellar",
+        "garden-start-here",
+        "garden-best-crops"
       ],
       "photoQuery": [
         "vegetable garden raised beds",

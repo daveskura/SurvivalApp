@@ -100,7 +100,7 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 ## Content status
 
-231 topics in 23 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
+251 topics in 27 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
 **Nothing has been reviewed by a doctor, pharmacist, botanist or wilderness instructor yet.** That review is essential before a public release, especially for Medications, First aid and the plant pages.
 
 ## Path to a phone app

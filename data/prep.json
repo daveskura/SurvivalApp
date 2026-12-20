@@ -1,0 +1,511 @@
+{
+  "category": "prep",
+  "entries": [
+    {
+      "id": "prep-priorities",
+      "title": "Preparing: what matters most",
+      "priority": "critical",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "Prepare in the order things can hurt you. Warmth and shelter, water and medicines come long before food.",
+      "tags": [
+        "prepare",
+        "preparedness",
+        "priorities",
+        "rule of three",
+        "what to pack",
+        "prepping"
+      ],
+      "problems": [
+        "prepare",
+        "what should I pack",
+        "getting ready",
+        "where do I start"
+      ],
+      "sections": [
+        {
+          "heading": "The rule of threes",
+          "text": "A rough guide to how long a person lasts without each thing. It tells you what to sort out first.",
+          "list": [
+            "3 minutes without air (or with severe bleeding).",
+            "3 hours exposed to bitter cold, wind or wet without shelter.",
+            "3 days without water.",
+            "3 weeks without food."
+          ]
+        },
+        {
+          "heading": "So prepare in this order",
+          "list": [
+            "1. Information and contact: a charged phone, a battery radio, a written list of numbers.",
+            "2. Warmth: clothing for the worst weather you could face, a way to heat one room or a vehicle.",
+            "3. Medicines: anything you or your family can't safely go without (see Medications).",
+            "4. Water: stored water and a way to make more safe.",
+            "5. Light and fire: flashlights, lighters, matches.",
+            "6. First aid.",
+            "7. Food that needs no fridge.",
+            "8. Cash, ID and copies of papers.",
+            "9. Tools and everything else."
+          ]
+        },
+        {
+          "heading": "Build up in layers",
+          "text": "Start with what you'd grab in seconds, then a 10-item list, a backpack, a car load, and finally a truck load. Each layer below builds on the one before."
+        }
+      ],
+      "related": [
+        "prep-one-thing",
+        "prep-ten-things",
+        "prep-go-bag",
+        "prep-car-load",
+        "prep-truck-load",
+        "prep-home-supplies",
+        "home-emergency-kit",
+        "survival-priorities"
+      ],
+      "photoQuery": [
+        "emergency preparedness kit",
+        "survival kit"
+      ]
+    },
+    {
+      "id": "prep-one-thing",
+      "title": "If you can grab only one thing",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "Most of the time: your charged phone, in the pocket of a warm coat you are wearing. If you live somewhere remote, add a lighter in that pocket.",
+      "tags": [
+        "one thing",
+        "grab",
+        "evacuate",
+        "leave now",
+        "fire",
+        "prepare"
+      ],
+      "problems": [
+        "leave immediately",
+        "no time",
+        "evacuation",
+        "what to grab"
+      ],
+      "sections": [
+        {
+          "heading": "Why the phone",
+          "text": "It calls 911 (usually even with no phone plan), gets emergency alerts, shows maps offline, works as a flashlight, and holds photos of your ID and documents. It only helps while charged, so keep a habit of charging it."
+        },
+        {
+          "heading": "Why the coat counts",
+          "text": "Wearing it doesn't use your hand. In a Canadian winter, the clothes on your back decide whether a night outside is uncomfortable or deadly. Leave in boots, hat and coat, not slippers."
+        },
+        {
+          "heading": "If you are prepared",
+          "text": "The best single thing to grab is a packed go-bag kept by the door. Then it really is one thing."
+        },
+        {
+          "heading": "Other situations",
+          "list": [
+            "Wilderness, lost or stranded: a lighter or matches. Fire gives warmth, safe water, signals and morale.",
+            "Someone needs a daily medicine to stay alive (insulin, heart or seizure medicine): that medicine comes first.",
+            "Family with a baby: the baby, dressed warmly. Everything else can be found or borrowed."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never go back into a burning building for anything."
+      ],
+      "related": [
+        "prep-priorities",
+        "prep-ten-things",
+        "prep-go-bag",
+        "house-fire",
+        "phone-battery"
+      ],
+      "photoQuery": [
+        "smartphone in coat pocket",
+        "person holding smartphone winter"
+      ]
+    },
+    {
+      "id": "prep-ten-things",
+      "title": "If you can grab 10 things",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "Ten items, in order, that cover most emergencies in Canada. Keep them together and you have the start of a go-bag.",
+      "tags": [
+        "10 things",
+        "ten items",
+        "grab list",
+        "evacuate",
+        "go bag",
+        "prepare"
+      ],
+      "problems": [
+        "evacuation",
+        "what to grab",
+        "leave in minutes"
+      ],
+      "steps": [
+        "Phone and charger cable, plus a charged power bank.",
+        "Medicines you need, and a written list of them with doses.",
+        "Warm layers: hat, mitts, dry socks, a warm jacket (wear what you can).",
+        "Water: at least one full 1 L bottle per person.",
+        "Wallet with ID, health card, bank cards and some cash in small bills.",
+        "Keys: house and car.",
+        "Flashlight or headlamp.",
+        "Lighter or waterproof matches.",
+        "Small first aid kit.",
+        "Emergency (space) blanket or a wool blanket."
+      ],
+      "sections": [
+        {
+          "heading": "Tips",
+          "list": [
+            "Write this list on the inside of a closet door so anyone in the house can grab the same things.",
+            "If you have pets, a leash and carrier replaces the blanket.",
+            "Glasses or contact lenses count as medicine if you can't see without them."
+          ]
+        }
+      ],
+      "related": [
+        "prep-one-thing",
+        "prep-go-bag",
+        "home-emergency-kit"
+      ],
+      "photoQuery": [
+        "emergency supplies flatlay",
+        "flashlight first aid kit water bottle"
+      ]
+    },
+    {
+      "id": "prep-go-bag",
+      "title": "Packing a backpack (go-bag)",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "A backpack ready by the door with what one person needs for 72 hours on their own. One per person, sized to what each can carry.",
+      "tags": [
+        "go bag",
+        "bug out bag",
+        "backpack",
+        "72 hours",
+        "evacuation kit",
+        "prepare"
+      ],
+      "problems": [
+        "evacuation",
+        "prepare",
+        "go bag"
+      ],
+      "sections": [
+        {
+          "heading": "Start with the 10 things",
+          "text": "Everything from the 10-item list goes in, then add the rest below."
+        },
+        {
+          "heading": "Water and food",
+          "list": [
+            "2 to 3 L of water and a filter or purification tablets.",
+            "Food for 3 days that needs no cooking: granola bars, nuts, peanut butter, dried fruit, crackers.",
+            "A metal cup or small pot for boiling water."
+          ]
+        },
+        {
+          "heading": "Shelter and warmth",
+          "list": [
+            "A full change of warm clothes in a waterproof bag, extra socks.",
+            "Rain jacket or poncho.",
+            "Tarp and 15 m of cord, or a small tent.",
+            "Sleeping bag or warm blanket (rated for the season)."
+          ]
+        },
+        {
+          "heading": "Tools and safety",
+          "list": [
+            "Knife or multi-tool, duct tape.",
+            "Whistle and a small mirror for signalling.",
+            "Battery or hand-crank radio.",
+            "Spare batteries.",
+            "N95 masks (smoke, dust).",
+            "Work gloves."
+          ]
+        },
+        {
+          "heading": "Hygiene",
+          "list": [
+            "Toilet paper, hand sanitizer, soap, toothbrush.",
+            "Menstrual products, diapers or wipes if needed.",
+            "Garbage bags (rain cover, ground sheet, waste)."
+          ]
+        },
+        {
+          "heading": "Papers",
+          "list": [
+            "Copies of ID, insurance, prescriptions and emergency contacts in a zip bag.",
+            "A paper map of your area with two ways out marked."
+          ]
+        },
+        {
+          "heading": "Keep it light",
+          "text": "Aim for no more than about a quarter of your body weight for an adult. Pack it, then walk around the block with it. Take out what you can't carry."
+        }
+      ],
+      "warnings": [
+        "Check the bag twice a year (for example, when the clocks change): replace water, food, batteries and medicines, and switch clothes for the season."
+      ],
+      "related": [
+        "prep-ten-things",
+        "prep-car-load",
+        "home-emergency-kit",
+        "family-emergency-plan"
+      ],
+      "photoQuery": [
+        "category:Bug-out bags",
+        "bug out bag",
+        "hiking backpack packed gear"
+      ]
+    },
+    {
+      "id": "prep-car-load",
+      "title": "Packing a car",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "With a car, you can bring enough to stay warm, fed and safe for a week or more. Pack the most important things last so they come out first.",
+      "tags": [
+        "car",
+        "evacuation",
+        "pack car",
+        "vehicle",
+        "leaving town",
+        "prepare"
+      ],
+      "problems": [
+        "evacuation by car",
+        "wildfire evacuation",
+        "leaving home"
+      ],
+      "sections": [
+        {
+          "heading": "First in, last out",
+          "text": "Everyone's go-bags go in last, inside the car where you can reach them. Water and warm clothes should never be buried under other things."
+        },
+        {
+          "heading": "Add to the go-bags",
+          "list": [
+            "Water: 4 L per person per day for at least 3 days, in jugs.",
+            "A cooler of food from the fridge, plus a box of canned and dry food and a can opener.",
+            "Camp stove with fuel, pot, plates, cutlery, dish soap.",
+            "Sleeping bags, pillows and blankets for everyone, and a tent.",
+            "Full car emergency kit: booster cables, shovel, tow strap, traction sand, ice scraper.",
+            "Jerry can of fuel (fuel stations may be closed or empty). Keep it upright, sealed and outside the passenger area if you can.",
+            "Larger first aid kit and a 2-week supply of every medicine.",
+            "Important papers, photos and computer backups, in one box.",
+            "Pet food, bowls, leash and carrier.",
+            "Phone chargers for the car's 12 V socket."
+          ]
+        },
+        {
+          "heading": "Before you leave",
+          "list": [
+            "Fill the tank whenever a warning is issued, not when the order comes.",
+            "Tell someone where you are going and which route.",
+            "Take the route officials give. In wildfires, the short way may be the dangerous one."
+          ]
+        }
+      ],
+      "related": [
+        "prep-go-bag",
+        "prep-truck-load",
+        "vehicle-emergency-kit",
+        "stuck-in-car-winter"
+      ],
+      "photoQuery": [
+        "car packed for camping trunk",
+        "car trunk loaded luggage",
+        "car packed evacuation"
+      ]
+    },
+    {
+      "id": "prep-truck-load",
+      "title": "Packing a whole truck",
+      "priority": "normal",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "A pickup or a trailer lets you set up a working camp or a cabin for weeks: heat, water, food, tools and a way to make power.",
+      "tags": [
+        "truck",
+        "trailer",
+        "long term",
+        "relocate",
+        "cabin",
+        "prepare"
+      ],
+      "problems": [
+        "leave for a long time",
+        "go to the cabin",
+        "move away from the city"
+      ],
+      "sections": [
+        {
+          "heading": "Everything from the car list, then add"
+        },
+        {
+          "heading": "Heat and shelter",
+          "list": [
+            "A wall tent or a large tent with a tarp, rope and stakes.",
+            "A small wood stove that fits the tent or cabin, with stovepipe (only in tents made for stoves).",
+            "Axe, bow saw or chainsaw with fuel, oil and a spare chain.",
+            "Extra sleeping bags rated to -20°C or colder, and foam pads (the ground steals heat)."
+          ]
+        },
+        {
+          "heading": "Water",
+          "list": [
+            "Several 20 L water jugs, a gravity water filter, and unscented bleach.",
+            "Buckets and a hose."
+          ]
+        },
+        {
+          "heading": "Food",
+          "list": [
+            "A month or more of dry staples: rice, oats, flour, dried beans and lentils, pasta, sugar, salt, oil, powdered milk, peanut butter, canned meat and fish.",
+            "Vegetable seeds and basic garden tools (see Growing food).",
+            "Fishing gear, and hunting gear if you are licensed and trained.",
+            "A large pot, frying pan (cast iron works on a fire), and a way to keep food from animals."
+          ]
+        },
+        {
+          "heading": "Power and light",
+          "list": [
+            "Solar panel, charge controller and a deep-cycle battery, or a portable power station.",
+            "A generator with fuel stored safely (outdoors only, never in a tent, cabin or garage).",
+            "Lanterns, headlamps and plenty of batteries."
+          ]
+        },
+        {
+          "heading": "Tools and repair",
+          "list": [
+            "Shovel, pick, hammer, nails, screws, a hand saw, pry bar.",
+            "Duct tape, zip ties, wire, rope, tarps, plastic sheeting.",
+            "Basic vehicle spares: tire repair kit, air compressor, oil, fuses."
+          ]
+        },
+        {
+          "heading": "Health and hygiene",
+          "list": [
+            "A full first aid kit and a book on first aid.",
+            "Months of any medicine you can get.",
+            "Soap, bleach, toilet paper, a camp toilet or bucket toilet supplies."
+          ]
+        },
+        {
+          "heading": "Pack smart",
+          "list": [
+            "Heavy items low and toward the front of the box; tie everything down.",
+            "Keep fuel cans in the open truck bed, upright and strapped, never in the cab.",
+            "Don't overload: check the truck's payload rating on the driver's door sticker."
+          ]
+        }
+      ],
+      "related": [
+        "prep-car-load",
+        "rural-first-week",
+        "garden-what-you-need",
+        "generator-safety"
+      ],
+      "photoQuery": [
+        "pickup truck loaded camping gear",
+        "truck bed loaded supplies",
+        "pickup truck camping"
+      ]
+    },
+    {
+      "id": "prep-home-supplies",
+      "title": "Supplies to keep at home for weeks",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "If you stay put during a long outage or shortage, these let a household manage for two weeks or more. Build it up a little each shopping trip.",
+      "tags": [
+        "stockpile",
+        "pantry",
+        "long outage",
+        "two weeks",
+        "shelter in place",
+        "prepare"
+      ],
+      "problems": [
+        "long power outage",
+        "shelter in place",
+        "stores empty"
+      ],
+      "sections": [
+        {
+          "heading": "Most important first",
+          "list": [
+            "Water: 4 L per person per day. Two weeks for two people is over 100 L, so add a rain barrel and a way to treat water.",
+            "Medicines: ask your pharmacist about keeping an extra supply on hand.",
+            "Heat: a safe backup heater for indoor use, or a wood stove and dry wood; extra blankets.",
+            "Food: canned and dry food you already eat, rotated so nothing expires.",
+            "Light: flashlights, headlamps, batteries; never rely only on candles.",
+            "Cooking: a camp stove or barbecue for outdoor use, and fuel.",
+            "Sanitation: garbage bags, a bucket toilet kit, bleach, soap.",
+            "Cash, a battery radio and a way to charge phones."
+          ]
+        },
+        {
+          "heading": "How to build it",
+          "list": [
+            "Each shop, buy one or two extra of what you already use.",
+            "Store food in a cool, dark place; put new items at the back, use old ones first.",
+            "Write the dates on water containers and replace stored tap water every 6 months."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never use a barbecue, camp stove, generator or outdoor heater indoors. Carbon monoxide kills."
+      ],
+      "related": [
+        "home-emergency-kit",
+        "power-outage-home",
+        "water-storage",
+        "carbon-monoxide",
+        "meds-stretching-supply"
+      ],
+      "photoQuery": [
+        "pantry shelves canned food",
+        "food storage pantry",
+        "canned food shelf"
+      ]
+    }
+  ]
+}

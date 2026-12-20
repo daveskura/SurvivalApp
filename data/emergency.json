@@ -169,7 +169,9 @@
         "phone-battery",
         "water-storage",
         "family-emergency-plan",
-        "vehicle-emergency-kit"
+        "vehicle-emergency-kit",
+        "prep-priorities",
+        "prep-go-bag"
       ],
       "photoQuery": [
         "emergency preparedness kit",
@@ -226,7 +228,8 @@
         "medical-equipment-outage",
         "downed-power-lines",
         "trapped-in-elevator",
-        "heat-illness"
+        "heat-illness",
+        "rural-heat"
       ],
       "photoQuery": [
         "power outage candle house",
@@ -600,7 +603,8 @@
         "stuck-in-car-winter",
         "car-stuck-snow",
         "home-emergency-kit",
-        "carbon-monoxide"
+        "carbon-monoxide",
+        "prep-car-load"
       ],
       "photoQuery": [
         "car emergency kit",

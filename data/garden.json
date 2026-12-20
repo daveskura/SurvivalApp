@@ -1,0 +1,343 @@
+{
+  "category": "garden",
+  "entries": [
+    {
+      "id": "garden-start-here",
+      "title": "Growing your own food: start here",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "summary": "A garden won't feed you next week, but it can feed you next season. Start before you need it, because learning takes a year or two.",
+      "tags": [
+        "garden",
+        "grow food",
+        "vegetables",
+        "self sufficient",
+        "food security",
+        "homestead"
+      ],
+      "problems": [
+        "food running out",
+        "grow food",
+        "long emergency",
+        "stores empty"
+      ],
+      "sections": [
+        {
+          "heading": "Be realistic",
+          "list": [
+            "Feeding one adult entirely from a garden takes a large area, a full season and skill. Most families use a garden to stretch stored food, not replace it.",
+            "Calories matter more than salad. Potatoes, beans, squash, corn and grains keep you alive; lettuce does not.",
+            "In most of Canada you get one main harvest. Plan to store food to get through winter."
+          ]
+        },
+        {
+          "heading": "First steps",
+          "list": [
+            "Find your frost dates (last frost in spring, first frost in fall). Seed packets count days from planting to harvest.",
+            "Choose the sunniest spot: vegetables need at least 6 to 8 hours of direct sun.",
+            "Start small, with what you like to eat, and expand each year.",
+            "Keep a notebook of what you planted, when, and how it did."
+          ]
+        }
+      ],
+      "related": [
+        "garden-what-you-need",
+        "garden-best-crops",
+        "garden-no-power",
+        "garden-seed-saving",
+        "growing-food-quickly",
+        "cold-storage-root-cellar"
+      ],
+      "photoQuery": [
+        "category:Vegetable gardens",
+        "vegetable garden",
+        "backyard vegetable garden"
+      ]
+    },
+    {
+      "id": "garden-what-you-need",
+      "title": "What you need to grow food",
+      "priority": "normal",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "summary": "Seeds, decent soil, water, sun and a few hand tools. None of it needs power.",
+      "tags": [
+        "garden tools",
+        "seeds",
+        "soil",
+        "compost",
+        "watering",
+        "garden supplies"
+      ],
+      "problems": [
+        "start a garden",
+        "what do I need for a garden"
+      ],
+      "sections": [
+        {
+          "heading": "Seeds",
+          "list": [
+            "Open-pollinated or heirloom seeds, so you can save your own seed (hybrid 'F1' seeds don't come back true).",
+            "Buy varieties bred for short seasons and cold, from Canadian seed companies.",
+            "Store seed cool, dark and dry in sealed jars; most keep 2 to 5 years (onion and parsnip only about 1)."
+          ]
+        },
+        {
+          "heading": "Hand tools",
+          "list": [
+            "Spade or digging fork, garden rake, hoe, hand trowel.",
+            "Wheelbarrow or a pair of buckets.",
+            "Watering can and a hose, or buckets.",
+            "Twine, stakes and a knife for staking and harvesting."
+          ]
+        },
+        {
+          "heading": "Soil and fertility",
+          "list": [
+            "Compost: kitchen scraps (not meat or fat), leaves, grass, garden waste. It feeds the soil for free.",
+            "Well-aged animal manure (chicken, horse, cow), never fresh on growing crops.",
+            "Wood ash in small amounts adds potassium and sweetens acid soil; don't use it on potatoes or blueberries.",
+            "Mulch (straw, leaves, grass clippings) keeps soil moist and smothers weeds."
+          ]
+        },
+        {
+          "heading": "Water",
+          "list": [
+            "Most gardens need about 2.5 cm (1 inch) of water a week, from rain or watering.",
+            "Rain barrels under downspouts collect a lot of water from a roof.",
+            "Water the soil at the base of plants in the morning, not the leaves."
+          ]
+        }
+      ],
+      "related": [
+        "garden-start-here",
+        "garden-seed-saving",
+        "rain-collection"
+      ],
+      "photoQuery": [
+        "category:Spades",
+        "garden tools",
+        "spade hoe rake"
+      ]
+    },
+    {
+      "id": "garden-best-crops",
+      "title": "What to plant in Canada",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "summary": "Choose crops that give the most food, store without power, and ripen in a short Canadian season.",
+      "tags": [
+        "what to plant",
+        "crops",
+        "potatoes",
+        "beans",
+        "squash",
+        "short season",
+        "vegetables"
+      ],
+      "problems": [
+        "what to plant",
+        "best crops",
+        "grow calories"
+      ],
+      "sections": [
+        {
+          "heading": "The survival staples",
+          "list": [
+            "Potatoes: the most food from the least space in most of Canada. Store for months in a cool, dark place.",
+            "Dry beans: protein that keeps for years once dried. Let pods dry on the plant.",
+            "Winter squash and pumpkins: store 3 to 6 months at room temperature.",
+            "Corn (flint or dent types for flour): needs a longer, warmer summer; best in the south.",
+            "Root crops: carrots, beets, turnips, rutabaga and parsnips store well in a cool cellar.",
+            "Cabbage and kale: hardy, tolerate frost; kale keeps producing into early winter.",
+            "Onions and garlic: plant garlic in fall for a summer harvest; both store for months."
+          ]
+        },
+        {
+          "heading": "Fast and easy",
+          "list": [
+            "Radishes, lettuce, spinach and peas for quick early food (see Growing food quickly).",
+            "Zucchini: very productive, but doesn't store."
+          ]
+        },
+        {
+          "heading": "Short-season tips",
+          "list": [
+            "Pick 'early' varieties with fewer days to maturity.",
+            "Start tomatoes, peppers and squash indoors on a sunny windowsill 4 to 8 weeks before last frost.",
+            "In the far North, focus on potatoes, turnips, kale, peas and greens, ideally under cover."
+          ]
+        },
+        {
+          "heading": "Perennials: plant once",
+          "list": [
+            "Rhubarb, asparagus, raspberries, strawberries, haskap, saskatoons and apple trees bred for cold come back every year."
+          ]
+        }
+      ],
+      "related": [
+        "garden-start-here",
+        "garden-no-power",
+        "cold-storage-root-cellar",
+        "growing-food-quickly"
+      ],
+      "photoQuery": [
+        "potato harvest",
+        "harvested winter squash",
+        "dry beans harvest"
+      ]
+    },
+    {
+      "id": "garden-no-power",
+      "title": "Gardening with no power for a long time",
+      "priority": "normal",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "summary": "Methods that need no electricity or fuel: rain water, mulch, the sun, compost heat and storing the harvest.",
+      "tags": [
+        "no power garden",
+        "off grid garden",
+        "cold frame",
+        "hotbed",
+        "three sisters",
+        "no dig",
+        "rain barrel"
+      ],
+      "problems": [
+        "garden without power",
+        "long term no electricity",
+        "grow food off grid"
+      ],
+      "sections": [
+        {
+          "heading": "Water without pumps",
+          "list": [
+            "Rain barrels and tanks under every downspout; raise them on blocks so water flows by gravity.",
+            "Deep mulch cuts watering by half or more.",
+            "Plant in slightly sunken beds in dry Prairie areas to catch rain."
+          ]
+        },
+        {
+          "heading": "Less digging",
+          "list": [
+            "No-dig beds: lay cardboard over grass, pile compost and mulch on top, plant into it.",
+            "Three sisters: corn, beans and squash together. Beans climb the corn and feed the soil, squash shades out weeds."
+          ]
+        },
+        {
+          "heading": "Longer season without heat",
+          "list": [
+            "Cold frame: a bottomless box with an old window on top. Starts spring 4 to 6 weeks early.",
+            "Hotbed: a cold frame over a 45 cm layer of fresh manure and straw. The rotting manure heats the bed for weeks.",
+            "Row covers or old sheets on frosty nights.",
+            "A small greenhouse or a plastic tunnel over hoops."
+          ]
+        },
+        {
+          "heading": "Keeping the harvest",
+          "list": [
+            "Root cellar or buried storage for roots, cabbage and apples.",
+            "Dry beans, corn, herbs and berries.",
+            "Save your own seed for next year."
+          ]
+        }
+      ],
+      "related": [
+        "garden-best-crops",
+        "garden-seed-saving",
+        "cold-storage-root-cellar",
+        "food-drying",
+        "rain-collection"
+      ],
+      "photoQuery": [
+        "category:Cold frames",
+        "cold frame garden",
+        "rain barrel garden"
+      ]
+    },
+    {
+      "id": "garden-seed-saving",
+      "title": "Saving seeds for next year",
+      "priority": "normal",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer",
+        "fall"
+      ],
+      "summary": "Saving seed means you never need to buy it again. Start with the easiest crops.",
+      "tags": [
+        "seed saving",
+        "seeds",
+        "heirloom",
+        "open pollinated",
+        "self sufficient"
+      ],
+      "problems": [
+        "no seeds",
+        "save seeds"
+      ],
+      "sections": [
+        {
+          "heading": "Easiest first",
+          "list": [
+            "Beans and peas: let pods dry brown on the plant, shell, dry another week.",
+            "Tomatoes: scoop seeds into a jar with a little water, let ferment 2 to 3 days, rinse, dry on a plate.",
+            "Lettuce: let a plant flower; shake the fluffy seed heads into a bag.",
+            "Potatoes and garlic: keep some of the best tubers or bulbs to replant."
+          ]
+        },
+        {
+          "heading": "Trickier",
+          "list": [
+            "Squash and corn cross with other varieties nearby; grow one variety, or keep plants well apart.",
+            "Carrots, beets and cabbage only make seed in their second year; store a few roots over winter and replant in spring."
+          ]
+        },
+        {
+          "heading": "Store well",
+          "list": [
+            "Dry seeds completely (a dry seed snaps rather than bends).",
+            "Label each envelope with crop, variety and year.",
+            "Keep in a sealed jar in a cool, dark place."
+          ]
+        }
+      ],
+      "related": [
+        "garden-what-you-need",
+        "garden-best-crops"
+      ],
+      "photoQuery": [
+        "seed saving",
+        "dried bean seeds"
+      ]
+    }
+  ]
+}

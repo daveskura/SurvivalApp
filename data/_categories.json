@@ -176,6 +176,34 @@
       "icon": "🛠️",
       "order": 16,
       "description": "Practical things to build and make: stoves, toilets, soap, cold storage, rope, snowshoes, stretchers, gardens, and more."
+    },
+    {
+      "id": "prep",
+      "name": "Preparation",
+      "icon": "🎒",
+      "order": 1.5,
+      "description": "What to have ready, most important first: the one thing to grab, 10 things, a backpack, a car and a truck load."
+    },
+    {
+      "id": "garden",
+      "name": "Growing food",
+      "icon": "🥕",
+      "order": 15.5,
+      "description": "Growing food without power: what you need, what to plant in Canada, saving seed and gardening for the long haul."
+    },
+    {
+      "id": "rural",
+      "name": "Rural, no power or gas",
+      "icon": "🏡",
+      "order": 16.5,
+      "description": "Living far from town with no electricity or gas: heat, water, food, light and cooking."
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "icon": "⛽",
+      "order": 17.5,
+      "description": "Storing gasoline safely, why you can't make it, and realistic substitutes for heat, light and engines."
     }
   ],
   "regions": [

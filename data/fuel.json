@@ -1,0 +1,185 @@
+{
+  "category": "fuel",
+  "entries": [
+    {
+      "id": "fuel-gasoline",
+      "title": "Can you make gasoline? Storing it instead",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "You can't make gasoline at home: it takes an oil refinery. The practical answer is to store fuel safely and keep it fresh.",
+      "tags": [
+        "gasoline",
+        "gas",
+        "fuel",
+        "make fuel",
+        "fuel storage",
+        "stabilizer",
+        "jerry can"
+      ],
+      "problems": [
+        "no gas",
+        "fuel shortage",
+        "store gasoline",
+        "make fuel"
+      ],
+      "sections": [
+        {
+          "heading": "Why not",
+          "text": "Gasoline is refined from crude oil in large plants at high temperature and pressure. Home attempts are explosive and poisonous, and produce nothing an engine can use."
+        },
+        {
+          "heading": "Store it well",
+          "list": [
+            "Use approved fuel containers (CSA or ULC marked), filled no more than 95% to leave room to expand.",
+            "Store outside the house: a detached shed or garage, away from heat, sparks and pilot lights.",
+            "Add fuel stabilizer when you fill the can. Plain gasoline goes stale in 3 to 6 months; stabilized gas keeps about a year.",
+            "Date every can and rotate: use the oldest in your car or mower and refill.",
+            "Check your municipality's limit on how much you may store at home."
+          ]
+        },
+        {
+          "heading": "Moving fuel between tanks",
+          "list": [
+            "Use a hand siphon pump; never start a siphon with your mouth (swallowing gasoline can cause serious lung damage).",
+            "Do it outdoors, engine off, nobody smoking, and ground the container on the ground, not in a truck bed liner.",
+            "Many newer cars have anti-siphon screens; don't force them."
+          ]
+        }
+      ],
+      "warnings": [
+        "Gasoline vapour is heavier than air and can travel to a flame metres away. Never fill cans inside a vehicle or building.",
+        "If gasoline is swallowed, don't make the person vomit. Call Poison Control or 911."
+      ],
+      "related": [
+        "fuel-substitutes",
+        "generator-safety",
+        "prep-truck-load"
+      ],
+      "photoQuery": [
+        "category:Jerrycans",
+        "gasoline jerry can",
+        "fuel can"
+      ]
+    },
+    {
+      "id": "fuel-substitutes",
+      "title": "Substitute fuels when gas runs out",
+      "priority": "normal",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "There's no easy replacement for gasoline, but heat, light and cooking can run on wood, charcoal, propane and fats, and some diesel engines tolerate plant oils.",
+      "tags": [
+        "alternative fuel",
+        "biodiesel",
+        "vegetable oil",
+        "wood gas",
+        "ethanol",
+        "propane",
+        "fuel substitutes"
+      ],
+      "problems": [
+        "no gas",
+        "fuel shortage",
+        "alternative fuel"
+      ],
+      "sections": [
+        {
+          "heading": "For heat and cooking (the easy part)",
+          "list": [
+            "Firewood: the most available fuel in rural Canada.",
+            "Charcoal: burns hotter and cleaner than wood for cooking outdoors (see Making charcoal).",
+            "Propane: stores for years in a sound tank; use only appliances made for indoor use indoors.",
+            "Rocket stoves and haybox cookers stretch any fuel."
+          ]
+        },
+        {
+          "heading": "For engines (the hard part)",
+          "list": [
+            "Diesel engines: biodiesel blends sold at stations work in most. Some older diesels have been run on filtered vegetable oil, but it can damage modern engines and thickens badly in the cold. Treat it as a last resort.",
+            "Wood gas: during the Second World War, some vehicles ran on gas made by heating wood in a sealed burner. It works, but the equipment is large and complex, and the gas is mostly carbon monoxide, which is deadly. Not a quick emergency project.",
+            "Ethanol: making alcohol by distilling is illegal in Canada without a licence, and is a fire hazard. Most gasoline engines take only small blends."
+          ]
+        },
+        {
+          "heading": "Better plans",
+          "list": [
+            "Keep vehicles' tanks at least half full.",
+            "A bicycle, with a trailer, moves people and supplies with no fuel.",
+            "Solar panels and batteries cover lights, radios, phones and small tools."
+          ]
+        }
+      ],
+      "warnings": [
+        "Any fuel burned indoors without a proper chimney or vent can kill with carbon monoxide."
+      ],
+      "related": [
+        "fuel-gasoline",
+        "fuel-lamp-oil",
+        "charcoal-making",
+        "rocket-stove",
+        "diy-solar-panel-setup",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "category:Wood gas",
+        "wood gas car",
+        "propane tank"
+      ]
+    },
+    {
+      "id": "fuel-lamp-oil",
+      "title": "Light from fats and oils",
+      "priority": "normal",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "Cooking oil and rendered animal fat burn in a simple lamp or candle. Useful light when batteries and lamp fuel run out.",
+      "tags": [
+        "oil lamp",
+        "tallow",
+        "candle",
+        "lard",
+        "light",
+        "fat lamp"
+      ],
+      "problems": [
+        "no light",
+        "make candles",
+        "no batteries"
+      ],
+      "steps": [
+        "Pour vegetable oil (olive, canola) into a jar or tin to about 2 cm deep.",
+        "Make a wick from cotton string or a strip of cotton cloth, twisted.",
+        "Hold the wick up with a bent paperclip or wire so only the tip, about 5 mm, sticks above the oil.",
+        "Light the tip. A small flame is cleaner and lasts longer.",
+        "For candles: melt clean animal fat (tallow) or lard, pour into a tin around a wick, and let set."
+      ],
+      "warnings": [
+        "Use only cooking oils or fats. Never put gasoline, alcohol or other light fuels in an open lamp: they flare and explode.",
+        "Set lamps in a tin or on a plate, away from anything that can burn, and never leave them alone."
+      ],
+      "related": [
+        "diy-lighting",
+        "fuel-substitutes",
+        "rural-light-cooking"
+      ],
+      "photoQuery": [
+        "category:Oil lamps",
+        "olive oil lamp",
+        "homemade oil lamp"
+      ]
+    }
+  ]
+}
