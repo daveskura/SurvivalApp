@@ -13,7 +13,13 @@
         "crisis line",
         "988",
         "Kids Help Phone",
-        "211"
+        "211",
+        "coast guard",
+        "gas leak",
+        "fraud",
+        "radio",
+        "NAV CANADA",
+        "Service Canada"
       ],
       "problems": [
         "who do I call",
@@ -44,6 +50,58 @@
           ]
         },
         {
+          "heading": "More short numbers",
+          "list": [
+            "511: road conditions and traveller information in most provinces.",
+            "611: your phone company's repair line, for when your phone or internet service is down.",
+            "Text spam or scam messages to 7726 (it spells SPAM) to report them for free."
+          ]
+        },
+        {
+          "heading": "Government of Canada",
+          "list": [
+            "General questions about federal programs and services (1 800 O-Canada, also Service Canada): 1-800-622-6232, TTY 1-800-926-9105.",
+            "Canadian Anti-Fraud Centre, to report scams: 1-888-495-8501 (weekdays, 10 a.m. to 4:45 p.m. Eastern), or online any time at antifraudcentre.ca.",
+            "Canadian Centre for Cyber Security: 1-833-292-3788 (1-833-CYBER-88).",
+            "Veterans Affairs Canada Assistance Service (24/7 counselling): 1-800-268-7708.",
+            "Scammers often pretend to be the CRA, police or CSIS and ask for money or your SIN. Hang up and call the official number yourself."
+          ]
+        },
+        {
+          "heading": "Boats and aircraft",
+          "list": [
+            "Marine or air search and rescue: Joint Rescue Coordination Centre Trenton 1-800-267-7270, Halifax 1-800-565-1582, Victoria 1-800-567-5111. Your province's page lists the one for your area.",
+            "On the water: VHF radio channel 16, or *16 on a cell phone where available, reaches the Canadian Coast Guard.",
+            "Pilots: NAV CANADA flight information and weather briefings, 1-866-WXBRIEF (1-866-992-7433)."
+          ]
+        },
+        {
+          "heading": "Gas leaks",
+          "list": [
+            "If you smell rotten eggs, leave first. Don't flip switches, use a phone or light anything inside. Call 911 or your gas company from outside.",
+            "British Columbia (FortisBC): 1-800-663-9911. Pacific Northern Gas: 1-800-663-1173.",
+            "Alberta (ATCO): 1-800-511-3447.",
+            "Saskatchewan (SaskEnergy): 1-888-700-0427.",
+            "Manitoba (Manitoba Hydro): 1-888-624-9376.",
+            "Ontario (Enbridge Gas): 1-866-763-5427.",
+            "Quebec (Énergir): call 911, or 1-800-361-8003 where 911 isn't available.",
+            "Elsewhere, or with a different supplier: the emergency number is on your gas bill. Write it on your local numbers list."
+          ]
+        },
+        {
+          "heading": "News and alerts on the radio",
+          "list": [
+            "When power and internet are out, a battery or crank radio is how you'll hear official news. Alert Ready emergency alerts also play on radio, TV and cell phones.",
+            "CBC Radio One (Ici Première in French) carries emergency news across Canada. Its frequency is different in every area, so look yours up at cbc.ca/radio/frequency now and write it down.",
+            "Weatheradio Canada broadcasts Environment Canada weather warnings 24/7 on VHF 162.400 to 162.550 MHz. You need a weather-band radio to hear it.",
+            "Also note one or two local AM news stations. AM signals travel farther, especially at night."
+          ]
+        },
+        {
+          "heading": "Hospitals, pharmacies and groceries",
+          "text": "These are too local to list for the whole country. Fill them in on the \"My local numbers\" page, and write them on paper too."
+        },
+        {
           "heading": "Tips when calling",
           "list": [
             "Say where you are first: address and unit, nearest intersection, highway, direction and kilometre marker, or GPS coordinates from your phone. Don't assume a cell phone sends your exact location.",
@@ -51,7 +109,7 @@
             "Give a callback number, stay on the line and do what the dispatcher says. Don't hang up until they tell you to.",
             "If you call 911 by accident, stay on the line and explain, so they don't send police to check.",
             "Text messages often get through when calls fail. Some areas support Text with 9-1-1 for registered deaf, hard of hearing or speech-impaired people.",
-            "You can call 911 from a phone with no plan or SIM card; it will use any carrier's tower.",
+            "A cell phone with no plan can usually still reach 911 through any carrier's tower, but don't count on it. Keep an old charged phone in your kit only as a backup.",
             "Write these numbers on paper. Phones die."
           ]
         }
@@ -61,7 +119,105 @@
       ],
       "related": [
         "signaling-rescue",
-        "phone-battery"
+        "phone-battery",
+        "numbers-my-local"
+      ]
+    },
+    {
+      "id": "numbers-my-local",
+      "title": "My local numbers (fill in)",
+      "summary": "Hospitals, pharmacies, grocery delivery and utilities are different in every town. Write yours here and on paper before you need them.",
+      "tags": [
+        "phone numbers",
+        "local numbers",
+        "hospital",
+        "pharmacy",
+        "grocery delivery",
+        "fill in",
+        "fridge list"
+      ],
+      "problems": [
+        "who do I call",
+        "phone number",
+        "hospital number",
+        "pharmacy"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Copy this list onto paper or a card.",
+        "Fill in each line for where you live. Look numbers up on the official website or your bills, not from search ads.",
+        "Post one copy on the fridge, and keep one in your wallet, your car and your go-bag.",
+        "Check it once a year, for example when you change smoke alarm batteries."
+      ],
+      "sections": [
+        {
+          "heading": "Your home",
+          "list": [
+            "Home address and nearest intersection: ____",
+            "Family meeting place nearby: ____",
+            "Meeting place out of the area: ____",
+            "Out-of-town contact who relays news (long distance often works when local lines are jammed): ____",
+            "Neighbour who can help: ____"
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Nearest hospital emergency department: ____",
+            "Second-closest hospital: ____",
+            "Walk-in or urgent care clinic: ____",
+            "Family doctor: ____",
+            "Pharmacy, and whether it delivers: ____",
+            "A 24-hour pharmacy: ____",
+            "Vet or emergency animal hospital: ____"
+          ]
+        },
+        {
+          "heading": "Local services",
+          "list": [
+            "Police non-emergency: ____",
+            "Fire non-emergency: ____",
+            "City or town (311 or direct number): ____",
+            "Region or county emergency management: ____",
+            "Electricity outage line: ____",
+            "Gas leak line (on your gas bill): ____",
+            "Water and sewer emergency: ____",
+            "Local CBC Radio One frequency, and an AM news station: ____"
+          ]
+        },
+        {
+          "heading": "Food and supplies",
+          "list": [
+            "Grocery stores that deliver, and their phone numbers: ____",
+            "Nearest food bank: ____",
+            "Local community or emergency warming and cooling centres: ____",
+            "Hardware store: ____",
+            "Gas station with a backup generator, if you know one: ____"
+          ]
+        },
+        {
+          "heading": "Accounts and policies",
+          "list": [
+            "Home or tenant insurance company and policy number: ____",
+            "Car insurance and roadside assistance: ____",
+            "Bank phone line (from the back of your card): ____",
+            "Phone and internet company: ____"
+          ]
+        }
+      ],
+      "warnings": [
+        "Don't dial 911 to test whether your phone works."
+      ],
+      "related": [
+        "emergency-numbers-canada",
+        "home-emergency-kit",
+        "prep-priorities"
       ]
     },
     {
@@ -94,6 +250,7 @@
             "Poison centre: 604-682-5050 or 1-800-567-8911 (or 1-844-764-7669)",
             "Health advice (HealthLinkBC): 811",
             "Report a wildfire: 1-800-663-5555, or *5555 from a cell phone",
+            "Gas leak (FortisBC): 1-800-663-9911; Pacific Northern Gas: 1-800-663-1173",
             "Crisis line: 988"
           ]
         },
@@ -190,6 +347,7 @@
             "Poison centre (Alberta and NWT): 403-944-1414 or 1-800-332-1414 (or 1-844-764-7669)",
             "Health advice (Health Link): 811",
             "Report a wildfire in a forested area: 310-FIRE (310-3473)",
+            "Gas leak (ATCO): 1-800-511-3447",
             "Crisis line: 988"
           ]
         },
@@ -333,6 +491,7 @@
             "Poison centre: 1-866-454-1212 (or 1-844-764-7669)",
             "Health advice (HealthLine): 811",
             "Report a wildfire: 911",
+            "Gas leak (SaskEnergy): 1-888-700-0427; Lloydminster ATCO customers 1-800-511-3447",
             "Crisis line: 988"
           ]
         },
@@ -380,6 +539,7 @@
             "Poison centre: 1-855-776-4766 (or 1-844-764-7669)",
             "Health advice (Health Links - Info Santé): 1-888-315-9257",
             "Report a wildfire: 911 or 1-800-782-0076",
+            "Gas leak (Manitoba Hydro): 1-888-624-9376",
             "Crisis line: 988"
           ]
         },
@@ -428,6 +588,7 @@
             "Poison centre: 416-813-5900 or 1-800-268-9017 (or 1-844-764-7669)",
             "Health advice (Health811): 811",
             "Report a forest fire: 310-FIRE (310-3473) north of the French and Mattawa rivers; 911 south of them",
+            "Gas leak (Enbridge Gas): 1-866-763-5427",
             "Crisis line: 988"
           ]
         },
@@ -476,6 +637,7 @@
             "Poison centre (Centre antipoison du Québec): 1-800-463-5060 (or 1-844-764-7669)",
             "Health advice (Info-Santé): 811",
             "Report a forest fire (SOPFEU): 1-800-463-3389 (1-800-463-FEUX)",
+            "Gas leak (Énergir): 911, or 1-800-361-8003 where 911 isn't available",
             "Crisis line: 988"
           ]
         },
