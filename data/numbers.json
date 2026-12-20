@@ -19,7 +19,14 @@
         "fraud",
         "radio",
         "NAV CANADA",
-        "Service Canada"
+        "Service Canada",
+        "Rogers",
+        "Bell",
+        "Freedom",
+        "TekSavvy",
+        "CRA",
+        "passport",
+        "CAA"
       ],
       "problems": [
         "who do I call",
@@ -61,10 +68,31 @@
           "heading": "Government of Canada",
           "list": [
             "General questions about federal programs and services (1 800 O-Canada, also Service Canada): 1-800-622-6232, TTY 1-800-926-9105.",
+            "Passport Program: 1-800-567-6868 (weekdays, 8:30 a.m. to 5 p.m. local time).",
+            "Canada Revenue Agency (CRA), personal tax and benefits: 1-800-959-8281 (weekdays, 8 a.m. to 8 p.m. Eastern).",
             "Canadian Anti-Fraud Centre, to report scams: 1-888-495-8501 (weekdays, 10 a.m. to 4:45 p.m. Eastern), or online any time at antifraudcentre.ca.",
             "Canadian Centre for Cyber Security: 1-833-292-3788 (1-833-CYBER-88).",
             "Veterans Affairs Canada Assistance Service (24/7 counselling): 1-800-268-7708.",
             "Scammers often pretend to be the CRA, police or CSIS and ask for money or your SIN. Hang up and call the official number yourself."
+          ]
+        },
+        {
+          "heading": "Phone and internet companies",
+          "list": [
+            "Rogers: 1-888-764-3771 (1-888-ROGERS1).",
+            "Bell: 1-866-310-2355 (310-BELL), or 611 from a Bell phone.",
+            "Freedom Mobile: 1-877-946-3184, or *611 from a Freedom phone.",
+            "TekSavvy: 1-877-779-1575.",
+            "If your phone is down, call from a neighbour's phone or a different company's cell phone. Your company's outage map also works on any internet connection.",
+            "Unresolved complaint about a phone or internet company: Commission for Complaints for Telecom-television Services (CCTS), 1-888-221-1687."
+          ]
+        },
+        {
+          "heading": "Car trouble",
+          "list": [
+            "CAA roadside assistance (members): 1-800-222-4357 (1-800-CAA-HELP), or *222 from a cell phone. Works across Canada and the US.",
+            "No CAA? Check your car insurance, credit card or new-car warranty. Many include free towing. Write that number on your local numbers list.",
+            "On a highway, call 911 if you are in a dangerous spot. Otherwise call the provincial police non-emergency line (OPP 1-888-310-1122 in Ontario)."
           ]
         },
         {
@@ -98,8 +126,8 @@
           ]
         },
         {
-          "heading": "Hospitals, pharmacies and groceries",
-          "text": "These are too local to list for the whole country. Fill them in on the \"My local numbers\" page, and write them on paper too."
+          "heading": "Hospitals, pharmacies, groceries and repairs",
+          "text": "These are too local to list for the whole country. Fill in hospitals, pharmacies, grocery delivery, your MPP and mayor, tow truck, plumber, electrician and furnace repair on the \"My local numbers\" page, and write them on paper too."
         },
         {
           "heading": "Tips when calling",
@@ -134,7 +162,13 @@
         "pharmacy",
         "grocery delivery",
         "fill in",
-        "fridge list"
+        "fridge list",
+        "MPP",
+        "mayor",
+        "tow truck",
+        "plumber",
+        "electrician",
+        "furnace repair"
       ],
       "problems": [
         "who do I call",
@@ -192,6 +226,30 @@
           ]
         },
         {
+          "heading": "Your elected representatives",
+          "text": "They can help when a government service is stuck, for example a lost passport before a trip or a benefit that stopped. Find your MP by postal code at elections.ca, your MPP or MLA on your provincial elections website, and your mayor and councillor on your city's website.",
+          "list": [
+            "Member of Parliament (MP), federal: ____",
+            "MPP, MLA or MNA (provincial): ____",
+            "Mayor: ____",
+            "City or town councillor: ____"
+          ]
+        },
+        {
+          "heading": "Car and home repairs",
+          "text": "Pick these before you need them. In a storm everyone calls at once, and you want someone you already trust. Ask neighbours for names, and check that trades are licensed and insured.",
+          "list": [
+            "Roadside help (CAA 1-800-222-4357, or your insurance or credit card): ____",
+            "Tow truck: ____",
+            "Plumber (burst pipes, sump pump): ____",
+            "Electrician: ____",
+            "Furnace and heating repair: ____",
+            "Locksmith: ____",
+            "Roofer or tree removal: ____",
+            "Landlord or building superintendent: ____"
+          ]
+        },
+        {
           "heading": "Food and supplies",
           "list": [
             "Grocery stores that deliver, and their phone numbers: ____",
@@ -223,13 +281,15 @@
     {
       "id": "numbers-bc",
       "title": "Emergency numbers: British Columbia",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for British Columbia.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for British Columbia.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "BC",
         "British Columbia",
-        "HealthLinkBC"
+        "HealthLinkBC",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -252,6 +312,13 @@
             "Report a wildfire: 1-800-663-5555, or *5555 from a cell phone",
             "Gas leak (FortisBC): 1-800-663-9911; Pacific Northern Gas: 1-800-663-1173",
             "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (BC Hydro): 1-800-224-9376, or *49376 from a cell phone",
+            "Provincial government (Service BC): 1-800-663-7867"
           ]
         },
         {
@@ -319,14 +386,16 @@
     {
       "id": "numbers-alberta",
       "title": "Emergency numbers: Alberta",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Alberta.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for Alberta.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "Alberta",
         "Calgary",
         "Edmonton",
-        "Health Link"
+        "Health Link",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -349,6 +418,15 @@
             "Report a wildfire in a forested area: 310-FIRE (310-3473)",
             "Gas leak (ATCO): 1-800-511-3447",
             "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage: the number is on your power bill (it depends on who owns the wires where you live, such as ENMAX, EPCOR or ATCO)",
+            "Provincial government (Alberta Connects): 310-0000, or 780-427-2711 from outside Alberta",
+            "City of Calgary: 311, or 403-268-2489 from outside Calgary",
+            "City of Edmonton: 311, or 780-442-5311 from outside Edmonton"
           ]
         },
         {
@@ -463,14 +541,16 @@
     {
       "id": "numbers-saskatchewan",
       "title": "Emergency numbers: Saskatchewan",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Saskatchewan.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for Saskatchewan.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "Saskatchewan",
         "Regina",
         "Saskatoon",
-        "HealthLine"
+        "HealthLine",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -496,6 +576,12 @@
           ]
         },
         {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (SaskPower): 310-2220, or 1-888-355-5589 from outside Saskatchewan"
+          ]
+        },
+        {
           "heading": "Search and rescue (air and marine)",
           "list": [
             "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
@@ -512,13 +598,15 @@
     {
       "id": "numbers-manitoba",
       "title": "Emergency numbers: Manitoba",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Manitoba.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for Manitoba.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "Manitoba",
         "Winnipeg",
-        "Health Links"
+        "Health Links",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -544,6 +632,13 @@
           ]
         },
         {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (Manitoba Hydro): 1-888-624-9376",
+            "Provincial government (Manitoba Government Inquiry): 1-866-626-4862"
+          ]
+        },
+        {
           "heading": "Search and rescue (air and marine)",
           "list": [
             "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
@@ -560,14 +655,16 @@
     {
       "id": "numbers-ontario",
       "title": "Emergency numbers: Ontario",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Ontario.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for Ontario.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "Ontario",
         "Toronto",
         "Ottawa",
-        "Health811"
+        "Health811",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -593,6 +690,18 @@
           ]
         },
         {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (Hydro One): 1-800-434-1235, or text OUT to 92887",
+            "Power outage (Alectra, which serves Mississauga, Brampton, Vaughan, Hamilton and more): 1-833-253-2872, option 1",
+            "Power outage (Hydro Ottawa): 613-738-0188",
+            "Other towns: your local hydro company's outage line is on your bill",
+            "Provincial government (ServiceOntario): 1-800-267-8097",
+            "City of Toronto: 311, or 416-392-2489 from outside Toronto",
+            "City of Mississauga: 311, or 905-615-4311"
+          ]
+        },
+        {
           "heading": "Search and rescue (air and marine)",
           "list": [
             "Joint Rescue Coordination Centre Trenton: 1-800-267-7270 or 613-965-3870"
@@ -609,14 +718,16 @@
     {
       "id": "numbers-quebec",
       "title": "Emergency numbers: Quebec",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Quebec.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for Quebec.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "Quebec",
         "Québec",
         "Montreal",
-        "Info-Santé"
+        "Info-Santé",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -642,6 +753,12 @@
           ]
         },
         {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (Hydro-Québec): 1-800-790-2424"
+          ]
+        },
+        {
           "heading": "Search and rescue (air and marine)",
           "list": [
             "Joint Rescue Coordination Centre Halifax: 1-800-565-1582 or 902-427-8200",
@@ -659,13 +776,15 @@
     {
       "id": "numbers-new-brunswick",
       "title": "Emergency numbers: New Brunswick",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for New Brunswick.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for New Brunswick.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "New Brunswick",
         "NB",
-        "Tele-Care"
+        "Tele-Care",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -690,6 +809,12 @@
           ]
         },
         {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (NB Power): 1-800-663-6272"
+          ]
+        },
+        {
           "heading": "Search and rescue (air and marine)",
           "list": [
             "Joint Rescue Coordination Centre Halifax: 1-800-565-1582 or 902-427-8200",
@@ -707,13 +832,15 @@
     {
       "id": "numbers-nova-scotia",
       "title": "Emergency numbers: Nova Scotia",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Nova Scotia.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for Nova Scotia.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "Nova Scotia",
         "NS",
-        "Halifax"
+        "Halifax",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -738,6 +865,12 @@
           ]
         },
         {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (Nova Scotia Power): see nspower.ca/outages, or the number on your bill"
+          ]
+        },
+        {
           "heading": "Search and rescue (air and marine)",
           "list": [
             "Joint Rescue Coordination Centre Halifax: 1-800-565-1582 or 902-427-8200",
@@ -755,13 +888,15 @@
     {
       "id": "numbers-pei",
       "title": "Emergency numbers: Prince Edward Island",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Prince Edward Island.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for Prince Edward Island.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "PEI",
         "Prince Edward Island",
-        "Charlottetown"
+        "Charlottetown",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -786,6 +921,12 @@
           ]
         },
         {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (Maritime Electric): 1-800-670-1012"
+          ]
+        },
+        {
           "heading": "Search and rescue (air and marine)",
           "list": [
             "Joint Rescue Coordination Centre Halifax: 1-800-565-1582 or 902-427-8200",
@@ -803,14 +944,16 @@
     {
       "id": "numbers-newfoundland",
       "title": "Emergency numbers: Newfoundland and Labrador",
-      "summary": "Police, fire, ambulance, poison, health advice, crisis, search and rescue and wildfire numbers for Newfoundland and Labrador.",
+      "summary": "Police, fire, ambulance, poison, health advice, crisis, power outage, search and rescue and wildfire numbers for Newfoundland and Labrador.",
       "tags": [
         "phone numbers",
         "emergency numbers",
         "Newfoundland",
         "Labrador",
         "NL",
-        "St. John's"
+        "St. John's",
+        "power outage",
+        "hydro"
       ],
       "problems": [
         "who do I call",
@@ -832,6 +975,12 @@
             "Health advice (HealthLine): 811",
             "Report a wildfire: 911",
             "Crisis line: 988"
+          ]
+        },
+        {
+          "heading": "Power, government and city lines",
+          "list": [
+            "Power outage (Newfoundland Power): 1-800-474-5711"
           ]
         },
         {
