@@ -68,6 +68,14 @@
   nav.tabs a { flex: 1; text-align: center; padding: 8px 0; font-size: 0.75em; color: var(--muted); }
   nav.tabs a.on { color: var(--accent); }
   nav.tabs a span { display: block; font-size: 1.4em; }
+  .item.has-img { display: flex; gap: 12px; align-items: center; }
+  .item.has-img img { width: 64px; height: 64px; object-fit: cover; border-radius: 10px; flex: none; background: var(--panel2); }
+  .gallery { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 10px -14px; padding: 0 14px; }
+  .gallery figure { margin: 0; flex: 0 0 min(86%, 420px); scroll-snap-align: start; }
+  .gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; display: block; background: var(--panel2); }
+  .gallery figcaption { font-size: 0.85em; margin-top: 4px; }
+  .gallery .credit { font-size: 0.72em; color: var(--muted); }
+  .credits li { margin: 6px 0; font-size: 0.85em; }
   mark { background: var(--warn-bg); color: inherit; }
 </style>
 </head>
@@ -230,10 +238,13 @@
   // ---------- views ----------
   function itemLink(e) {
     const c = catById.get(e.category);
-    return el("a", { class: "item", href: "#/e/" + e.id },
-      el("div", { class: "t" }, (c ? c.icon + " " : "") + e.title,
+    const img = e.images && e.images[0];
+    const text = el("div", {},
+      el("div", { class: "t" }, (c && !img ? c.icon + " " : "") + e.title,
         e.priority !== "normal" ? el("span", { class: "badge b-" + e.priority, text: e.priority }) : null),
       el("div", { class: "s", text: e.summary }));
+    return el("a", { class: img ? "item has-img" : "item", href: "#/e/" + e.id },
+      img ? el("img", { src: img.file, alt: "", loading: "lazy" }) : null, text);
   }
   function filterNote(hidden) {
     if (!filtersOn() || !hidden) return null;
@@ -331,6 +342,10 @@
       el("div", { class: "meta" },
         "📍 " + (e.regions.includes("all") ? "All of Canada" : e.regions.map(r => regionName.get(r) || r).join(", ")) +
         "   🗓 " + (e.seasons.includes("all") ? "All year" : e.seasons.join(", "))),
+      e.images && e.images.length ? el("div", { class: "gallery" }, e.images.map(im => el("figure", {},
+        el("img", { src: im.file, alt: im.caption || e.title, loading: "lazy" }),
+        im.caption ? el("figcaption", { text: im.caption }) : null,
+        el("div", { class: "credit", text: "Photo: " + im.credit + " · " + im.license })))) : null,
       el("p", { text: e.summary })
     ];
     if (e.warnings && e.warnings.length)
@@ -364,6 +379,14 @@
     if (rel.length) out.push(el("h2", { text: "Related" }), el("div", { class: "list" }, rel.map(itemLink)));
     return out;
   }
+  function viewCredits() {
+    const rows = [];
+    for (const e of KB.entries) for (const im of e.images || []) rows.push([e, im]);
+    return [el("h1", { text: "Photo credits" }),
+      el("p", { class: "muted", text: "Photos are used under open licences from Wikimedia Commons. Thank you to the photographers." }),
+      el("ul", { class: "credits" }, rows.map(([e, im]) => el("li", {},
+        el("a", { href: "#/e/" + e.id, text: e.title }), ": " + im.credit + ", " + im.license + (im.source ? " (" + im.source + ")" : ""))))];
+  }
   function viewNotFound() { return [el("h1", { text: "Not found" }), el("p", {}, el("a", { href: "#/", text: "Go home" }))]; }
 
   // ---------- router ----------
@@ -393,6 +416,7 @@
       case "p": view = viewProblem(arg); tab = "problems"; break;
       case "problems": view = viewProblems(); tab = "problems"; break;
       case "sos": view = viewSOS(); tab = "sos"; break;
+      case "credits": view = viewCredits(); break;
       case "saved": view = viewSaved(); tab = "saved"; break;
       default: view = viewHome(); tab = "home";
     }
@@ -407,7 +431,7 @@
     el("p", {}, el("b", { text: "Important: " }),
       "This guide is general information for emergencies when professional help is not available. It is not a substitute for medical care or training. " +
       "Never eat a wild plant or mushroom unless you are completely certain of its identity. If you can reach 911, call 911."),
-    el("p", { text: `Content v${KB.contentVersion} · ${KB.entries.length} topics · works with no internet` })
+    el("p", {}, `Content v${KB.contentVersion} · ${KB.entries.length} topics · works with no internet · `, el("a", { href: "#/credits", text: "Photo credits" }))
   );
   route(false);
 })();
