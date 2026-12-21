@@ -885,7 +885,16 @@
     const a = el("a", { href: URL.createObjectURL(new Blob([JSON.stringify(obj)], { type: "application/json" })), download: name });
     document.body.append(a); a.click(); a.remove();
   }
-  const passInput = ph => el("input", { type: "password", autocomplete: "new-password", autocapitalize: "off", spellcheck: "false", placeholder: ph });
+  // Shown as plain text by default (long phrases are hard to type blind); keyboard suggestions and learning are turned off.
+  const passInput = ph => el("input", { type: store.get("vaulthide", false) ? "password" : "text", autocomplete: "off", autocorrect: "off", autocapitalize: "off", spellcheck: "false", "data-lpignore": "true", class: "vaultpass", placeholder: ph });
+  const passToggle = () => {
+    const b = el("button", { class: "chip", type: "button", onclick: () => {
+      const hide = !store.get("vaulthide", false); store.set("vaulthide", hide);
+      document.querySelectorAll("input.vaultpass").forEach(i => i.type = hide ? "password" : "text");
+      b.textContent = hide ? "👁 Show what I type" : "🙈 Hide what I type";
+    } }, store.get("vaulthide", false) ? "👁 Show what I type" : "🙈 Hide what I type");
+    return b;
+  };
 
   function viewVault() {
     const head = [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })), el("h1", { text: "🔒 Private vault" })];
@@ -911,10 +920,12 @@
           list(["Nobody can recover it: not you, not the guide, not anyone else. It is never written down or sent anywhere.",
                 "Use a long phrase you will remember, like four or five random words (for example: \"canoe lantern maple seventeen gravel\"). Longer is much safer than complicated.",
                 "Write the passphrase on paper and keep it somewhere very safe, apart from the phone.",
+                "What you type is shown so you can check it. Make sure nobody is looking over your shoulder, or tap \"Hide what I type\".",
                 "The vault is never shared by QR code and is not in the family backup or in copies of the guide."])),
-        el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Same passphrase again" }), p2)),
+        el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Same passphrase again" }), p2), passToggle()),
         el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: async () => {
           if (p1.value.length < 12) { msg.textContent = "Please use at least 12 characters. A few random words works well."; return; }
+          if (!confirm("Your passphrase is:\n\n" + p1.value + "\n\nHave you written it down? If it is lost, the vault cannot be opened.")) return;
           if (p1.value !== p2.value) { msg.textContent = "The two passphrases don't match."; return; }
           msg.textContent = "Creating…"; vault.data = null; await vaultCreate(p1.value); p1.value = p2.value = ""; route();
         } }, "Create my vault"), el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a vault backup"), fileIn), msg];
@@ -930,7 +941,7 @@
       p.addEventListener("keydown", e => { if (e.key === "Enter") go(); });
       setTimeout(() => p.focus(), 0);
       return [...head, el("p", { class: "muted", text: "Locked. Enter your passphrase to open it. It locks again after 5 minutes without use, or when you leave this page or switch apps." }),
-        el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase" }), p)),
+        el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase" }), p), passToggle()),
         el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: go }, "🔓 Unlock"),
           el("button", { class: "chip", type: "button", onclick: () => vaultDownload(stored, "private-vault-backup.json") }, "💾 Save an encrypted backup"),
           el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a vault backup"), fileIn,
@@ -972,7 +983,7 @@
     const changePass = () => {
       const p1 = passInput("New passphrase"), p2 = passInput("Type it again"), m = el("p", { class: "muted" });
       box.replaceChildren(el("div", { class: "mecard meform" }, el("h3", { text: "Change passphrase" }),
-        el("label", {}, el("span", { text: "New passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Again" }), p2),
+        el("label", {}, el("span", { text: "New passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Again" }), p2), passToggle(),
         el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: async () => {
           if (p1.value.length < 12) { m.textContent = "At least 12 characters, please."; return; }
           if (p1.value !== p2.value) { m.textContent = "They don't match."; return; }
