@@ -714,10 +714,10 @@
       const label = el("p", { class: "center" }), holder = el("div", {});
       const show = () => { holder.replaceChildren(qrSvg(codes[i])); label.textContent = n > 1 ? `Code ${i + 1} of ${n}. Keep the other phone pointed at the screen; the codes change by themselves.` : "Scan this code with the guide on the other phone (My family info → Scan)."; };
       const playBtn = el("button", { class: "chip", type: "button", onclick: () => { playing = !playing; playBtn.textContent = playing ? "⏸ Pause" : "▶ Play"; } }, "⏸ Pause");
-      out.replaceChildren(holder, label, n > 1 ? el("div", { class: "mebtns center" },
+      out.replaceChildren(...[holder, label, n > 1 ? el("div", { class: "mebtns center" },
         el("button", { class: "chip", type: "button", onclick: () => { i = (i + n - 1) % n; show(); } }, "‹ Back"), playBtn,
         el("button", { class: "chip", type: "button", onclick: () => { i = (i + 1) % n; show(); } }, "Next ›")) : null,
-        el("p", { class: "muted small", text: `${chosen.length} entries. Only what you ticked is in the code. Anyone who can see your screen can scan it, so share it face to face.` }));
+        el("p", { class: "muted small", text: `${chosen.length} entries. Only what you ticked is in the code. Anyone who can see your screen can scan it, so share it face to face.` })].filter(Boolean));
       show();
       if (n > 1) timer = setInterval(() => { if (!document.body.contains(holder)) return clearInterval(timer); if (playing) { i = (i + 1) % n; show(); } }, 1200);
       out.scrollIntoView({ behavior: "smooth" });
@@ -749,13 +749,36 @@
       try {
         const data = JSON.parse(await unzipText([...Array(total)].map((_, i) => parts.get(i + 1)).join("")));
         const items = (data.items || []).map(x => meClean({ ...x, from: data.from || "a QR code" })).filter(Boolean);
-        const cbs = items.map(() => el("input", { type: "checkbox", checked: "checked" }));
+        const mine = meLoad().items;
+        const digits = t => (t || "").replace(/\D/g, "").slice(-10);
+        const rows = items.map(it => {
+          const match = mine.find(m => m.kind === it.kind && (m.name.trim().toLowerCase() === it.name.trim().toLowerCase() || (digits(m.phone).length >= 7 && digits(m.phone) === digits(it.phone))));
+          const keep = el("input", { type: "checkbox", checked: "checked" });
+          const name = el("input", { type: "text", value: match ? match.name : it.name });
+          const rel = it.kind === "person" ? el("input", { type: "text", value: match ? (match.relation || "") : "", placeholder: "Their relationship to you (" + (it.relation ? "they wrote: " + it.relation : "for example: brother") + ")" }) : null;
+          const how = match ? el("select", {}, el("option", { value: "update", text: "Update my entry for " + match.name }), el("option", { value: "new", text: "Add as a new entry" })) : null;
+          const row = el("div", { class: "mecard" },
+            el("label", { class: "mecheck" }, keep, " " + ME_KINDS[it.kind].icon + " " + ME_KINDS[it.kind].label + (match ? " (you already have this one)" : " (new)")),
+            el("label", { class: "meform" }, el("span", { class: "muted small", text: "Name" }), name),
+            rel ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "Relationship to you" }), rel) : null,
+            how ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "What to do" }), how) : null);
+          return { it, match, keep, name, rel, how, row };
+        });
         result.replaceChildren(el("h2", { text: `${items.length} entries${data.from ? " from " + data.from : ""}` }),
-          items.map((it, i) => el("label", { class: "mecheck" }, cbs[i], " " + ME_KINDS[it.kind].icon + " " + it.name)),
+          el("p", { class: "muted small", text: "Check the names, set how each person is related to you, then save. Entries you already have are updated with the new details." }),
+          ...rows.map(r => r.row),
           el("p", {}, el("button", { class: "chip on", type: "button", onclick: () => {
-            const d = meLoad(); const add = items.filter((_, i) => cbs[i].checked);
-            d.items.push(...add.map(x => ({ ...x, id: meId() }))); meSave(d); location.hash = "#/me";
-          } }, "Add to my info")));
+            const d = meLoad();
+            for (const r of rows) {
+              if (!r.keep.checked) continue;
+              const nu = { ...r.it, name: r.name.value.trim() || r.it.name };
+              if (r.rel) { if (r.rel.value.trim()) nu.relation = r.rel.value.trim(); else delete nu.relation; }
+              const ex = r.match && r.how.value === "update" ? d.items.find(x => x.id === r.match.id) : null;
+              if (ex) Object.assign(ex, nu, { id: ex.id });
+              else d.items.push({ ...nu, id: meId() });
+            }
+            meSave(d); location.hash = "#/me";
+          } }, "Save to my info")));
         status.textContent = "Done. Choose what to keep.";
       } catch (e) { status.textContent = "Could not read the codes (" + e.message + "). Try again."; done = false; parts.clear(); }
       return true;
