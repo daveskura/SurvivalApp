@@ -678,6 +678,7 @@
     return [el("h1", { text: "👪 My family info" }),
       el("p", { class: "muted small", text: "Saved only on this phone, in this browser. It is never uploaded and is not part of the guide that anyone else gets. Clearing your browser data erases it, so keep a backup file or a printed copy." }),
       el("p", { class: "muted", text: "Tap a ＋ line to fill it in. Anything you add here also shows on the \"My local numbers and family information\" page." }),
+      el("div", { class: "mebtns" }, el("a", { class: "chip on", href: "#/me/share", text: "📤 Share by QR code" }), el("a", { class: "chip", href: "#/me/scan", text: "📷 Scan a QR code" })),
       meChecklist(d, true),
       el("h3", { text: "Add something else" }),
       el("div", { class: "mebtns" },
@@ -767,12 +768,21 @@
     const checks = new Map();
     const fromIn = el("input", { type: "text", placeholder: "Your name (shown to the person scanning)", value: store.get("mefrom", "") });
     const out = el("div", {});
-    const pick = Object.entries(ME_KINDS).map(([kind, k]) => {
-      const its = d.items.filter(x => x.kind === kind);
-      return its.length ? [el("h3", { text: k.icon + " " + k.plural }), its.map(it => {
+    // Same sections as the My family info page, each with its own "tick this section" button.
+    const used = new Set();
+    const groups = ME_SLOTS.map(sec => {
+      const its = sec.items.flatMap(line => line.repeat ? d.items.filter(x => x.kind === line.kind) : d.items.filter(x => x.slot === line.slot));
+      its.forEach(x => used.add(x.id));
+      return { title: sec.sec, its };
+    });
+    groups.push({ title: "📎 Other people, places and numbers", its: d.items.filter(x => !used.has(x.id)) });
+    const pick = groups.filter(g => g.its.length).map(g => {
+      const boxes = g.its.map(it => {
         const cb = el("input", { type: "checkbox" }); checks.set(it.id, cb);
-        return el("label", { class: "mecheck" }, cb, " " + it.name, it.slot && ME_SLOT.has(it.slot) ? el("span", { class: "muted small", text: "  " + ME_SLOT.get(it.slot).label }) : null);
-      })] : null;
+        return el("label", { class: "mecheck" }, cb, " " + ME_KINDS[it.kind].icon + " " + it.name, it.slot && ME_SLOT.has(it.slot) ? el("span", { class: "muted small", text: "  " + ME_SLOT.get(it.slot).label }) : null);
+      });
+      return el("div", { class: "mecard" }, el("div", { class: "mehead" }, el("b", { text: g.title }),
+        el("button", { class: "chip mini meedit", type: "button", onclick: () => g.its.forEach(it => checks.get(it.id).checked = true) }, "Tick this section")), boxes);
     });
     let timer = null;
     const make = async () => {
