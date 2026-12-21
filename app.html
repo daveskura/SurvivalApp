@@ -123,7 +123,7 @@
   .qrbox { background: #fff; padding: 8px; border-radius: 12px; max-width: 420px; margin: 10px auto; }
   .qrbox svg { display: block; width: 100%; height: auto; }
   .mevideo { width: 100%; max-width: 480px; display: block; margin: 10px auto; border-radius: 12px; background: #000; }
-  @media print { .mebtns, .meedit, .meform .mebtns { display: none !important; } .mecard { break-inside: avoid; } }
+  @media print { .vaultlist, .vaultsecret { display: none !important; } .mebtns, .meedit, .meform .mebtns { display: none !important; } .mecard { break-inside: avoid; } }
   .printbtn { background: none; border: 1px solid var(--border); border-radius: 10px; padding: 4px 10px; float: right; margin-right: 6px; }
   @media print {
     header, nav.tabs, footer, .star, .printbtn, .crumbs, .gallery { display: none !important; }
@@ -620,6 +620,8 @@
         el("button", { class: "chip", type: "button", onclick: backup }, "💾 Save a backup file"),
         el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a backup"), fileIn),
       el("p", { class: "muted small", text: "The backup file holds all of this information unlocked. Keep it somewhere private." }),
+      el("h2", { text: "🔒 Private vault" }),
+      el("p", {}, "For bank, card, ID and passport numbers: locked with a passphrase only you know, and never shared. ", el("a", { href: "#/vault", text: "Open the vault →" })),
       el("p", {}, el("a", { href: "#/e/share-guide-offline", text: "How to share the whole guide with no internet →" }))];
   }
 
@@ -841,6 +843,157 @@
     return el("p", {}, el("button", { class: "toolbtn", type: "button", onclick: () => saveGuideCopy(msg) }, "💾 Save or send a copy of the guide"), msg);
   }
 
+  // ---------- private vault: encrypted on this device with a passphrase only the owner knows ----------
+  const VAULT_ITER = 600000, VAULT_IDLE_MS = 5 * 60 * 1000;
+  const VAULT_TYPES = ["Bank account", "Credit or debit card", "Driver's licence or ID card", "Passport", "Health card", "Insurance policy", "Password hint", "Other"];
+  const vault = { key: null, data: null, timer: null };
+  const vB64 = b => btoa(String.fromCharCode(...new Uint8Array(b)));
+  const vUnB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const vaultOK = () => !!(window.crypto && crypto.subtle);
+  async function vaultKey(pass, salt, iter) {
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(pass.normalize("NFC")), "PBKDF2", false, ["deriveKey"]);
+    return crypto.subtle.deriveKey({ name: "PBKDF2", salt, iterations: iter, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["encrypt", "decrypt"]);
+  }
+  async function vaultWrite(newSalt) {
+    const stored = newSalt ? { iter: VAULT_ITER, salt: newSalt } : store.get("vault", null);
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const ct = await crypto.subtle.encrypt({ name: "AES-GCM", iv }, vault.key, new TextEncoder().encode(JSON.stringify(vault.data)));
+    store.set("vault", { v: 1, kdf: "PBKDF2-SHA256", iter: stored.iter, salt: stored.salt, iv: vB64(iv), ct: vB64(ct) });
+  }
+  async function vaultCreate(pass) {
+    const salt = crypto.getRandomValues(new Uint8Array(16));
+    vault.key = await vaultKey(pass, salt, VAULT_ITER);
+    if (!vault.data) vault.data = { items: [] };
+    await vaultWrite(vB64(salt)); vaultTouch();
+  }
+  async function vaultOpen(pass, blob) {
+    const s = blob || store.get("vault", null);
+    const key = await vaultKey(pass, vUnB64(s.salt), s.iter);
+    const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: vUnB64(s.iv) }, key, vUnB64(s.ct)); // throws on a wrong passphrase
+    return { key, data: JSON.parse(new TextDecoder().decode(pt)) };
+  }
+  function vaultLock() {
+    vault.key = null; vault.data = null; clearTimeout(vault.timer);
+    if (location.hash.startsWith("#/vault")) route();
+  }
+  function vaultTouch() { clearTimeout(vault.timer); if (vault.key) vault.timer = setTimeout(vaultLock, VAULT_IDLE_MS); }
+  document.addEventListener("visibilitychange", () => { if (document.hidden && vault.key) vaultLock(); });
+  ["pointerdown", "keydown"].forEach(ev => document.addEventListener(ev, () => { if (vault.key) vaultTouch(); }, true));
+  window.addEventListener("hashchange", () => { if (vault.key && !location.hash.startsWith("#/vault")) vaultLock(); });
+
+  function vaultDownload(obj, name) {
+    const a = el("a", { href: URL.createObjectURL(new Blob([JSON.stringify(obj)], { type: "application/json" })), download: name });
+    document.body.append(a); a.click(); a.remove();
+  }
+  const passInput = ph => el("input", { type: "password", autocomplete: "new-password", autocapitalize: "off", spellcheck: "false", placeholder: ph });
+
+  function viewVault() {
+    const head = [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })), el("h1", { text: "🔒 Private vault" })];
+    if (!vaultOK()) return [...head, el("p", { class: "warnbox", text: "This browser can't encrypt here. Open the guide from its web address (https) or install it, then try again." })];
+    const stored = store.get("vault", null);
+    const msg = el("p", { class: "muted" });
+    const fileIn = el("input", { type: "file", accept: ".json,application/json", style: "display:none", onchange: async ev => {
+      const f = ev.target.files[0]; if (!f) return;
+      try {
+        const j = JSON.parse(await f.text());
+        if (!j || j.kdf !== "PBKDF2-SHA256" || !j.ct || !j.salt || !j.iv || !j.iter) throw new Error("not a vault backup");
+        if (store.get("vault", null) && !confirm("Replace the vault on this phone with the one in this backup? Anything not in the backup will be lost.")) return;
+        store.set("vault", j); vault.key = null; vault.data = null; route();
+        alert("Restored. Unlock it with the passphrase it had when the backup was made.");
+      } catch (e) { alert("That file is not a vault backup (" + e.message + ")."); }
+    } });
+
+    if (!stored) { // create
+      const p1 = passInput("Choose a passphrase"), p2 = passInput("Type it again");
+      return [...head,
+        el("p", {}, "A locked place for the most sensitive details: bank accounts, card numbers, driver's licence, passport and health card numbers, insurance policies. Only you can open it, with a passphrase you make up."),
+        el("div", { class: "warnbox" }, el("b", { text: "⚠️ If you forget the passphrase, everything in the vault is gone for good." }),
+          list(["Nobody can recover it: not you, not the guide, not anyone else. It is never written down or sent anywhere.",
+                "Use a long phrase you will remember, like four or five random words (for example: \"canoe lantern maple seventeen gravel\"). Longer is much safer than complicated.",
+                "Write the passphrase on paper and keep it somewhere very safe, apart from the phone.",
+                "The vault is never shared by QR code and is not in the family backup or in copies of the guide."])),
+        el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Same passphrase again" }), p2)),
+        el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: async () => {
+          if (p1.value.length < 12) { msg.textContent = "Please use at least 12 characters. A few random words works well."; return; }
+          if (p1.value !== p2.value) { msg.textContent = "The two passphrases don't match."; return; }
+          msg.textContent = "Creating…"; vault.data = null; await vaultCreate(p1.value); p1.value = p2.value = ""; route();
+        } }, "Create my vault"), el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a vault backup"), fileIn), msg];
+    }
+
+    if (!vault.key) { // locked
+      const p = passInput("Passphrase");
+      const go = async () => {
+        msg.textContent = "Unlocking…";
+        try { const r = await vaultOpen(p.value); p.value = ""; vault.key = r.key; vault.data = r.data; vaultTouch(); route(); }
+        catch (e) { msg.textContent = "That passphrase didn't open the vault. Check capitals and spaces."; }
+      };
+      p.addEventListener("keydown", e => { if (e.key === "Enter") go(); });
+      setTimeout(() => p.focus(), 0);
+      return [...head, el("p", { class: "muted", text: "Locked. Enter your passphrase to open it. It locks again after 5 minutes without use, or when you leave this page or switch apps." }),
+        el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase" }), p)),
+        el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: go }, "🔓 Unlock"),
+          el("button", { class: "chip", type: "button", onclick: () => vaultDownload(stored, "private-vault-backup.json") }, "💾 Save an encrypted backup"),
+          el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a vault backup"), fileIn,
+          el("button", { class: "chip", type: "button", onclick: () => {
+            if (prompt("This permanently deletes the vault and everything in it. Type DELETE to confirm.") === "DELETE") { store.set("vault", null); localStorage.removeItem("sg.vault"); route(); }
+          } }, "🗑 Delete the vault")), msg];
+    }
+
+    // unlocked
+    const d = vault.data;
+    const save = async () => { await vaultWrite(); route(); };
+    const editor = (it) => {
+      const type = el("select", {}, VAULT_TYPES.map(t => el("option", { value: t, text: t, selected: it && it.type === t ? "selected" : null })));
+      const title = el("input", { type: "text", autocomplete: "off", value: it ? it.title : "", placeholder: "For example: RBC chequing, Dave's passport" });
+      const details = el("textarea", { rows: 5, autocomplete: "off", spellcheck: "false", placeholder: "Numbers, expiry dates, branch, phone number to call if lost…" });
+      details.value = it ? it.details : "";
+      return el("div", { class: "mecard meform" },
+        el("label", {}, el("span", { text: "Kind" }), type), el("label", {}, el("span", { text: "Name" }), title), el("label", {}, el("span", { text: "Details" }), details),
+        el("div", { class: "mebtns" },
+          el("button", { class: "chip on", type: "button", onclick: async () => {
+            if (!title.value.trim()) { alert("Please give it a name."); return; }
+            const nu = { id: it ? it.id : meId(), type: type.value, title: title.value.trim(), details: details.value, updated: new Date().toISOString().slice(0, 10) };
+            if (it) d.items[d.items.findIndex(x => x.id === it.id)] = nu; else d.items.push(nu);
+            await save();
+          } }, "Save"),
+          el("button", { class: "chip", type: "button", onclick: () => route() }, "Cancel"),
+          it ? el("button", { class: "chip", type: "button", onclick: async () => { if (confirm("Delete " + it.title + "?")) { d.items = d.items.filter(x => x.id !== it.id); await save(); } } }, "🗑 Delete") : null));
+    };
+    const box = el("div", {});
+    const card = it => {
+      const secret = el("div", { class: "mefield vaultsecret", text: "•••••• (tap Show)" });
+      let shown = false;
+      const show = el("button", { class: "chip", type: "button", onclick: () => { shown = !shown; secret.textContent = shown ? it.details : "•••••• (tap Show)"; show.textContent = shown ? "Hide" : "Show"; } }, "Show");
+      return el("div", { class: "mecard" },
+        el("div", { class: "mehead" }, el("b", { text: it.title }), el("span", { class: "muted small", text: " " + it.type }),
+          el("a", { class: "meedit", href: "javascript:void 0", onclick: () => box.replaceChildren(editor(it)), text: "Edit" })),
+        secret, el("div", { class: "mebtns" }, show));
+    };
+    const changePass = () => {
+      const p1 = passInput("New passphrase"), p2 = passInput("Type it again"), m = el("p", { class: "muted" });
+      box.replaceChildren(el("div", { class: "mecard meform" }, el("h3", { text: "Change passphrase" }),
+        el("label", {}, el("span", { text: "New passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Again" }), p2),
+        el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: async () => {
+          if (p1.value.length < 12) { m.textContent = "At least 12 characters, please."; return; }
+          if (p1.value !== p2.value) { m.textContent = "They don't match."; return; }
+          m.textContent = "Changing…";
+          await vaultCreate(p1.value); route();
+          alert("Passphrase changed. Old backup files still need the old passphrase; save a new backup.");
+        } }, "Change it"), el("button", { class: "chip", type: "button", onclick: () => route() }, "Cancel")), m));
+    };
+    const sorted = [...d.items].sort((a, b) => a.type.localeCompare(b.type) || a.title.localeCompare(b.title));
+    return [...head,
+      el("p", { class: "muted small", text: "Unlocked. It locks itself after 5 minutes without use, or when you leave this page or switch apps. Everything is encrypted on this phone (AES-256) with your passphrase." }),
+      el("div", { class: "mebtns" },
+        el("button", { class: "chip on", type: "button", onclick: () => box.replaceChildren(editor(null)) }, "+ Add"),
+        el("button", { class: "chip", type: "button", onclick: vaultLock }, "🔒 Lock now"),
+        el("button", { class: "chip", type: "button", onclick: () => vaultDownload(store.get("vault", null), "private-vault-backup.json") }, "💾 Save an encrypted backup"),
+        el("button", { class: "chip", type: "button", onclick: changePass }, "🔑 Change passphrase")),
+      box,
+      d.items.length ? el("div", { class: "vaultlist" }, sorted.map(card)) : el("p", { class: "muted", text: "Empty. Tap + Add to put in your first item." }),
+      el("p", { class: "muted small", text: "The encrypted backup file can only be opened with your passphrase, so it is safe to keep on a USB stick or your computer. Without the passphrase, nobody (including you) can open it." })];
+  }
+
   // ---------- views ----------
   function itemLink(e) {
     const c = catById.get(e.category);
@@ -1055,6 +1208,7 @@
       case "problems": view = viewProblems(); tab = "problems"; break;
       case "timeline": view = viewTimeline(arg); tab = "timeline"; break;
       case "sky": view = viewSky(arg); break;
+      case "vault": view = viewVault(); break;
       case "me": view = !arg ? viewMe() : arg === "share" ? viewMeShare() : arg === "scan" ? viewMeScan() : viewMeEdit(arg); break;
       case "sos": view = viewSOS(); tab = "sos"; break;
       case "credits": view = viewCredits(); break;

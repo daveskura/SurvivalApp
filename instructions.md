@@ -119,3 +119,7 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 ## My family info
 
 The `#/me` page lets each person enter family members, medical details, meeting places, neighbours and important numbers. It is stored only in that browser (`localStorage`, key `sg.me`), never in the data files or `index.html`. People can share chosen entries face to face as QR codes (several codes in a row when there is a lot), scan them in with the camera or from a photo, print them, and save or restore a backup file.
+
+## Private vault
+
+The `#/vault` page holds the most sensitive details (bank, card, ID and passport numbers). It is encrypted in the browser with AES-256-GCM, using a key made from the owner's passphrase with PBKDF2-SHA256 (600,000 rounds, random salt), and stored in `localStorage` key `sg.vault`. The passphrase is never stored, so a forgotten passphrase cannot be recovered. It locks after 5 minutes idle, when the page is left, or when the app is hidden. It is never in QR codes, the family backup or copies of the guide; it has its own encrypted backup file.
