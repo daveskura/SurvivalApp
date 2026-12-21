@@ -744,13 +744,15 @@
     const video = el("video", { playsinline: "", muted: "", class: "mevideo" }); video.muted = true;
     const canvas = document.createElement("canvas"), ctx = canvas.getContext("2d", { willReadFrequently: true });
     const take = async text => {
-      const m = /^SG1:(\w+):(\d+):(\d+):(.*)$/s.exec(text || "");
+      const m = /^(SG1|SV1):(\w+):(\d+):(\d+):(.*)$/s.exec(text || "");
+      if (m) m.splice(1, 2, m[1] + ":" + m[2]); // m[1] = kind and set, m[2] = part, m[3] = total, m[4] = data
       if (!m || done) return false;
       if (set !== m[1]) { set = m[1]; parts.clear(); total = +m[3]; }
       parts.set(+m[2], m[4]);
       status.textContent = total > 1 ? `Got ${parts.size} of ${total} codes…` : "Got it.";
       if (parts.size < total) return true;
       done = true; meStopCamera();
+      if (set.startsWith("SV1")) { vaultIncoming = [...Array(total)].map((_, i) => parts.get(i + 1)).join(""); location.hash = "#/vault/receive"; return true; }
       try {
         const data = JSON.parse(await unzipText([...Array(total)].map((_, i) => parts.get(i + 1)).join("")));
         const items = (data.items || []).map(x => meClean({ ...x, from: data.from || "a QR code" })).filter(Boolean);
@@ -819,7 +821,7 @@
     } });
     setTimeout(start, 0);
     return [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })),
-      el("h1", { text: "📷 Scan a family QR code" }), video, status,
+      el("h1", { text: "📷 Scan a QR code" }), el("p", { class: "muted small", text: "Works for family info codes and for encrypted vault codes." }), video, status,
       el("div", { class: "mebtns center" }, el("button", { class: "chip", type: "button", onclick: () => photoIn.click() }, "📸 Scan from a photo"), photoIn),
       result,
       el("p", { class: "muted small", text: "Scanned info is added to My family info on this phone only." })];
@@ -933,14 +935,15 @@
                 "Use a long phrase you will remember, like four or five random words (for example: \"canoe lantern maple seventeen gravel\"). Longer is much safer than complicated.",
                 "Write the passphrase on paper and keep it somewhere very safe, apart from the phone.",
                 "What you type is shown so you can check it. Make sure nobody is looking over your shoulder, or tap \"Hide what I type\".",
-                "The vault is never shared by QR code and is not in the family backup or in copies of the guide."])),
+                "The vault is not in the family backup or in copies of the guide. You can share chosen items by QR code, but only encrypted, and only someone you tell the passphrase can open them."])),
         el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Same passphrase again" }), p2), passToggle()),
         el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: async () => {
           if (p1.value.length < 12) { msg.textContent = "Please use at least 12 characters. A few random words works well."; return; }
           if (!confirm("Your passphrase is:\n\n" + p1.value + "\n\nHave you written it down? If it is lost, the vault cannot be opened.")) return;
           if (p1.value !== p2.value) { msg.textContent = "The two passphrases don't match."; return; }
           msg.textContent = "Creating…"; vault.data = null; await vaultCreate(p1.value); p1.value = p2.value = ""; route();
-        } }, "Create my vault"), el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a vault backup"), fileIn), msg];
+        } }, "Create my vault"), el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a vault backup"), fileIn,
+          el("a", { class: "chip", href: "#/me/scan", text: "📥 Receive by QR" })), msg];
     }
 
     if (!vault.key) { // locked
@@ -957,6 +960,7 @@
         el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: go }, "🔓 Unlock"),
           el("button", { class: "chip", type: "button", onclick: () => vaultDownload(stored, "private-vault-backup.json") }, "💾 Save an encrypted backup"),
           el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a vault backup"), fileIn,
+          el("a", { class: "chip", href: "#/me/scan", text: "📥 Receive by QR" }),
           el("button", { class: "chip", type: "button", onclick: () => {
             if (prompt("This permanently deletes the vault and everything in it. Type DELETE to confirm.") === "DELETE") { store.set("vault", null); localStorage.removeItem("sg.vault"); route(); }
           } }, "🗑 Delete the vault")), msg];
@@ -1046,7 +1050,9 @@
         el("button", { class: "chip on", type: "button", onclick: () => box.replaceChildren(editor(null)) }, "+ Add"),
         el("button", { class: "chip", type: "button", onclick: vaultLock }, "🔒 Lock now"),
         el("button", { class: "chip", type: "button", onclick: () => vaultDownload(store.get("vault", null), "private-vault-backup.json") }, "💾 Save an encrypted backup"),
-        el("button", { class: "chip", type: "button", onclick: changePass }, "🔑 Change passphrase")),
+        el("button", { class: "chip", type: "button", onclick: changePass }, "🔑 Change passphrase"),
+        el("a", { class: "chip", href: "#/vault/share", text: "📤 Share by QR" }),
+        el("a", { class: "chip", href: "#/me/scan", text: "📥 Receive by QR" })),
       box,
       d.items.length > 3 ? el("input", { type: "search", class: "vaultfind", placeholder: "🔍 Find (name, category, website, username)", autocomplete: "off", oninput: ev => {
         const q = ev.target.value.trim().toLowerCase();
@@ -1054,6 +1060,130 @@
       } }) : null,
       d.items.length ? el("div", { class: "vaultlist" }, sorted.map(card)) : el("p", { class: "muted", text: "Empty. Tap + Add to put in your first item." }),
       el("p", { class: "muted small", text: "The encrypted backup file can only be opened with your passphrase, so it is safe to keep on a USB stick or your computer. Without the passphrase, nobody (including you) can open it." })];
+  }
+
+  // --- sharing vault items by QR: only encrypted bytes go in the codes; the passphrase never does ---
+  let vaultIncoming = null; // packed text from scanned SV1 codes, waiting for its passphrase
+  async function vaultPack(items, pass) {
+    const salt = crypto.getRandomValues(new Uint8Array(16)), iv = crypto.getRandomValues(new Uint8Array(12));
+    const key = await vaultKey(pass, salt, VAULT_ITER);
+    let plain = new TextEncoder().encode(JSON.stringify({ v: 1, items }));
+    let flag = 0;
+    if (typeof CompressionStream !== "undefined") {
+      plain = new Uint8Array(await new Response(new Blob([plain]).stream().pipeThrough(new CompressionStream("deflate-raw"))).arrayBuffer()); flag = 1;
+    }
+    const ct = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv }, key, plain));
+    const out = new Uint8Array(1 + 16 + 12 + ct.length);
+    out[0] = flag; out.set(salt, 1); out.set(iv, 17); out.set(ct, 29);
+    return b64u(out);
+  }
+  async function vaultUnpack(packed, pass) {
+    const b = unb64u(packed);
+    const key = await vaultKey(pass, b.slice(1, 17), VAULT_ITER);
+    let plain = new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: b.slice(17, 29) }, key, b.slice(29)));
+    if (b[0] === 1) plain = new Uint8Array(await new Response(new Blob([plain]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).arrayBuffer());
+    const data = JSON.parse(new TextDecoder().decode(plain));
+    return (data.items || []).filter(x => x && typeof x.title === "string").map(x => {
+      const it = { type: VAULT_TYPES.includes(VAULT_RENAME[x.type] || x.type) ? (VAULT_RENAME[x.type] || x.type) : "Other", title: x.title.slice(0, 200) };
+      for (const k of ["website", "username", "password", "account", "expiry", "phone", "security", "details"]) if (typeof x[k] === "string" && x[k]) it[k] = x[k].slice(0, 5000);
+      return it;
+    });
+  }
+
+  function viewVaultShare() {
+    const head = [el("p", { class: "crumbs" }, el("a", { href: "#/vault", text: "← Private vault" })), el("h1", { text: "📤 Share vault items by QR code" })];
+    if (!vault.key) return [...head, el("p", {}, "Unlock the vault first. ", el("a", { href: "#/vault", text: "Open the vault" }))];
+    const checks = new Map();
+    const sorted = [...vault.data.items].sort((a, b) => a.type.localeCompare(b.type) || a.title.localeCompare(b.title));
+    const pass = passInput("Passphrase for this share");
+    const out = el("div", {}), msg = el("p", { class: "muted" });
+    let timer = null;
+    const make = async () => {
+      clearInterval(timer);
+      const chosen = sorted.filter(i => checks.get(i.id).checked).map(({ id, updated, ...rest }) => rest);
+      if (!chosen.length) { msg.textContent = "Tick at least one item."; return; }
+      if (pass.value.length < 12) { msg.textContent = "The passphrase must be at least 12 characters."; return; }
+      msg.textContent = "Encrypting…";
+      const packed = await vaultPack(chosen, pass.value);
+      msg.textContent = "";
+      const set = Math.random().toString(36).slice(2, 6), n = Math.ceil(packed.length / QR_PART);
+      const codes = Array.from({ length: n }, (_, i) => `SV1:${set}:${i + 1}:${n}:` + packed.slice(i * QR_PART, (i + 1) * QR_PART));
+      let i = 0, playing = n > 1;
+      const label = el("p", { class: "center" }), holder = el("div", {});
+      const show = () => { holder.replaceChildren(qrSvg(codes[i])); label.textContent = n > 1 ? `Code ${i + 1} of ${n}. The codes change by themselves.` : "Scan this with the guide on the other phone (My family info → Scan)."; };
+      const playBtn = el("button", { class: "chip", type: "button", onclick: () => { playing = !playing; playBtn.textContent = playing ? "⏸ Pause" : "▶ Play"; } }, "⏸ Pause");
+      out.replaceChildren(...[holder, label, n > 1 ? el("div", { class: "mebtns center" },
+        el("button", { class: "chip", type: "button", onclick: () => { i = (i + n - 1) % n; show(); } }, "‹ Back"), playBtn,
+        el("button", { class: "chip", type: "button", onclick: () => { i = (i + 1) % n; show(); } }, "Next ›")) : null,
+        el("p", { class: "muted small", text: `${chosen.length} items, encrypted. The codes are useless without the passphrase. Tell the other person the passphrase in person, never in a text message or email.` })].filter(Boolean));
+      show();
+      if (n > 1) timer = setInterval(() => { if (!document.body.contains(holder)) return clearInterval(timer); if (playing) { i = (i + 1) % n; show(); } }, 1200);
+      out.scrollIntoView({ behavior: "smooth" });
+    };
+    return [...head,
+      el("p", { class: "muted", text: "Tick what to share, choose a passphrase for this share (it can be your vault passphrase or a different one), and show the codes to the other phone. Only the encrypted data is in the codes." }),
+      el("div", { class: "mebtns" },
+        el("button", { class: "chip", type: "button", onclick: () => checks.forEach(c => c.checked = true) }, "Tick all"),
+        el("button", { class: "chip", type: "button", onclick: () => checks.forEach(c => c.checked = false) }, "Tick none")),
+      sorted.map(it => { const cb = el("input", { type: "checkbox" }); checks.set(it.id, cb); return el("label", { class: "mecheck" }, cb, " " + it.title, el("span", { class: "muted small", text: "  " + it.type })); }),
+      el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase for this share (at least 12 characters)" }), pass), passToggle()),
+      el("p", {}, el("button", { class: "chip on", type: "button", onclick: make }, "Make encrypted QR code")), msg, out];
+  }
+
+  function viewVaultReceive() {
+    const head = [el("p", { class: "crumbs" }, el("a", { href: "#/vault", text: "← Private vault" })), el("h1", { text: "📥 Receive vault items" })];
+    if (!vaultIncoming) return [...head, el("p", {}, "Scan the other phone's vault codes first: ", el("a", { href: "#/me/scan", text: "📷 Scan a QR code" }))];
+    if (!vaultOK()) return [...head, el("p", { class: "warnbox", text: "This browser can't decrypt here. Open the guide from its web address (https) or install it." })];
+    const msg = el("p", { class: "muted" }), area = el("div", {});
+    const sp = passInput("Passphrase for the shared codes");
+    const review = items => {
+      const mine = vault.key ? vault.data.items : [];
+      const rows = items.map(it => {
+        const match = mine.find(m => m.type === it.type && m.title.trim().toLowerCase() === it.title.trim().toLowerCase());
+        const keep = el("input", { type: "checkbox", checked: "checked" });
+        const name = el("input", { type: "text", value: it.title });
+        const how = match ? el("select", {}, el("option", { value: "update", text: "Update my " + match.title }), el("option", { value: "new", text: "Add as a new item" })) : null;
+        return { it, match, keep, name, how, row: el("div", { class: "mecard" },
+          el("label", { class: "mecheck" }, keep, " " + it.type + (match ? " (you already have this one)" : " (new)")),
+          el("label", { class: "meform" }, el("span", { class: "muted small", text: "Name" }), name),
+          how ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "What to do" }), how) : null) };
+      });
+      const own = passInput(store.get("vault", null) ? "Your own vault passphrase" : "Choose a passphrase for the vault on this phone");
+      const needOwn = !vault.key;
+      const saveBtn = el("button", { class: "chip on", type: "button", onclick: async () => {
+        try {
+          if (needOwn) {
+            if (store.get("vault", null)) {
+              msg.textContent = "Unlocking your vault…";
+              try { const r = await vaultOpen(own.value); vault.key = r.key; vault.data = r.data; } catch (e) { msg.textContent = "That passphrase didn't open the vault on this phone."; return; }
+            } else {
+              if (own.value.length < 12) { msg.textContent = "Please use at least 12 characters."; return; }
+              if (!confirm("Your new vault passphrase is:\n\n" + own.value + "\n\nHave you written it down? If it is lost, the vault cannot be opened.")) return;
+              vault.data = null; await vaultCreate(own.value);
+            }
+          }
+          for (const r of rows) {
+            if (!r.keep.checked) continue;
+            const nu = { ...r.it, title: r.name.value.trim() || r.it.title, updated: new Date().toISOString().slice(0, 10) };
+            const ex = r.match && r.how.value === "update" ? vault.data.items.find(x => x.id === r.match.id) : null;
+            if (ex) Object.assign(ex, nu); else vault.data.items.push({ ...nu, id: meId() });
+          }
+          await vaultWrite(); vaultTouch(); vaultIncoming = null; location.hash = "#/vault";
+        } catch (e) { msg.textContent = "Could not save (" + e.message + ")."; }
+      } }, "Save to my vault");
+      area.replaceChildren(...[el("h2", { text: items.length + " items" }), ...rows.map(r => r.row),
+        needOwn ? el("div", { class: "meform" }, el("label", {}, el("span", { text: store.get("vault", null) ? "Your vault on this phone is locked. Enter its passphrase to add these items:" : "There is no vault on this phone yet. Choose a passphrase to create one (at least 12 characters; you can use the same one):" }), own), passToggle()) : null,
+        el("p", {}, saveBtn)].filter(Boolean));
+    };
+    const go = async () => {
+      msg.textContent = "Decrypting…";
+      try { const items = await vaultUnpack(vaultIncoming, sp.value); msg.textContent = ""; review(items); }
+      catch (e) { msg.textContent = "That passphrase didn't open these codes. Check capitals and spaces."; }
+    };
+    sp.addEventListener("keydown", e => { if (e.key === "Enter") go(); });
+    return [...head, el("p", { class: "muted", text: "The codes are encrypted. Enter the passphrase the other person gave you." }),
+      el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase for the shared codes" }), sp), passToggle()),
+      el("p", {}, el("button", { class: "chip on", type: "button", onclick: go }, "🔓 Open")), msg, area];
   }
 
   // ---------- views ----------
@@ -1270,7 +1400,7 @@
       case "problems": view = viewProblems(); tab = "problems"; break;
       case "timeline": view = viewTimeline(arg); tab = "timeline"; break;
       case "sky": view = viewSky(arg); break;
-      case "vault": view = viewVault(); break;
+      case "vault": view = arg === "share" ? viewVaultShare() : arg === "receive" ? viewVaultReceive() : viewVault(); break;
       case "me": view = !arg ? viewMe() : arg === "share" ? viewMeShare() : arg === "scan" ? viewMeScan() : viewMeEdit(arg); break;
       case "sos": view = viewSOS(); tab = "sos"; break;
       case "credits": view = viewCredits(); break;
