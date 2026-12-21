@@ -565,7 +565,7 @@
       { slot: "out-of-town", kind: "contact", label: "Out-of-town contact who relays news (everyone checks in with them)" },
       { slot: "neighbour-help", kind: "contact", label: "Neighbour who can help" }] },
     { sec: "👪 Family and neighbours", items: [
-      { kind: "person", label: "Family member: phone, where they work or go to school, and medical information", repeat: true },
+      { kind: "person", label: "Family member: phone, where they work or go to school, and medical information", repeat: true, more: "Add another family member" },
       { slot: "neighbour-1", kind: "contact", label: "Nearby neighbour" },
       { slot: "neighbour-2", kind: "contact", label: "Second nearby neighbour" },
       { slot: "school", kind: "service", label: "Children's school or daycare, and its emergency plan" }] },
@@ -576,14 +576,17 @@
       { slot: "doctor", kind: "service", label: "Family doctor" },
       { slot: "pharmacy", kind: "service", label: "Pharmacy, and whether it delivers" },
       { slot: "pharmacy-24", kind: "service", label: "A 24-hour pharmacy" },
-      { slot: "vet", kind: "service", label: "Vet or emergency animal hospital" }] }];
+      { slot: "vet", kind: "service", label: "Vet or emergency animal hospital" },
+      { slot: "health-other", kind: "service", label: "Another doctor, specialist, dentist or clinic", repeat: true, more: "Add another doctor or health contact" }] }];
   const ME_SLOT = new Map(ME_SLOTS.flatMap(s => s.items).filter(x => x.slot).map(x => [x.slot, x]));
+  const meLabel = it => it.label || (it.slot && ME_SLOT.has(it.slot) ? ME_SLOT.get(it.slot).label : ""); // your own label wins over the checklist's
+  const meInLine = (line, x) => line.slot ? x.slot === line.slot : x.kind === line.kind && !x.slot;
   function meChecklist(d, editable) {
     const used = new Set();
     const out = ME_SLOTS.map(sec => [el("h2", { text: sec.sec }), sec.items.map(line => {
       if (line.repeat) {
-        const people = d.items.filter(x => x.kind === line.kind); people.forEach(p => used.add(p.id));
-        return [people.map(meCard), editable ? el("a", { class: "meslot", href: "#/me/new/" + line.kind, text: "＋ " + (people.length ? "Add another family member" : line.label) }) : (people.length ? null : el("p", { class: "muted", text: line.label + ": ____" }))];
+        const people = d.items.filter(x => meInLine(line, x)); people.forEach(p => used.add(p.id));
+        return [people.map(meCard), editable ? el("a", { class: "meslot", href: "#/me/new/" + line.kind + (line.slot ? "/" + line.slot : ""), text: "＋ " + (people.length ? line.more : line.label) }) : (people.length || line.slot ? null : el("p", { class: "muted", text: line.label + ": ____" }))];
       }
       const it = d.items.find(x => x.slot === line.slot);
       if (it) { used.add(it.id); return meCard(it); }
@@ -603,6 +606,7 @@
     for (const [f] of k.fields) if (typeof it[f] === "string" && it[f].trim()) out[f] = it[f].slice(0, 2000);
     if (typeof it.from === "string") out.from = it.from.slice(0, 80);
     if (typeof it.slot === "string" && ME_SLOT.has(it.slot) && ME_SLOT.get(it.slot).kind === it.kind) out.slot = it.slot;
+    if (typeof it.label === "string" && it.label.trim()) out.label = it.label.trim().slice(0, 120);
     if (!out.name && out.kind === "home" && out.address) out.name = "Home";
     return out.name ? out : null;
   }
@@ -634,7 +638,7 @@
       el("div", { class: "mefield" }, el("span", { class: "muted", text: label.replace(/ \(.*\)$/, "") + ": " }),
         f.startsWith("phone") ? el("a", { href: "tel:" + it[f].replace(/[^0-9+]/g, ""), text: it[f] }) : f === "gps" ? meGpsLine(it[f]) : it[f]));
     const edit = el("a", { class: "meedit", href: "#/me/edit/" + it.id, text: "Edit" });
-    const slotLabel = it.slot && ME_SLOT.has(it.slot) ? el("div", { class: "muted small", text: ME_SLOT.get(it.slot).label }) : null;
+    const slotLabel = meLabel(it) ? el("div", { class: "muted small", text: meLabel(it) }) : null;
     if (it.kind === "person") { // family members fold up: name, relationship and phone show; tap to see the rest
       const det = el("details", { class: "mecard" },
         el("summary", { class: "mehead" }, el("b", { text: k.icon + " " + it.name }),
@@ -704,15 +708,41 @@
     if (!it) return viewNotFound();
     const k = ME_KINDS[it.kind];
     const inputs = {};
+    // Which checklist line this is on, and its label, which you can change (say, "Family doctor (Dr. Lee)").
+    const lines = [...ME_SLOT.values()].filter(l => l.kind === it.kind);
+    let lineSel = null, labelIn = null;
+    if (lines.length && it.kind !== "home") {
+      lineSel = el("select", {}, el("option", { value: "", text: "Not on the checklist (goes under Other)" }),
+        lines.map(l => el("option", { value: l.slot, text: l.label })));
+      lineSel.value = it.slot || "";
+      labelIn = el("input", { type: "text", autocomplete: "off", value: meLabel(it) });
+      lineSel.addEventListener("change", () => {
+        const was = it.slot && ME_SLOT.has(it.slot) ? ME_SLOT.get(it.slot).label : "";
+        if (!labelIn.value.trim() || labelIn.value.trim() === was || labelIn.dataset.auto) { labelIn.value = lineSel.value ? ME_SLOT.get(lineSel.value).label : ""; labelIn.dataset.auto = "1"; }
+      });
+      labelIn.addEventListener("input", () => delete labelIn.dataset.auto);
+    }
     const form = el("form", { class: "meform", onsubmit: ev => {
       ev.preventDefault();
       const nu = { ...it };
       for (const [f] of k.fields) { const v = inputs[f].value.trim(); if (v) nu[f] = v; else delete nu[f]; }
       if (!nu.name) { alert("Please fill in the first box."); return; }
+      if (lineSel) {
+        const slot = lineSel.value, lab = labelIn.value.trim();
+        if (slot) nu.slot = slot; else delete nu.slot;
+        if (lab && lab !== (slot ? ME_SLOT.get(slot).label : "")) nu.label = lab; else delete nu.label;
+        const other = slot && !ME_SLOT.get(slot).repeat && d.items.find(i => i.slot === slot && i.id !== nu.id);
+        if (other) {
+          if (!confirm(`"${other.name}" is already on the line "${meLabel(other)}". Move it under Other so this one can take the line?`)) return;
+          other.label = other.label || meLabel(other); delete other.slot;
+        }
+      }
       if (nu.gps && !meParseGps(nu.gps)) { alert("The GPS location should be two numbers: latitude, longitude (for example 43.59012, -79.64412)."); return; }
       if (nu.id) d.items[d.items.findIndex(i => i.id === nu.id)] = nu; else d.items.push({ ...nu, id: meId() });
       meSave(d); location.hash = "#/me";
     } },
+      lineSel ? [el("label", {}, el("span", { text: "Which line on the checklist" }), lineSel),
+        el("label", {}, el("span", { text: "Label (change it to anything, for example: Family doctor (Dr. Lee))" }), labelIn)] : null,
       k.fields.map(([f, label, type]) => {
         const inp = type === "area" ? el("textarea", { rows: 2 }) : el("input", { type: type === "gps" ? "text" : type || "text", autocomplete: "off", placeholder: type === "gps" ? "for example 43.59012, -79.64412" : null });
         inp.value = it[f] || ""; inputs[f] = inp;
@@ -732,7 +762,7 @@
           d.items = d.items.filter(i => i.id !== it.id); meSave(d); location.hash = "#/me";
         } }, "🗑 Delete") : null));
     return [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })),
-      el("h1", { text: k.icon + " " + (it.id ? it.name : it.slot ? ME_SLOT.get(it.slot).label : "New " + k.label.toLowerCase()) }),
+      el("h1", { text: k.icon + " " + (it.id ? it.name : meLabel(it) || "New " + k.label.toLowerCase()) }),
       it.slot && !it.id ? el("p", { class: "muted small", text: "Put the name in the first box (for example the hospital's or neighbour's name), then the rest." }) : null, form];
   }
 
@@ -771,7 +801,7 @@
     // Same sections as the My family info page, each with its own "tick this section" button.
     const used = new Set();
     const groups = ME_SLOTS.map(sec => {
-      const its = sec.items.flatMap(line => line.repeat ? d.items.filter(x => x.kind === line.kind) : d.items.filter(x => x.slot === line.slot));
+      const its = sec.items.flatMap(line => d.items.filter(x => meInLine(line, x)));
       its.forEach(x => used.add(x.id));
       return { title: sec.sec, its };
     });
@@ -779,7 +809,7 @@
     const pick = groups.filter(g => g.its.length).map(g => {
       const boxes = g.its.map(it => {
         const cb = el("input", { type: "checkbox" }); checks.set(it.id, cb);
-        return el("label", { class: "mecheck" }, cb, " " + ME_KINDS[it.kind].icon + " " + it.name, it.slot && ME_SLOT.has(it.slot) ? el("span", { class: "muted small", text: "  " + ME_SLOT.get(it.slot).label }) : null);
+        return el("label", { class: "mecheck" }, cb, " " + ME_KINDS[it.kind].icon + " " + it.name, meLabel(it) ? el("span", { class: "muted small", text: "  " + meLabel(it) }) : null);
       });
       return el("div", { class: "mecard" }, el("div", { class: "mehead" }, el("b", { text: g.title }),
         el("button", { class: "chip mini meedit", type: "button", onclick: () => g.its.forEach(it => checks.get(it.id).checked = true) }, "Tick this section")), boxes);
@@ -838,13 +868,13 @@
         const mine = meLoad().items;
         const digits = t => (t || "").replace(/\D/g, "").slice(-10);
         const rows = items.map(it => {
-          const match = mine.find(m => m.kind === it.kind && ((it.slot && m.slot === it.slot) || m.name.trim().toLowerCase() === it.name.trim().toLowerCase() || (digits(m.phone).length >= 7 && digits(m.phone) === digits(it.phone))));
+          const match = mine.find(m => m.kind === it.kind && ((it.slot && !ME_SLOT.get(it.slot).repeat && m.slot === it.slot) || m.name.trim().toLowerCase() === it.name.trim().toLowerCase() || (digits(m.phone).length >= 7 && digits(m.phone) === digits(it.phone))));
           const keep = el("input", { type: "checkbox", checked: "checked" });
           const name = el("input", { type: "text", value: match ? match.name : it.name });
           const rel = it.kind === "person" ? el("input", { type: "text", value: match ? (match.relation || "") : "", placeholder: "Their relationship to you (" + (it.relation ? "they wrote: " + it.relation : "for example: brother") + ")" }) : null;
           const how = match ? el("select", {}, el("option", { value: "update", text: "Update my entry for " + match.name }), el("option", { value: "new", text: "Add as a new entry" })) : null;
           const row = el("div", { class: "mecard" },
-            el("label", { class: "mecheck" }, keep, " " + ME_KINDS[it.kind].icon + " " + (it.slot && ME_SLOT.has(it.slot) ? ME_SLOT.get(it.slot).label : ME_KINDS[it.kind].label) + (match ? " (you already have this one)" : " (new)")),
+            el("label", { class: "mecheck" }, keep, " " + ME_KINDS[it.kind].icon + " " + (meLabel(it) || ME_KINDS[it.kind].label) + (match ? " (you already have this one)" : " (new)")),
             el("label", { class: "meform" }, el("span", { class: "muted small", text: "Name" }), name),
             rel ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "Relationship to you" }), rel) : null,
             how ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "What to do" }), how) : null);
