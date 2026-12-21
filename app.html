@@ -24,7 +24,8 @@
   body.big { --fs: 21px; }
   body.huge { --fs: 25px; }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  html, body { margin: 0; background: var(--bg); color: var(--text); overflow-x: hidden; }
+  main, footer { overflow-wrap: anywhere; }
   body { font: var(--fs)/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; padding-bottom: 64px; }
   a { color: var(--link); text-decoration: none; }
   button { font: inherit; color: inherit; cursor: pointer; }
@@ -386,7 +387,7 @@
       el("p", { class: "muted", text: "Surviving a three-day blackout and a months-long breakdown are different challenges. Pick how long it has lasted, or how far ahead you are planning." }),
       el("div", { class: "tabsrow" }, phases.map(p => el("a", { href: "#/timeline/" + p.id, class: p.id === cur.id ? "on" : null, text: p.name }))),
       el("h2", { text: cur.name }), el("p", {}, el("b", { text: "Main goal: " }), cur.goal),
-      cats.filter(c => shown.some(e => e.category === c.id)).map(c => [el("h3", { text: c.icon + " " + c.name }),
+      ...cats.filter(c => shown.some(e => e.category === c.id)).flatMap(c => [el("h3", { text: c.icon + " " + c.name }),
         el("div", { class: "list" }, shown.filter(e => e.category === c.id).map(itemLink))]),
       filterNote(lst.length - shown.length)];
   }

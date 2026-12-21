@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.5.0",
+  "contentVersion": "0.5.1",
   "featured": [
     "emergency-numbers-canada",
     "severe-bleeding",
@@ -304,7 +304,7 @@
       "goal": "Build a self-sufficient household and community."
     }
   ],
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "quickRef": [
     {
       "icon": "🩸",
