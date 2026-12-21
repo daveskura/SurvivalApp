@@ -119,6 +119,9 @@
   .meform label { display: block; margin: 10px 0; } .meform label span { display: block; font-size: 0.9em; color: var(--muted); }
   .meform input, .meform textarea, .mecheck input[type=text] { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
   .mecheck { display: block; padding: 6px 0; }
+  .chip.mini { padding: 1px 8px; font-size: 0.8em; }
+  .vaultfind { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 12px; margin: 8px 0; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  .meform label .chip { margin-top: 6px; }
   .mecheck input[type=checkbox] { transform: scale(1.3); margin-right: 6px; }
   .qrbox { background: #fff; padding: 8px; border-radius: 12px; max-width: 420px; margin: 10px auto; }
   .qrbox svg { display: block; width: 100%; height: auto; }
@@ -845,7 +848,8 @@
 
   // ---------- private vault: encrypted on this device with a passphrase only the owner knows ----------
   const VAULT_ITER = 600000, VAULT_IDLE_MS = 5 * 60 * 1000;
-  const VAULT_TYPES = ["Bank account", "Credit or debit card", "Driver's licence or ID card", "Passport", "Health card", "Insurance policy", "Password hint", "Other"];
+  const VAULT_TYPES = ["Login: email", "Login: bank or finance", "Login: utility (hydro, water, gas, phone, internet)", "Login: streaming or shopping", "Login: government (CRA, Service Canada)", "Login: other",
+    "Bank account", "Credit or debit card", "Driver's licence or ID card", "Passport", "Health card", "Insurance policy", "Other"];
   const vault = { key: null, data: null, timer: null };
   const vB64 = b => btoa(String.fromCharCode(...new Uint8Array(b)));
   const vUnB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -953,17 +957,30 @@
     // unlocked
     const d = vault.data;
     const save = async () => { await vaultWrite(); route(); };
+    // Fields every item can have. Secret ones stay hidden until Show; copyable ones get a Copy button.
+    const VF = [["website", "Website or app"], ["username", "Username or email", "copy"], ["password", "Password or PIN", "secret copy"],
+      ["account", "Account, card or document number", "secret copy"], ["expiry", "Expiry date"], ["phone", "Phone number (lost card, support)"],
+      ["security", "Security questions and answers", "secret area"], ["details", "Notes", "secret area"]];
     const editor = (it) => {
-      const type = el("select", {}, VAULT_TYPES.map(t => el("option", { value: t, text: t, selected: it && it.type === t ? "selected" : null })));
-      const title = el("input", { type: "text", autocomplete: "off", value: it ? it.title : "", placeholder: "For example: RBC chequing, Dave's passport" });
-      const details = el("textarea", { rows: 5, autocomplete: "off", spellcheck: "false", placeholder: "Numbers, expiry dates, branch, phone number to call if lost…" });
-      details.value = it ? it.details : "";
+      const type = el("select", {}, VAULT_TYPES.map(t => el("option", { value: t, text: t, selected: (it ? it.type : "Login: other") === t ? "selected" : null })));
+      const title = el("input", { type: "text", autocomplete: "off", value: it ? it.title : "", placeholder: "For example: Alectra hydro, Netflix, Gmail (dave), RBC chequing" });
+      const inputs = {};
+      const fields = VF.map(([f, label, opt = ""]) => {
+        const inp = opt.includes("area") ? el("textarea", { rows: 3, autocomplete: "off", spellcheck: "false" }) : el("input", { type: "text", autocomplete: "off", autocorrect: "off", autocapitalize: "off", spellcheck: "false" });
+        inp.value = (it && it[f]) || ""; inputs[f] = inp;
+        const extra = f === "password" ? el("button", { class: "chip", type: "button", onclick: () => {
+          const a = "abcdefghijkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789!@#$%&*?", r = crypto.getRandomValues(new Uint32Array(18));
+          inp.value = Array.from(r, x => a[x % a.length]).join("");
+        } }, "🎲 Make a strong one") : null;
+        return el("label", {}, el("span", { text: label }), inp, extra);
+      });
       return el("div", { class: "mecard meform" },
-        el("label", {}, el("span", { text: "Kind" }), type), el("label", {}, el("span", { text: "Name" }), title), el("label", {}, el("span", { text: "Details" }), details),
+        el("label", {}, el("span", { text: "Kind" }), type), el("label", {}, el("span", { text: "Name" }), title), fields,
         el("div", { class: "mebtns" },
           el("button", { class: "chip on", type: "button", onclick: async () => {
             if (!title.value.trim()) { alert("Please give it a name."); return; }
-            const nu = { id: it ? it.id : meId(), type: type.value, title: title.value.trim(), details: details.value, updated: new Date().toISOString().slice(0, 10) };
+            const nu = { id: it ? it.id : meId(), type: type.value, title: title.value.trim(), updated: new Date().toISOString().slice(0, 10) };
+            for (const [f] of VF) if (inputs[f].value.trim()) nu[f] = inputs[f].value;
             if (it) d.items[d.items.findIndex(x => x.id === it.id)] = nu; else d.items.push(nu);
             await save();
           } }, "Save"),
@@ -971,14 +988,33 @@
           it ? el("button", { class: "chip", type: "button", onclick: async () => { if (confirm("Delete " + it.title + "?")) { d.items = d.items.filter(x => x.id !== it.id); await save(); } } }, "🗑 Delete") : null));
     };
     const box = el("div", {});
+    let clipTimer = null;
+    const copy = async (text, btn) => {
+      try {
+        await navigator.clipboard.writeText(text);
+        btn.textContent = "Copied"; setTimeout(() => btn.textContent = "Copy", 1500);
+        clearTimeout(clipTimer);
+        clipTimer = setTimeout(() => { navigator.clipboard.writeText("").catch(() => {}); }, 30000); // clear it again after 30 seconds
+      } catch (e) { alert("This browser would not copy. Tap Show and copy it by hand."); }
+    };
     const card = it => {
-      const secret = el("div", { class: "mefield vaultsecret", text: "•••••• (tap Show)" });
       let shown = false;
-      const show = el("button", { class: "chip", type: "button", onclick: () => { shown = !shown; secret.textContent = shown ? it.details : "•••••• (tap Show)"; show.textContent = shown ? "Hide" : "Show"; } }, "Show");
-      return el("div", { class: "mecard" },
+      const rows = [], secrets = [];
+      for (const [f, label, opt = ""] of VF) {
+        if (!it[f]) continue;
+        const val = el("span", { class: opt.includes("secret") ? "vaultsecret" : "", text: opt.includes("secret") ? "••••••" : it[f] });
+        if (opt.includes("secret")) secrets.push([val, it[f]]);
+        const cp = opt.includes("copy") ? el("button", { class: "chip mini", type: "button", onclick: ev => copy(it[f], ev.target) }, "Copy") : null;
+        rows.push(el("div", { class: "mefield" }, el("span", { class: "muted", text: label + ": " }),
+          f === "website" && /^https?:\/\//i.test(it[f]) ? el("a", { href: it[f], target: "_blank", rel: "noopener noreferrer", text: it[f] }) : val, cp ? " " : null, cp));
+      }
+      const show = secrets.length ? el("button", { class: "chip", type: "button", onclick: () => {
+        shown = !shown; secrets.forEach(([n, v]) => n.textContent = shown ? v : "••••••"); show.textContent = shown ? "Hide" : "Show";
+      } }, "Show") : null;
+      return el("div", { class: "mecard", "data-find": [it.title, it.type, it.website, it.username].join(" ").toLowerCase() },
         el("div", { class: "mehead" }, el("b", { text: it.title }), el("span", { class: "muted small", text: " " + it.type }),
           el("a", { class: "meedit", href: "javascript:void 0", onclick: () => box.replaceChildren(editor(it)), text: "Edit" })),
-        secret, el("div", { class: "mebtns" }, show));
+        rows, show ? el("div", { class: "mebtns" }, show) : null);
     };
     const changePass = () => {
       const p1 = passInput("New passphrase"), p2 = passInput("Type it again"), m = el("p", { class: "muted" });
@@ -1001,6 +1037,10 @@
         el("button", { class: "chip", type: "button", onclick: () => vaultDownload(store.get("vault", null), "private-vault-backup.json") }, "💾 Save an encrypted backup"),
         el("button", { class: "chip", type: "button", onclick: changePass }, "🔑 Change passphrase")),
       box,
+      d.items.length > 3 ? el("input", { type: "search", class: "vaultfind", placeholder: "🔍 Find (name, kind, website, username)", autocomplete: "off", oninput: ev => {
+        const q = ev.target.value.trim().toLowerCase();
+        document.querySelectorAll(".vaultlist .mecard").forEach(c => c.style.display = !q || c.dataset.find.includes(q) ? "" : "none");
+      } }) : null,
       d.items.length ? el("div", { class: "vaultlist" }, sorted.map(card)) : el("p", { class: "muted", text: "Empty. Tap + Add to put in your first item." }),
       el("p", { class: "muted small", text: "The encrypted backup file can only be opened with your passphrase, so it is safe to keep on a USB stick or your computer. Without the passphrase, nobody (including you) can open it." })];
   }
