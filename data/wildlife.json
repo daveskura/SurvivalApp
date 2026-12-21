@@ -50,7 +50,9 @@
       ],
       "related": [
         "bear-proof-food",
-        "cougars"
+        "cougars",
+        "animal-sign-danger",
+        "animal-tracks-guide"
       ]
     },
     {
@@ -85,7 +87,9 @@
       ],
       "related": [
         "bears",
-        "wolves-coyotes"
+        "wolves-coyotes",
+        "animal-sign-danger",
+        "animal-tracks-guide"
       ]
     },
     {
@@ -119,7 +123,9 @@
         "Moose on roads at night cause serious crashes. Slow down at dusk and dawn."
       ],
       "related": [
-        "bears"
+        "bears",
+        "animal-sign-danger",
+        "animal-tracks-guide"
       ]
     },
     {
@@ -154,7 +160,9 @@
         "Any wild animal that is unusually tame, aggressive, staggering or foaming may have rabies. Avoid it, and wash any bite with soap and running water for 15 minutes."
       ],
       "related": [
-        "cougars"
+        "cougars",
+        "animal-sign-danger",
+        "animal-tracks-guide"
       ]
     },
     {
@@ -235,6 +243,358 @@
       "related": [
         "fractures-splinting",
         "shock"
+      ]
+    },
+    {
+      "id": "tracking-basics",
+      "title": "Reading animal tracks and signs",
+      "summary": "How to tell what animal passed, which way it went and how long ago, from tracks, trails, droppings and marks on trees.",
+      "tags": [
+        "tracking",
+        "tracks",
+        "footprints",
+        "animal signs",
+        "trail",
+        "gait",
+        "snow",
+        "mud",
+        "how old is a track"
+      ],
+      "problems": [
+        "what animal made this track",
+        "is an animal nearby",
+        "find game"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Find the clearest single print. Mud, wet sand and fresh light snow show the most detail.",
+        "Measure it: length and width, without claws. Use your finger widths or a marked stick if you have no ruler.",
+        "Count the toes, and look for claw marks. Dogs, wolves, coyotes, foxes and bears show claws; cats (cougar, lynx, bobcat) usually don't.",
+        "Step back and look at the pattern of several prints: the gait tells you the animal family (see below).",
+        "Look for other signs nearby: droppings, hair on branches, chewed twigs, beds, digging, kills.",
+        "Decide how fresh it is, and which way it is going (toes point forward; snow or mud is pushed backward and out of the print)."
+      ],
+      "sections": [
+        {
+          "heading": "Gaits: the pattern tells you the family",
+          "list": [
+            "Walkers in a neat, almost straight line, hind foot landing in the front print: dogs, wolves, coyotes, foxes, cats, deer and moose. Foxes and coyotes walk the straightest line; pet dogs wander all over.",
+            "Pacers that waddle, with a wide trail and left and right prints far apart: bears, raccoons, porcupines, beavers, skunks and muskrats.",
+            "Bounders leaving pairs of prints side by side, often far apart: weasels, mink, martens, fishers and otters.",
+            "Gallopers leaving groups of four, with the big hind feet landing ahead of the small front feet: hares, rabbits and squirrels. Squirrel groups start and end at trees."
+          ]
+        },
+        {
+          "heading": "How old is it?",
+          "list": [
+            "Fresh: sharp edges, crisp ridges, nothing fallen into it, water still seeping into a mud print, droppings wet and shiny.",
+            "Hours old: edges softening, a thin crust of frost or ice inside, or wind-blown snow and leaves in the bottom.",
+            "Days old: rounded, melted or widened in snow, sun-baked in mud, insects or rain marks inside.",
+            "Make your own print beside it and watch how quickly yours changes in the same conditions. Remember when the last snow or rain fell: a track on top of it is newer than that."
+          ]
+        },
+        {
+          "heading": "Other signs to look for",
+          "list": [
+            "Droppings (scat): shape, size and contents (hair, bones, berries, plant fibre) tell you the animal and what it is eating.",
+            "Chewed twigs: deer and moose tear them (ragged ends, no upper front teeth); hares and rabbits cut them cleanly at a 45° angle.",
+            "Trees: bear claw marks and bitten bark, deer and moose antler rubs on saplings in fall, beaver-cut stumps shaped like a pencil point, porcupine bark stripped high in trees.",
+            "Beds: oval melted patches in snow or flattened grass where deer, moose or wolves rested.",
+            "Trails and runways: worn paths between cover, water and feeding areas. Hares keep packed runways in snow."
+          ]
+        },
+        {
+          "heading": "Safety while tracking",
+          "list": [
+            "Never pick up droppings with bare hands. Fox, coyote and wolf droppings can carry tapeworm eggs that cause serious liver disease, and raccoon droppings carry roundworm.",
+            "Tracks of a bear, cougar or wolf heading the same way you are: read \"When animal signs mean danger\" before going on."
+          ]
+        }
+      ],
+      "related": [
+        "animal-tracks-guide",
+        "animal-sign-danger",
+        "scat-and-sign",
+        "small-game-snares",
+        "field-estimating"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "w2-4",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "animal-tracks-guide",
+      "title": "Track guide: common Canadian animals",
+      "summary": "Sizes and features of the tracks you are most likely to see, from wolves and bears to deer, hares and raccoons.",
+      "tags": [
+        "tracks",
+        "footprints",
+        "wolf track",
+        "coyote track",
+        "bear track",
+        "cougar track",
+        "deer track",
+        "moose track",
+        "hare track",
+        "raccoon track",
+        "identify"
+      ],
+      "problems": [
+        "what animal made this track",
+        "bear or wolf track",
+        "is it a cougar track"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Dog family: 4 toes, claws show",
+          "list": [
+            "Red fox: about 5 cm long, small and narrow. In winter, fur blurs the toes. A straight line of prints.",
+            "Coyote: about 6 to 7 cm long, oval, the two front claws usually show. A neat straight trail.",
+            "Grey wolf: about 10 to 13 cm long, as big as a large dog's or bigger, front feet larger than hind. Travels long distances in straight lines, often in single file, stepping in each other's prints.",
+            "Pet dog: any size, toes more spread, trail wanders back and forth. A big track next to a human track is usually a dog."
+          ]
+        },
+        {
+          "heading": "Cat family: 4 toes, usually no claws",
+          "list": [
+            "Cougar: 7.5 to 10 cm wide, round, as wide as it is long. The heel pad is large with three lobes at the back. No claw marks except on slippery ground. Found mostly in BC and Alberta, rarely farther east.",
+            "Lynx: large, round and very furry (like a snowshoe), 8 to 10 cm, toes often blurry. Lives where snowshoe hares are.",
+            "Bobcat: about 5 cm, round, neat. Southern Canada.",
+            "House cat: about 3 cm."
+          ]
+        },
+        {
+          "heading": "Bears: 5 toes, a print like a wide human foot",
+          "list": [
+            "Black bear: front print about 10 to 13 cm wide, toes in a curved arc, claws short and close to the toes. The hind print looks like a flat human footprint, 15 to 18 cm long.",
+            "Grizzly bear: front print 13 cm wide or more, toes in a nearly straight row, long claws marks (5 cm or more) well ahead of the toes.",
+            "Quick test: lay a straight stick across the top of the big front pad. If the stick cuts through the toe prints, it is likely a black bear. If all toes are above the stick, it is likely a grizzly.",
+            "Grizzlies live in BC, Alberta, Yukon, NWT and Nunavut. Polar bear tracks are huge (about 30 cm) and found along the Arctic coast and Hudson Bay."
+          ]
+        },
+        {
+          "heading": "Hoofed animals: two pointed halves",
+          "list": [
+            "White-tailed and mule deer: heart-shaped, 5 to 9 cm long, pointed end forward. In deep snow or when running, two dewclaw dots show behind.",
+            "Moose: the same shape but 13 to 18 cm long. Long legs step over logs that would stop a deer.",
+            "Elk: 10 to 12 cm, rounder than a deer's. Mainly the Rockies and parts of the Prairies and Manitoba.",
+            "Caribou: large, round, crescent-shaped halves that spread wide, for walking on snow. North and some mountain areas."
+          ]
+        },
+        {
+          "heading": "Small and medium animals",
+          "list": [
+            "Snowshoe hare: groups of four, the two large hind feet (10 to 15 cm, wide and furry) landing ahead of the small front feet.",
+            "Squirrel: like a tiny hare pattern, but the front feet land side by side. Trails start and end at trees.",
+            "Raccoon: like small human hands, 5 long fingers, prints in pairs of one front and one hind side by side.",
+            "Skunk: 5 toes with claws, small, a waddling, wandering trail.",
+            "Porcupine: pebbly-looking soles, toes turned in, leaves a dragged trough in snow. Chewed bark and twigs at the base of trees.",
+            "Beaver: hind foot webbed and large (13 to 18 cm), often blurred by the dragging tail. Look for cut trees and dams nearby.",
+            "Otter: bounding pairs, then slides on snow banks and toward water.",
+            "Weasel, mink and marten: small bounding pairs, disappearing into holes in the snow or under logs."
+          ]
+        },
+        {
+          "heading": "Birds",
+          "list": [
+            "Grouse: three forward toes and a short back toe, a straight line of prints; in winter they dive into snow to sleep and burst out when approached.",
+            "Wild turkey: like a large grouse print, about 10 cm. Southern Ontario and Québec, and parts of the Prairies and BC."
+          ]
+        }
+      ],
+      "related": [
+        "tracking-basics",
+        "animal-sign-danger",
+        "scat-and-sign",
+        "bears",
+        "cougars",
+        "wolves-coyotes",
+        "moose"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "w2-4",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "scat-and-sign",
+      "title": "Droppings, kills and other animal signs",
+      "summary": "What droppings, carcasses, scratched trees and dug-up ground tell you about which animal is around and what it is doing.",
+      "tags": [
+        "scat",
+        "droppings",
+        "poop",
+        "kill",
+        "carcass",
+        "cache",
+        "claw marks",
+        "rub",
+        "sign"
+      ],
+      "problems": [
+        "what animal left this",
+        "found a dead animal",
+        "found droppings"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Droppings",
+          "list": [
+            "Wolf, coyote or fox: rope-like, twisted, often full of hair and bone, with tapered ends. Often left on trails, rocks or junctions. Wolf droppings are thick (2.5 cm or more); fox droppings are thin.",
+            "Bear: large piles, often full of berries, grass, seeds, or ant and insect parts. In summer and fall they may be almost all berries.",
+            "Cougar: segmented, with blunt ends, often partly covered with scraped-up dirt or leaves.",
+            "Deer: small dark pellets in a pile. Moose: larger pellets, about 2.5 cm. Elk: in between.",
+            "Hare and rabbit: round, slightly flattened pellets, scattered.",
+            "Raccoon: piles in one spot used over and over (a latrine), often on logs, roofs or at the base of trees. Never touch these: raccoon roundworm can cause brain damage."
+          ]
+        },
+        {
+          "heading": "Kills and carcasses",
+          "list": [
+            "Covered with dirt, sticks and debris, with a smell of rotting meat: a bear has buried its food (a cache) and is often close by, guarding it.",
+            "Covered with leaves and twigs, with a bite to the neck or back of the skull: a cougar kill. Cougars return to feed.",
+            "Scattered remains, big bones chewed, many tracks around: wolves. Ravens, crows and magpies gathering and calling often mark a kill.",
+            "Feathers plucked and the quills cut clean: a mammal. Feathers pulled out whole: a hawk or owl."
+          ]
+        },
+        {
+          "heading": "Marks on trees and ground",
+          "list": [
+            "Bear: claw marks climbing trees, bark torn and bitten, rotten logs ripped open, rocks rolled over, ant hills dug up, rubbing trees with hair caught in the bark.",
+            "Deer and moose: bark rubbed off saplings at waist to shoulder height in fall (antler rubs), and pawed bare patches of ground (scrapes).",
+            "Beaver: pencil-pointed stumps, chips, dams and lodges. Porcupine: bark stripped in patches high in trees.",
+            "Dug-up ground: bears (big patches, rocks overturned), skunks (small cone-shaped holes in lawns), foxes and badgers (dens)."
+          ]
+        }
+      ],
+      "warnings": [
+        "Do not touch droppings or dead animals with bare hands. Wear gloves, or use a stick, and wash afterwards."
+      ],
+      "related": [
+        "tracking-basics",
+        "animal-sign-danger",
+        "animal-tracks-guide"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "w2-4",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "animal-sign-danger",
+      "title": "When animal signs mean danger",
+      "summary": "Which tracks, signs and animal behaviour mean you should leave the area, get ready to defend yourself, or see a doctor.",
+      "tags": [
+        "danger",
+        "bear sign",
+        "cougar",
+        "wolf",
+        "rabies",
+        "aggressive animal",
+        "sick animal",
+        "cache",
+        "warning signs",
+        "stalking",
+        "moose"
+      ],
+      "problems": [
+        "animal following me",
+        "found a bear cache",
+        "animal acting strange",
+        "bitten by an animal",
+        "bat in the house"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "If you find a carcass, a smell of rotting meat, or birds gathering over one spot: leave the way you came, talking loudly. Do not go closer to look.",
+        "If you see cubs or a calf alone: the mother is near. Back away the way you came.",
+        "If you see very fresh bear or cougar sign (steaming droppings, water still seeping into tracks): make noise, keep children close and in front of you, keep the group together, and have bear spray in hand.",
+        "If any wild animal comes toward you, follows you or does not run away when you shout: face it, look big, don't run, back away slowly. See the bear, cougar, wolf and moose topics for what to do if it attacks."
+      ],
+      "sections": [
+        {
+          "heading": "Signs to take seriously",
+          "list": [
+            "A buried or covered carcass (bear or cougar cache). The animal is probably close and will defend it.",
+            "Cougar tracks on top of your own tracks, or a cougar seen watching, crouching or following. Cougars stalk from behind.",
+            "Wolves or coyotes that come near homes or people in daylight, follow people, or don't run off when yelled at. Animals that have been fed lose their fear.",
+            "Bears with cubs, bears at a food source (berry patch, carcass, garbage), or a bear that comes toward you steadily.",
+            "Moose with ears back, hair on the neck standing up, licking lips: about to charge. Moose are most dangerous in fall (the September and October rut) and in spring when cows have calves. Run and get behind a tree or car.",
+            "Elk in the fall rut and in calving season in mountain towns like Banff and Jasper."
+          ]
+        },
+        {
+          "heading": "Signs of a sick animal (possible rabies)",
+          "list": [
+            "A wild animal that is not afraid of people, staggers, seems paralysed, drools, attacks objects, or is out in daylight acting oddly. Foxes, skunks, raccoons and bats are the most common carriers in Canada; Arctic foxes in the North.",
+            "Do not go near it, and keep pets and children away. Report it to the local animal control, conservation officer or police when you can.",
+            "Any bite or scratch from a wild mammal, or a bat found in a room where someone was asleep: wash the wound with soap and running water for 15 minutes, then get medical care as soon as possible. Rabies shots work only if started before symptoms appear; once symptoms begin, rabies is almost always fatal."
+          ]
+        },
+        {
+          "heading": "Other disease risks from wild animals",
+          "list": [
+            "Hares and rabbits can carry tularemia. Wear gloves to skin them and cook the meat thoroughly. Don't eat one that seems sick or slow.",
+            "Chronic wasting disease is found in deer, elk and moose in parts of Saskatchewan, Alberta and Manitoba. Don't eat meat from an animal that looked thin or sick.",
+            "Mouse droppings in cabins and sheds can carry hantavirus. Don't sweep or vacuum them dry: soak with a bleach solution (1 part bleach to 9 parts water), wait 10 minutes, and wipe up with gloves.",
+            "Never eat an animal you found already dead."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never feed wild animals, or leave food and garbage out. A fed bear, wolf or coyote becomes dangerous to people."
+      ],
+      "related": [
+        "bears",
+        "cougars",
+        "wolves-coyotes",
+        "moose",
+        "tracking-basics",
+        "scat-and-sign",
+        "wound-care"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "w2-4",
+        "m2-3",
+        "m3+"
       ]
     }
   ]

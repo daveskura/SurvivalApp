@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.6.0",
+  "contentVersion": "0.6.1",
   "featured": [
     "emergency-numbers-canada",
     "severe-bleeding",
@@ -109,10 +109,10 @@
     },
     {
       "id": "wildlife",
-      "name": "Dangerous wildlife",
+      "name": "Wildlife & tracking",
       "icon": "🐻",
       "order": 20,
-      "description": "Bears, cougars, moose, wolves, ticks and other animal hazards."
+      "description": "Dangerous animals, reading tracks and signs, and when an animal means trouble."
     },
     {
       "id": "power",
