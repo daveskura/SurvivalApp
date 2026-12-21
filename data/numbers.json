@@ -170,8 +170,8 @@
     },
     {
       "id": "numbers-my-local",
-      "title": "My local numbers and family information (fill in)",
-      "summary": "Fill in your family's numbers, meeting places and medical information in My family info. It stays on this phone, and you can share chosen parts by QR code.",
+      "title": "My local numbers and family information",
+      "summary": "Your family's people, meeting places, medical details and important numbers, from My family info. Below is a checklist of what to add.",
       "tags": [
         "phone numbers",
         "local numbers",
@@ -201,9 +201,9 @@
       ],
       "priority": "high",
       "steps": [
-        "Copy this list onto paper or a card.",
-        "Fill in each line for where you live. Look numbers up on the official website or your bills, not from search ads.",
-        "Post one copy on the fridge, and keep one in your wallet, your car and your go-bag.",
+        "Add each item from the checklist below in My family info, as a family member, neighbour, meeting place or important number. It shows up on this page by itself.",
+        "Look numbers up on official websites or your bills, not from search ads.",
+        "Print this page and keep copies on the fridge, in your wallet, your car and your go-bag.",
         "Check it once a year, for example when you change smoke alarm batteries."
       ],
       "sections": [
@@ -323,7 +323,8 @@
       "phases": [
         "before"
       ],
-      "tool": "me"
+      "tool": "me",
+      "stepsHeading": "How to use this page"
     },
     {
       "id": "numbers-bc",

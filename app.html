@@ -590,6 +590,16 @@
       lines);
   }
 
+  function meSummary() { // the family info entered on this phone, shown inside a guide topic
+    const d = meLoad();
+    const groups = Object.entries(ME_KINDS).map(([kind, k]) => {
+      const its = d.items.filter(x => x.kind === kind);
+      return its.length ? [el("h3", { text: k.icon + " " + k.plural }), its.map(meCard)] : null;
+    });
+    return el("div", { class: "mesummary" },
+      d.items.length ? groups : el("p", { class: "muted", text: "Nothing entered yet on this phone." }),
+      el("a", { class: "toolbtn", href: "#/me", text: d.items.length ? "👪 Add or change in My family info" : "👪 Start filling in My family info" }));
+  }
   function viewMe() {
     const d = meLoad();
     const fileIn = el("input", { type: "file", accept: ".json,application/json", style: "display:none", onchange: async ev => {
@@ -1326,7 +1336,7 @@
         el("div", { class: "credit", text: "Photo: " + im.credit + " · " + im.license })))) : null,
       el("p", { text: e.summary }),
       e.tool === "sky" ? el("a", { class: "toolbtn", href: "#/sky", text: "🌗 Open the sun and moon calendar" }) : null,
-      e.tool === "me" ? el("a", { class: "toolbtn", href: "#/me", text: "👪 Open My family info (fill in and share)" }) : null,
+      e.tool === "me" ? meSummary() : null,
       e.tool === "savecopy" ? saveCopyButton() : null
     ];
     if (e.warnings && e.warnings.length)
