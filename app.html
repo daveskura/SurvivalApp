@@ -847,7 +847,8 @@
   }
 
   // ---------- private vault: encrypted on this device with a passphrase only the owner knows ----------
-  const VAULT_ITER = 600000, VAULT_IDLE_MS = 5 * 60 * 1000;
+  const VAULT_ITER = 600000;
+  const vaultIdleMin = () => store.get("vaultidle", 5);
   const VAULT_TYPES = ["Login: email", "Login: bank or finance", "Login: utility (hydro, water, gas, phone, internet)", "Login: streaming or shopping", "Login: government (CRA, Service Canada)", "Login: other",
     "Bank account", "Credit or debit card", "Driver's licence or ID card", "Passport", "Health card", "Insurance policy", "Other"];
   const vault = { key: null, data: null, timer: null };
@@ -880,10 +881,12 @@
     vault.key = null; vault.data = null; clearTimeout(vault.timer);
     if (location.hash.startsWith("#/vault")) route();
   }
-  function vaultTouch() { clearTimeout(vault.timer); if (vault.key) vault.timer = setTimeout(vaultLock, VAULT_IDLE_MS); }
-  document.addEventListener("visibilitychange", () => { if (document.hidden && vault.key) vaultLock(); });
+  // Locks only after the chosen idle time. Switching apps (for example to paste a password) or visiting other pages does not lock it.
+  function vaultTouch() { clearTimeout(vault.timer); vault.last = Date.now(); if (vault.key) vault.timer = setTimeout(vaultLock, vaultIdleMin() * 60000); }
+  document.addEventListener("visibilitychange", () => { // timers can pause while the phone sleeps, so check the clock on return
+    if (!document.hidden && vault.key && Date.now() - (vault.last || 0) > vaultIdleMin() * 60000) vaultLock();
+  });
   ["pointerdown", "keydown"].forEach(ev => document.addEventListener(ev, () => { if (vault.key) vaultTouch(); }, true));
-  window.addEventListener("hashchange", () => { if (vault.key && !location.hash.startsWith("#/vault")) vaultLock(); });
 
   function vaultDownload(obj, name) {
     const a = el("a", { href: URL.createObjectURL(new Blob([JSON.stringify(obj)], { type: "application/json" })), download: name });
@@ -944,7 +947,7 @@
       };
       p.addEventListener("keydown", e => { if (e.key === "Enter") go(); });
       setTimeout(() => p.focus(), 0);
-      return [...head, el("p", { class: "muted", text: "Locked. Enter your passphrase to open it. It locks again after 5 minutes without use, or when you leave this page or switch apps." }),
+      return [...head, el("p", { class: "muted", text: "Locked. Enter your passphrase to open it. It locks again after a few minutes without use (you choose how long once it is open)." }),
         el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase" }), p), passToggle()),
         el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: go }, "🔓 Unlock"),
           el("button", { class: "chip", type: "button", onclick: () => vaultDownload(stored, "private-vault-backup.json") }, "💾 Save an encrypted backup"),
@@ -1030,7 +1033,10 @@
     };
     const sorted = [...d.items].sort((a, b) => a.type.localeCompare(b.type) || a.title.localeCompare(b.title));
     return [...head,
-      el("p", { class: "muted small", text: "Unlocked. It locks itself after 5 minutes without use, or when you leave this page or switch apps. Everything is encrypted on this phone (AES-256) with your passphrase." }),
+      el("p", { class: "muted small" }, "Unlocked. Everything is encrypted on this phone (AES-256) with your passphrase. Lock it yourself when you're done, or it locks after ",
+        el("select", { "aria-label": "Lock after", onchange: ev => { store.set("vaultidle", +ev.target.value); vaultTouch(); } },
+          [1, 5, 15, 60].map(n => el("option", { value: n, text: n === 60 ? "1 hour" : n + " min", selected: vaultIdleMin() === n ? "selected" : null }))),
+        " without use. Switching apps to paste a password does not lock it."),
       el("div", { class: "mebtns" },
         el("button", { class: "chip on", type: "button", onclick: () => box.replaceChildren(editor(null)) }, "+ Add"),
         el("button", { class: "chip", type: "button", onclick: vaultLock }, "🔒 Lock now"),
