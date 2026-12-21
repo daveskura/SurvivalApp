@@ -529,16 +529,16 @@
   const ME_KINDS = {
     person: { icon: "👤", label: "Family member", plural: "Family", fields: [
       ["name", "Name"], ["relation", "Relationship (me, spouse, child…)"], ["phone", "Phone", "tel"], ["phone2", "Other phone, email or radio call sign"],
-      ["address", "Address or where they usually are", "area"], ["birth", "Date of birth"],
+      ["address", "Address or where they usually are", "area"], ["gps", "GPS location (latitude, longitude)", "gps"], ["birth", "Date of birth"],
       ["conditions", "Medical conditions", "area"], ["meds", "Medicines and doses", "area"], ["allergies", "Allergies", "area"],
       ["blood", "Blood type"], ["weight", "Weight (for medicine doses)"], ["doctor", "Doctor, pharmacy, health card notes", "area"], ["notes", "Other notes", "area"]] },
     contact: { icon: "🏘", label: "Neighbour or friend", plural: "Neighbours and friends", fields: [
-      ["name", "Name"], ["phone", "Phone", "tel"], ["address", "Address", "area"], ["notes", "Skills, tools or supplies they have; who needs checking on", "area"]] },
+      ["name", "Name"], ["phone", "Phone", "tel"], ["address", "Address", "area"], ["gps", "GPS location (latitude, longitude)", "gps"], ["notes", "Skills, tools or supplies they have; who needs checking on", "area"]] },
     place: { icon: "📍", label: "Meeting place", plural: "Meeting places", fields: [
-      ["name", "Name (for example: Meeting place 1)"], ["address", "Where it is, and how to get there", "area"], ["when", "When to go there", "area"], ["notes", "Notes", "area"]] },
+      ["name", "Name (for example: Meeting place 1)"], ["address", "Where it is, and how to get there", "area"], ["gps", "GPS location (latitude, longitude)", "gps"], ["when", "When to go there", "area"], ["notes", "Notes", "area"]] },
     service: { icon: "☎️", label: "Important number", plural: "Important numbers", fields: [
       ["name", "Who (hospital, pharmacy, power company, vet…)"], ["phone", "Phone", "tel"], ["address", "Address", "area"],
-      ["account", "Account or policy number"], ["notes", "Notes", "area"]] },
+      ["gps", "GPS location (latitude, longitude)", "gps"], ["account", "Account or policy number"], ["notes", "Notes", "area"]] },
     note: { icon: "📝", label: "Note", plural: "Notes", fields: [
       ["name", "Title (for example: Where the shut-offs are)"], ["notes", "Text", "area"]] }
   };
@@ -554,13 +554,32 @@
     return out.name ? out : null;
   }
   let meStream = null;
+  const meParseGps = t => { const m = /(-?\d+(?:\.\d+)?)\s*[,; ]\s*(-?\d+(?:\.\d+)?)/.exec(t || ""); if (!m) return null; const lat = +m[1], lon = +m[2]; return Math.abs(lat) <= 90 && Math.abs(lon) <= 180 ? { lat, lon } : null; };
+  function meGpsLine(t) {
+    const p = meParseGps(t), out = el("span", { class: "muted small" });
+    if (!p) return t;
+    const dirs = ["N", "NNE", "NE", "ENE", "E", "ESE", "SE", "SSE", "S", "SSW", "SW", "WSW", "W", "WNW", "NW", "NNW"];
+    const which = () => {
+      if (!navigator.geolocation) { out.textContent = " This device cannot share its location."; return; }
+      out.textContent = " Finding you… (GPS works without internet; go outside if it is slow)";
+      navigator.geolocation.getCurrentPosition(pos => {
+        const la1 = pos.coords.latitude * RAD, la2 = p.lat * RAD, dLo = (p.lon - pos.coords.longitude) * RAD;
+        const km = 6371 * 2 * Math.asin(Math.sqrt(Math.sin((la2 - la1) / 2) ** 2 + Math.cos(la1) * Math.cos(la2) * Math.sin(dLo / 2) ** 2));
+        const brg = (Math.atan2(Math.sin(dLo) * Math.cos(la2), Math.cos(la1) * Math.sin(la2) - Math.sin(la1) * Math.cos(la2) * Math.cos(dLo)) / RAD + 360) % 360;
+        out.textContent = ` ${km < 1 ? Math.round(km * 1000) + " m" : km.toFixed(km < 10 ? 1 : 0) + " km"} away in a straight line, toward ${Math.round(brg)}° (${dirs[Math.round(brg / 22.5) % 16]}) from true north.`;
+      }, err => { out.textContent = " Could not get your location (" + err.message + ")."; }, { enableHighAccuracy: true, timeout: 60000, maximumAge: 60000 });
+    };
+    return el("span", {}, `${p.lat.toFixed(5)}, ${p.lon.toFixed(5)} `,
+      el("a", { href: `geo:${p.lat},${p.lon}?q=${p.lat},${p.lon}`, text: "🗺 Map" }), " · ",
+      el("a", { href: "javascript:void 0", onclick: which, text: "🧭 Which way?" }), out);
+  }
   function meStopCamera() { if (meStream) { meStream.getTracks().forEach(t => t.stop()); meStream = null; } }
 
   function meCard(it) {
     const k = ME_KINDS[it.kind];
     const lines = k.fields.slice(1).filter(([f]) => it[f]).map(([f, label]) =>
       el("div", { class: "mefield" }, el("span", { class: "muted", text: label.replace(/ \(.*\)$/, "") + ": " }),
-        f.startsWith("phone") ? el("a", { href: "tel:" + it[f].replace(/[^0-9+]/g, ""), text: it[f] }) : it[f]));
+        f.startsWith("phone") ? el("a", { href: "tel:" + it[f].replace(/[^0-9+]/g, ""), text: it[f] }) : f === "gps" ? meGpsLine(it[f]) : it[f]));
     return el("div", { class: "mecard" },
       el("div", { class: "mehead" }, el("b", { text: k.icon + " " + it.name }),
         it.from ? el("span", { class: "muted small", text: " from " + it.from }) : null,
@@ -616,13 +635,22 @@
       const nu = { ...it };
       for (const [f] of k.fields) { const v = inputs[f].value.trim(); if (v) nu[f] = v; else delete nu[f]; }
       if (!nu.name) { alert("Please fill in the first box."); return; }
+      if (nu.gps && !meParseGps(nu.gps)) { alert("The GPS location should be two numbers: latitude, longitude (for example 43.59012, -79.64412)."); return; }
       if (nu.id) d.items[d.items.findIndex(i => i.id === nu.id)] = nu; else d.items.push({ ...nu, id: meId() });
       meSave(d); location.hash = "#/me";
     } },
       k.fields.map(([f, label, type]) => {
-        const inp = type === "area" ? el("textarea", { rows: 2 }) : el("input", { type: type || "text", autocomplete: "off" });
+        const inp = type === "area" ? el("textarea", { rows: 2 }) : el("input", { type: type === "gps" ? "text" : type || "text", autocomplete: "off", placeholder: type === "gps" ? "for example 43.59012, -79.64412" : null });
         inp.value = it[f] || ""; inputs[f] = inp;
-        return el("label", {}, el("span", { text: label }), inp);
+        if (type !== "gps") return el("label", {}, el("span", { text: label }), inp);
+        const note = el("span", { class: "muted small" });
+        const here = el("button", { class: "chip", type: "button", onclick: () => {
+          if (!navigator.geolocation) { note.textContent = " This device cannot share its location."; return; }
+          note.textContent = " Finding you… (stand outside for the best fix; no internet needed)";
+          navigator.geolocation.getCurrentPosition(p => { inp.value = p.coords.latitude.toFixed(5) + ", " + p.coords.longitude.toFixed(5); note.textContent = ` Accurate to about ${Math.round(p.coords.accuracy)} m.`; },
+            err => { note.textContent = " Could not get your location (" + err.message + ")."; }, { enableHighAccuracy: true, timeout: 60000, maximumAge: 0 });
+        } }, "📍 Use where I am now");
+        return el("div", { class: "megps" }, el("label", {}, el("span", { text: label + ". Stand at the spot and tap the button, or type it in." }), inp), el("div", { class: "mebtns" }, here, note));
       }),
       el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "submit" }, "Save"), el("a", { class: "chip", href: "#/me", text: "Cancel" }),
         it.id ? el("button", { class: "chip", type: "button", onclick: () => {
