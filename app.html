@@ -119,6 +119,13 @@
   .meform label { display: block; margin: 10px 0; } .meform label span { display: block; font-size: 0.9em; color: var(--muted); }
   .meform input, .meform textarea, .mecheck input[type=text] { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
   .mecheck { display: block; padding: 6px 0; }
+  details.mecard > summary { cursor: pointer; list-style: none; }
+  details.mecard > summary::-webkit-details-marker { display: none; }
+  details.mecard > summary::before { content: "▸ "; color: var(--muted); }
+  details.mecard[open] > summary::before { content: "▾ "; }
+  details.mecard[open] > summary { margin-bottom: 6px; }
+  .meslot { display: block; border: 1px dashed var(--border); border-radius: 12px; padding: 10px 12px; margin: 8px 0; }
+  @media print { .meslot { display: none !important; } }
   .chip.mini { padding: 1px 8px; font-size: 0.8em; }
   .vaultfind { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 12px; margin: 8px 0; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
   .meform label .chip { margin-top: 6px; }
@@ -532,9 +539,10 @@
   const ME_KINDS = {
     person: { icon: "👤", label: "Family member", plural: "Family", fields: [
       ["name", "Name"], ["relation", "Relationship (me, spouse, child…)"], ["phone", "Phone", "tel"], ["phone2", "Other phone, email or radio call sign"],
-      ["address", "Address or where they usually are", "area"], ["gps", "GPS location (latitude, longitude)", "gps"], ["birth", "Date of birth"],
-      ["conditions", "Medical conditions", "area"], ["meds", "Medicines and doses", "area"], ["allergies", "Allergies", "area"],
-      ["blood", "Blood type"], ["weight", "Weight (for medicine doses)"], ["doctor", "Doctor, pharmacy, health card notes", "area"], ["notes", "Other notes", "area"]] },
+      ["work", "Where they work or go to school", "area"], ["address", "Address or where they usually are", "area"], ["gps", "GPS location (latitude, longitude)", "gps"],
+      ["birth", "Date of birth"], ["healthcard", "Health card number"], ["conditions", "Medical conditions", "area"], ["allergies", "Allergies and what happens", "area"],
+      ["meds", "Medicines and doses", "area"], ["devices", "Devices (pacemaker, insulin pump, oxygen, CPAP) and suppliers", "area"],
+      ["blood", "Blood type, if known"], ["weight", "Weight (for medicine doses)"], ["doctor", "Family doctor and pharmacy", "area"], ["notes", "Other notes", "area"]] },
     contact: { icon: "🏘", label: "Neighbour or friend", plural: "Neighbours and friends", fields: [
       ["name", "Name"], ["phone", "Phone", "tel"], ["address", "Address", "area"], ["gps", "GPS location (latitude, longitude)", "gps"], ["notes", "Skills, tools or supplies they have; who needs checking on", "area"]] },
     place: { icon: "📍", label: "Meeting place", plural: "Meeting places", fields: [
@@ -542,9 +550,49 @@
     service: { icon: "☎️", label: "Important number", plural: "Important numbers", fields: [
       ["name", "Who (hospital, pharmacy, power company, vet…)"], ["phone", "Phone", "tel"], ["address", "Address", "area"],
       ["gps", "GPS location (latitude, longitude)", "gps"], ["account", "Account or policy number"], ["notes", "Notes", "area"]] },
+    home: { icon: "🏠", label: "Home", plural: "Home", fields: [
+      ["name", "Name (for example: Home, Cottage)"], ["address", "Home address", "area"], ["intersection", "Nearest intersection"],
+      ["gps", "GPS location (latitude, longitude)", "gps"], ["notes", "Notes (shut-offs, spare key, landline)", "area"]] },
     note: { icon: "📝", label: "Note", plural: "Notes", fields: [
       ["name", "Title (for example: Where the shut-offs are)"], ["notes", "Text", "area"]] }
   };
+  // The checklist from the "My local numbers and family information" topic. Each line is a slot filled by one entry.
+  const ME_SLOTS = [
+    { sec: "🏠 Your home", items: [
+      { slot: "home", kind: "home", label: "Home address and nearest intersection" },
+      { slot: "meet-near", kind: "place", label: "Family meeting place nearby" },
+      { slot: "meet-far", kind: "place", label: "Meeting place out of the area" },
+      { slot: "out-of-town", kind: "contact", label: "Out-of-town contact who relays news (everyone checks in with them)" },
+      { slot: "neighbour-help", kind: "contact", label: "Neighbour who can help" }] },
+    { sec: "👪 Family and neighbours", items: [
+      { kind: "person", label: "Family member: phone, where they work or go to school, and medical information", repeat: true },
+      { slot: "neighbour-1", kind: "contact", label: "Nearby neighbour" },
+      { slot: "neighbour-2", kind: "contact", label: "Second nearby neighbour" },
+      { slot: "school", kind: "service", label: "Children's school or daycare, and its emergency plan" }] },
+    { sec: "🏥 Health", items: [
+      { slot: "hospital-1", kind: "service", label: "Nearest hospital emergency department" },
+      { slot: "hospital-2", kind: "service", label: "Second-closest hospital" },
+      { slot: "clinic", kind: "service", label: "Walk-in or urgent care clinic" },
+      { slot: "doctor", kind: "service", label: "Family doctor" },
+      { slot: "pharmacy", kind: "service", label: "Pharmacy, and whether it delivers" },
+      { slot: "pharmacy-24", kind: "service", label: "A 24-hour pharmacy" },
+      { slot: "vet", kind: "service", label: "Vet or emergency animal hospital" }] }];
+  const ME_SLOT = new Map(ME_SLOTS.flatMap(s => s.items).filter(x => x.slot).map(x => [x.slot, x]));
+  function meChecklist(d, editable) {
+    const used = new Set();
+    const out = ME_SLOTS.map(sec => [el("h2", { text: sec.sec }), sec.items.map(line => {
+      if (line.repeat) {
+        const people = d.items.filter(x => x.kind === line.kind); people.forEach(p => used.add(p.id));
+        return [people.map(meCard), editable ? el("a", { class: "meslot", href: "#/me/new/" + line.kind, text: "＋ " + (people.length ? "Add another family member" : line.label) }) : (people.length ? null : el("p", { class: "muted", text: line.label + ": ____" }))];
+      }
+      const it = d.items.find(x => x.slot === line.slot);
+      if (it) { used.add(it.id); return meCard(it); }
+      return editable ? el("a", { class: "meslot", href: `#/me/new/${line.kind}/${line.slot}`, text: "＋ " + line.label }) : el("p", { class: "muted", text: line.label + ": ____" });
+    })]);
+    const rest = d.items.filter(x => !used.has(x.id));
+    if (rest.length) out.push(el("h2", { text: "📎 Other people, places and numbers" }), rest.map(meCard));
+    return out;
+  }
   const meLoad = () => { const d = store.get("me", null); return d && Array.isArray(d.items) ? d : { items: [] }; };
   const meSave = d => store.set("me", d);
   const meId = () => Math.random().toString(36).slice(2, 10);
@@ -554,6 +602,8 @@
     const out = { kind: it.kind };
     for (const [f] of k.fields) if (typeof it[f] === "string" && it[f].trim()) out[f] = it[f].slice(0, 2000);
     if (typeof it.from === "string") out.from = it.from.slice(0, 80);
+    if (typeof it.slot === "string" && ME_SLOT.has(it.slot) && ME_SLOT.get(it.slot).kind === it.kind) out.slot = it.slot;
+    if (!out.name && out.kind === "home" && out.address) out.name = "Home";
     return out.name ? out : null;
   }
   let meStream = null;
@@ -583,21 +633,30 @@
     const lines = k.fields.slice(1).filter(([f]) => it[f]).map(([f, label]) =>
       el("div", { class: "mefield" }, el("span", { class: "muted", text: label.replace(/ \(.*\)$/, "") + ": " }),
         f.startsWith("phone") ? el("a", { href: "tel:" + it[f].replace(/[^0-9+]/g, ""), text: it[f] }) : f === "gps" ? meGpsLine(it[f]) : it[f]));
-    return el("div", { class: "mecard" },
+    const edit = el("a", { class: "meedit", href: "#/me/edit/" + it.id, text: "Edit" });
+    const slotLabel = it.slot && ME_SLOT.has(it.slot) ? el("div", { class: "muted small", text: ME_SLOT.get(it.slot).label }) : null;
+    if (it.kind === "person") { // family members fold up: name, relationship and phone show; tap to see the rest
+      const det = el("details", { class: "mecard" },
+        el("summary", { class: "mehead" }, el("b", { text: k.icon + " " + it.name }),
+          el("span", { class: "muted small", text: [it.relation, it.phone].filter(Boolean).join(" · ") ? " " + [it.relation, it.phone].filter(Boolean).join(" · ") : "" }),
+          it.from ? el("span", { class: "muted small", text: " from " + it.from }) : null, edit),
+        lines);
+      if (meOpen.has(it.id)) det.open = true;
+      det.addEventListener("toggle", () => det.open ? meOpen.add(it.id) : meOpen.delete(it.id));
+      return det;
+    }
+    return el("div", { class: "mecard" }, slotLabel,
       el("div", { class: "mehead" }, el("b", { text: k.icon + " " + it.name }),
-        it.from ? el("span", { class: "muted small", text: " from " + it.from }) : null,
-        el("a", { class: "meedit", href: "#/me/edit/" + it.id, text: "Edit" })),
+        it.from ? el("span", { class: "muted small", text: " from " + it.from }) : null, edit),
       lines);
   }
+  const meOpen = new Set(); // which family members are unfolded, kept while the guide is open
+  window.addEventListener("beforeprint", () => document.querySelectorAll("details.mecard").forEach(x => x.open = true));
 
   function meSummary() { // the family info entered on this phone, shown inside a guide topic
     const d = meLoad();
-    const groups = Object.entries(ME_KINDS).map(([kind, k]) => {
-      const its = d.items.filter(x => x.kind === kind);
-      return its.length ? [el("h3", { text: k.icon + " " + k.plural }), its.map(meCard)] : null;
-    });
     return el("div", { class: "mesummary" },
-      d.items.length ? groups : el("p", { class: "muted", text: "Nothing entered yet on this phone." }),
+      d.items.length ? meChecklist(d, false) : el("p", { class: "muted", text: "Nothing entered yet on this phone." }),
       el("a", { class: "toolbtn", href: "#/me", text: d.items.length ? "👪 Add or change in My family info" : "👪 Start filling in My family info" }));
   }
   function viewMe() {
@@ -616,15 +675,13 @@
       const blob = new Blob([JSON.stringify({ app: "survival-guide-family-info", v: 1, saved: new Date().toISOString(), items: d.items }, null, 1)], { type: "application/json" });
       const a = el("a", { href: URL.createObjectURL(blob), download: "family-info-backup.json" }); document.body.append(a); a.click(); a.remove();
     };
-    const groups = Object.entries(ME_KINDS).map(([kind, k]) => {
-      const its = d.items.filter(x => x.kind === kind);
-      return its.length ? [el("h2", { text: k.icon + " " + k.plural }), its.map(meCard)] : null;
-    });
     return [el("h1", { text: "👪 My family info" }),
       el("p", { class: "muted small", text: "Saved only on this phone, in this browser. It is never uploaded and is not part of the guide that anyone else gets. Clearing your browser data erases it, so keep a backup file or a printed copy." }),
+      el("p", { class: "muted", text: "Tap a ＋ line to fill it in. Anything you add here also shows on the \"My local numbers and family information\" page." }),
+      meChecklist(d, true),
+      el("h3", { text: "Add something else" }),
       el("div", { class: "mebtns" },
-        Object.entries(ME_KINDS).map(([kind, k]) => el("a", { class: "chip", href: "#/me/new/" + kind, text: "+ " + k.label }))),
-      d.items.length ? groups : el("p", { class: "muted", text: "Nothing added yet. Start with each family member, two meeting places, and your most important numbers." }),
+        Object.entries(ME_KINDS).filter(([kind]) => kind !== "home").map(([kind, k]) => el("a", { class: "chip", href: "#/me/new/" + kind, text: "+ " + k.label }))),
       el("h2", { text: "Share and keep safe" }),
       el("div", { class: "mebtns" },
         el("a", { class: "chip", href: "#/me/share", text: "📤 Share by QR code" }),
@@ -640,8 +697,9 @@
 
   function viewMeEdit(arg) {
     const d = meLoad();
-    const [mode, x] = arg.split("/");
+    const [mode, x, slot] = arg.split("/");
     let it = mode === "edit" ? d.items.find(i => i.id === x) : (ME_KINDS[x] ? { kind: x } : null);
+    if (it && !it.id && slot && ME_SLOT.has(slot)) { it.slot = slot; if (x === "home") it.name = "Home"; }
     if (!it) return viewNotFound();
     const k = ME_KINDS[it.kind];
     const inputs = {};
@@ -673,7 +731,8 @@
           d.items = d.items.filter(i => i.id !== it.id); meSave(d); location.hash = "#/me";
         } }, "🗑 Delete") : null));
     return [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })),
-      el("h1", { text: k.icon + " " + (it.id ? it.name : "New " + k.label.toLowerCase()) }), form];
+      el("h1", { text: k.icon + " " + (it.id ? it.name : it.slot ? ME_SLOT.get(it.slot).label : "New " + k.label.toLowerCase()) }),
+      it.slot && !it.id ? el("p", { class: "muted small", text: "Put the name in the first box (for example the hospital's or neighbour's name), then the rest." }) : null, form];
   }
 
   // --- packing info into QR codes: JSON, compressed when the browser can, split into numbered parts ---
@@ -712,7 +771,7 @@
       const its = d.items.filter(x => x.kind === kind);
       return its.length ? [el("h3", { text: k.icon + " " + k.plural }), its.map(it => {
         const cb = el("input", { type: "checkbox" }); checks.set(it.id, cb);
-        return el("label", { class: "mecheck" }, cb, " " + it.name);
+        return el("label", { class: "mecheck" }, cb, " " + it.name, it.slot && ME_SLOT.has(it.slot) ? el("span", { class: "muted small", text: "  " + ME_SLOT.get(it.slot).label }) : null);
       })] : null;
     });
     let timer = null;
@@ -769,13 +828,13 @@
         const mine = meLoad().items;
         const digits = t => (t || "").replace(/\D/g, "").slice(-10);
         const rows = items.map(it => {
-          const match = mine.find(m => m.kind === it.kind && (m.name.trim().toLowerCase() === it.name.trim().toLowerCase() || (digits(m.phone).length >= 7 && digits(m.phone) === digits(it.phone))));
+          const match = mine.find(m => m.kind === it.kind && ((it.slot && m.slot === it.slot) || m.name.trim().toLowerCase() === it.name.trim().toLowerCase() || (digits(m.phone).length >= 7 && digits(m.phone) === digits(it.phone))));
           const keep = el("input", { type: "checkbox", checked: "checked" });
           const name = el("input", { type: "text", value: match ? match.name : it.name });
           const rel = it.kind === "person" ? el("input", { type: "text", value: match ? (match.relation || "") : "", placeholder: "Their relationship to you (" + (it.relation ? "they wrote: " + it.relation : "for example: brother") + ")" }) : null;
           const how = match ? el("select", {}, el("option", { value: "update", text: "Update my entry for " + match.name }), el("option", { value: "new", text: "Add as a new entry" })) : null;
           const row = el("div", { class: "mecard" },
-            el("label", { class: "mecheck" }, keep, " " + ME_KINDS[it.kind].icon + " " + ME_KINDS[it.kind].label + (match ? " (you already have this one)" : " (new)")),
+            el("label", { class: "mecheck" }, keep, " " + ME_KINDS[it.kind].icon + " " + (it.slot && ME_SLOT.has(it.slot) ? ME_SLOT.get(it.slot).label : ME_KINDS[it.kind].label) + (match ? " (you already have this one)" : " (new)")),
             el("label", { class: "meform" }, el("span", { class: "muted small", text: "Name" }), name),
             rel ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "Relationship to you" }), rel) : null,
             how ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "What to do" }), how) : null);
