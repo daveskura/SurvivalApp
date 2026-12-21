@@ -83,6 +83,8 @@ Each topic is an entry in its category file:
   "steps": ["Numbered instructions, in order."],
   "stepsHeading": "Immediate action",     // optional; medical topics use this label
   "phases": ["24h", "d2-3"],              // optional; ids from "phases" in _categories.json (shown on the Timeline)
+  "order": 1,                              // optional; sorts topics of the same priority (used for the almanac months)
+  "tool": "sky",                           // optional; adds a button that opens the sun and moon calendar
   "sections": [{ "heading": "...", "text": "...", "list": ["..."] }],  // "Ongoing care" and "Danger signs" headings get their own colours
   "warnings": ["Shown in a red box at the top."],
   "related": ["other-topic-id"],
@@ -104,7 +106,7 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 ## Content status
 
-291 topics in 30 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
+311 topics in 31 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
 **Nothing has been reviewed by a doctor, pharmacist, botanist or wilderness instructor yet.** That review is essential before a public release, especially for Medications, First aid and the plant pages.
 
 ## Path to a phone app

@@ -1,0 +1,1634 @@
+{
+  "category": "reference",
+  "entries": [
+    {
+      "id": "sun-moon-calendar",
+      "title": "Sun and moon calendar",
+      "summary": "Sunrise, sunset, hours of daylight and moon phases for any day, worked out on the phone from the date and your town or GPS. No internet needed.",
+      "tags": [
+        "sunrise",
+        "sunset",
+        "daylight",
+        "day length",
+        "moon",
+        "moon phase",
+        "full moon",
+        "calendar",
+        "twilight",
+        "almanac"
+      ],
+      "problems": [
+        "when does the sun set",
+        "how much daylight",
+        "when is the full moon",
+        "planning travel"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Why it matters",
+          "list": [
+            "Plan travel and outdoor work so you are not caught out after dark.",
+            "Know how much daylight solar panels will get, and how long the evenings will need lamps.",
+            "A full moon gives enough light to move outside at night. A new moon gives almost none.",
+            "On the coast, the biggest tides (spring tides) come a day or two after new and full moon. In the Bay of Fundy that matters a lot."
+          ]
+        },
+        {
+          "heading": "Without the phone",
+          "list": [
+            "Hold your hand at arm's length with fingers together, the bottom finger on the horizon. Each finger between the sun and the horizon is about 15 minutes until sunset (a whole hand is about an hour). It is less accurate in the far North, where the sun sets at a slant.",
+            "The moon rises about 50 minutes later each day. A full moon rises around sunset and sets around sunrise.",
+            "A moon lit on the right side is growing (waxing) toward full. Lit on the left, it is shrinking (waning)."
+          ]
+        }
+      ],
+      "related": [
+        "direction-without-compass",
+        "almanac-weather-signs",
+        "field-estimating"
+      ],
+      "photoQuery": [],
+      "tool": "sky",
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "conversions-units",
+      "title": "Conversion chart: distance, weight, volume and temperature",
+      "summary": "Metric and imperial side by side, for maps, recipes, fuel cans and thermometers.",
+      "tags": [
+        "conversion",
+        "metric",
+        "imperial",
+        "units",
+        "chart",
+        "inches",
+        "pounds",
+        "gallons",
+        "fahrenheit",
+        "celsius",
+        "miles"
+      ],
+      "problems": [
+        "convert units",
+        "fahrenheit to celsius",
+        "pounds to kilograms",
+        "gallons to litres"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Distance",
+          "list": [
+            "1 inch = 2.54 cm",
+            "1 foot = 30.5 cm",
+            "1 yard = 0.91 m",
+            "1 mile = 1.61 km",
+            "1 km = 0.62 miles",
+            "1 nautical mile = 1.85 km (used on charts and by boats and planes)",
+            "1 m = 3.28 feet = 39.4 inches"
+          ]
+        },
+        {
+          "heading": "Weight",
+          "list": [
+            "1 ounce = 28 g",
+            "1 pound (lb) = 454 g",
+            "1 kg = 2.2 lb",
+            "1 short ton (US) = 907 kg",
+            "1 tonne = 1,000 kg = 2,205 lb"
+          ]
+        },
+        {
+          "heading": "Volume",
+          "list": [
+            "1 US gallon = 3.79 L",
+            "1 imperial (old Canadian/UK) gallon = 4.55 L. Older Canadian books and gas pumps used this one.",
+            "1 US quart = 0.95 L",
+            "1 US fluid ounce = 30 ml",
+            "1 L = 1.06 US quarts",
+            "1 cubic foot = 28.3 L",
+            "Water weighs 1 kg per litre (about 8.3 lb per US gallon)"
+          ]
+        },
+        {
+          "heading": "Area",
+          "list": [
+            "1 acre = 0.40 hectare = 4,047 m²",
+            "1 hectare = 2.47 acres = 10,000 m² (a square 100 m on each side)",
+            "1 square foot = 0.093 m²",
+            "1 m² = 10.8 square feet"
+          ]
+        },
+        {
+          "heading": "Temperature",
+          "list": [
+            "°C = (°F − 32) × 5 ÷ 9",
+            "°F = °C × 9 ÷ 5 + 32",
+            "Quick guess: double the °C and add 30 (close between 0 and 30 °C)",
+            "−40 °C = −40 °F",
+            "−30 °C = −22 °F",
+            "−20 °C = −4 °F",
+            "−10 °C = 14 °F",
+            "0 °C = 32 °F (water freezes)",
+            "10 °C = 50 °F",
+            "20 °C = 68 °F",
+            "30 °C = 86 °F",
+            "37 °C = 98.6 °F (body temperature)",
+            "100 °C = 212 °F (water boils at sea level)"
+          ]
+        },
+        {
+          "heading": "Speed and pressure",
+          "list": [
+            "100 km/h = 62 mph",
+            "1 knot = 1.85 km/h",
+            "1 m/s = 3.6 km/h",
+            "1 psi = 6.9 kPa. A tire at 32 psi is about 220 kPa.",
+            "Weather pressure: 1 hPa = 1 millibar. Normal is about 1013 hPa (29.92 inches of mercury)."
+          ]
+        }
+      ],
+      "related": [
+        "conversions-cooking",
+        "conversions-fuel-energy",
+        "conversions-medical",
+        "field-estimating"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "conversions-cooking",
+      "title": "Conversion chart: cooking and baking",
+      "summary": "Cups, spoons and oven temperatures in metric, what common foods weigh, and substitutes when you are out of something.",
+      "tags": [
+        "cooking",
+        "baking",
+        "cups",
+        "tablespoon",
+        "teaspoon",
+        "oven temperature",
+        "recipe",
+        "substitute",
+        "conversion"
+      ],
+      "problems": [
+        "convert a recipe",
+        "out of eggs",
+        "no baking powder",
+        "how much rice"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Spoons and cups",
+          "list": [
+            "1 teaspoon (tsp) = 5 ml",
+            "1 tablespoon (tbsp) = 15 ml = 3 tsp",
+            "¼ cup = 60 ml = 4 tbsp",
+            "⅓ cup = 80 ml",
+            "½ cup = 125 ml",
+            "1 cup = 250 ml in Canadian metric recipes (a US cup is 237 ml, close enough for cooking)",
+            "4 cups = 1 L",
+            "1 pound of butter = 2 cups. 1 cup of butter = 227 g."
+          ]
+        },
+        {
+          "heading": "Oven temperatures",
+          "list": [
+            "250 °F = 120 °C (very low, drying)",
+            "300 °F = 150 °C",
+            "325 °F = 160 °C",
+            "350 °F = 180 °C (most baking)",
+            "375 °F = 190 °C",
+            "400 °F = 200 °C",
+            "425 °F = 220 °C",
+            "450 °F = 230 °C (hot, bread and roasting)"
+          ]
+        },
+        {
+          "heading": "What a cup weighs (roughly)",
+          "list": [
+            "All-purpose flour: 125 to 130 g",
+            "White sugar: 200 g",
+            "Brown sugar, packed: 220 g",
+            "Uncooked rice: 190 g",
+            "Rolled oats: 90 g",
+            "Dry beans or lentils: 180 to 200 g",
+            "Salt: about 290 g",
+            "Water or milk: 250 g"
+          ]
+        },
+        {
+          "heading": "How much it grows when cooked",
+          "list": [
+            "1 cup dry rice → about 3 cups cooked",
+            "1 cup dry beans → about 2½ to 3 cups cooked (soak first)",
+            "1 cup dry lentils → about 2½ cups cooked (no soaking needed)",
+            "1 cup rolled oats → about 2 cups porridge",
+            "100 g dry pasta → about 1 adult serving"
+          ]
+        },
+        {
+          "heading": "Substitutes",
+          "list": [
+            "No egg (for binding): 1 tbsp ground flax or chia + 3 tbsp water, left 5 minutes.",
+            "No buttermilk or sour milk: 1 cup milk + 1 tbsp vinegar or lemon juice, left 5 minutes.",
+            "No baking powder: for each 1 tsp, use ¼ tsp baking soda + ½ tsp cream of tartar (or ¼ tsp soda and replace ½ cup of the liquid with buttermilk or yogurt).",
+            "No self-raising flour: 1 cup flour + 1½ tsp baking powder + ¼ tsp salt.",
+            "Milk from powder: follow the package. Most skim milk powder is about ⅓ cup powder to 1 cup water.",
+            "No bread yeast: make flatbread or soda bread, or start a sourdough starter (flour and water, fed daily for about a week)."
+          ]
+        },
+        {
+          "heading": "Cooking at higher altitude",
+          "list": [
+            "Water boils at a lower temperature as you go up, about 1 °C less for every 300 m. In Calgary (about 1,050 m) it boils near 96.5 °C, so beans, rice and pasta take longer.",
+            "Boiling still makes water safe to drink at any altitude in Canada; just let it boil for at least 1 minute."
+          ]
+        }
+      ],
+      "related": [
+        "conversions-units",
+        "food-rotation",
+        "boiling-water"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "conversions-fuel-energy",
+      "title": "Conversion chart: fuel, power and batteries",
+      "summary": "How much energy is in gas, diesel, propane, wood and batteries, how to work out watts and amp-hours, and roughly how long fuel lasts.",
+      "tags": [
+        "fuel",
+        "energy",
+        "btu",
+        "kwh",
+        "watts",
+        "amp hours",
+        "battery",
+        "propane",
+        "gasoline",
+        "diesel",
+        "firewood",
+        "cord",
+        "generator",
+        "conversion"
+      ],
+      "problems": [
+        "how long will my generator run",
+        "how big a battery",
+        "how much propane",
+        "how much firewood"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Electricity math",
+          "list": [
+            "Watts = volts × amps. A 120 V device drawing 5 A uses 600 W.",
+            "Watt-hours (Wh) = watts × hours. A 60 W fridge running 24 hours = 1,440 Wh = 1.44 kWh.",
+            "Battery energy (Wh) = amp-hours × volts. A 100 Ah, 12 V battery holds 1,200 Wh.",
+            "Usable battery energy: about half for lead-acid (to avoid damaging it), about 80 to 90% for lithium iron phosphate (LiFePO4).",
+            "An inverter (12 V to 120 V) wastes about 10 to 15%.",
+            "A phone battery holds about 10 to 20 Wh. A laptop about 50 to 100 Wh.",
+            "1 horsepower = 746 W."
+          ]
+        },
+        {
+          "heading": "Energy in common fuels (roughly)",
+          "list": [
+            "Gasoline: 34 MJ per litre ≈ 9.5 kWh ≈ 32,000 BTU",
+            "Diesel or furnace oil: 38 MJ per litre ≈ 10.7 kWh ≈ 36,000 BTU",
+            "Kerosene: 37 MJ per litre ≈ 10.3 kWh",
+            "Propane: 25 MJ per litre ≈ 7 kWh. One pound of propane ≈ 21,500 BTU, so a 20 lb barbecue tank holds about 430,000 BTU.",
+            "Natural gas: about 38 MJ per cubic metre ≈ 10.5 kWh",
+            "Dry firewood: about 15 to 19 MJ per kg (4 to 5 kWh). Wet wood gives much less and makes creosote.",
+            "1 kWh = 3,412 BTU = 3.6 MJ"
+          ]
+        },
+        {
+          "heading": "Firewood",
+          "list": [
+            "A full cord is a stack 4 ft × 4 ft × 8 ft (128 cubic feet, 3.6 m³).",
+            "A \"face cord\" or \"bush cord\" is often only one row 16 inches deep: about a third of a full cord. Ask which one you are buying.",
+            "A full cord of dry hardwood (maple, oak, ash, beech) gives about 20 to 26 million BTU. Softwoods give roughly two thirds of that.",
+            "A house heated only by wood in southern Canada typically burns 3 to 8 full cords a winter; a single heated room needs much less.",
+            "Wood needs 6 to 12 months of drying after splitting. Cut next winter's wood this spring."
+          ]
+        },
+        {
+          "heading": "How long fuel lasts (rough guide, check your manual)",
+          "list": [
+            "Small 2,000 W inverter generator: about 0.4 L per hour at light load, about 1 L per hour near full load.",
+            "5,000 to 7,000 W portable generator: about 1.5 to 3 L per hour at half load.",
+            "A 20 lb propane tank on a camp stove burner (about 10,000 BTU/h): about 40 hours of burner time.",
+            "A 1 lb propane cylinder on a single burner: roughly 1.5 to 2 hours on high.",
+            "A portable propane heater on low (about 4,000 BTU/h): roughly 5 hours per pound of propane."
+          ]
+        },
+        {
+          "heading": "Volumes",
+          "list": [
+            "1 US gallon = 3.79 L. 1 imperial gallon = 4.55 L.",
+            "A jerry can is usually 20 L (about 5.3 US gallons).",
+            "Gasoline weighs about 0.74 kg per litre; diesel about 0.84 kg per litre."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never run a generator, barbecue or camp heater indoors, in a garage or near a window. Carbon monoxide kills quietly."
+      ],
+      "related": [
+        "generator-safety",
+        "battery-bank-safety",
+        "power-load-priorities",
+        "carbon-monoxide",
+        "conversions-units"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "conversions-medical",
+      "title": "Conversion chart: medicine doses, body temperature and blood sugar",
+      "summary": "Pounds to kilograms for dosing, spoons versus syringes, fever temperatures, and Canadian versus US blood sugar numbers.",
+      "tags": [
+        "dose",
+        "dosing",
+        "medicine",
+        "kg",
+        "weight",
+        "fever",
+        "temperature",
+        "blood sugar",
+        "glucose",
+        "mmol",
+        "mg/dl",
+        "ml",
+        "syringe",
+        "conversion"
+      ],
+      "problems": [
+        "medicine dose for a child",
+        "fever temperature",
+        "blood sugar numbers",
+        "how much is a teaspoon"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Body weight",
+          "list": [
+            "kg = lb ÷ 2.2. A 44 lb child weighs 20 kg; a 154 lb adult weighs 70 kg.",
+            "Children's medicine is dosed by weight, not age, when the weight is known. Read the package chart carefully, and check whether it says mg per kg or a dose for a weight range.",
+            "Write each person's weight on your medical information page."
+          ]
+        },
+        {
+          "heading": "Measuring liquid medicine",
+          "list": [
+            "Use the syringe or cup that came with the medicine. Kitchen spoons vary a lot.",
+            "1 teaspoon = 5 ml. 1 tablespoon = 15 ml.",
+            "Check the strength on the bottle: children's acetaminophen and ibuprofen come in different strengths (for example 80 mg per ml drops versus 160 mg per 5 ml syrup). Mixing these up is a common, dangerous error.",
+            "1 mg = 1,000 micrograms (mcg or µg). 1 g = 1,000 mg."
+          ]
+        },
+        {
+          "heading": "Body temperature",
+          "list": [
+            "Normal: about 36.5 to 37.5 °C (97.7 to 99.5 °F)",
+            "Fever: 38.0 °C (100.4 °F) or higher",
+            "39 °C = 102.2 °F",
+            "40 °C = 104 °F (high; cool the person and get help)",
+            "35 °C = 95 °F or lower: hypothermia",
+            "A baby under 3 months with any fever needs medical care urgently."
+          ]
+        },
+        {
+          "heading": "Blood sugar (glucose)",
+          "list": [
+            "Canada uses mmol/L. US meters and books use mg/dL. mg/dL = mmol/L × 18.",
+            "4.0 mmol/L = 72 mg/dL: below this is low (hypoglycemia). Treat with 15 g fast sugar.",
+            "7.0 mmol/L = 126 mg/dL",
+            "10 mmol/L = 180 mg/dL",
+            "14 mmol/L = 252 mg/dL",
+            "20 mmol/L = 360 mg/dL: very high, danger of ketoacidosis"
+          ]
+        },
+        {
+          "heading": "Oral rehydration drink",
+          "list": [
+            "1 L of clean water + 6 level teaspoons sugar + ½ level teaspoon salt. Stir until dissolved.",
+            "Sip often. Make it fresh each day."
+          ]
+        }
+      ],
+      "warnings": [
+        "This chart helps you read labels. It does not replace the dose on the package or advice from a pharmacist or doctor."
+      ],
+      "related": [
+        "chronic-conditions",
+        "meds-inventory",
+        "dehydration-diarrhea",
+        "hypothermia",
+        "caring-for-sick-person"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "24h",
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "field-estimating",
+      "title": "Estimating distance, height, time and rain without tools",
+      "summary": "Pace counting, the thumb trick, measuring a tree, telling time left before sunset, how far away lightning is, and how much water a roof collects.",
+      "tags": [
+        "distance",
+        "pace count",
+        "height",
+        "estimate",
+        "lightning",
+        "time to sunset",
+        "rain",
+        "snow",
+        "measure",
+        "field"
+      ],
+      "problems": [
+        "how far have I walked",
+        "how tall is that tree",
+        "how far is the storm",
+        "how much water can I collect"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Distance walked: pace counting",
+          "list": [
+            "Count every time your left foot lands (one pace is two steps).",
+            "Most adults take about 60 to 70 paces per 100 m on flat ground. Measure yours once on a known 100 m (a running track or a football field plus end zone is about 110 m).",
+            "Add more paces for hills, snow, brush and when tired. Tie a knot in a cord every 100 m so you don't lose count."
+          ]
+        },
+        {
+          "heading": "Distance to something you can see: the thumb jump",
+          "list": [
+            "Hold your arm straight out and raise your thumb. Close one eye and line your thumb up with the object.",
+            "Switch eyes. Your thumb seems to jump sideways.",
+            "Estimate how far it jumped in real life (for example, the width of 2 houses, about 40 m). Multiply by 10: the object is about 400 m away."
+          ]
+        },
+        {
+          "heading": "Height of a tree or cliff",
+          "list": [
+            "Hold a stick straight up at arm's length, cut so the part above your hand is as long as your arm.",
+            "Walk backward until the top of the stick lines up with the top of the tree and your hand with the base.",
+            "Your distance from the tree is about its height. Useful before felling a tree."
+          ]
+        },
+        {
+          "heading": "Time left before sunset",
+          "list": [
+            "Hold your hand out at arm's length, fingers together and sideways, the bottom finger on the horizon.",
+            "Each finger between the sun and the horizon is about 15 minutes. Four fingers is about an hour.",
+            "Start setting up camp when there are two hands left."
+          ]
+        },
+        {
+          "heading": "Lightning",
+          "list": [
+            "Count seconds from the flash to the thunder. Divide by 3 for the distance in km.",
+            "If it is under 30 seconds (10 km), get inside a building or hard-topped vehicle. Wait 30 minutes after the last thunder before going out."
+          ]
+        },
+        {
+          "heading": "Rain and snow",
+          "list": [
+            "1 mm of rain on 1 m² of roof = 1 L of water.",
+            "A 100 m² roof (a small house) in a 10 mm rain collects about 1,000 L. Expect to lose some to overflow and the first dirty flush.",
+            "10 cm of fresh fluffy snow melts to roughly 1 cm of water; wet spring snow gives much more. Melt snow in a pot with a little water already in it so the pot does not scorch."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "direction-without-compass",
+        "rain-collection",
+        "conversions-units"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "almanac-frost-dates",
+      "title": "Frost dates and the growing season",
+      "summary": "When it is usually safe to plant tender crops, and when the first fall frost tends to come, across Canada.",
+      "tags": [
+        "frost",
+        "frost date",
+        "last frost",
+        "first frost",
+        "growing season",
+        "planting",
+        "garden",
+        "almanac"
+      ],
+      "problems": [
+        "when can I plant",
+        "when is the last frost",
+        "frost tonight"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "What frost dates mean",
+          "text": "The \"average last frost\" is the date after which frost happens in about half of years. Tender plants (tomatoes, peppers, squash, beans, corn, cucumbers) are safest planted 1 to 2 weeks after it. Hardy crops (peas, spinach, lettuce, onions, kale, radish) go in 2 to 4 weeks before it."
+        },
+        {
+          "heading": "Rough dates by region (averages; your spot may differ by weeks)",
+          "list": [
+            "BC south coast and Victoria: last frost late March to mid April; first frost November.",
+            "BC interior valleys: last frost early to mid May; first frost late September.",
+            "Southern Ontario: last frost late April to mid May (warmest near Lakes Erie and Ontario); first frost early to mid October.",
+            "Montréal: about late April; first frost about mid October. Québec City and Ottawa run about a week or two later in spring.",
+            "Prairies (Calgary, Edmonton, Regina, Saskatoon, Winnipeg): last frost mid to late May; first frost early to mid September. Edmonton averages about May 15 and September 16.",
+            "Atlantic provinces: last frost mid to late May; first frost early to mid October, later right along the coast.",
+            "Newfoundland and Labrador: last frost late May to mid June.",
+            "Yukon, NWT and northern parts of provinces: last frost early June; first frost can come in August. Plan on 60 to 100 frost-free days."
+          ]
+        },
+        {
+          "heading": "Local signs",
+          "list": [
+            "Clear, calm, dry nights bring frost. Clouds or wind usually keep it away.",
+            "Low spots and valley bottoms frost first; slopes and spots near water or buildings frost last.",
+            "If frost is likely, cover plants in the evening with sheets, buckets or boxes (not plastic touching leaves) and uncover in the morning. Watering the soil in the afternoon helps a little.",
+            "Many people in Ontario wait for the Victoria Day weekend in May to plant tender crops. In colder areas, wait until early June."
+          ]
+        },
+        {
+          "heading": "Season length matters",
+          "text": "Check \"days to maturity\" on each seed packet against the number of frost-free days where you live. In short seasons, start tomatoes, peppers and squash indoors, choose early varieties, and grow more potatoes, kale, cabbage, peas and root crops."
+        }
+      ],
+      "related": [
+        "garden-best-crops",
+        "garden-calories",
+        "sun-moon-calendar",
+        "almanac-weather-signs"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "almanac-weather-signs",
+      "title": "Reading the weather without a forecast",
+      "summary": "Clouds, wind, pressure and sky colour that really do predict weather in Canada, and the folk sayings that don't.",
+      "tags": [
+        "weather",
+        "forecast",
+        "clouds",
+        "barometer",
+        "pressure",
+        "storm",
+        "red sky",
+        "wind",
+        "almanac",
+        "folklore",
+        "chinook"
+      ],
+      "problems": [
+        "is a storm coming",
+        "will it rain",
+        "no weather forecast"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Signs that a storm or rain is coming (12 to 24 hours)",
+          "list": [
+            "High, thin wispy clouds (cirrus) spreading in from the west, then thickening into a milky sheet. Rain or snow usually follows within a day.",
+            "A ring (halo) around the sun or moon: ice crystals in that high sheet of cloud, often ahead of a warm front.",
+            "Falling air pressure. A drop of 3 hPa or more in 3 hours means a storm is close. An old barometer or many watches and phones show pressure even without a signal.",
+            "Wind shifting counter-clockwise (for example from west to south to east) and getting stronger.",
+            "Clouds getting lower and darker through the day."
+          ]
+        },
+        {
+          "heading": "Thunderstorm signs (hours)",
+          "list": [
+            "Puffy cumulus clouds that keep growing taller by late morning on a hot, humid day.",
+            "A dark, flat-bottomed cloud with an anvil-shaped top, or a sudden cool gust of wind.",
+            "In summer on the Prairies and in southern Ontario and Québec, watch for a greenish sky, hail or a rotating cloud base: tornado danger. Get to a basement or an inside room."
+          ]
+        },
+        {
+          "heading": "Signs of fair weather",
+          "list": [
+            "Morning dew or frost on the grass: the night was clear and calm.",
+            "Rising or steady high pressure.",
+            "Small, scattered puffy clouds that do not grow, and fog in valleys that burns off by mid-morning.",
+            "Wind shifting clockwise (south to west to northwest) after rain usually brings clearing and cooler air."
+          ]
+        },
+        {
+          "heading": "Sayings that are partly true",
+          "list": [
+            "\"Red sky at night, sailor's delight; red sky in morning, sailors take warning.\" Partly true in southern Canada, where weather moves west to east: a red evening sky means clear air to the west.",
+            "\"When sounds carry far, rain is near.\" Sometimes, because low cloud reflects sound.",
+            "Swallows and bats flying low, and insects biting more, often come before rain; useful but not reliable."
+          ]
+        },
+        {
+          "heading": "Sayings that don't work",
+          "list": [
+            "Woolly bear caterpillar stripes, the thickness of onion skins or animal fur, and groundhogs do not predict the coming winter.",
+            "Planting by the phase of the moon has not been shown to change harvests. Plant by soil temperature and frost dates instead.",
+            "Long-range seasonal forecasts in almanacs are not more accurate than chance. Plan for the worst normal winter, not a predicted one."
+          ]
+        },
+        {
+          "heading": "Canadian weather to know",
+          "list": [
+            "Chinook (southern Alberta): a warm, dry west wind that can raise the temperature 20 °C in hours, under an arch of clear sky over the mountains. Ice and snow melt fast, then refreeze.",
+            "Alberta clipper: a fast-moving low that brings a short burst of snow, wind and then sharp cold to the Prairies and Ontario.",
+            "Lake-effect snow: cold air over open Great Lakes water dumps heavy snow in narrow bands downwind (for example east of Lake Huron and Georgian Bay).",
+            "Freezing rain: rain falling into a layer of below-zero air at the ground. Watch for it when temperatures hover near 0 °C with a warm front coming."
+          ]
+        }
+      ],
+      "related": [
+        "almanac-frost-dates",
+        "sun-moon-calendar",
+        "field-estimating",
+        "power-outage-home"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "almanac-january",
+      "title": "Almanac: January",
+      "summary": "The coldest month in most of Canada. Days are slowly getting longer.",
+      "tags": [
+        "almanac",
+        "january",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "winter"
+      ],
+      "problems": [
+        "what to do in january"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Expect the deepest cold of the year, especially after clear nights. Cold snaps of −30 °C and colder are normal on the Prairies and in the North.",
+            "Coastal BC gets rain and wind storms instead of deep cold."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Check carbon monoxide and smoke alarms, and keep furnace vents and the dryer vent clear of snow.",
+            "Keep taps dripping on the coldest nights if pipes are on outside walls. Know where your main water shut-off is.",
+            "Check your winter car kit and keep the gas tank at least half full."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Plan this year's garden and order seeds early; popular varieties sell out.",
+            "In late January, start onions and leeks indoors in southern Canada (10 to 12 weeks before planting out)."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Ice fishing season. Check ice thickness every few steps and never trust ice near inlets, outlets or pressure ridges.",
+            "Snowshoe hares and grouse are the main small game in many regions; check your province's seasons and licences."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Shovelling heavy snow causes heart attacks. Take breaks, push rather than lift, and stop if you feel chest pain.",
+            "Check daily on older neighbours and people living alone."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 1
+    },
+    {
+      "id": "almanac-february",
+      "title": "Almanac: February",
+      "summary": "Still deep winter, but the daylight is growing quickly, by about 2 to 3 minutes a day in southern Canada.",
+      "tags": [
+        "almanac",
+        "february",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "winter"
+      ],
+      "problems": [
+        "what to do in february"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Big snowstorms and ice storms are common. Late in the month, days above freezing begin in the south."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Rotate stored food and water and replace anything used over the winter.",
+            "Check how much firewood, propane or fuel is left. Order more before you run low.",
+            "Clear snow loads from flat roofs, sheds and greenhouses after heavy storms."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Start peppers, onions and leeks indoors (8 to 10 weeks before last frost).",
+            "Prune apple and pear trees while they are dormant.",
+            "Check stored potatoes, carrots, squash and apples; remove any going soft."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "In southern Ontario, Québec and New Brunswick, maple sap may start running late in the month when days are above freezing and nights below.",
+            "Ice gets less reliable late in the month, especially on rivers and near springs."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Late-winter low mood and cabin fever are real. Get outside in daylight every day if you can."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 2
+    },
+    {
+      "id": "almanac-march",
+      "title": "Almanac: March",
+      "summary": "The spring equinox, around March 20, brings equal day and night everywhere. Thaw starts in the south.",
+      "tags": [
+        "almanac",
+        "march",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "spring"
+      ],
+      "problems": [
+        "what to do in march"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Freeze-thaw swings, slush, and late snowstorms. Ice on lakes and rivers becomes dangerous.",
+            "Daylight saving time starts on the second Sunday of March in most of Canada (not in most of Saskatchewan or in Yukon)."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Test the sump pump and clear eavestroughs and drains before the melt.",
+            "Move valuables and stored food off basement floors in flood-prone homes.",
+            "Change smoke and CO alarm batteries when the clocks change."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Start tomatoes indoors 6 to 8 weeks before your last frost date. Start cabbage, broccoli and kale too.",
+            "On the BC coast, peas and spinach can go in outdoors."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Maple syrup season peaks. It takes about 40 L of sap to make 1 L of syrup.",
+            "Stay off river ice completely: currents thin it from below."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Melting snow uncovers slippery ice; wear ice grips.",
+            "Spring floods contaminate wells. Test or treat well water after flooding."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 3
+    },
+    {
+      "id": "almanac-april",
+      "title": "Almanac: April",
+      "summary": "Snowmelt and spring rain. The ground thaws and the first greens appear.",
+      "tags": [
+        "almanac",
+        "april",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "spring"
+      ],
+      "problems": [
+        "what to do in april"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Peak spring flooding in many river valleys. Late frosts and snow are still likely everywhere except the BC coast."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Check basements for leaks, and roofs for winter damage.",
+            "Have a plan if your area floods: what to move upstairs and where to go."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Plant peas, spinach, lettuce, radishes and onions as soon as the soil can be worked and is not soggy.",
+            "Harden off seedlings: a few hours outside each day for a week before planting out.",
+            "Turn compost and add it to beds."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Fiddleheads (ostrich fern only) appear late April to May in the east. Always boil for 15 minutes or steam for 10 to 12 minutes; raw or undercooked ones cause food poisoning.",
+            "Wild leeks (ramps) grow in hardwood forests of Ontario and Québec. They are slow-growing and protected in Québec; take only a few leaves, never the whole patch.",
+            "Ticks become active as soon as it warms. Check yourself after every walk."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Floodwater carries sewage and chemicals. Don't wade in it; wash and disinfect anything it touches."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 4
+    },
+    {
+      "id": "almanac-may",
+      "title": "Almanac: May",
+      "summary": "Planting month across most of southern Canada. Wildfire season begins.",
+      "tags": [
+        "almanac",
+        "may",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "spring"
+      ],
+      "problems": [
+        "what to do in may"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Last frost passes in most of southern Canada during May, later on the Prairies and in the North.",
+            "Dry, windy spring days bring the first big wildfire risk, especially in the boreal forest and the West."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Check your wildfire plan, clear dead brush and leaves from around buildings, and clean gutters.",
+            "Service the generator and lawn equipment; replace old gasoline with fresh fuel."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Plant potatoes, onions, carrots, beets and cabbage early in the month.",
+            "Plant tender crops (tomatoes, peppers, beans, squash, corn, cucumbers) only after the last frost. Many Ontarians wait for the Victoria Day weekend."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Dandelion greens, young nettles (cooked), and cattail shoots are at their best.",
+            "Morel mushrooms appear in some woods. Only eat mushrooms an expert has identified; false morels are poisonous.",
+            "Blackflies peak. Wear long sleeves, a head net, and light colours."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Ticks and Lyme disease: tuck pants into socks and check daily. Remove ticks with tweezers close to the skin."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 5
+    },
+    {
+      "id": "almanac-june",
+      "title": "Almanac: June",
+      "summary": "The longest day of the year, around June 21. Days are about 15½ hours long in southern Ontario and 20 hours or more in the North.",
+      "tags": [
+        "almanac",
+        "june",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "summer"
+      ],
+      "problems": [
+        "what to do in june"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Thunderstorms, hail and tornadoes peak on the Prairies, in southern Ontario and in Québec.",
+            "Heat waves begin."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Rotate stored water.",
+            "Plan a cool room or cooling centre for heat waves, especially for older people and babies."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Finish planting warm crops early in the month. Plant a second row of beans and lettuce every 2 to 3 weeks for a steady harvest.",
+            "Mulch to keep moisture in and weeds down. Water deeply once or twice a week instead of a little every day.",
+            "Strawberries ripen."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Fishing seasons open for many species (check your province's rules).",
+            "Wild strawberries and early berries in the south. Lamb's quarters and purslane are good wild greens."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Mosquitoes peak. Empty standing water around the house.",
+            "Heat illness: drink before you are thirsty, rest in the shade in the afternoon."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 6
+    },
+    {
+      "id": "almanac-july",
+      "title": "Almanac: July",
+      "summary": "The hottest month. The garden is in full growth and preserving begins.",
+      "tags": [
+        "almanac",
+        "july",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "summer"
+      ],
+      "problems": [
+        "what to do in july"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Heat waves, drought and wildfire smoke are common. Severe thunderstorms continue."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Have N95 masks and a room with a portable air cleaner ready for wildfire smoke.",
+            "Fill water containers before a heat wave in case of water restrictions."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Harvest garlic when the lower third of the leaves turn brown; cure it in a dry, airy place for 2 to 3 weeks.",
+            "Sow fall crops in late July: lettuce, spinach, kale, carrots, beets and radishes.",
+            "Start canning and freezing as crops come in. Pick beans and zucchini young and often."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Raspberries, Saskatoon berries, blueberries (late July) and wild cherries ripen.",
+            "Watch for poison ivy, and giant hogweed and wild parsnip (their sap burns skin in sunlight)."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Never leave children or pets in a parked car.",
+            "Swimming deaths peak. Wear a life jacket in boats and watch children closely."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 7
+    },
+    {
+      "id": "almanac-august",
+      "title": "Almanac: August",
+      "summary": "Harvest and preserving month. Nights start to cool; the North can see its first frost.",
+      "tags": [
+        "almanac",
+        "august",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "summer"
+      ],
+      "problems": [
+        "what to do in august"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Hurricane season peaks from August to October; the remains of hurricanes reach Atlantic Canada and sometimes Québec and Ontario.",
+            "First frost is possible in the North and at higher elevations late in the month."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Firewood for winter should already be split and drying. Buy or cut what is still needed now.",
+            "Restock emergency supplies before fall storms."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Tomatoes, corn, peppers, cucumbers and beans peak. Can, dry, freeze or ferment what you can't eat.",
+            "Save seeds from the best open-pollinated plants for next year.",
+            "In the Prairies and North, watch the forecast and cover tender plants on clear, cold nights."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Blueberries, blackberries, chokecherries and elderberries (cook elderberries; raw ones cause stomach upset).",
+            "Mushroom season begins with late-summer rains. Only eat ones identified by an expert."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Wasps are most aggressive in late summer. Know if anyone in the family has a sting allergy and where the epinephrine is."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 8
+    },
+    {
+      "id": "almanac-september",
+      "title": "Almanac: September",
+      "summary": "The fall equinox, around September 22. Harvest the main crops; frost arrives on the Prairies and in the North.",
+      "tags": [
+        "almanac",
+        "september",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "fall"
+      ],
+      "problems": [
+        "what to do in september"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "fall"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "First frost in much of the Prairies, the North and higher areas; nights cool everywhere.",
+            "Days shorten quickly, by about 3 minutes a day in southern Canada."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Have the furnace, chimney and wood stove checked and cleaned before the heating season.",
+            "Test the generator under load. Stock up on fuel, batteries and lamp oil.",
+            "Clean the eavestroughs after leaves fall."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Harvest squash and pumpkins before hard frost; cure them in a warm spot for 1 to 2 weeks before storing.",
+            "Dig potatoes when the vines die back; let them dry on the surface for a few hours, then store dark and cool.",
+            "Plant garlic from late September to October, about 2 to 4 weeks before the ground freezes."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Apples, pears, hazelnuts, rose hips and highbush cranberries ripen.",
+            "Many hunting seasons open (dates vary by province, zone and species). Hunters need a licence and orange clothing where required."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Flu and cold season begins; get vaccines and refill prescriptions before winter."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 9
+    },
+    {
+      "id": "almanac-october",
+      "title": "Almanac: October",
+      "summary": "Fall colours, first frost in the south, and getting ready for winter.",
+      "tags": [
+        "almanac",
+        "october",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "fall"
+      ],
+      "problems": [
+        "what to do in october"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "fall"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "First frost in southern Ontario, Québec and the Maritimes, usually in early to mid October.",
+            "First snow on the Prairies and in the North."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Shut off and drain outdoor taps and hoses.",
+            "Put winter tires on before the first snow. In Québec they are required from December 1 to March 15.",
+            "Build your winter car kit: blanket, candle and can, shovel, sand, booster cables, food and water."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Dig carrots, beets, parsnips and turnips, or leave them in the ground under thick mulch to dig through the winter (parsnips get sweeter).",
+            "Plant garlic if not done. Pile leaves on beds as mulch and compost.",
+            "Store apples apart from potatoes and other vegetables; the gas they give off makes others spoil faster."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Deer are in rut and cross roads most at dawn and dusk. Slow down.",
+            "Waterfowl migration; late mushrooms and nuts."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Shorter days bring low mood for many people. Get daylight each morning."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 10
+    },
+    {
+      "id": "almanac-november",
+      "title": "Almanac: November",
+      "summary": "Grey, short days and the start of winter. Daylight saving time ends on the first Sunday of November.",
+      "tags": [
+        "almanac",
+        "november",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "fall"
+      ],
+      "problems": [
+        "what to do in november"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "fall"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Freeze-up starts on lakes and rivers in the North and Prairies. Early ice is the most dangerous ice of the year.",
+            "Strong wind storms on the coasts and the Great Lakes (the \"November gales\")."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Change smoke and CO alarm batteries when the clocks change.",
+            "Check insulation, weatherstripping and storm windows.",
+            "Keep a heat plan for a long winter outage: one warm room, safe fuel, and blankets."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Clean and oil garden tools.",
+            "Check stored vegetables every week or two.",
+            "Protect young fruit trees from mice and rabbits with wire guards."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Deer and moose seasons in many regions. Hang and cool meat promptly; above 4 °C it spoils quickly.",
+            "Never walk on new ice unless it is clear, hard and at least 15 cm thick, and you have tested it."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Vitamin D: with little sun, many Canadians are low in winter. Fatty fish, eggs and fortified milk help."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 11
+    },
+    {
+      "id": "almanac-december",
+      "title": "Almanac: December",
+      "summary": "The shortest day of the year, around December 21: about 9 hours of daylight in southern Ontario, and none at all above the Arctic Circle.",
+      "tags": [
+        "almanac",
+        "december",
+        "month",
+        "seasonal",
+        "calendar",
+        "what to do",
+        "winter"
+      ],
+      "problems": [
+        "what to do in december"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Weather",
+          "list": [
+            "Deep cold sets in. Ice storms are possible in southern Ontario, Québec and the Maritimes."
+          ]
+        },
+        {
+          "heading": "Home and preparation",
+          "list": [
+            "Candles, space heaters and overloaded cords cause house fires over the holidays. Never leave candles burning unattended.",
+            "Check that you have enough heating fuel to last until spring.",
+            "Review the year: what you used from your emergency supplies, and what to replace."
+          ]
+        },
+        {
+          "heading": "Garden and growing",
+          "list": [
+            "Read seed catalogues and plan crop rotation.",
+            "Grow sprouts and microgreens on a windowsill for fresh greens all winter."
+          ]
+        },
+        {
+          "heading": "From the land",
+          "list": [
+            "Ice fishing begins where ice is thick enough.",
+            "Snowshoeing and tracking: winter is the easiest time to see where animals travel."
+          ]
+        },
+        {
+          "heading": "Health",
+          "list": [
+            "Watch for frostbite on cheeks, nose, ears and fingers in wind chills below −27 °C.",
+            "Carbon monoxide poisoning peaks in winter. Never use generators, barbecues or camp heaters indoors."
+          ]
+        }
+      ],
+      "related": [
+        "sun-moon-calendar",
+        "almanac-weather-signs",
+        "almanac-frost-dates"
+      ],
+      "photoQuery": [],
+      "phases": [
+        "before",
+        "m2-3",
+        "m3+"
+      ],
+      "order": 12
+    }
+  ]
+}

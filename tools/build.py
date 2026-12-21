@@ -107,6 +107,14 @@ def main() -> int:
             for s in e.get("seasons", []):
                 if s not in seasons:
                     errors.append(f"{where}: unknown season '{s}'")
+            for k in ("tags", "problems", "regions", "seasons", "steps", "warnings", "related", "phases"):
+                if k in e and not (isinstance(e[k], list) and all(isinstance(x, str) for x in e[k])):
+                    errors.append(f"{where}: '{k}' must be a list of text")
+            for sec in e.get("sections", []):
+                if "list" in sec and not (isinstance(sec["list"], list) and all(isinstance(x, str) for x in sec["list"])):
+                    errors.append(f"{where}: section '{sec.get('heading')}' list must be a list of text")
+                if "text" in sec and not isinstance(sec["text"], str):
+                    errors.append(f"{where}: section '{sec.get('heading')}' text must be text")
             if not (e.get("steps") or e.get("sections") or e.get("plant")):
                 warnings.append(f"{where}: has no steps, sections or plant info")
             entries.append(e)

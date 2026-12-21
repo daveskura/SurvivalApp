@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.5.1",
+  "contentVersion": "0.6.0",
   "featured": [
     "emergency-numbers-canada",
     "severe-bleeding",
@@ -225,6 +225,13 @@
       "icon": "🐾",
       "order": 16.7,
       "description": "Water, food, shelter, sanitation and basic care for pets, poultry and livestock when supplies stop."
+    },
+    {
+      "id": "reference",
+      "name": "Charts & almanac",
+      "icon": "📏",
+      "order": 17.8,
+      "description": "Conversion charts, a sun and moon calendar, month-by-month almanac advice, frost dates and reading the weather."
     }
   ],
   "regions": [
