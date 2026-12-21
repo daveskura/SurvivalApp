@@ -588,8 +588,8 @@
         const people = d.items.filter(x => meInLine(line, x)); people.forEach(p => used.add(p.id));
         return [people.map(meCard), editable ? el("a", { class: "meslot", href: "#/me/new/" + line.kind + (line.slot ? "/" + line.slot : ""), text: "＋ " + (people.length ? line.more : line.label) }) : (people.length || line.slot ? null : el("p", { class: "muted", text: line.label + ": ____" }))];
       }
-      const it = d.items.find(x => x.slot === line.slot);
-      if (it) { used.add(it.id); return meCard(it); }
+      const its = d.items.filter(x => x.slot === line.slot); // a line can hold several, such as two family doctors
+      if (its.length) { its.forEach(x => used.add(x.id)); return its.map(meCard); }
       return editable ? el("a", { class: "meslot", href: `#/me/new/${line.kind}/${line.slot}`, text: "＋ " + line.label }) : el("p", { class: "muted", text: line.label + ": ____" });
     })]);
     const rest = d.items.filter(x => !used.has(x.id));
@@ -731,11 +731,6 @@
         const slot = lineSel.value, lab = labelIn.value.trim();
         if (slot) nu.slot = slot; else delete nu.slot;
         if (lab && lab !== (slot ? ME_SLOT.get(slot).label : "")) nu.label = lab; else delete nu.label;
-        const other = slot && !ME_SLOT.get(slot).repeat && d.items.find(i => i.slot === slot && i.id !== nu.id);
-        if (other) {
-          if (!confirm(`"${other.name}" is already on the line "${meLabel(other)}". Move it under Other so this one can take the line?`)) return;
-          other.label = other.label || meLabel(other); delete other.slot;
-        }
       }
       if (nu.gps && !meParseGps(nu.gps)) { alert("The GPS location should be two numbers: latitude, longitude (for example 43.59012, -79.64412)."); return; }
       if (nu.id) d.items[d.items.findIndex(i => i.id === nu.id)] = nu; else d.items.push({ ...nu, id: meId() });
@@ -868,7 +863,7 @@
         const mine = meLoad().items;
         const digits = t => (t || "").replace(/\D/g, "").slice(-10);
         const rows = items.map(it => {
-          const match = mine.find(m => m.kind === it.kind && ((it.slot && !ME_SLOT.get(it.slot).repeat && m.slot === it.slot) || m.name.trim().toLowerCase() === it.name.trim().toLowerCase() || (digits(m.phone).length >= 7 && digits(m.phone) === digits(it.phone))));
+          const match = mine.find(m => m.kind === it.kind && ((it.slot === "home" && m.slot === "home") || m.name.trim().toLowerCase() === it.name.trim().toLowerCase() || (digits(m.phone).length >= 7 && digits(m.phone) === digits(it.phone))));
           const keep = el("input", { type: "checkbox", checked: "checked" });
           const name = el("input", { type: "text", value: match ? match.name : it.name });
           const rel = it.kind === "person" ? el("input", { type: "text", value: match ? (match.relation || "") : "", placeholder: "Their relationship to you (" + (it.relation ? "they wrote: " + it.relation : "for example: brother") + ")" }) : null;
