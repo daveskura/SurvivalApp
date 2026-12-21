@@ -849,8 +849,11 @@
   // ---------- private vault: encrypted on this device with a passphrase only the owner knows ----------
   const VAULT_ITER = 600000;
   const vaultIdleMin = () => store.get("vaultidle", 5);
-  const VAULT_TYPES = ["Login: email", "Login: bank or finance", "Login: utility (hydro, water, gas, phone, internet)", "Login: streaming or shopping", "Login: government (CRA, Service Canada)", "Login: other",
-    "Bank account", "Credit or debit card", "Driver's licence or ID card", "Passport", "Health card", "Insurance policy", "Other"];
+  const VAULT_TYPES = ["Email", "Bank or finance", "Credit or debit card", "Utilities (hydro, water, gas, phone, internet)", "Streaming or shopping",
+    "Government (CRA, Service Canada)", "Driver's licence or ID card", "Passport", "Health card", "Insurance", "Other"];
+  const VAULT_RENAME = { "Login: email": "Email", "Login: bank or finance": "Bank or finance", "Bank account": "Bank or finance",
+    "Login: utility (hydro, water, gas, phone, internet)": "Utilities (hydro, water, gas, phone, internet)", "Login: streaming or shopping": "Streaming or shopping",
+    "Login: government (CRA, Service Canada)": "Government (CRA, Service Canada)", "Login: other": "Other", "Insurance policy": "Insurance", "Password hint": "Other" };
   const vault = { key: null, data: null, timer: null };
   const vB64 = b => btoa(String.fromCharCode(...new Uint8Array(b)));
   const vUnB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -875,7 +878,9 @@
     const s = blob || store.get("vault", null);
     const key = await vaultKey(pass, vUnB64(s.salt), s.iter);
     const pt = await crypto.subtle.decrypt({ name: "AES-GCM", iv: vUnB64(s.iv) }, key, vUnB64(s.ct)); // throws on a wrong passphrase
-    return { key, data: JSON.parse(new TextDecoder().decode(pt)) };
+    const data = JSON.parse(new TextDecoder().decode(pt));
+    for (const it of data.items || []) if (VAULT_RENAME[it.type]) it.type = VAULT_RENAME[it.type];
+    return { key, data };
   }
   function vaultLock() {
     vault.key = null; vault.data = null; clearTimeout(vault.timer);
@@ -965,7 +970,7 @@
       ["account", "Account, card or document number", "secret copy"], ["expiry", "Expiry date"], ["phone", "Phone number (lost card, support)"],
       ["security", "Security questions and answers", "secret area"], ["details", "Notes", "secret area"]];
     const editor = (it) => {
-      const type = el("select", {}, VAULT_TYPES.map(t => el("option", { value: t, text: t, selected: (it ? it.type : "Login: other") === t ? "selected" : null })));
+      const type = el("select", {}, VAULT_TYPES.map(t => el("option", { value: t, text: t, selected: (it ? it.type : "Other") === t ? "selected" : null })));
       const title = el("input", { type: "text", autocomplete: "off", value: it ? it.title : "", placeholder: "For example: Alectra hydro, Netflix, Gmail (dave), RBC chequing" });
       const inputs = {};
       const fields = VF.map(([f, label, opt = ""]) => {
@@ -978,7 +983,7 @@
         return el("label", {}, el("span", { text: label }), inp, extra);
       });
       return el("div", { class: "mecard meform" },
-        el("label", {}, el("span", { text: "Kind" }), type), el("label", {}, el("span", { text: "Name" }), title), fields,
+        el("label", {}, el("span", { text: "Category" }), type), el("label", {}, el("span", { text: "Name" }), title), fields,
         el("div", { class: "mebtns" },
           el("button", { class: "chip on", type: "button", onclick: async () => {
             if (!title.value.trim()) { alert("Please give it a name."); return; }
@@ -1043,7 +1048,7 @@
         el("button", { class: "chip", type: "button", onclick: () => vaultDownload(store.get("vault", null), "private-vault-backup.json") }, "💾 Save an encrypted backup"),
         el("button", { class: "chip", type: "button", onclick: changePass }, "🔑 Change passphrase")),
       box,
-      d.items.length > 3 ? el("input", { type: "search", class: "vaultfind", placeholder: "🔍 Find (name, kind, website, username)", autocomplete: "off", oninput: ev => {
+      d.items.length > 3 ? el("input", { type: "search", class: "vaultfind", placeholder: "🔍 Find (name, category, website, username)", autocomplete: "off", oninput: ev => {
         const q = ev.target.value.trim().toLowerCase();
         document.querySelectorAll(".vaultlist .mecard").forEach(c => c.style.display = !q || c.dataset.find.includes(q) ? "" : "none");
       } }) : null,
