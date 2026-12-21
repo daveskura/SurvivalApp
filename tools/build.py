@@ -206,6 +206,11 @@ def main() -> int:
             im["file"] = f"data:{mime};base64," + base64.b64encode(f.read_bytes()).decode()
     data = json.dumps(kb_inline, ensure_ascii=False).replace("</", "<\\/")
     out_html = html.replace(tag, "<script>window.SURVIVAL_KB = " + data + ";</script>")
+    # Inline the bundled libraries (QR code maker and scanner) so the file works with no network.
+    def _inline(m):
+        src = (ROOT / m.group(1)).read_text(encoding="utf-8").replace("</script", "<\\/script")
+        return "<script>/* " + m.group(1) + " */\n" + src + "\n</script>"
+    out_html = __import__("re").sub(r'<script src="(lib/[^"]+\.js)"></script>', _inline, out_html)
     (ROOT / "index.html").write_text(out_html, encoding="utf-8")
 
     # Service worker for offline install. Its cache name changes whenever index.html does,

@@ -12,6 +12,7 @@ Goal: a free Android and iPhone app.
 | `data/*.json` | The content, one file per category. `data/_categories.json` lists categories, regions and the featured emergency topics. |
 | `images/` | Photos, named after topic ids, plus `images/credits.csv`. |
 | `images-needed.csv` | Every topic that still has no photo, with the file name to use. |
+| `lib/` | QR code maker ([qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), MIT) and scanner ([jsQR](https://github.com/cozmo/jsQR), Apache 2.0), built into `index.html` so they work offline. |
 | `tools/build.py` | Checks everything and rebuilds `index.html`, `kb.bundle.js` and `dist/kb.json`. |
 
 After any change, run:
@@ -84,7 +85,7 @@ Each topic is an entry in its category file:
   "stepsHeading": "Immediate action",     // optional; medical topics use this label
   "phases": ["24h", "d2-3"],              // optional; ids from "phases" in _categories.json (shown on the Timeline)
   "order": 1,                              // optional; sorts topics of the same priority (used for the almanac months)
-  "tool": "sky",                           // optional; adds a button that opens the sun and moon calendar
+  "tool": "sky",                           // optional; adds a button: "sky" (sun and moon calendar), "me" (My family info), "savecopy" (save or send the guide)
   "sections": [{ "heading": "...", "text": "...", "list": ["..."] }],  // "Ongoing care" and "Danger signs" headings get their own colours
   "warnings": ["Shown in a red box at the top."],
   "related": ["other-topic-id"],
@@ -106,7 +107,7 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 ## Content status
 
-311 topics in 31 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
+316 topics in 31 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
 **Nothing has been reviewed by a doctor, pharmacist, botanist or wilderness instructor yet.** That review is essential before a public release, especially for Medications, First aid and the plant pages.
 
 ## Path to a phone app
@@ -114,3 +115,7 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 1. Keep adding content and photos, and get expert review.
 2. The website already works as a **PWA**: open it on a phone over https (for example GitHub Pages) and choose "Install" or "Add to Home Screen". `sw.js` (made by the build), `manifest.webmanifest` and the two icons make it work with no internet afterwards. For app-store versions, wrap the same HTML with **Capacitor**.
 3. Ship `dist/kb.json` and the `images/_small/` photos inside the app.
+
+## My family info
+
+The `#/me` page lets each person enter family members, medical details, meeting places, neighbours and important numbers. It is stored only in that browser (`localStorage`, key `sg.me`), never in the data files or `index.html`. People can share chosen entries face to face as QR codes (several codes in a row when there is a lot), scan them in with the camera or from a photo, print them, and save or restore a backup file.

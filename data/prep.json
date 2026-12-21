@@ -527,6 +527,87 @@
       "phases": [
         "before"
       ]
+    },
+    {
+      "id": "share-guide-offline",
+      "title": "Sharing this guide with no internet",
+      "summary": "How to copy the whole guide to family and neighbours' phones when there is no internet: send the file directly, or serve it from your phone's Wi-Fi hotspot.",
+      "tags": [
+        "share",
+        "copy",
+        "hotspot",
+        "wifi",
+        "offline",
+        "quick share",
+        "airdrop",
+        "bluetooth",
+        "web server",
+        "send the guide",
+        "install"
+      ],
+      "problems": [
+        "share the guide",
+        "no internet",
+        "give someone the app"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Best: install it on every family phone now, while the internet works. Open the guide's web address and choose Install (Android) or Share → Add to Home Screen (iPhone).",
+        "Without internet, tap \"Save or send a copy of the guide\" below. On most phones this opens the share menu: choose Quick Share or Bluetooth (Android) or AirDrop (iPhone). Otherwise the file is saved to Downloads.",
+        "The other person opens survival-guide.html in their web browser (Chrome on Android, Safari on iPhone). It is the full guide with all photos. Your family info is never in this copy.",
+        "Family info (people, meeting places, medical details) is shared separately: My family info → Share by QR code."
+      ],
+      "sections": [
+        {
+          "heading": "Sharing from your phone's hotspot (no internet or phone signal needed)",
+          "list": [
+            "This works for many phones at once, including iPhones. You need an Android phone with a free \"HTTP server\" or \"web server\" app from the Play Store, installed in advance.",
+            "1. Save a copy of the guide (button below) into its own folder, for example Download/guide.",
+            "2. Turn on your phone's hotspot (Settings → Network → Hotspot). It works without mobile data.",
+            "3. Open the web server app, point it at that folder and start it. It shows an address such as http://192.168.43.1:8080. Write it down, or show it to people.",
+            "4. Others join your hotspot's Wi-Fi. Their phone may warn \"no internet\": choose to stay connected.",
+            "5. They type the address into their browser and open survival-guide.html. Then they use \"Save or send a copy of the guide\" so they keep it after they disconnect.",
+            "Keep your phone plugged in or charged; serving files and running a hotspot use a lot of battery."
+          ]
+        },
+        {
+          "heading": "Other ways to pass it on",
+          "list": [
+            "USB cable or USB stick between a phone and a computer, or an SD card.",
+            "Email or messaging apps, any time the internet comes back briefly. The file is large because the photos are inside it.",
+            "Print the most important pages (each topic has a Print button) for people without phones."
+          ]
+        },
+        {
+          "heading": "Good to know",
+          "list": [
+            "A copy saved as a file does not update itself. Send a fresh copy after big changes.",
+            "On iPhone, a file opened from the Files app may not run the guide's search and buttons. On iPhones, installing from the website while online works best.",
+            "Opening the guide from a hotspot address works for reading, but it cannot be installed from there. Saving a copy is how people keep it."
+          ]
+        }
+      ],
+      "related": [
+        "numbers-my-local",
+        "comms-family-plan",
+        "family-reunification",
+        "phone-battery"
+      ],
+      "photoQuery": [],
+      "tool": "savecopy",
+      "phases": [
+        "before",
+        "24h",
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
     }
   ]
 }

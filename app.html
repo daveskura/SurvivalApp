@@ -110,6 +110,20 @@
   .skytable th, .skytable td { text-align: left; padding: 5px 3px; border-bottom: 1px solid var(--border); white-space: nowrap; }
   .skytable tr.today { background: var(--panel); font-weight: 700; }
   .toolbtn { display: inline-block; margin: 8px 0 12px; padding: 10px 14px; border-radius: 12px; background: var(--accent); color: #000; font-weight: 700; }
+  .mebtns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .mebtns.center, .center { justify-content: center; text-align: center; }
+  .chip.on { background: var(--accent); color: #000; border-color: var(--accent); font-weight: 700; }
+  .mecard { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; margin: 8px 0; }
+  .mehead { display: flex; align-items: baseline; gap: 6px; } .meedit { margin-left: auto; font-size: 0.9em; }
+  .mefield { white-space: pre-wrap; margin-top: 2px; }
+  .meform label { display: block; margin: 10px 0; } .meform label span { display: block; font-size: 0.9em; color: var(--muted); }
+  .meform input, .meform textarea, .mecheck input[type=text] { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  .mecheck { display: block; padding: 6px 0; }
+  .mecheck input[type=checkbox] { transform: scale(1.3); margin-right: 6px; }
+  .qrbox { background: #fff; padding: 8px; border-radius: 12px; max-width: 420px; margin: 10px auto; }
+  .qrbox svg { display: block; width: 100%; height: auto; }
+  .mevideo { width: 100%; max-width: 480px; display: block; margin: 10px auto; border-radius: 12px; background: #000; }
+  @media print { .mebtns, .meedit, .meform .mebtns { display: none !important; } .mecard { break-inside: avoid; } }
   .printbtn { background: none; border: 1px solid var(--border); border-radius: 10px; padding: 4px 10px; float: right; margin-right: 6px; }
   @media print {
     header, nav.tabs, footer, .star, .printbtn, .crumbs, .gallery { display: none !important; }
@@ -148,6 +162,8 @@
 
 <!-- The knowledge base. Built from data/*.json by tools/build.py -->
 <script src="kb.bundle.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/jsQR.js"></script>
 <script>
 (function () {
   "use strict";
@@ -509,6 +525,271 @@
       el("p", { class: "muted small", text: "Times are for flat, open ground and are usually right within a minute or two. Hills, trees and buildings change when you actually see the sun. \"First light\" and \"last light\" (civil twilight) are when there is enough light to work outside without a lamp." })];
   }
 
+  // ---------- my family info (stays on this device) ----------
+  const ME_KINDS = {
+    person: { icon: "👤", label: "Family member", plural: "Family", fields: [
+      ["name", "Name"], ["relation", "Relationship (me, spouse, child…)"], ["phone", "Phone", "tel"], ["phone2", "Other phone, email or radio call sign"],
+      ["address", "Address or where they usually are", "area"], ["birth", "Date of birth"],
+      ["conditions", "Medical conditions", "area"], ["meds", "Medicines and doses", "area"], ["allergies", "Allergies", "area"],
+      ["blood", "Blood type"], ["weight", "Weight (for medicine doses)"], ["doctor", "Doctor, pharmacy, health card notes", "area"], ["notes", "Other notes", "area"]] },
+    contact: { icon: "🏘", label: "Neighbour or friend", plural: "Neighbours and friends", fields: [
+      ["name", "Name"], ["phone", "Phone", "tel"], ["address", "Address", "area"], ["notes", "Skills, tools or supplies they have; who needs checking on", "area"]] },
+    place: { icon: "📍", label: "Meeting place", plural: "Meeting places", fields: [
+      ["name", "Name (for example: Meeting place 1)"], ["address", "Where it is, and how to get there", "area"], ["when", "When to go there", "area"], ["notes", "Notes", "area"]] },
+    service: { icon: "☎️", label: "Important number", plural: "Important numbers", fields: [
+      ["name", "Who (hospital, pharmacy, power company, vet…)"], ["phone", "Phone", "tel"], ["address", "Address", "area"],
+      ["account", "Account or policy number"], ["notes", "Notes", "area"]] },
+    note: { icon: "📝", label: "Note", plural: "Notes", fields: [
+      ["name", "Title (for example: Where the shut-offs are)"], ["notes", "Text", "area"]] }
+  };
+  const meLoad = () => { const d = store.get("me", null); return d && Array.isArray(d.items) ? d : { items: [] }; };
+  const meSave = d => store.set("me", d);
+  const meId = () => Math.random().toString(36).slice(2, 10);
+  function meClean(it) { // keep only known kinds and short text fields (also used for imported data)
+    const k = ME_KINDS[it && it.kind];
+    if (!k) return null;
+    const out = { kind: it.kind };
+    for (const [f] of k.fields) if (typeof it[f] === "string" && it[f].trim()) out[f] = it[f].slice(0, 2000);
+    if (typeof it.from === "string") out.from = it.from.slice(0, 80);
+    return out.name ? out : null;
+  }
+  let meStream = null;
+  function meStopCamera() { if (meStream) { meStream.getTracks().forEach(t => t.stop()); meStream = null; } }
+
+  function meCard(it) {
+    const k = ME_KINDS[it.kind];
+    const lines = k.fields.slice(1).filter(([f]) => it[f]).map(([f, label]) =>
+      el("div", { class: "mefield" }, el("span", { class: "muted", text: label.replace(/ \(.*\)$/, "") + ": " }),
+        f.startsWith("phone") ? el("a", { href: "tel:" + it[f].replace(/[^0-9+]/g, ""), text: it[f] }) : it[f]));
+    return el("div", { class: "mecard" },
+      el("div", { class: "mehead" }, el("b", { text: k.icon + " " + it.name }),
+        it.from ? el("span", { class: "muted small", text: " from " + it.from }) : null,
+        el("a", { class: "meedit", href: "#/me/edit/" + it.id, text: "Edit" })),
+      lines);
+  }
+
+  function viewMe() {
+    const d = meLoad();
+    const fileIn = el("input", { type: "file", accept: ".json,application/json", style: "display:none", onchange: async ev => {
+      const f = ev.target.files[0]; if (!f) return;
+      try {
+        const j = JSON.parse(await f.text());
+        const items = (j.items || []).map(meClean).filter(Boolean);
+        if (!items.length) throw new Error("no entries");
+        if (!confirm(`Add ${items.length} entries from this backup to your info?`)) return;
+        d.items.push(...items.map(x => ({ ...x, id: meId() }))); meSave(d); route();
+      } catch (e) { alert("That file could not be read as a backup (" + e.message + ")."); }
+    } });
+    const backup = () => {
+      const blob = new Blob([JSON.stringify({ app: "survival-guide-family-info", v: 1, saved: new Date().toISOString(), items: d.items }, null, 1)], { type: "application/json" });
+      const a = el("a", { href: URL.createObjectURL(blob), download: "family-info-backup.json" }); document.body.append(a); a.click(); a.remove();
+    };
+    const groups = Object.entries(ME_KINDS).map(([kind, k]) => {
+      const its = d.items.filter(x => x.kind === kind);
+      return its.length ? [el("h2", { text: k.icon + " " + k.plural }), its.map(meCard)] : null;
+    });
+    return [el("h1", { text: "👪 My family info" }),
+      el("p", { class: "muted small", text: "Saved only on this phone, in this browser. It is never uploaded and is not part of the guide that anyone else gets. Clearing your browser data erases it, so keep a backup file or a printed copy." }),
+      el("div", { class: "mebtns" },
+        Object.entries(ME_KINDS).map(([kind, k]) => el("a", { class: "chip", href: "#/me/new/" + kind, text: "+ " + k.label }))),
+      d.items.length ? groups : el("p", { class: "muted", text: "Nothing added yet. Start with each family member, two meeting places, and your most important numbers." }),
+      el("h2", { text: "Share and keep safe" }),
+      el("div", { class: "mebtns" },
+        el("a", { class: "chip", href: "#/me/share", text: "📤 Share by QR code" }),
+        el("a", { class: "chip", href: "#/me/scan", text: "📷 Scan a family QR code" }),
+        el("button", { class: "chip", type: "button", onclick: () => window.print() }, "🖨 Print"),
+        el("button", { class: "chip", type: "button", onclick: backup }, "💾 Save a backup file"),
+        el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a backup"), fileIn),
+      el("p", { class: "muted small", text: "The backup file holds all of this information unlocked. Keep it somewhere private." }),
+      el("p", {}, el("a", { href: "#/e/share-guide-offline", text: "How to share the whole guide with no internet →" }))];
+  }
+
+  function viewMeEdit(arg) {
+    const d = meLoad();
+    const [mode, x] = arg.split("/");
+    let it = mode === "edit" ? d.items.find(i => i.id === x) : (ME_KINDS[x] ? { kind: x } : null);
+    if (!it) return viewNotFound();
+    const k = ME_KINDS[it.kind];
+    const inputs = {};
+    const form = el("form", { class: "meform", onsubmit: ev => {
+      ev.preventDefault();
+      const nu = { ...it };
+      for (const [f] of k.fields) { const v = inputs[f].value.trim(); if (v) nu[f] = v; else delete nu[f]; }
+      if (!nu.name) { alert("Please fill in the first box."); return; }
+      if (nu.id) d.items[d.items.findIndex(i => i.id === nu.id)] = nu; else d.items.push({ ...nu, id: meId() });
+      meSave(d); location.hash = "#/me";
+    } },
+      k.fields.map(([f, label, type]) => {
+        const inp = type === "area" ? el("textarea", { rows: 2 }) : el("input", { type: type || "text", autocomplete: "off" });
+        inp.value = it[f] || ""; inputs[f] = inp;
+        return el("label", {}, el("span", { text: label }), inp);
+      }),
+      el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "submit" }, "Save"), el("a", { class: "chip", href: "#/me", text: "Cancel" }),
+        it.id ? el("button", { class: "chip", type: "button", onclick: () => {
+          if (!confirm("Delete " + it.name + "?")) return;
+          d.items = d.items.filter(i => i.id !== it.id); meSave(d); location.hash = "#/me";
+        } }, "🗑 Delete") : null));
+    return [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })),
+      el("h1", { text: k.icon + " " + (it.id ? it.name : "New " + k.label.toLowerCase()) }), form];
+  }
+
+  // --- packing info into QR codes: JSON, compressed when the browser can, split into numbered parts ---
+  const QR_PART = 600;
+  const b64u = bytes => { let s = ""; for (const b of bytes) s += String.fromCharCode(b); return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
+  const unb64u = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+  async function zipText(txt) {
+    const raw = new TextEncoder().encode(txt);
+    if (typeof CompressionStream === "undefined") return "J" + b64u(raw);
+    const buf = await new Response(new Blob([raw]).stream().pipeThrough(new CompressionStream("deflate-raw"))).arrayBuffer();
+    return "Z" + b64u(new Uint8Array(buf));
+  }
+  async function unzipText(s) {
+    const bytes = unb64u(s.slice(1));
+    if (s[0] === "J") return new TextDecoder().decode(bytes);
+    if (typeof DecompressionStream === "undefined") throw new Error("this browser is too old to read compressed codes");
+    return await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).text();
+  }
+  function qrSvg(text) {
+    const q = qrcode(0, "M"); q.addData(text, "Byte"); q.make();
+    const n = q.getModuleCount(), m = 4;
+    let p = "";
+    for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) p += `M${c + m} ${r + m}h1v1h-1z`;
+    const box = el("div", { class: "qrbox" });
+    box.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${n + 2 * m} ${n + 2 * m}" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="#fff"/><path d="${p}" fill="#000"/></svg>`;
+    return box;
+  }
+
+  function viewMeShare() {
+    const d = meLoad();
+    if (!d.items.length) return [el("h1", { text: "📤 Share by QR code" }), el("p", {}, "Add some info first. ", el("a", { href: "#/me", text: "Go to My family info" }))];
+    const checks = new Map();
+    const fromIn = el("input", { type: "text", placeholder: "Your name (shown to the person scanning)", value: store.get("mefrom", "") });
+    const out = el("div", {});
+    const pick = Object.entries(ME_KINDS).map(([kind, k]) => {
+      const its = d.items.filter(x => x.kind === kind);
+      return its.length ? [el("h3", { text: k.icon + " " + k.plural }), its.map(it => {
+        const cb = el("input", { type: "checkbox" }); checks.set(it.id, cb);
+        return el("label", { class: "mecheck" }, cb, " " + it.name);
+      })] : null;
+    });
+    let timer = null;
+    const make = async () => {
+      clearInterval(timer);
+      const chosen = d.items.filter(i => checks.get(i.id).checked).map(({ id, from, ...rest }) => rest);
+      if (!chosen.length) { out.replaceChildren(el("p", { class: "warnbox", text: "Tick at least one entry to share." })); return; }
+      store.set("mefrom", fromIn.value.trim());
+      const packed = await zipText(JSON.stringify({ v: 1, from: fromIn.value.trim().slice(0, 80), items: chosen }));
+      const set = Math.random().toString(36).slice(2, 6);
+      const n = Math.ceil(packed.length / QR_PART);
+      const codes = Array.from({ length: n }, (_, i) => `SG1:${set}:${i + 1}:${n}:` + packed.slice(i * QR_PART, (i + 1) * QR_PART));
+      let i = 0, playing = n > 1;
+      const label = el("p", { class: "center" }), holder = el("div", {});
+      const show = () => { holder.replaceChildren(qrSvg(codes[i])); label.textContent = n > 1 ? `Code ${i + 1} of ${n}. Keep the other phone pointed at the screen; the codes change by themselves.` : "Scan this code with the guide on the other phone (My family info → Scan)."; };
+      const playBtn = el("button", { class: "chip", type: "button", onclick: () => { playing = !playing; playBtn.textContent = playing ? "⏸ Pause" : "▶ Play"; } }, "⏸ Pause");
+      out.replaceChildren(holder, label, n > 1 ? el("div", { class: "mebtns center" },
+        el("button", { class: "chip", type: "button", onclick: () => { i = (i + n - 1) % n; show(); } }, "‹ Back"), playBtn,
+        el("button", { class: "chip", type: "button", onclick: () => { i = (i + 1) % n; show(); } }, "Next ›")) : null,
+        el("p", { class: "muted small", text: `${chosen.length} entries. Only what you ticked is in the code. Anyone who can see your screen can scan it, so share it face to face.` }));
+      show();
+      if (n > 1) timer = setInterval(() => { if (!document.body.contains(holder)) return clearInterval(timer); if (playing) { i = (i + 1) % n; show(); } }, 1200);
+      out.scrollIntoView({ behavior: "smooth" });
+    };
+    return [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })),
+      el("h1", { text: "📤 Share by QR code" }),
+      el("p", { class: "muted", text: "Tick what to share. The other person opens this guide, goes to My family info → Scan, and points their camera at your screen. No internet or phone signal is needed." }),
+      el("div", { class: "mebtns" },
+        el("button", { class: "chip", type: "button", onclick: () => checks.forEach(c => c.checked = true) }, "Tick all"),
+        el("button", { class: "chip", type: "button", onclick: () => checks.forEach(c => c.checked = false) }, "Tick none")),
+      pick, el("label", { class: "mecheck" }, fromIn),
+      el("p", {}, el("button", { class: "chip on", type: "button", onclick: make }, "Make QR code")), out];
+  }
+
+  function viewMeScan() {
+    const parts = new Map(); let total = 0, set = null, done = false;
+    const status = el("p", { class: "center", text: "Point the camera at the QR code on the other phone." });
+    const result = el("div", {});
+    const video = el("video", { playsinline: "", muted: "", class: "mevideo" }); video.muted = true;
+    const canvas = document.createElement("canvas"), ctx = canvas.getContext("2d", { willReadFrequently: true });
+    const take = async text => {
+      const m = /^SG1:(\w+):(\d+):(\d+):(.*)$/s.exec(text || "");
+      if (!m || done) return false;
+      if (set !== m[1]) { set = m[1]; parts.clear(); total = +m[3]; }
+      parts.set(+m[2], m[4]);
+      status.textContent = total > 1 ? `Got ${parts.size} of ${total} codes…` : "Got it.";
+      if (parts.size < total) return true;
+      done = true; meStopCamera();
+      try {
+        const data = JSON.parse(await unzipText([...Array(total)].map((_, i) => parts.get(i + 1)).join("")));
+        const items = (data.items || []).map(x => meClean({ ...x, from: data.from || "a QR code" })).filter(Boolean);
+        const cbs = items.map(() => el("input", { type: "checkbox", checked: "checked" }));
+        result.replaceChildren(el("h2", { text: `${items.length} entries${data.from ? " from " + data.from : ""}` }),
+          items.map((it, i) => el("label", { class: "mecheck" }, cbs[i], " " + ME_KINDS[it.kind].icon + " " + it.name)),
+          el("p", {}, el("button", { class: "chip on", type: "button", onclick: () => {
+            const d = meLoad(); const add = items.filter((_, i) => cbs[i].checked);
+            d.items.push(...add.map(x => ({ ...x, id: meId() }))); meSave(d); location.hash = "#/me";
+          } }, "Add to my info")));
+        status.textContent = "Done. Choose what to keep.";
+      } catch (e) { status.textContent = "Could not read the codes (" + e.message + "). Try again."; done = false; parts.clear(); }
+      return true;
+    };
+    const decodeFrom = src => {
+      const w = src.videoWidth || src.naturalWidth || src.width, h = src.videoHeight || src.naturalHeight || src.height;
+      if (!w || !h) return null;
+      const s = Math.min(1, 1000 / Math.max(w, h));
+      canvas.width = Math.round(w * s); canvas.height = Math.round(h * s);
+      ctx.drawImage(src, 0, 0, canvas.width, canvas.height);
+      const img = ctx.getImageData(0, 0, canvas.width, canvas.height);
+      const r = jsQR(img.data, img.width, img.height, { inversionAttempts: "dontInvert" });
+      return r && r.data;
+    };
+    const start = async () => {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { status.textContent = "This browser can't use the camera here. Use \"Scan from a photo\" instead."; return; }
+      try {
+        meStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false });
+        video.srcObject = meStream; await video.play();
+        const tick = async () => {
+          if (!meStream || done || !document.body.contains(video)) return meStopCamera();
+          const t = decodeFrom(video); if (t) await take(t);
+          setTimeout(tick, 150);
+        };
+        tick();
+      } catch (e) { status.textContent = "The camera could not start (" + e.message + "). Allow camera access, or use \"Scan from a photo\"."; }
+    };
+    const photoIn = el("input", { type: "file", accept: "image/*", capture: "environment", style: "display:none", onchange: ev => {
+      const f = ev.target.files[0]; if (!f) return;
+      const img = new Image();
+      img.onload = async () => { const t = decodeFrom(img); URL.revokeObjectURL(img.src); if (!t || !(await take(t))) status.textContent = "No guide QR code found in that photo. Get closer and keep it sharp."; };
+      img.src = URL.createObjectURL(f);
+    } });
+    setTimeout(start, 0);
+    return [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })),
+      el("h1", { text: "📷 Scan a family QR code" }), video, status,
+      el("div", { class: "mebtns center" }, el("button", { class: "chip", type: "button", onclick: () => photoIn.click() }, "📸 Scan from a photo"), photoIn),
+      result,
+      el("p", { class: "muted small", text: "Scanned info is added to My family info on this phone only." })];
+  }
+
+  // --- save a copy of the whole guide (no personal info is in it) ---
+  async function saveGuideCopy(msg) {
+    try {
+      let html;
+      if (/^https?:$/.test(location.protocol)) html = await (await fetch(location.pathname, { cache: "force-cache" })).text();
+      else html = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      const name = "survival-guide.html";
+      const file = new File([html], name, { type: "text/html" });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({ files: [file], title: "Offline survival guide" });
+        return;
+      }
+      const a = el("a", { href: URL.createObjectURL(file), download: name }); document.body.append(a); a.click(); a.remove();
+      if (msg) msg.textContent = " Saved to your Downloads folder as survival-guide.html.";
+    } catch (e) { if (e.name !== "AbortError" && msg) msg.textContent = " Could not save a copy (" + e.message + ")."; }
+  }
+  function saveCopyButton() {
+    const msg = el("span", { class: "muted small" });
+    return el("p", {}, el("button", { class: "toolbtn", type: "button", onclick: () => saveGuideCopy(msg) }, "💾 Save or send a copy of the guide"), msg);
+  }
+
   // ---------- views ----------
   function itemLink(e) {
     const c = catById.get(e.category);
@@ -540,6 +821,7 @@
         KB.infraFailure.map(f => el("div", {}, el("b", { text: f.label + ": " }), f.links.map(linkTo)))) : null,
       el("p", { class: "muted small", text: "All information is stored on this device and works without any network." }),
       viewSkyStrip(),
+      el("a", { class: "skystrip", href: "#/me" }, el("b", { text: "👪 My family info: " }), "your people, meeting places, medical info and numbers. Kept only on this phone. →"),
       el("h2", { text: "🚨 Right now" }),
       el("div", { class: "sos" }, crit.map(e => el("a", { href: "#/e/" + e.id, text: e.title }))),
       el("h2", { text: "🕒 By how long it has lasted" }),
@@ -647,7 +929,9 @@
         im.caption ? el("figcaption", { text: im.caption }) : null,
         el("div", { class: "credit", text: "Photo: " + im.credit + " · " + im.license })))) : null,
       el("p", { text: e.summary }),
-      e.tool === "sky" ? el("a", { class: "toolbtn", href: "#/sky", text: "🌗 Open the sun and moon calendar" }) : null
+      e.tool === "sky" ? el("a", { class: "toolbtn", href: "#/sky", text: "🌗 Open the sun and moon calendar" }) : null,
+      e.tool === "me" ? el("a", { class: "toolbtn", href: "#/me", text: "👪 Open My family info (fill in and share)" }) : null,
+      e.tool === "savecopy" ? saveCopyButton() : null
     ];
     if (e.warnings && e.warnings.length)
       out.push(el("div", { class: "warnbox" }, el("b", { text: "⚠️ Warning" }), list(e.warnings)));
@@ -707,6 +991,7 @@
   document.getElementById("homeBtn").addEventListener("click", () => { q.value = ""; location.hash = "#/"; });
 
   function route(fromTyping) {
+    meStopCamera();
     const h = location.hash.replace(/^#\/?/, "");
     const [kind, ...rest] = h.split("/");
     const arg = decodeURIComponent(rest.join("/"));
@@ -719,13 +1004,14 @@
       case "problems": view = viewProblems(); tab = "problems"; break;
       case "timeline": view = viewTimeline(arg); tab = "timeline"; break;
       case "sky": view = viewSky(arg); break;
+      case "me": view = !arg ? viewMe() : arg === "share" ? viewMeShare() : arg === "scan" ? viewMeScan() : viewMeEdit(arg); break;
       case "sos": view = viewSOS(); tab = "sos"; break;
       case "credits": view = viewCredits(); break;
       case "saved": view = viewSaved(); tab = "saved"; break;
       default: view = viewHome(); tab = "home";
     }
     if (kind !== "s" && !fromTyping) q.value = "";
-    app.replaceChildren(...[].concat(view).filter(Boolean));
+    app.replaceChildren(...[].concat(view).flat(Infinity).filter(Boolean));
     document.querySelectorAll("nav.tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
     if (!fromTyping) window.scrollTo(0, 0);
   }

@@ -171,7 +171,7 @@
     {
       "id": "numbers-my-local",
       "title": "My local numbers and family information (fill in)",
-      "summary": "Family contacts, meeting places, medical information, hospitals, utilities and repair numbers are different for every household. Write them here and on paper before you need them.",
+      "summary": "Fill in your family's numbers, meeting places and medical information in My family info. It stays on this phone, and you can share chosen parts by QR code.",
       "tags": [
         "phone numbers",
         "local numbers",
@@ -322,7 +322,8 @@
       ],
       "phases": [
         "before"
-      ]
+      ],
+      "tool": "me"
     },
     {
       "id": "numbers-bc",
