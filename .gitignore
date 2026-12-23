@@ -35,3 +35,16 @@ picks.json
 tools/pixabay-key.txt
 images/_small/
 __pycache__/
+
+# Android app (mobile/): dependencies, copied web files and build output
+mobile/node_modules/
+mobile/www/
+mobile/android/app/src/main/assets/public/
+mobile/android/app/src/main/assets/capacitor.config.json
+mobile/android/capacitor-cordova-android-plugins/
+!mobile/android/gradle/wrapper/gradle-wrapper.jar
+# Signing keys never go in git (the real one is in C:\Users\<you>\SurvivalApp-signing\)
+*.jks
+*.keystore
+signing.properties
+mobile/release/
