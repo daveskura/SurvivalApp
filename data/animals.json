@@ -1,0 +1,318 @@
+{
+  "category": "animals",
+  "entries": [
+    {
+      "id": "pets-emergency-plan",
+      "title": "Pets in an emergency",
+      "summary": "Plan for your pets' food, water, medicine and a place to stay. If it isn't safe for you, it isn't safe for them.",
+      "tags": [
+        "pets",
+        "dog",
+        "cat",
+        "pet kit",
+        "evacuation with pets",
+        "pet carrier"
+      ],
+      "problems": [
+        "pets",
+        "evacuating with pets",
+        "pet food running out"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Make a pet kit: at least 2 weeks of food and water, medicines, a leash, carrier, litter and scoop, bowls, a photo of you with your pet, and vaccination records.",
+        "Make sure pets wear ID tags and are microchipped, with your current phone number.",
+        "Find out now which hotels, friends or shelters outside your area take pets.",
+        "Never leave pets behind tied up or shut in during an evacuation.",
+        "In winter outages, bring pets inside your warm room. In heat, keep them in shade with plenty of water."
+      ],
+      "related": [
+        "pets-food-water",
+        "pets-first-aid",
+        "family-emergency-plan",
+        "prep-go-bag"
+      ],
+      "photoQuery": [
+        "dog emergency kit",
+        "pet carrier cat",
+        "dog leash"
+      ],
+      "phases": [
+        "before",
+        "24h"
+      ]
+    },
+    {
+      "id": "pets-food-water",
+      "title": "Feeding pets when supplies run out",
+      "summary": "Store extra pet food, know how much water animals need, and know which human foods are safe or dangerous.",
+      "tags": [
+        "pet food",
+        "dog food",
+        "cat food",
+        "water",
+        "toxic foods"
+      ],
+      "problems": [
+        "pet food running out",
+        "what can my dog eat"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Store at least a month of pet food, rotated so it doesn't go stale. Dry food keeps about a year unopened.",
+        "Water: about 50 to 60 ml per kg of body weight per day. A 20 kg dog needs about 1 to 1.2 litres, a cat about 250 ml.",
+        "Change food gradually over several days when you must switch, to avoid diarrhea.",
+        "Dogs can eat plain cooked meat, fish, rice, oats, eggs, carrots, sweet potato and pumpkin.",
+        "Cats need meat or fish. They can't stay healthy on a vegetarian diet.",
+        "Never feed chocolate, grapes or raisins, onions, garlic, xylitol (sugar-free gum and candy), cooked bones, alcohol or caffeine."
+      ],
+      "related": [
+        "pets-emergency-plan",
+        "water-storage"
+      ],
+      "photoQuery": [
+        "dog food bowl",
+        "cat eating",
+        "pet food storage"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "pets-first-aid",
+      "title": "Basic first aid and care for animals",
+      "summary": "Many human first aid rules work for animals. A frightened, hurt animal may bite, so protect yourself first.",
+      "tags": [
+        "pet first aid",
+        "veterinary",
+        "injured dog",
+        "injured animal",
+        "muzzle",
+        "ticks"
+      ],
+      "problems": [
+        "pet injured",
+        "dog bleeding",
+        "sick animal",
+        "no vet"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Approach calmly and slowly. Use a soft muzzle (a strip of cloth or a leash looped around the snout) on a hurt dog unless it is vomiting or struggling to breathe.",
+        "Bleeding: press firmly with a clean cloth for at least 5 minutes.",
+        "Wounds: flush with plenty of clean water and keep them clean. Stop the animal licking them with a cone or a t-shirt.",
+        "Heat: move to shade, wet with cool (not ice) water and offer small drinks. Cold: warm slowly with blankets.",
+        "Check daily for ticks, especially in spring and fall, and remove them with tweezers close to the skin.",
+        "Never give pets human pain medicines. Ibuprofen, naproxen and acetaminophen can kill dogs and cats."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Pale gums, collapse, trouble breathing.",
+            "A swollen, hard belly in a dog that is trying to vomit but can't (bloat): an emergency.",
+            "Not eating or drinking for more than a day, or repeated vomiting and diarrhea.",
+            "A cat that strains to pee and nothing comes out."
+          ]
+        }
+      ],
+      "related": [
+        "pets-emergency-plan",
+        "ticks-lyme"
+      ],
+      "photoQuery": [
+        "dog first aid",
+        "veterinary first aid kit",
+        "bandaged dog paw"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "livestock-water-feed",
+      "title": "Water, feed and shelter for livestock",
+      "summary": "Livestock need a lot of water every day, more feed in the cold, and shelter from wind. Without power, water is the hardest part.",
+      "tags": [
+        "livestock",
+        "cattle",
+        "horses",
+        "goats",
+        "sheep",
+        "water",
+        "hay",
+        "frozen water trough"
+      ],
+      "problems": [
+        "livestock water",
+        "frozen trough",
+        "feed running out",
+        "power outage farm"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Know daily water needs: a beef cow 40 to 80 litres, a milking cow 100 litres or more, a horse 20 to 45 litres, a sheep or goat 4 to 12 litres, a chicken about 0.25 to 0.5 litres.",
+        "Without power for the pump or heaters: haul water, use a hand pump or a pond, and break ice at least twice a day. Snow alone isn't enough water for most livestock.",
+        "Keep at least a month of hay and feed in a dry place. Animals need about 10 to 20% more feed in severe cold.",
+        "Give a windbreak and dry bedding. Wet animals lose heat very fast.",
+        "Plan for milking: dairy animals must still be milked by hand at least twice a day.",
+        "In a long emergency, reduce your herd to the animals you can feed and water. Choose which to keep, sell or butcher before feed runs out."
+      ],
+      "related": [
+        "poultry-small-livestock",
+        "livestock-health-sanitation",
+        "rural-water"
+      ],
+      "photoQuery": [
+        "cattle water trough winter",
+        "horses hay winter",
+        "livestock water"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "poultry-small-livestock",
+      "title": "Raising chickens, rabbits and goats for food",
+      "summary": "Small livestock turn kitchen scraps, grass and garden waste into eggs, meat and milk, and are easier to keep than large animals.",
+      "tags": [
+        "chickens",
+        "eggs",
+        "rabbits",
+        "goats",
+        "ducks",
+        "small livestock",
+        "backyard chickens"
+      ],
+      "problems": [
+        "need food",
+        "need protein",
+        "producing food"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Check your city's bylaws in normal times. Many towns allow a few hens.",
+        "Chickens: 4 to 6 hens give a family about 2 to 4 eggs a day in good laying months. They need a dry, draft-free coop, about 0.4 m² inside per bird, a run safe from foxes and raccoons, and roosts. Laying drops in short winter days.",
+        "Feed: layer feed, plus scraps, garden waste, grass and insects. Add crushed eggshell or oyster shell for strong shells.",
+        "Rabbits: breed quickly, eat grass, hay and garden waste, and give lean meat. Add fat to your diet if eating a lot of rabbit.",
+        "Goats: give milk and meat on browse and hay, but need strong fencing and company (keep at least two).",
+        "Keep fresh water available and unfrozen at all times."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Several birds sick or dying suddenly: possible avian flu. Don't handle dead birds bare-handed, keep wild birds away, and report it to the CFIA when you can."
+          ]
+        }
+      ],
+      "related": [
+        "livestock-water-feed",
+        "livestock-health-sanitation",
+        "garden-start-here",
+        "rabbit-starvation"
+      ],
+      "photoQuery": [
+        "backyard chickens coop",
+        "chicken coop",
+        "backyard hens"
+      ],
+      "phases": [
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "livestock-health-sanitation",
+      "title": "Keeping animals healthy without a vet",
+      "summary": "Clean water, dry bedding, good feed and isolating sick animals prevent most livestock disease.",
+      "tags": [
+        "livestock health",
+        "animal disease",
+        "manure",
+        "quarantine",
+        "hoof care",
+        "vet"
+      ],
+      "problems": [
+        "sick livestock",
+        "no vet",
+        "manure"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Check every animal daily: eating, drinking, walking normally, bright-eyed, normal manure.",
+        "Isolate any sick or new animal for 2 to 3 weeks.",
+        "Clean water troughs and feeders regularly. Keep feed dry; mouldy feed sickens animals.",
+        "Remove manure and wet bedding often. Compost manure for a few months before using it on vegetable gardens.",
+        "Keep basic supplies: wound spray or ointment, bandages, a thermometer, electrolytes, hoof trimmers.",
+        "Wash hands after handling animals. Some animal diseases spread to people."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Not eating, isolating from the herd, or lying down and not getting up.",
+            "Bloated left side in cattle, sheep or goats: an emergency.",
+            "Diarrhea with blood, or many animals sick at once."
+          ]
+        }
+      ],
+      "related": [
+        "livestock-water-feed",
+        "poultry-small-livestock",
+        "garden-what-you-need"
+      ],
+      "photoQuery": [
+        "barn cleaning manure",
+        "goat health check",
+        "livestock barn"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3"
+      ]
+    }
+  ]
+}

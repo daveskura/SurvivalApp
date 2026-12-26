@@ -1,0 +1,504 @@
+{
+  "category": "water",
+  "entries": [
+    {
+      "id": "boiling-water",
+      "title": "Making water safe by boiling",
+      "summary": "A rolling boil for 1 minute kills the germs that cause illness. The most reliable method without equipment.",
+      "tags": [
+        "boil",
+        "purify",
+        "drinking water",
+        "giardia",
+        "beaver fever",
+        "safe water"
+      ],
+      "problems": [
+        "unsafe water",
+        "need drinking water",
+        "lake water",
+        "boil water advisory"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "If the water is cloudy, let it settle and pour off the clear water, or strain it through cloth first.",
+        "Bring it to a full rolling boil (big bubbles that do not stop when stirred) for at least 1 minute.",
+        "Above about 2,000 m elevation, boil for 2 minutes.",
+        "Let it cool covered. Pour between two clean containers a few times to improve the flat taste."
+      ],
+      "sections": [
+        {
+          "heading": "No pot?",
+          "text": "Heat stones in a fire for 30 minutes and drop them into water held in a bark container, a hole lined with a tarp, or a hollow log. Avoid stones from rivers or wet places; trapped water can make them explode. Metal cans, and even a plastic bottle suspended over coals so flames do not touch it, can work in a pinch."
+        }
+      ],
+      "warnings": [
+        "Boiling does not remove chemicals, fuel or heavy metals. Avoid water near mines, farms, factories or roads with spills."
+      ],
+      "related": [
+        "water-sources",
+        "chemical-treatment",
+        "filter-improvised",
+        "snow-water"
+      ],
+      "photoQuery": [
+        "boiling water pot campfire",
+        "boiling water pot",
+        "boiling water"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "chemical-treatment",
+      "title": "Treating water with bleach or tablets",
+      "summary": "Unscented household bleach can disinfect clear water when you cannot boil.",
+      "tags": [
+        "bleach",
+        "chlorine",
+        "tablets",
+        "iodine",
+        "purify"
+      ],
+      "problems": [
+        "unsafe water",
+        "can't boil water",
+        "no fuel"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Use plain unscented bleach with 5 to 6% sodium hypochlorite. No scented, splash-less or colour-safe kinds.",
+        "Filter or settle cloudy water first.",
+        "Add 2 drops of bleach per litre of clear water (4 drops if cloudy or very cold).",
+        "Stir and wait at least 30 minutes. It should have a slight chlorine smell. If not, repeat and wait another 15 minutes.",
+        "For purification tablets, follow the package directions exactly."
+      ],
+      "warnings": [
+        "Chlorine and iodine do not reliably kill Cryptosporidium. Boiling is better when possible.",
+        "Pregnant people and people with thyroid problems should avoid iodine."
+      ],
+      "related": [
+        "boiling-water",
+        "water-storage"
+      ],
+      "photoQuery": [
+        "category:Water purification tablets",
+        "category:Bleach bottles",
+        "water purification tablets",
+        "bleach bottle",
+        "water treatment tablets"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "water-sources",
+      "title": "Finding water",
+      "summary": "No natural water source is automatically safe. Springs, streams and rain can all be contaminated, so treat all of them before drinking.",
+      "tags": [
+        "find water",
+        "stream",
+        "lake",
+        "rain",
+        "dew",
+        "spring"
+      ],
+      "problems": [
+        "no water",
+        "need water",
+        "thirsty"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Better to worse sources (all still need treatment)",
+          "list": [
+            "Rain caught directly in a clean container or tarp, not off a roof: the cleanest, but still treat it if you can.",
+            "Springs where water flows straight out of rock: often cleaner, but can carry bacteria or farm runoff.",
+            "Fast streams, upstream from camps, farms, animals and beaver dams. Beaver fever (giardia) is common.",
+            "Large lakes, away from shore and inflows.",
+            "Small ponds and stagnant water: last resort. Filter and boil."
+          ]
+        },
+        {
+          "heading": "Hidden contamination",
+          "list": [
+            "Clear, cold water can still carry giardia, bacteria and viruses.",
+            "Boiling and filtering don't remove chemicals. Avoid water near mines, farms, roads, factories, dumps and flooded areas, or with an oily sheen or strange smell.",
+            "Blue-green algae blooms (scum like spilled paint or pea soup) make toxins that boiling does not destroy. Do not drink, swim in or let pets drink that water.",
+            "Rain from roofs carries bird droppings, and from some roofs, chemicals. Treat it."
+          ]
+        },
+        {
+          "heading": "Other sources",
+          "list": [
+            "Morning dew: drag a clean cloth through wet grass and wring it out.",
+            "Snow and ice (melt first, then treat).",
+            "In spring, birch and maple sap can be tapped and drunk.",
+            "At home: the hot water tank holds 150 to 250 litres of clean water. Turn off power or gas first, then drain from the valve at the bottom."
+          ]
+        },
+        {
+          "heading": "Signs of water nearby",
+          "list": [
+            "Green vegetation, willows, cattails and alders",
+            "Animal trails converging and heading downhill",
+            "Insects and birds at dawn and dusk",
+            "Valley bottoms and the base of cliffs"
+          ]
+        }
+      ],
+      "related": [
+        "boiling-water",
+        "snow-water",
+        "rain-collection",
+        "birch-sap",
+        "chemical-treatment",
+        "filter-improvised"
+      ],
+      "photoQuery": [
+        "forest stream",
+        "spring water source",
+        "creek forest"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "water-system-failure",
+      "title": "When city water fails",
+      "summary": "Water pressure drops when pumps lose power or water towers run dry. Save what's in your pipes and tank, and treat water when a boil-water advisory is issued.",
+      "tags": [
+        "water pressure",
+        "no water",
+        "water tower",
+        "boil water advisory",
+        "hot water tank",
+        "pipes",
+        "municipal water"
+      ],
+      "problems": [
+        "no water",
+        "tap not working",
+        "low water pressure",
+        "boil water advisory"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "When pressure starts to drop, fill bathtubs, pots and jugs at once. Bathtub water is for washing and flushing; drink only after treating it.",
+        "City water towers and reservoirs hold about a day or two of supply. Once they empty without power for the pumps, taps stop.",
+        "If a boil-water advisory is issued, boil all water for drinking, brushing teeth, washing food and making ice for at least 1 minute.",
+        "Hot-water tank: holds 150 to 250 litres. Turn off its power or gas first. Close the cold-water inlet valve, open a hot tap upstairs to let air in, then drain from the valve at the bottom into a clean container. The first water may have sediment; let it settle.",
+        "Pipes: open the lowest tap in the house to drain the water left in the pipes. Open a tap upstairs first to let air in.",
+        "Toilet tank (not the bowl): clean water for washing and flushing if no chemical cleaner tabs are used. Treat before drinking.",
+        "When service returns, follow the city's instructions. Run cold taps until the water is clear, and flush the hot-water tank if told to."
+      ],
+      "related": [
+        "water-storage",
+        "boiling-water",
+        "chemical-treatment",
+        "sanitation-emergency-toilet",
+        "greywater-reuse"
+      ],
+      "photoQuery": [
+        "water tower",
+        "bathtub filled with water",
+        "hot water tank drain valve"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "greywater-reuse",
+      "title": "Reusing greywater",
+      "summary": "Water from washing hands, dishes and laundry can be reused for flushing toilets and watering non-food plants, stretching your supply.",
+      "tags": [
+        "greywater",
+        "grey water",
+        "reuse",
+        "flushing",
+        "conserve water"
+      ],
+      "problems": [
+        "save water",
+        "not enough water",
+        "no water to flush"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Collect water from washing hands, bathing, dishes and laundry in a bucket.",
+        "Use it to flush toilets (pour quickly into the bowl) if the sewer works.",
+        "Use it on ornamental plants, trees and fruit trees, at the base, not on leaves or vegetables eaten raw.",
+        "Use it within a day. Stored greywater goes bad and smells quickly.",
+        "Use mild, plant-safe soaps if you plan to water with it."
+      ],
+      "warnings": [
+        "Never drink greywater or use it for cooking.",
+        "Don't reuse water from washing diapers, raw meat or a sick person."
+      ],
+      "related": [
+        "water-system-failure",
+        "water-storage",
+        "sanitation-emergency-toilet"
+      ],
+      "photoQuery": [
+        "greywater bucket",
+        "watering can garden",
+        "bucket of water"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "snow-water",
+      "title": "Getting water from snow and ice",
+      "summary": "Melt snow before drinking. Eating snow lowers your core temperature and wastes energy.",
+      "tags": [
+        "snow",
+        "ice",
+        "melt",
+        "winter water"
+      ],
+      "problems": [
+        "no water in winter",
+        "thirsty in winter"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "winter"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Ice gives more water for less fuel than snow. Use it when you can.",
+        "Put a little water in the pot first, then add snow gradually. Heating dry snow alone can scorch the pot and make water taste burnt.",
+        "Pack a cloth bag or sock of snow and hang it near (not over) the fire with a container underneath.",
+        "Treat melted snow like any other water if it may be contaminated (near trails, animals or towns)."
+      ],
+      "warnings": [
+        "Avoid yellow, pink or dirty snow.",
+        "Sea ice that is old and blue is mostly fresh; new grey sea ice is salty."
+      ],
+      "related": [
+        "boiling-water",
+        "hypothermia"
+      ],
+      "photoQuery": [
+        "melting snow pot",
+        "snow melting stove",
+        "melting snow"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "filter-improvised",
+      "title": "Improvised water filter",
+      "summary": "A layered filter makes water clearer but does NOT make it safe. Always boil or disinfect after.",
+      "tags": [
+        "filter",
+        "sand",
+        "charcoal",
+        "cloudy water"
+      ],
+      "problems": [
+        "muddy water",
+        "cloudy water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Cut the bottom off a plastic bottle, or use a sock or birch-bark cone. Turn it upside down.",
+        "Plug the neck with cloth or grass.",
+        "Add layers from bottom to top: crushed charcoal from your fire (not ash), fine sand, coarse sand, small gravel.",
+        "Pour water through slowly. Discard the first batch.",
+        "Boil or treat the filtered water."
+      ],
+      "related": [
+        "boiling-water",
+        "chemical-treatment"
+      ],
+      "photoQuery": [
+        "water filter sand charcoal",
+        "homemade water filter",
+        "biosand filter"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "rain-collection",
+      "title": "Collecting rainwater",
+      "summary": "Rain is usually the cleanest natural water. Set up collection before you need it.",
+      "tags": [
+        "rain",
+        "tarp",
+        "collect",
+        "catchment"
+      ],
+      "problems": [
+        "need water",
+        "store water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Tie a tarp or plastic sheet at an angle so it funnels into a pot or bottle.",
+        "Let the first few minutes of rain rinse the tarp, then collect.",
+        "Wrap a cloth around a tree trunk with one end hanging into a container to catch water running down the bark.",
+        "Treat it if collected from roofs, which carry bird droppings."
+      ],
+      "related": [
+        "water-sources",
+        "water-storage"
+      ],
+      "photoQuery": [
+        "rain barrel",
+        "rainwater harvesting",
+        "rainwater tank"
+      ],
+      "sections": [
+        {
+          "heading": "A rain barrel system for a house",
+          "list": [
+            "Put a food-grade barrel under a downspout, on blocks so you can fit a bucket under its tap. Screen the top against mosquitoes and leaves.",
+            "Use a first-flush diverter (or just divert the first 5 to 10 minutes of rain) to wash bird droppings and dust off the roof first.",
+            "Each millimetre of rain on each square metre of roof gives about 1 litre. A 100 m² roof in a 10 mm rain can fill a 200 litre barrel and then some.",
+            "Link barrels together with hoses near the bottom to store more.",
+            "Drain and store barrels before freezing weather, or they crack.",
+            "Treat roof water before drinking: filter, then boil or disinfect."
+          ]
+        }
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
+      ]
+    },
+    {
+      "id": "water-storage",
+      "title": "Storing water at home",
+      "summary": "Plan for at least 4 litres per person per day: 2 for drinking and 2 for cooking and basic washing, plus extra for flushing and sanitation.",
+      "tags": [
+        "store water",
+        "emergency water",
+        "containers"
+      ],
+      "problems": [
+        "prepare",
+        "outage",
+        "store water"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Use food-grade containers or clean pop bottles. Not milk jugs (hard to clean) or containers that held chemicals.",
+        "Clean containers with a teaspoon of bleach in a litre of water, then rinse.",
+        "Fill with tap water, cap tightly, label with the date.",
+        "Store in a cool, dark place. Replace every 6 months.",
+        "Before a storm, fill bathtubs and pots for washing and flushing toilets."
+      ],
+      "related": [
+        "home-emergency-kit",
+        "chemical-treatment",
+        "water-system-failure",
+        "rain-collection"
+      ],
+      "photoQuery": [
+        "water jugs",
+        "water storage containers",
+        "water bottles storage"
+      ],
+      "sections": [
+        {
+          "heading": "How much water you need",
+          "list": [
+            "Drinking: 2 litres per person per day, more in heat, during hard work, for pregnant or breastfeeding women and for the sick.",
+            "Cooking and washing up: about 1 litre per person per day (dry foods like rice and pasta need more).",
+            "Basic hygiene (hands, sponge bath, teeth): about 1 litre or more per person per day.",
+            "Flushing toilets: about 6 to 13 litres per flush. Use a bucket toilet instead to save water (see Sanitation).",
+            "Pets: about 50 to 60 ml per kg of body weight per day; a medium dog needs about 1 litre.",
+            "Example: a family of 4 for 2 weeks needs at least 4 × 4 × 14 = 224 litres, not counting flushing."
+          ]
+        },
+        {
+          "heading": "Storing water for months",
+          "list": [
+            "Use food-grade barrels (usually blue, marked HDPE or #2) or water jugs. Keep them off concrete floors, out of sunlight and away from fuel or chemicals.",
+            "Tap water from a treated city supply keeps well in clean, sealed containers. Rotate it every 6 to 12 months.",
+            "Well water or water you are unsure about: treat it before storing. Add 2 drops of unscented household bleach (5 to 6%) per litre, or ¼ teaspoon per 4 litres, and let it stand 30 minutes. It should smell slightly of chlorine.",
+            "Keep a siphon or pump for barrels, and a clean scoop or tap. Don't dip dirty hands or cups into stored water.",
+            "Use the oldest water first and refill as you go."
+          ]
+        }
+      ],
+      "phases": [
+        "before",
+        "w2-4"
+      ]
+    }
+  ]
+}

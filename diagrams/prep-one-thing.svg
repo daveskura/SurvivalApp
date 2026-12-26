@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="800" fill="#fff"/>
+<text x="600" y="80" font-size="56" font-weight="700" text-anchor="middle" fill="#222">Only one thing? Grab this.</text>
+<!-- coat -->
+<g transform="translate(-50,0)" stroke="#333" stroke-width="6" stroke-linejoin="round">
+<path d="M300 170 L390 140 Q450 190 510 140 L600 170 L700 420 L630 450 L590 330 L590 720 L310 720 L310 330 L270 450 L200 420 Z" fill="#2f6db3"/>
+<path d="M390 140 Q450 230 510 140" fill="#1f4f86"/>
+<line x1="450" y1="200" x2="450" y2="720" stroke="#1f4f86"/>
+<path d="M330 300 L570 300 M318 400 L582 400 M312 500 L465 500 M312 600 L465 600 M290 300 L240 400" stroke="#1f4f86" stroke-width="4" fill="none"/>
+<rect x="470" y="480" width="105" height="130" rx="10" fill="#295f9d"/>
+<!-- phone poking out of pocket -->
+<rect x="490" y="400" width="66" height="120" rx="12" fill="#222"/>
+<rect x="499" y="412" width="48" height="90" rx="6" fill="#7fd0ff" stroke="none"/>
+<rect x="470" y="480" width="105" height="130" rx="10" fill="#295f9d"/>
+<!-- hood/collar line -->
+</g>
+<text x="400" y="770" font-size="34" text-anchor="middle" fill="#333">A warm coat you are wearing</text>
+<!-- callouts -->
+<g font-size="40" fill="#222">
+<rect x="700" y="160" width="480" height="190" rx="22" fill="#e8f4ff" stroke="#2f6db3" stroke-width="4"/>
+<text x="730" y="225" font-weight="700">Your charged phone</text>
+<text x="730" y="280" font-size="30">For 911, maps, a light</text>
+<text x="730" y="320" font-size="30">and news. Keep it charged.</text>
+<rect x="700" y="400" width="480" height="190" rx="22" fill="#fff4e5" stroke="#f0b35a" stroke-width="4"/>
+<text x="730" y="465" font-weight="700">Live far from town?</text>
+<text x="730" y="515" font-size="30">Add a lighter to that</text>
+<text x="730" y="555" font-size="30">pocket for fire and warmth.</text>
+</g>
+<path d="M700 270 L510 410" stroke="#2f6db3" stroke-width="5" fill="none"/>
+<!-- lighter -->
+<g transform="translate(910,650)" stroke="#333" stroke-width="5">
+<rect x="0" y="30" width="60" height="110" rx="10" fill="#e53935"/>
+<rect x="5" y="0" width="50" height="34" rx="4" fill="#bbb"/>
+<path d="M30 -5 Q10 -40 30 -70 Q50 -40 30 -5 Z" fill="#ffb300" stroke="#e65100"/>
+</g>
+</svg>

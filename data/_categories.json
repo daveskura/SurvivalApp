@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "title": "Offline Survival Guide: Canada",
+  "contentVersion": "0.9.4",
+  "featured": [
+    "emergency-numbers-canada",
+    "severe-bleeding",
+    "cpr",
+    "house-fire",
+    "stroke",
+    "hypothermia",
+    "stop-method",
+    "cold-water-immersion",
+    "carbon-monoxide",
+    "stuck-in-car-winter",
+    "boiling-water"
+  ],
+  "categories": [
+    {
+      "id": "emergency",
+      "name": "Emergency first steps",
+      "icon": "🚨",
+      "order": 1,
+      "description": "What to do first when things go wrong: priorities, staying calm, getting found."
+    },
+    {
+      "id": "first-aid",
+      "name": "First aid",
+      "icon": "🩹",
+      "order": 3,
+      "description": "Bleeding, breathing, burns, breaks, and illness when no doctor is coming."
+    },
+    {
+      "id": "cold",
+      "name": "Cold & weather",
+      "icon": "❄️",
+      "order": 5,
+      "description": "Hypothermia, frostbite, ice, storms and staying warm in a Canadian winter."
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "icon": "💧",
+      "order": 6,
+      "description": "Finding water and making it safe to drink."
+    },
+    {
+      "id": "fire",
+      "name": "Fire",
+      "icon": "🔥",
+      "order": 7,
+      "description": "Starting, keeping and using fire safely."
+    },
+    {
+      "id": "shelter",
+      "name": "Shelter",
+      "icon": "⛺",
+      "order": 8,
+      "description": "Building and choosing shelter in every season."
+    },
+    {
+      "id": "plants",
+      "name": "Edible plants",
+      "icon": "🌿",
+      "order": 9,
+      "description": "Wild plants found in Canada that are safe to eat, and how to tell them apart from dangerous lookalikes. Wild food is a backup, not a plan: rely first on stored food and gardens."
+    },
+    {
+      "id": "medicinal",
+      "name": "Medicinal plants",
+      "icon": "🌱",
+      "order": 11,
+      "description": "Traditional plant remedies for common problems, with their limits."
+    },
+    {
+      "id": "poisonous",
+      "name": "Dangerous plants",
+      "icon": "☠️",
+      "order": 12,
+      "description": "Plants and fungi that can kill or injure you. Learn these first."
+    },
+    {
+      "id": "fishing",
+      "name": "Fishing",
+      "icon": "🎣",
+      "order": 13,
+      "description": "Catching fish with improvised gear, through ice, and cleaning them. Wild food is a backup, not a plan: rely first on stored food and gardens."
+    },
+    {
+      "id": "hunting",
+      "name": "Hunting & trapping",
+      "icon": "🦌",
+      "order": 14,
+      "description": "Small game, snares, and preparing meat. Wild food is a backup, not a plan: rely first on stored food and gardens."
+    },
+    {
+      "id": "food",
+      "name": "Food safety & storage",
+      "icon": "🥫",
+      "order": 15,
+      "description": "Cooking, preserving and storing food without power."
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation & signals",
+      "icon": "🧭",
+      "order": 18,
+      "description": "Finding direction without GPS and signaling for rescue."
+    },
+    {
+      "id": "wildlife",
+      "name": "Wildlife & tracking",
+      "icon": "🐻",
+      "order": 20,
+      "description": "Dangerous animals, reading tracks and signs, and when an animal means trouble."
+    },
+    {
+      "id": "power",
+      "name": "Power, electronics & phone",
+      "icon": "🔋",
+      "order": 17,
+      "description": "Keeping phones alive, salvaging electronics, and DIY projects to make electricity and charge USB devices."
+    },
+    {
+      "id": "insects",
+      "name": "Insects & bugs",
+      "icon": "🐝",
+      "order": 21,
+      "description": "Bee and wasp nests, swarms, biting flies, spiders, leeches and other small but serious hazards."
+    },
+    {
+      "id": "boating",
+      "name": "Boating & sailing",
+      "icon": "⛵",
+      "order": 22,
+      "description": "Canoes, small boats and sailing basics, capsizing, buoys and rules of the water."
+    },
+    {
+      "id": "signals",
+      "name": "Radio, flags & Morse",
+      "icon": "📻",
+      "order": 19,
+      "description": "Distress signals, nautical flags, Morse code, emergency radio calls and building a simple receiver."
+    },
+    {
+      "id": "scenarios",
+      "name": "Worst-case scenarios",
+      "icon": "⚠️",
+      "order": 23,
+      "description": "Floods, sinking cars, avalanches, landslides, heart attacks, spills and other sudden emergencies."
+    },
+    {
+      "id": "numbers",
+      "name": "Emergency phone numbers",
+      "icon": "☎️",
+      "order": 2,
+      "description": "For when phone service is working. National, provincial and territorial emergency, health, utility and government numbers, last checked December 2026, plus a page to write down your own local numbers."
+    },
+    {
+      "id": "medications",
+      "name": "Medications",
+      "icon": "💊",
+      "order": 4,
+      "description": "Common prescriptions, over-the-counter medicines, dangerous combinations, storing medicines and coming off them safely when supplies run out."
+    },
+    {
+      "id": "trees",
+      "name": "Trees & regional guides",
+      "icon": "🌲",
+      "order": 10,
+      "description": "Canada's most common trees and what each is good for, plus a guide to what grows in each region."
+    },
+    {
+      "id": "diy",
+      "name": "DIY projects",
+      "icon": "🛠️",
+      "order": 16,
+      "description": "Practical things to build and make: stoves, toilets, soap, cold storage, rope, snowshoes, stretchers, gardens, and more."
+    },
+    {
+      "id": "prep",
+      "name": "Preparation",
+      "icon": "🎒",
+      "order": 1.5,
+      "description": "What to have ready, most important first: the one thing to grab, 10 things, a backpack, a car and a truck load."
+    },
+    {
+      "id": "garden",
+      "name": "Growing food",
+      "icon": "🥕",
+      "order": 15.5,
+      "description": "Growing food without power: what you need, what to plant in Canada, saving seed and gardening for the long haul."
+    },
+    {
+      "id": "rural",
+      "name": "Rural, no power or gas",
+      "icon": "🏡",
+      "order": 16.5,
+      "description": "Living far from town with no electricity or gas: heat, water, food, light and cooking."
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "icon": "⛽",
+      "order": 17.5,
+      "description": "Storing gasoline safely, why you can't make it, and realistic substitutes for heat, light and engines."
+    },
+    {
+      "id": "sanitation",
+      "name": "Sanitation & hygiene",
+      "icon": "🚽",
+      "order": 6.5,
+      "description": "Toilets, waste, handwashing and keeping disease away when water and sewers stop working."
+    },
+    {
+      "id": "community",
+      "name": "Neighbours & community",
+      "icon": "🤝",
+      "order": 2.5,
+      "description": "Organizing neighbours, sharing resources, finding family and keeping people safe in a long emergency."
+    },
+    {
+      "id": "animals",
+      "name": "Pets & livestock",
+      "icon": "🐾",
+      "order": 16.7,
+      "description": "Water, food, shelter, sanitation and basic care for pets, poultry and livestock when supplies stop."
+    },
+    {
+      "id": "reference",
+      "name": "Charts & almanac",
+      "icon": "📏",
+      "order": 17.8,
+      "description": "Conversion charts, a sun and moon calendar, month-by-month almanac advice, frost dates and reading the weather."
+    }
+  ],
+  "regions": [
+    {
+      "id": "all",
+      "name": "All of Canada"
+    },
+    {
+      "id": "pacific",
+      "name": "BC Coast"
+    },
+    {
+      "id": "mountains",
+      "name": "Rockies & interior BC"
+    },
+    {
+      "id": "prairies",
+      "name": "Prairies"
+    },
+    {
+      "id": "boreal",
+      "name": "Boreal forest"
+    },
+    {
+      "id": "great-lakes",
+      "name": "Southern Ontario & Quebec"
+    },
+    {
+      "id": "atlantic",
+      "name": "Atlantic Canada"
+    },
+    {
+      "id": "arctic",
+      "name": "North & Arctic"
+    }
+  ],
+  "seasons": [
+    "spring",
+    "summer",
+    "fall",
+    "winter"
+  ],
+  "phases": [
+    {
+      "id": "before",
+      "name": "Before it happens",
+      "goal": "Prepare supplies, plans and skills while everything still works."
+    },
+    {
+      "id": "24h",
+      "name": "First 24 hours",
+      "goal": "Immediate safety and stabilization."
+    },
+    {
+      "id": "d2-3",
+      "name": "Days 2 to 3",
+      "goal": "Set up shelter, water, food and sanitation."
+    },
+    {
+      "id": "d4-7",
+      "name": "Days 4 to 7",
+      "goal": "Establish sustainable daily routines."
+    },
+    {
+      "id": "w2-4",
+      "name": "Weeks 2 to 4",
+      "goal": "Manage dwindling supplies and equipment."
+    },
+    {
+      "id": "m2-3",
+      "name": "Months 2 to 3",
+      "goal": "Produce food, maintain health and keep things running."
+    },
+    {
+      "id": "m3+",
+      "name": "Beyond 3 months",
+      "goal": "Build a self-sufficient household and community."
+    }
+  ],
+  "updated": "2026-12-21",
+  "quickRef": [
+    {
+      "icon": "🩸",
+      "title": "Medical emergency",
+      "sub": "Bleeding, CPR, stroke, burns",
+      "links": [
+        "severe-bleeding",
+        "cpr",
+        "stroke",
+        "burns",
+        "choking",
+        "heart-attack",
+        "allergic-reaction"
+      ]
+    },
+    {
+      "icon": "🔥",
+      "title": "Fire and CO",
+      "sub": "Fire, smoke, carbon monoxide",
+      "links": [
+        "house-fire",
+        "carbon-monoxide",
+        "generator-safety",
+        "fire-safety"
+      ]
+    },
+    {
+      "icon": "💧",
+      "title": "No water",
+      "sub": "Finding, treating and storing water",
+      "links": [
+        "water-system-failure",
+        "boiling-water",
+        "chemical-treatment",
+        "water-sources",
+        "water-storage"
+      ]
+    },
+    {
+      "icon": "🔌",
+      "title": "No electricity",
+      "sub": "Heat, food, light and power",
+      "links": [
+        "power-outage-home",
+        "heating-one-room",
+        "food-cold-storage",
+        "diy-lighting",
+        "phone-battery"
+      ]
+    },
+    {
+      "icon": "🥶",
+      "title": "Cold",
+      "sub": "Hypothermia, frostbite, ice",
+      "links": [
+        "hypothermia",
+        "frostbite",
+        "cold-water-immersion",
+        "stuck-in-car-winter"
+      ]
+    },
+    {
+      "icon": "📞",
+      "title": "Who to call",
+      "sub": "When phones work",
+      "links": [
+        "emergency-numbers-canada",
+        "numbers-my-local"
+      ]
+    }
+  ],
+  "infraFailure": [
+    {
+      "label": "No internet or cell service",
+      "links": [
+        "comms-family-plan",
+        "emergency-radios",
+        "community-communication-points"
+      ]
+    },
+    {
+      "label": "No running water",
+      "links": [
+        "water-system-failure",
+        "sanitation-emergency-toilet",
+        "water-storage"
+      ]
+    },
+    {
+      "label": "No heating or electricity",
+      "links": [
+        "heating-one-room",
+        "power-outage-home",
+        "frozen-pipes"
+      ]
+    },
+    {
+      "label": "Food supplies running low",
+      "links": [
+        "food-rotation",
+        "garden-calories",
+        "foraging-rules"
+      ]
+    },
+    {
+      "label": "Evacuation and shelter",
+      "links": [
+        "prep-go-bag",
+        "family-reunification",
+        "shelter-basics"
+      ]
+    }
+  ]
+}

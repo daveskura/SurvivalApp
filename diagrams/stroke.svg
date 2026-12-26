@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="800" fill="#fff"/>
+<text x="600" y="78" font-size="58" font-weight="700" text-anchor="middle" fill="#222">Stroke? Think <tspan fill="#c62828">FAST</tspan></text>
+<!-- panels -->
+<g font-weight="700" text-anchor="middle">
+<rect x="30" y="115" width="270" height="640" rx="24" fill="#fff4e5" stroke="#f0b35a" stroke-width="4"/>
+<rect x="320" y="115" width="270" height="640" rx="24" fill="#fff4e5" stroke="#f0b35a" stroke-width="4"/>
+<rect x="610" y="115" width="270" height="640" rx="24" fill="#fff4e5" stroke="#f0b35a" stroke-width="4"/>
+<rect x="900" y="115" width="270" height="640" rx="24" fill="#fde7e7" stroke="#c62828" stroke-width="4"/>
+<text x="165" y="215" font-size="96" fill="#c62828">F</text>
+<text x="455" y="215" font-size="96" fill="#c62828">A</text>
+<text x="745" y="215" font-size="96" fill="#c62828">S</text>
+<text x="1035" y="215" font-size="96" fill="#c62828">T</text>
+<text x="165" y="710" font-size="48" fill="#222">Face</text>
+<text x="455" y="710" font-size="48" fill="#222">Arms</text>
+<text x="745" y="710" font-size="48" fill="#222">Speech</text>
+<text x="1035" y="710" font-size="48" fill="#222">Time</text>
+</g>
+<!-- F: face with one-sided droop -->
+<g stroke="#333" stroke-width="7" fill="none" stroke-linecap="round">
+<circle cx="165" cy="420" r="105" fill="#ffd9b8"/>
+<circle cx="125" cy="392" r="9" fill="#333"/>
+<path d="M190 405 q15 6 30 4"/>
+<circle cx="205" cy="398" r="9" fill="#333"/>
+<path d="M110 460 q35 22 55 18 q30 4 55 32"/>
+</g>
+<text x="165" y="585" font-size="34" text-anchor="middle" fill="#444">one side</text>
+<text x="165" y="625" font-size="34" text-anchor="middle" fill="#444">droops</text>
+<!-- A: arms, one drifts down -->
+<g stroke="#333" stroke-width="9" fill="none" stroke-linecap="round">
+<circle cx="455" cy="320" r="40" fill="#ffd9b8"/>
+<path d="M455 360 v160 M455 520 l-40 90 M455 520 l40 90"/>
+<path d="M455 400 l-105 -60"/>
+<path d="M455 400 l100 70" stroke="#c62828"/>
+<path d="M520 360 l25 60" stroke="#c62828" stroke-width="5"/>
+<path d="M535 410 l10 12 l14 -8" stroke="#c62828" stroke-width="5"/>
+</g>
+<text x="455" y="650" font-size="34" text-anchor="middle" fill="#444">one drifts down</text>
+<!-- S: speech bubble jumbled -->
+<path d="M650 300 h190 a20 20 0 0 1 20 20 v120 a20 20 0 0 1 -20 20 h-120 l-40 50 v-50 h-30 a20 20 0 0 1 -20 -20 v-120 a20 20 0 0 1 20 -20z" fill="#fff" stroke="#333" stroke-width="6"/>
+<text x="745" y="370" font-size="44" text-anchor="middle" fill="#333" font-style="italic">wor... sl..</text>
+<text x="745" y="425" font-size="44" text-anchor="middle" fill="#333" font-style="italic">urred?</text>
+<text x="745" y="590" font-size="34" text-anchor="middle" fill="#444">slurred or</text>
+<text x="745" y="630" font-size="34" text-anchor="middle" fill="#444">can't find words</text>
+<!-- T: clock + 911 -->
+<circle cx="1035" cy="350" r="85" fill="#fff" stroke="#333" stroke-width="7"/>
+<path d="M1035 350 v-55 M1035 350 l40 25" stroke="#333" stroke-width="8" stroke-linecap="round"/>
+<text x="1035" y="510" font-size="72" font-weight="800" text-anchor="middle" fill="#c62828">911</text>
+<text x="1035" y="585" font-size="34" text-anchor="middle" fill="#444">call now,</text>
+<text x="1035" y="625" font-size="34" text-anchor="middle" fill="#444">note the time</text>
+</svg>

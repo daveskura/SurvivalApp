@@ -1,0 +1,1217 @@
+{
+  "category": "first-aid",
+  "entries": [
+    {
+      "id": "severe-bleeding",
+      "title": "Severe bleeding",
+      "summary": "Heavy bleeding can kill in minutes. Press hard on the wound and do not let up.",
+      "tags": [
+        "bleeding",
+        "blood",
+        "wound",
+        "tourniquet",
+        "cut",
+        "pressure"
+      ],
+      "problems": [
+        "bleeding",
+        "deep cut",
+        "blood spurting",
+        "won't stop bleeding"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Press directly and firmly on the wound with the cleanest cloth you have, or your bare hand if nothing else.",
+        "Keep pressing hard for at least 10 minutes without lifting to check.",
+        "If blood soaks through, add more cloth on top. Do not remove the first layer.",
+        "For a deep wound, pack cloth tightly into the wound itself, then press on top.",
+        "For life-threatening bleeding from an arm or leg that pressure will not stop, apply a tourniquet: a wide band 5 to 8 cm above the wound (not on a joint), tightened with a stick until the bleeding stops. Note the time.",
+        "Keep the person lying down and warm to help prevent shock."
+      ],
+      "warnings": [
+        "Once a tourniquet is on, do not loosen it. It must be removed by medical staff.",
+        "Thin cords or wire make poor tourniquets and cause injury. Use a belt, strip of cloth or triangular bandage at least 4 cm wide."
+      ],
+      "related": [
+        "shock",
+        "wound-care"
+      ],
+      "photoQuery": [
+        "category:Tourniquets",
+        "tourniquet applied arm",
+        "tourniquet",
+        "pressure bandage"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Leave the first dressing in place; add more on top if blood soaks through.",
+            "Once bleeding has stopped, keep the person lying down, warm and resting, and give sips of water if they are awake.",
+            "A tourniquet that is working should stay on. Write the time it went on, on the skin or tape. Don't loosen it to 'check' unless a trained person advises.",
+            "Check fingers or toes beyond a pressure bandage every 15 to 30 minutes. If they are cold, blue or numb, loosen the bandage slightly.",
+            "After a day, clean the wound as in 'Cleaning and caring for wounds'."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Bleeding starts again or soaks through quickly.",
+            "Pale, cold, sweaty skin, fast weak pulse, confusion: shock.",
+            "A tourniquet has been on for more than 2 hours, or the limb below is turning black."
+          ]
+        }
+      ],
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "shock",
+      "title": "Shock",
+      "summary": "A life-threatening drop in blood flow after injury, bleeding, burns or severe allergy.",
+      "tags": [
+        "shock",
+        "pale",
+        "clammy",
+        "fainting",
+        "trauma"
+      ],
+      "problems": [
+        "pale and clammy",
+        "fast weak pulse",
+        "confused after injury",
+        "faint"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "sections": [
+        {
+          "heading": "Signs of shock",
+          "list": [
+            "Pale, cool, clammy skin",
+            "Fast, weak pulse and fast breathing",
+            "Anxiety, confusion, thirst, weakness"
+          ]
+        },
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Keep checking breathing and how alert they are every 5 to 10 minutes.",
+            "Keep them warm, lying down and calm. Give small sips of water only if fully awake and no surgery or belly injury is suspected."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Becoming harder to wake.",
+            "Breathing fast and shallow, or slowing down.",
+            "Skin getting colder and greyer."
+          ]
+        }
+      ],
+      "steps": [
+        "Treat the cause (stop bleeding).",
+        "Lay the person flat. Raise the legs about 30 cm if there is no leg, hip, head or spine injury.",
+        "Keep them warm: insulate from the ground and cover them.",
+        "Do not give food or drink. Wet the lips if very thirsty.",
+        "Reassure them and monitor breathing. If they vomit or become unresponsive but are breathing, roll them onto their side."
+      ],
+      "related": [
+        "severe-bleeding",
+        "recovery-position"
+      ],
+      "photoQuery": [
+        "first aid casualty blanket legs raised",
+        "first aid treatment",
+        "first aid"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "cpr",
+      "title": "CPR (adult)",
+      "summary": "If someone is unresponsive and not breathing normally, push hard and fast in the centre of the chest.",
+      "tags": [
+        "CPR",
+        "heart",
+        "not breathing",
+        "cardiac arrest",
+        "compressions",
+        "drowning"
+      ],
+      "problems": [
+        "not breathing",
+        "unresponsive",
+        "no pulse",
+        "collapsed",
+        "drowning"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Check the scene is safe. Tap the person and shout. If no response, shout for help.",
+        "Check breathing for no more than 10 seconds. Gasping is not normal breathing.",
+        "Place the heel of one hand in the centre of the chest, other hand on top. Lock your elbows.",
+        "Push down at least 5 cm, at 100 to 120 pushes per minute (the beat of 'Stayin' Alive'). Let the chest rise fully between pushes.",
+        "If trained and willing, give 2 rescue breaths after every 30 compressions. If not, do continuous compressions.",
+        "Send someone for an AED (defibrillator) if there is one nearby. Turn it on and follow its voice prompts; keep doing compressions while it gets set up.",
+        "For drowning victims, give 5 rescue breaths first if you can, then start compressions.",
+        "Continue until the person starts breathing, help arrives, or you are physically unable to continue."
+      ],
+      "warnings": [
+        "A hypothermic person may look dead. In cold-water cases keep going much longer; people have recovered after long CPR once rewarmed."
+      ],
+      "related": [
+        "recovery-position",
+        "hypothermia",
+        "cold-water-immersion"
+      ],
+      "photoQuery": [
+        "CPR chest compressions",
+        "CPR training mannequin",
+        "cardiopulmonary resuscitation"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "If they start breathing normally, put them in the recovery position and keep checking breathing.",
+            "Keep them warm. Someone who needed CPR needs a hospital as soon as possible."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Breathing stops again: restart CPR.",
+            "Vomiting: roll them onto their side, clear the mouth, then continue."
+          ]
+        }
+      ],
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "recovery-position",
+      "title": "Recovery position",
+      "summary": "For someone unresponsive but breathing. Keeps the airway open and lets vomit drain.",
+      "tags": [
+        "unconscious",
+        "breathing",
+        "airway",
+        "recovery position",
+        "vomiting"
+      ],
+      "problems": [
+        "unconscious but breathing",
+        "passed out",
+        "vomiting while drowsy"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Kneel beside them. Place the arm nearest you at a right angle to the body.",
+        "Bring the far arm across the chest and hold the back of that hand against their near cheek.",
+        "Bend the far knee up, then pull on that knee to roll them toward you onto their side.",
+        "Tilt the head back slightly to keep the airway open. Adjust the top leg so hip and knee are bent.",
+        "Check breathing regularly. Keep them warm."
+      ],
+      "warnings": [
+        "If you suspect a spinal injury, only move them if the airway is at risk."
+      ],
+      "related": [
+        "cpr",
+        "shock"
+      ],
+      "photoQuery": [
+        "recovery position",
+        "recovery position first aid"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Check breathing every minute or two. Roll them to the other side every 30 minutes if they stay unresponsive.",
+            "Keep them warm and insulated from the ground."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Breathing stops or becomes gasping: start CPR."
+          ]
+        }
+      ],
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "choking",
+      "title": "Choking (adult or child over 1)",
+      "summary": "If they cannot cough, speak or breathe, use back blows and abdominal thrusts.",
+      "tags": [
+        "choking",
+        "heimlich",
+        "airway",
+        "can't breathe"
+      ],
+      "problems": [
+        "choking",
+        "can't breathe",
+        "something stuck in throat"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "If they can cough forcefully, encourage them to keep coughing.",
+        "If they cannot cough, speak or breathe: lean them forward and give 5 firm blows between the shoulder blades with the heel of your hand.",
+        "Then give 5 abdominal thrusts: stand behind, fist just above the belly button, other hand over it, pull sharply in and up.",
+        "Repeat 5 back blows and 5 thrusts until the object comes out or they become unresponsive.",
+        "If they become unresponsive, lower them to the ground and start CPR."
+      ],
+      "warnings": [
+        "For pregnant or very large people, do chest thrusts instead of abdominal thrusts."
+      ],
+      "related": [
+        "cpr"
+      ],
+      "photoQuery": [
+        "Heimlich maneuver",
+        "abdominal thrusts choking",
+        "Heimlich"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Anyone who needed abdominal thrusts should be checked by a health worker, as the thrusts can injure organs.",
+            "Watch for a cough, wheeze or trouble swallowing that continues, which can mean something is still stuck."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "They become unresponsive: start CPR, and look in the mouth for the object before giving breaths.",
+            "Ongoing coughing, wheezing or fever in the days after: possible pneumonia."
+          ]
+        }
+      ],
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "wound-care",
+      "title": "Cleaning and caring for wounds",
+      "summary": "Infection is a major killer when medical care is not available. Clean wounds well and watch them.",
+      "tags": [
+        "cut",
+        "scrape",
+        "infection",
+        "wound",
+        "clean",
+        "bandage"
+      ],
+      "problems": [
+        "cut",
+        "scrape",
+        "infected wound",
+        "red swollen wound",
+        "pus"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Once bleeding is controlled, wash your hands.",
+        "Flush the wound with plenty of clean (boiled and cooled, or treated) water. Lots of water matters more than anything else.",
+        "Remove dirt and debris you can see. Do not dig deep.",
+        "Cover with a clean dressing. Change it daily or when wet or dirty.",
+        "Leave deep, dirty wounds and animal bites open (do not tape tightly shut) so they can drain."
+      ],
+      "sections": [
+        {
+          "heading": "What to do about infection",
+          "text": "Open the dressing, clean again and keep the wound draining. Warm, wet compresses for 20 minutes several times a day help. Spreading redness, streaks or fever mean the infection is spreading; antibiotics are needed, so seek any medical help possible (see 'Infection and sepsis')."
+        },
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Check and clean the wound every day: wash your hands, remove the dressing, flush with clean water, cover again.",
+            "Change the dressing whenever it is wet or dirty. Boil cloth strips for 10 minutes and dry them to reuse as dressings.",
+            "Keep the wounded part raised and rested for the first days.",
+            "Give food and fluids. Healing needs protein and calories.",
+            "Most small wounds heal in 1 to 2 weeks. Large or deep wounds heal from the bottom up and take longer.",
+            "Tetanus: anyone with a dirty wound who has not had a tetanus shot in 10 years should get one when possible."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Increasing redness, warmth, swelling or pain after the first day or two.",
+            "Pus, a bad smell, or the wound opening up.",
+            "Red streaks spreading from the wound.",
+            "Fever, chills, fast heart rate or confusion: the infection may be spreading into the blood (sepsis). This is life-threatening."
+          ]
+        }
+      ],
+      "warnings": [
+        "Do not pour hydrogen peroxide or alcohol into deep wounds repeatedly; it damages tissue. Clean water is better."
+      ],
+      "related": [
+        "yarrow",
+        "plantain",
+        "severe-bleeding",
+        "infection-sepsis",
+        "closing-wounds"
+      ],
+      "photoQuery": [
+        "wound cleaning bandage",
+        "bandaged wound",
+        "bandage wound"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h",
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "infection-sepsis",
+      "title": "Infection and sepsis",
+      "summary": "Without antibiotics, infections can turn deadly. Prevent them, catch them early, and know the signs that infection has spread into the blood.",
+      "tags": [
+        "infection",
+        "sepsis",
+        "blood poisoning",
+        "fever",
+        "antibiotics",
+        "cellulitis",
+        "abscess",
+        "urinary tract infection"
+      ],
+      "problems": [
+        "infected wound",
+        "fever",
+        "red swollen wound",
+        "pus",
+        "urine burns",
+        "no antibiotics"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Prevent: wash hands with soap, clean every wound promptly, drink safe water, keep food safe and keep the toilet area away from water and food.",
+        "Treat early: clean and drain any wound that looks infected, rest, fluids, and warm compresses.",
+        "If you have antibiotics, use them only as prescribed or as advised by a professional. Finish the course.",
+        "Get help: any infection that is spreading or causing fever needs antibiotics. Use any route to medical help."
+      ],
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Draw a line with a pen around the edge of redness around a wound. Check every few hours whether it is spreading past the line.",
+            "Take temperature twice a day if you have a thermometer, and write it down.",
+            "Keep fluids up: fever drains water. Acetaminophen or ibuprofen ease fever and pain.",
+            "Abscess (a painful pus-filled lump): warm compresses 4 times a day help it drain on its own. Do not squeeze it."
+          ]
+        },
+        {
+          "heading": "Common infections",
+          "list": [
+            "Skin (cellulitis): red, hot, swollen, spreading skin.",
+            "Urinary: burning when peeing, peeing often, cloudy urine. Drink lots of water. Fever or back pain means it has reached the kidneys.",
+            "Chest: cough with fever and fast breathing.",
+            "Gut: diarrhea from bad water or food (see Diarrhea and dehydration)."
+          ]
+        },
+        {
+          "heading": "Danger signs: possible sepsis",
+          "list": [
+            "Fever over 38°C or a temperature below 36°C with shivering.",
+            "Fast heart rate and fast breathing.",
+            "Confusion, extreme sleepiness or slurred speech.",
+            "Mottled, pale or bluish skin.",
+            "Little or no urine.",
+            "Someone saying they feel like they are going to die. Take it seriously; get help now."
+          ]
+        }
+      ],
+      "related": [
+        "wound-care",
+        "closing-wounds",
+        "antibiotics",
+        "dehydration-diarrhea",
+        "handwashing-station"
+      ],
+      "photoQuery": [
+        "thermometer fever",
+        "wound dressing",
+        "cellulitis"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "burns",
+      "title": "Burns",
+      "summary": "Cool the burn with cool running water for 20 minutes. Do not use ice, butter or grease.",
+      "tags": [
+        "burn",
+        "scald",
+        "fire",
+        "blister"
+      ],
+      "problems": [
+        "burn",
+        "scald",
+        "blister from heat"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Stop the burning: remove from heat, smother flames (stop, drop and roll).",
+        "Cool the burn with cool (not ice cold) clean water for at least 20 minutes.",
+        "Remove rings, watches and tight clothing near the burn before it swells. Do not pull off clothing stuck to the skin.",
+        "Cover loosely with clean plastic wrap or a clean non-fluffy cloth.",
+        "Do not break blisters. Keep the person warm; large burns cause hypothermia and shock."
+      ],
+      "warnings": [
+        "Burns to the face, hands, feet, groin, or larger than the person's palm, and any burn that is white, leathery or painless, are serious.",
+        "Burns around the mouth or nose, or soot in spit, can mean airway burns that swell shut."
+      ],
+      "related": [
+        "shock",
+        "wound-care"
+      ],
+      "photoQuery": [
+        "burn first aid cool water",
+        "burn dressing",
+        "burn first aid"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Keep the burn covered with a clean, non-stick dressing (or plastic wrap). Change it daily, washing gently with clean, cooled boiled water.",
+            "Leave blisters alone. If one breaks, trim away loose dead skin with clean scissors and cover.",
+            "Give lots of fluids: large burns lose a lot of water. Use oral rehydration drink if available.",
+            "Give pain relief (acetaminophen or ibuprofen) and raise burned limbs.",
+            "Gently move burned fingers and joints each day once healing starts, so they don't stiffen."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Burn larger than the person's whole hand, or on the face, hands, feet, groin or a joint.",
+            "Signs of infection: spreading redness, pus, bad smell, fever.",
+            "Hoarse voice, coughing soot or trouble breathing (airway burn).",
+            "Little or no urine: dangerous fluid loss."
+          ]
+        }
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "fractures-splinting",
+      "title": "Broken bones and splinting",
+      "summary": "Immobilise the injury in the position found, including the joints above and below.",
+      "tags": [
+        "broken bone",
+        "fracture",
+        "splint",
+        "sprain",
+        "ankle",
+        "arm",
+        "leg"
+      ],
+      "problems": [
+        "broken bone",
+        "can't walk",
+        "swollen ankle",
+        "deformed limb"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Control any bleeding first. Cover open wounds where bone shows with a clean dressing.",
+        "Do not try to push a bone back in or straighten a badly bent limb unless there is no pulse beyond it and help is many hours away.",
+        "Pad the splint (sticks, rolled sleeping pad, boards) and place it so it covers the joint above and below the break.",
+        "Tie it in place firmly but not tight. Check fingers or toes for warmth, colour and feeling every 15 minutes.",
+        "For an arm, use a sling made from a triangle of cloth or a jacket.",
+        "For a sprain: rest, cold compress (wrapped, 20 minutes at a time), light compression wrap, and raise it."
+      ],
+      "related": [
+        "shock"
+      ],
+      "photoQuery": [
+        "arm splint first aid",
+        "improvised splint",
+        "splint arm"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Keep the splint on. Check circulation beyond it (colour, warmth, feeling, movement) every few hours, and loosen if fingers or toes swell or turn blue.",
+            "Raise the limb and use cold packs for the first 2 days to control swelling.",
+            "Re-pad the splint where it rubs, to prevent pressure sores.",
+            "Most broken bones need 6 weeks or more to knit. Keep the limb immobile and don't put weight on it.",
+            "Move other joints gently so they don't stiffen, and keep the person drinking, eating and moving the rest of their body."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Fingers or toes cold, pale, blue or numb, even after loosening.",
+            "Pain that keeps getting worse and is out of proportion, especially with a tight, swollen calf or forearm.",
+            "Fever, or a wound over the break becoming red or smelly (bone infection).",
+            "Breathing trouble or chest pain after a leg fracture (possible clot)."
+          ]
+        }
+      ],
+      "phases": [
+        "24h",
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "dental-emergencies",
+      "title": "Dental emergencies",
+      "summary": "Toothaches, broken teeth and knocked-out teeth can be managed for a while. Swelling in the face with fever is dangerous.",
+      "tags": [
+        "toothache",
+        "dental",
+        "tooth",
+        "abscess",
+        "broken tooth",
+        "knocked out tooth",
+        "lost filling"
+      ],
+      "problems": [
+        "toothache",
+        "broken tooth",
+        "knocked out tooth",
+        "swollen face",
+        "lost filling"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Toothache: rinse with warm salt water (½ teaspoon salt in a cup of water) several times a day. Floss gently around the tooth to remove trapped food.",
+        "Pain relief: ibuprofen works best for tooth pain if the person can take it. Acetaminophen can be taken with it.",
+        "Clove oil on a cotton ball held against the tooth numbs pain. Don't put aspirin on the gum; it burns.",
+        "Knocked-out adult tooth: hold it by the crown, not the root. Rinse gently in milk or saline and push it back into the socket within an hour if you can, then bite on a clean cloth. Otherwise keep it in milk or inside the cheek.",
+        "Lost filling or broken tooth: cover sharp or exposed parts with sugar-free gum, dental wax or a temporary filling kit from a pharmacy.",
+        "Bleeding after an injury or tooth coming out: bite on a folded, damp gauze or tea bag for 30 minutes."
+      ],
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Brush twice a day and keep rinsing with salt water after meals.",
+            "Eat soft foods and chew on the other side.",
+            "Don't smoke or drink through a straw after a tooth comes out; it can cause a painful 'dry socket'."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Swelling of the face, jaw or under the tongue, especially with fever.",
+            "Trouble swallowing, opening the mouth or breathing: the infection is spreading and can block the airway. Get medical help urgently.",
+            "Swelling around the eye from an upper tooth."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never try to pull a tooth yourself except as a very last resort, when it is already very loose."
+      ],
+      "related": [
+        "infection-sepsis",
+        "otc-pain-fever"
+      ],
+      "photoQuery": [
+        "dental first aid kit",
+        "toothache",
+        "dental mirror"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "allergic-reaction",
+      "title": "Severe allergic reaction (anaphylaxis)",
+      "summary": "Swelling of the face or throat, trouble breathing or collapse after a sting or food. Use epinephrine immediately.",
+      "tags": [
+        "allergy",
+        "anaphylaxis",
+        "epipen",
+        "bee sting",
+        "swelling",
+        "hives"
+      ],
+      "problems": [
+        "throat swelling",
+        "trouble breathing after sting",
+        "hives",
+        "allergic reaction"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "If the person has an epinephrine auto-injector (EpiPen), use it right away into the outer thigh. It can go through clothing.",
+        "Call 911 or get emergency help even if they improve.",
+        "Have them sit up if breathing is hard, or lie down with legs raised if they feel faint.",
+        "A second dose can be given after 5 minutes if there is no improvement and a second injector is available.",
+        "Monitor breathing. Be ready to do CPR.",
+        "Symptoms can come back hours later. Keep watching them."
+      ],
+      "related": [
+        "cpr",
+        "shock",
+        "insect-stings"
+      ],
+      "photoQuery": [
+        "category:Autoinjectors",
+        "category:Anaphylaxis",
+        "epinephrine autoinjector",
+        "EpiPen",
+        "epinephrine auto-injector"
+      ],
+      "warnings": [
+        "Don't let them stand up or walk suddenly after epinephrine. Blood pressure can crash."
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Watch the person for at least 4 to 6 hours after epinephrine. Symptoms can return when it wears off.",
+            "Keep a second auto-injector ready and give it after 5 to 15 minutes if symptoms come back or don't improve."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Swelling of the tongue or throat, a hoarse voice or trouble breathing.",
+            "Faintness, pale skin, a weak pulse."
+          ]
+        }
+      ],
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "insect-stings",
+      "title": "Insect stings and bites",
+      "summary": "Remove stingers quickly, cool the area, and watch for allergic reactions.",
+      "tags": [
+        "bee",
+        "wasp",
+        "hornet",
+        "mosquito",
+        "black fly",
+        "sting",
+        "bite",
+        "itch"
+      ],
+      "problems": [
+        "sting",
+        "itchy bites",
+        "swelling from bite"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Scrape a bee stinger out sideways with a fingernail or card as quickly as possible.",
+        "Wash and apply a cold compress.",
+        "Crushed plantain leaf applied to the sting is a traditional remedy that many find soothing.",
+        "Watch for signs of a serious allergic reaction for at least 30 minutes."
+      ],
+      "related": [
+        "allergic-reaction",
+        "plantain",
+        "ticks-lyme"
+      ],
+      "photoQuery": [
+        "bee sting skin",
+        "bee stinger in skin",
+        "insect bite skin"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Cool compresses and an antihistamine help itching and swelling over the next few days.",
+            "Keep the area clean and don't scratch."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Swelling of the face, lips or throat, hives all over, or trouble breathing: anaphylaxis.",
+            "Redness that spreads and gets hotter after 2 days: infection."
+          ]
+        }
+      ],
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "dehydration-diarrhea",
+      "title": "Diarrhea and dehydration",
+      "summary": "Untreated water is the usual cause. Replace fluids and salts with an oral rehydration drink.",
+      "tags": [
+        "diarrhea",
+        "dehydration",
+        "vomiting",
+        "rehydration",
+        "ORS",
+        "beaver fever",
+        "giardia"
+      ],
+      "problems": [
+        "diarrhea",
+        "vomiting",
+        "dehydrated",
+        "stomach bug",
+        "dark urine"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Make oral rehydration solution: 1 litre of safe water, 6 level teaspoons of sugar, half a level teaspoon of salt. Stir until dissolved.",
+        "Sip small amounts often, even if vomiting. Aim to drink a cup after every loose stool.",
+        "Keep eating plain food when able.",
+        "Wash hands carefully and keep the sick person's waste away from water sources."
+      ],
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Keep drinking: about one cup of rehydration drink after each loose stool, more for adults. Watch how much and how dark the urine is.",
+            "Restart normal food as soon as they can eat. Breastfed babies should keep breastfeeding.",
+            "Keep the sick person's dishes, towel and toilet separate. Everyone washes hands with soap after the toilet and before food.",
+            "Most diarrhea clears in 2 to 5 days. Diarrhea lasting over a week with gas and bloating may be giardia (beaver fever) and needs treatment."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Very little or very dark urine, or none for 8 hours.",
+            "Dizziness on standing, confusion, very sleepy.",
+            "Sunken eyes, dry mouth, no tears; in babies, a sunken soft spot on the head.",
+            "Blood in stool, high fever, or severe belly pain.",
+            "Vomiting so much that nothing stays down for over 12 hours."
+          ]
+        }
+      ],
+      "warnings": [
+        "Children and the elderly dehydrate quickly. Measure the salt carefully; too much is harmful."
+      ],
+      "related": [
+        "boiling-water",
+        "blackberry-raspberry-leaf",
+        "sanitation-disease-prevention"
+      ],
+      "photoQuery": [
+        "category:Oral rehydration therapy",
+        "oral rehydration salts",
+        "oral rehydration solution",
+        "oral rehydration"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "stroke",
+      "title": "Stroke: think FAST",
+      "summary": "A stroke is a blocked or burst blood vessel in the brain. Every minute counts, so spot it fast and get help.",
+      "tags": [
+        "stroke",
+        "FAST",
+        "face drooping",
+        "slurred speech",
+        "brain"
+      ],
+      "problems": [
+        "face drooping",
+        "arm weak",
+        "slurred speech",
+        "sudden confusion",
+        "stroke"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "F, Face: ask them to smile. Does one side droop?",
+        "A, Arms: ask them to raise both arms. Does one drift down or feel weak?",
+        "S, Speech: is it slurred, jumbled, or can they not find words?",
+        "T, Time: call 911 right away if you see any one of these. Note the exact time they were last seen normal; hospital treatment depends on it.",
+        "Keep them lying down with head and shoulders slightly raised, or on their side if they are drowsy or vomiting.",
+        "Give nothing to eat or drink. Their swallowing may not work."
+      ],
+      "sections": [
+        {
+          "heading": "Other sudden signs",
+          "list": [
+            "Sudden numbness on one side of the body.",
+            "Sudden loss of vision in one or both eyes.",
+            "Sudden severe headache unlike any before.",
+            "Sudden loss of balance, dizziness or trouble walking."
+          ]
+        },
+        {
+          "heading": "If no help can come",
+          "text": "There is no safe home treatment for stroke. Keep them comfortable and safe, turn them every 2 hours if they cannot move, keep the weak side supported, and help them drink only once they can swallow water without coughing."
+        }
+      ],
+      "warnings": [
+        "Do NOT give aspirin for a suspected stroke. Some strokes are bleeding in the brain, and aspirin makes them worse.",
+        "Signs that go away within minutes (a 'mini-stroke') are a warning that a major stroke may follow. Still get help."
+      ],
+      "related": [
+        "heart-attack",
+        "recovery-position",
+        "emergency-numbers-canada"
+      ],
+      "photoQuery": [
+        "category:Facial nerve paralysis",
+        "category:Stroke",
+        "stroke awareness FAST",
+        "stroke patient",
+        "stroke"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "choking-infant",
+      "title": "Choking baby (under 1 year)",
+      "summary": "Babies get back blows and chest pushes, never belly thrusts.",
+      "tags": [
+        "choking",
+        "baby",
+        "infant",
+        "airway"
+      ],
+      "problems": [
+        "baby choking",
+        "infant can't breathe",
+        "baby turning blue"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "If the baby is coughing hard, let them cough and watch closely.",
+        "If they can't cry, cough or breathe: lay the baby face down along your forearm, head lower than the body, supporting the jaw with your hand.",
+        "Give up to 5 firm back blows between the shoulder blades with the heel of your hand.",
+        "Turn the baby face up along your other forearm, head low. Put 2 fingers in the centre of the chest just below the nipple line and give up to 5 quick chest pushes about 4 cm deep.",
+        "Repeat 5 back blows and 5 chest pushes until the object comes out or the baby goes limp.",
+        "If the baby becomes unresponsive, start baby CPR: 30 pushes with 2 fingers, then 2 small puffs over the mouth and nose. Look in the mouth each time and remove an object only if you can see it."
+      ],
+      "warnings": [
+        "Never do abdominal thrusts on a baby. They can damage the liver.",
+        "Never sweep blindly with a finger. It can push the object deeper.",
+        "Get the baby checked afterwards if at all possible."
+      ],
+      "related": [
+        "choking",
+        "cpr"
+      ],
+      "photoQuery": [
+        "infant back blows first aid",
+        "infant CPR mannequin",
+        "baby first aid"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Any baby who needed back blows or chest thrusts should be checked by a health worker."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Unresponsive: start infant CPR.",
+            "Ongoing coughing, wheezing or trouble feeding."
+          ]
+        }
+      ],
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "poisoning-household",
+      "title": "Poisoning from medicine or chemicals",
+      "summary": "Someone swallowed, breathed in or splashed something toxic. Don't make them vomit; find out what, how much and when.",
+      "tags": [
+        "poison",
+        "overdose",
+        "chemicals",
+        "cleaning products",
+        "swallowed"
+      ],
+      "problems": [
+        "swallowed pills",
+        "drank chemical",
+        "child ate medicine",
+        "poisoning",
+        "overdose"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "If they are unconscious, having a seizure or struggling to breathe, call 911. If not breathing, start CPR.",
+        "Otherwise call the Poison Centre: 1-844-764-7669 (1-844-POISON-X), or 1-800-463-5060 in Quebec.",
+        "Do not make them vomit, and give nothing to eat or drink unless the poison centre tells you to.",
+        "Skin: remove contaminated clothing and rinse the skin under running water for 15 minutes.",
+        "Eyes: rinse with clean lukewarm water for 15 minutes, holding the eye open.",
+        "Breathed in: get them to fresh air. Don't go into a gas-filled space yourself."
+      ],
+      "sections": [
+        {
+          "heading": "Have this ready when you call",
+          "list": [
+            "Their age and rough weight.",
+            "The product or medicine name and strength. Keep the container.",
+            "How much, and how (swallowed, breathed, skin, eyes).",
+            "When it happened.",
+            "Any symptoms so far."
+          ]
+        },
+        {
+          "heading": "Opioid overdose",
+          "text": "Very slow or no breathing, blue lips, pinpoint pupils, won't wake up: give naloxone if you have it (nose spray or injection), call for help, and give rescue breaths. Naloxone wears off in 30 to 90 minutes, so the overdose can come back. Free naloxone kits are available at most Canadian pharmacies."
+        },
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Keep watching breathing and alertness for several hours. Some poisons act late (acetaminophen can take a day)."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Drowsy, hard to wake, slow breathing.",
+            "Seizures.",
+            "Vomiting blood, severe belly pain."
+          ]
+        }
+      ],
+      "warnings": [
+        "Don't wait for symptoms. Some poisons, like acetaminophen overdose, feel fine for a day while destroying the liver.",
+        "Button batteries and magnets swallowed by children are emergencies even if the child seems well."
+      ],
+      "related": [
+        "plant-poisoning",
+        "cpr",
+        "recovery-position",
+        "dangerous-interactions"
+      ],
+      "photoQuery": [
+        "household chemicals poison",
+        "medicine bottles child safety",
+        "poison warning label"
+      ],
+      "stepsHeading": "Immediate action",
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "caring-for-sick-person",
+      "title": "Caring for someone when help can't come",
+      "summary": "When evacuation is impossible, good basic nursing (fluids, food, warmth, cleanliness, turning and careful records) saves lives.",
+      "tags": [
+        "nursing",
+        "home care",
+        "bedridden",
+        "sick person",
+        "extended care",
+        "no doctor",
+        "pressure sores",
+        "care log"
+      ],
+      "problems": [
+        "no doctor",
+        "sick person at home",
+        "can't evacuate",
+        "bedridden",
+        "long emergency"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Pick one main caregiver and a backup. Caregivers need rest and food too.",
+        "Set up a clean, warm, well-lit, ventilated sick room, with a bucket toilet or bedpan, a handwashing station and a covered garbage bag.",
+        "Keep a care log: date and time, temperature, pulse, breathing rate, fluids in, urine and stools out, medicines given, food eaten, and how the person seems.",
+        "Fluids: offer small sips every 15 to 30 minutes when awake. Watch urine: pale and regular is good.",
+        "Food: small, frequent, soft meals. Soups, porridge and anything they will eat.",
+        "Hygiene: wash hands before and after care. Sponge-bathe daily, clean teeth and mouth, change soiled bedding quickly.",
+        "Movement: if they can't move, turn them every 2 hours (back, left side, right side) and pad bony areas with pillows to prevent pressure sores. Help them move arms and legs gently each day.",
+        "Keep them company. Talk to them, explain what you are doing, and keep a normal routine of day and night."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Breathing faster than 25 to 30 breaths a minute at rest, or struggling to breathe.",
+            "New confusion or becoming hard to wake.",
+            "No urine for 8 hours or more.",
+            "Temperature over 39°C, or below 36°C.",
+            "Spreading redness, pus or a bad smell from a wound or pressure area.",
+            "Chest pain, or a swollen, painful calf.",
+            "Wherever help exists, these are the times to send someone for it."
+          ]
+        },
+        {
+          "heading": "Protect the rest of the household",
+          "list": [
+            "If the illness may be contagious, keep the sick person in one room, with one caregiver, and keep windows open a crack.",
+            "Wear a mask and gloves for close care if you have them. Wash hands after every contact.",
+            "Wash the sick person's bedding and clothes separately in hot, soapy water, or boil them."
+          ]
+        }
+      ],
+      "related": [
+        "infection-sepsis",
+        "dehydration-diarrhea",
+        "chronic-conditions",
+        "handling-a-death",
+        "pandemic",
+        "sanitation-emergency-toilet"
+      ],
+      "photoQuery": [
+        "home nursing care",
+        "bedside care",
+        "caregiver"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
+      ]
+    }
+  ]
+}

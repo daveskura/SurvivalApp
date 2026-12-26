@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="800" fill="#fff"/>
+<text x="600" y="58" font-size="44" font-weight="700" text-anchor="middle" fill="#222">Common tracks (front foot, not to scale)</text>
+<g fill="#5d4037">
+<!-- 1 dog family -->
+<g transform="translate(200,250)">
+ <path d="M-34 10 Q0 -14 34 10 Q40 46 0 58 Q-40 46 -34 10Z"/>
+ <ellipse cx="-44" cy="-30" rx="13" ry="18"/><ellipse cx="44" cy="-30" rx="13" ry="18"/>
+ <ellipse cx="-15" cy="-62" rx="13" ry="19"/><ellipse cx="15" cy="-62" rx="13" ry="19"/>
+ <path d="M-17 -84 l2 -14 l4 14Z M13 -84 l2 -14 l4 14Z M-48 -50 l-2 -12 l6 10Z M44 -50 l6 -10 l-2 12Z"/>
+</g>
+<!-- 2 cat -->
+<g transform="translate(600,250)">
+ <path d="M-40 0 Q-20 -14 0 -6 Q20 -14 40 0 Q48 40 26 52 Q14 44 0 52 Q-14 44 -26 52 Q-48 40 -40 0Z"/>
+ <ellipse cx="-50" cy="-30" rx="13" ry="16"/><ellipse cx="-18" cy="-60" rx="13" ry="17"/>
+ <ellipse cx="18" cy="-64" rx="13" ry="17"/><ellipse cx="50" cy="-36" rx="13" ry="16"/>
+</g>
+<!-- 3 bears -->
+<g transform="translate(880,260)">
+ <path d="M-55 -10 Q0 -40 55 -10 Q60 40 0 45 Q-60 40 -55 -10Z"/>
+ <ellipse cx="-62" cy="-38" rx="11" ry="13"/><ellipse cx="-34" cy="-62" rx="12" ry="14"/><ellipse cx="-2" cy="-70" rx="12" ry="14"/><ellipse cx="30" cy="-64" rx="12" ry="14"/><ellipse cx="58" cy="-44" rx="11" ry="13"/>
+ <path d="M-64 -52 l0 -10 l4 10Z M-35 -77 l1 -10 l4 10Z M-3 -85 l1 -10 l4 10Z M29 -79 l2 -10 l3 10Z M57 -58 l3 -9 l2 10Z"/>
+</g>
+<g transform="translate(1090,260)">
+ <path d="M-42 -10 Q0 -30 42 -10 Q46 40 0 45 Q-46 40 -42 -10Z"/>
+ <ellipse cx="-38" cy="-44" rx="9" ry="11"/><ellipse cx="-19" cy="-46" rx="9" ry="11"/><ellipse cx="0" cy="-47" rx="9" ry="11"/><ellipse cx="19" cy="-46" rx="9" ry="11"/><ellipse cx="38" cy="-44" rx="9" ry="11"/>
+ <path d="M-40 -58 l2 -40 l4 40Z M-21 -60 l2 -42 l4 42Z M-2 -61 l2 -42 l4 42Z M17 -60 l2 -42 l4 42Z M36 -58 l2 -40 l4 40Z"/>
+</g>
+<!-- 4 hoof -->
+<g transform="translate(260,580)">
+ <path d="M-6 50 L-38 40 Q-44 -20 -10 -62 Q-4 0 -6 50Z"/>
+ <path d="M6 50 L38 40 Q44 -20 10 -62 Q4 0 6 50Z"/>
+</g>
+<!-- 5 hare pattern -->
+<g transform="translate(760,560)">
+ <ellipse cx="-28" cy="-60" rx="20" ry="40"/><ellipse cx="28" cy="-60" rx="20" ry="40"/>
+ <ellipse cx="-4" cy="20" rx="12" ry="16"/><ellipse cx="6" cy="62" rx="12" ry="16"/>
+</g>
+</g>
+<line x1="805" y1="230" x2="955" y2="230" stroke="#e53935" stroke-width="4"/>
+<line x1="1030" y1="238" x2="1150" y2="238" stroke="#e53935" stroke-width="4"/>
+<g font-size="26" text-anchor="middle" fill="#222">
+<text x="200" y="350" font-weight="700">Dog family</text><text x="200" y="384" fill="#555" font-size="21">4 toes, claws show, oval</text><text x="200" y="412" fill="#555" font-size="21">fox 5 · coyote 7 · wolf 10-13 cm</text>
+<text x="600" y="350" font-weight="700">Cat family</text><text x="600" y="384" fill="#555" font-size="21">4 toes, no claws, round,</text><text x="600" y="412" fill="#555" font-size="21">3 lobes at back · cougar 8-10 cm</text>
+<text x="880" y="350" font-weight="700">Black bear</text><text x="880" y="384" fill="#555" font-size="21">toes in an arc,</text><text x="880" y="412" fill="#555" font-size="21">short claws</text>
+<text x="1090" y="350" font-weight="700">Grizzly</text><text x="1090" y="384" fill="#555" font-size="21">toes in a row,</text><text x="1090" y="412" fill="#555" font-size="21">long claws</text>
+<text x="1040" y="510" fill="#c62828" font-size="21">Bear test: lay a line along</text><text x="1040" y="538" fill="#c62828" font-size="21">the top of the big pad.</text><text x="1040" y="566" fill="#c62828" font-size="21">Cuts the toes = black bear.</text><text x="1040" y="594" fill="#c62828" font-size="21">All toes above = grizzly.</text>
+<text x="260" y="680" font-weight="700">Deer and moose</text><text x="260" y="714" fill="#555" font-size="21">two pointed halves</text><text x="260" y="742" fill="#555" font-size="21">deer 5-9 · moose 13-18 cm</text>
+<text x="760" y="680" font-weight="700">Snowshoe hare</text><text x="760" y="714" fill="#555" font-size="21">big hind feet land ahead</text><text x="760" y="742" fill="#555" font-size="21">of the small front feet</text>
+</g>
+<text x="1060" y="670" font-size="40" text-anchor="middle" fill="#888">↑</text>
+<text x="1060" y="706" font-size="20" text-anchor="middle" fill="#888">direction of travel</text>
+<text x="1060" y="732" font-size="20" text-anchor="middle" fill="#888">is up for all</text>
+</svg>

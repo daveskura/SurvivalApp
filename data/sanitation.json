@@ -1,0 +1,420 @@
+{
+  "category": "sanitation",
+  "entries": [
+    {
+      "id": "latrine-sanitation",
+      "title": "Toilets and sanitation without plumbing",
+      "summary": "Human waste spreads deadly diarrheal disease. Keep it away from water and food, and wash hands.",
+      "tags": [
+        "latrine",
+        "toilet",
+        "outhouse",
+        "bucket toilet",
+        "sanitation",
+        "sewage",
+        "cathole"
+      ],
+      "problems": [
+        "toilet not working",
+        "no plumbing",
+        "where to go to the bathroom"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "At home when toilets don't flush",
+          "list": [
+            "If water is off but sewer works, flush by pouring a bucket of water (any grey water) quickly into the bowl.",
+            "If sewers are backed up, line the toilet or a bucket with two garbage bags. Cover each use with sawdust, ash, soil, or kitty litter. Tie off and store sealed bags away from living areas.",
+            "Two-bucket system: one for urine (can be diluted and poured onto soil away from water), one for solids with cover material."
+          ]
+        },
+        {
+          "heading": "Outdoors",
+          "list": [
+            "Cathole: dig 15 to 20 cm deep, at least 60 m (70 big steps) from water, trails and camp. Cover well.",
+            "Group latrine: a trench 30 cm wide, 60 to 90 cm deep, downhill and downwind of camp and water. Cover after each use with soil and ash. Fill in when 30 cm from the top.",
+            "Put a hand-washing station next to every toilet."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never let waste near wells, streams or lakes.",
+        "Diarrhea spreads through hands. Washing with soap after the toilet and before food is one of the most life-saving habits in a disaster."
+      ],
+      "related": [
+        "handwashing-station",
+        "dehydration-diarrhea",
+        "sanitation-emergency-toilet",
+        "sanitation-waste-disposal",
+        "sanitation-disease-prevention"
+      ],
+      "photoQuery": [
+        "category:Outhouses",
+        "category:Bucket toilets",
+        "pit latrine",
+        "outhouse wooden",
+        "composting toilet bucket"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "handwashing-station",
+      "title": "Hands-free washing station (tippy tap)",
+      "summary": "A jug on a stick lets people wash with very little water and without touching a dirty tap.",
+      "tags": [
+        "tippy tap",
+        "hand washing",
+        "hygiene",
+        "soap",
+        "jug"
+      ],
+      "problems": [
+        "wash hands without running water",
+        "hygiene"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Make a small hole near the top of a plastic jug's side, opposite the handle.",
+        "Hang the jug by its handle from a horizontal stick between two forked posts, so tipping it pours water from the hole.",
+        "Tie a string from the jug's neck to a foot-pedal stick on the ground. Stepping on it tips the jug.",
+        "Hang soap in a mesh bag or old stocking from the crossbar.",
+        "Put gravel underneath to soak up the water."
+      ],
+      "related": [
+        "latrine-sanitation",
+        "soap-making"
+      ],
+      "photoQuery": [
+        "tippy tap handwashing",
+        "tippy tap",
+        "handwashing station jerrycan"
+      ],
+      "phases": [
+        "d2-3"
+      ]
+    },
+    {
+      "id": "sanitation-emergency-toilet",
+      "title": "Making an emergency toilet",
+      "summary": "A bucket, two strong bags and something dry to cover each use make a safe toilet when the plumbing stops. Set it up before people start using the dry bowl.",
+      "tags": [
+        "bucket toilet",
+        "emergency toilet",
+        "toilet",
+        "sawdust",
+        "kitty litter",
+        "composting toilet",
+        "two bucket"
+      ],
+      "problems": [
+        "toilet not working",
+        "no water to flush",
+        "sewer backed up",
+        "no plumbing"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Check first: if the sewer works but water is off, you can still flush by pouring a bucket of grey water quickly into the bowl. If the sewer is backed up or damaged, don't flush at all.",
+        "Use a sturdy 20 litre bucket with a lid, or line the empty toilet bowl itself (turn off the water and empty the bowl first).",
+        "Line it with two heavy garbage bags.",
+        "After each use, cover the waste with a cup of dry material: sawdust, wood shavings, peat, shredded paper, wood ash, dry soil or kitty litter. This controls smell and flies.",
+        "Pee separately if you can (a second bucket or bottle). Urine is mostly sterile and makes the solids bucket fill slower and smell much less.",
+        "When the bag is a third to half full, tie it tightly, double-bag it and store it in a lidded bin outside, away from water and living areas (see 'Getting rid of human waste').",
+        "Set a handwashing station with soap right next to the toilet, and a container of hand sanitizer if you have it.",
+        "Keep the lid on between uses, and keep the toilet in a ventilated spot."
+      ],
+      "sections": [
+        {
+          "heading": "Stock up now",
+          "list": [
+            "2 or 3 buckets with tight lids.",
+            "Heavy garbage bags (at least 4 per person per week).",
+            "A big bag of sawdust, wood pellets, peat or cat litter.",
+            "Toilet paper, wet wipes (don't flush them), soap, gloves, bleach."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Diarrhea spreading through the household: tighten handwashing, keep the sick person's toilet separate, and disinfect the seat and handles with bleach solution daily."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never put human waste down a storm drain or into a ditch, stream or lake.",
+        "Don't add bleach to a bag of waste with urine in it; it can release harmful gas. Use dry cover material instead."
+      ],
+      "related": [
+        "sanitation-waste-disposal",
+        "handwashing-station",
+        "latrine-sanitation",
+        "sanitation-disease-prevention"
+      ],
+      "photoQuery": [
+        "category:Bucket toilets",
+        "bucket toilet",
+        "emergency toilet"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "sanitation-waste-disposal",
+      "title": "Getting rid of human waste",
+      "summary": "Stored waste bags pile up fast. Keep them sealed and away from water, and bury or hand them over safely when you can.",
+      "tags": [
+        "human waste",
+        "sewage",
+        "disposal",
+        "burial",
+        "latrine",
+        "compost"
+      ],
+      "problems": [
+        "where to put waste",
+        "toilet bags piling up",
+        "no garbage pickup"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Keep sealed bags in a lidded garbage bin outside, in the shade, away from wells, gardens and doors. Keep animals out.",
+        "Follow your city's instructions. In many emergencies, sealed toilet bags can go out with regular garbage once pickup resumes.",
+        "If there will be no pickup for weeks, bury waste: dig a pit at least 60 cm deep, at least 30 m from wells, streams and lakes and downhill from them, and away from gardens.",
+        "Empty each bag into the pit, cover with at least 30 cm of soil, and add soil after every use.",
+        "Urine can be diluted with about 5 parts water and poured onto soil or around trees (not vegetables you'll eat raw), far from water."
+      ],
+      "sections": [
+        {
+          "heading": "Long term: composting",
+          "text": "Human waste can be composted safely, but only with a hot, well-managed system kept for at least a year before use, and never on food crops eaten raw. Until then, treat it as dangerous."
+        }
+      ],
+      "warnings": [
+        "Wear gloves, and wash hands and tools with soap afterward."
+      ],
+      "related": [
+        "sanitation-emergency-toilet",
+        "latrine-sanitation"
+      ],
+      "photoQuery": [
+        "category:Outhouses",
+        "pit latrine",
+        "garbage bin lid"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "sanitation-sewage-backup",
+      "title": "Sewage backup and overflowing toilets",
+      "summary": "When sewers back up into a house, stop using all water, keep people away, and clean with gloves and bleach.",
+      "tags": [
+        "sewage backup",
+        "flooded basement",
+        "overflowing toilet",
+        "sewer",
+        "floor drain",
+        "backwater valve"
+      ],
+      "problems": [
+        "sewage in basement",
+        "toilet overflowing",
+        "sewer backed up",
+        "flooded basement"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Stop running any water or flushing: it all goes to the same blocked pipe.",
+        "Turn off power to the flooded area at the breaker only if you can reach it while standing somewhere dry. Otherwise call the utility.",
+        "Keep children and pets away. Don't wade in without rubber boots and gloves.",
+        "Plug floor drains and the toilet with a plug or a sealed bag of water to slow more backup. A backwater valve, if you have one, should be closed.",
+        "Once it stops, pump or bail out water, shovel out solids, and throw away soaked carpet, drywall, food and anything porous.",
+        "Wash hard surfaces with detergent, then disinfect with 1 cup of bleach in 20 litres of water. Air out and dry within 48 hours to prevent mould.",
+        "Wash clothes used for cleanup separately in hot water."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Diarrhea, vomiting or fever in anyone who cleaned up or was exposed.",
+            "Cuts that got sewage in them: clean well and watch for infection.",
+            "Smell of gas or sparking outlets: leave the house."
+          ]
+        }
+      ],
+      "warnings": [
+        "Never mix bleach with ammonia or other cleaners. Ventilate well."
+      ],
+      "related": [
+        "sanitation-emergency-toilet",
+        "wound-care",
+        "flash-flood"
+      ],
+      "photoQuery": [
+        "flooded basement",
+        "sewer backup cleanup",
+        "sump pump"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "sanitation-menstrual-diapers",
+      "title": "Periods, diapers and incontinence",
+      "summary": "Plan for menstrual products, diapers and incontinence supplies, which run out fast and can't be improvised well without soap and water.",
+      "tags": [
+        "menstrual",
+        "period",
+        "pads",
+        "tampons",
+        "menstrual cup",
+        "diapers",
+        "cloth diapers",
+        "incontinence"
+      ],
+      "problems": [
+        "no pads",
+        "no diapers",
+        "period supplies"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Stock at least 3 months of pads, tampons, diapers or incontinence products, or switch now to reusable ones so there is time to get used to them.",
+        "Menstrual cups and period underwear last for years. Boil a cup for 5 minutes between cycles and wash hands before handling.",
+        "Cloth pads and diapers: rinse in cold water, soak in a lidded bucket of water with a little soap, then wash in hot soapy water and dry in sun if you can. Change cloth diapers every 2 to 3 hours.",
+        "Improvised pads: several layers of clean, boiled and dried cotton (old t-shirts, towels), folded and held in underwear. Change every 4 to 6 hours.",
+        "Wrap used disposables in paper or a bag and put them in the waste bin, not the toilet."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Tampons: leave in no more than 8 hours. Sudden high fever, rash, vomiting and dizziness during a period can be toxic shock syndrome: remove the tampon and get help urgently.",
+            "Diaper rash that blisters, bleeds or spreads: keep the skin dry and exposed to air, use zinc cream."
+          ]
+        }
+      ],
+      "related": [
+        "sanitation-disease-prevention",
+        "prep-home-supplies"
+      ],
+      "photoQuery": [
+        "menstrual cup",
+        "cloth diapers",
+        "reusable cloth pads"
+      ],
+      "phases": [
+        "before",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "sanitation-disease-prevention",
+      "title": "Preventing disease outbreaks",
+      "summary": "Diarrhea, cholera-like illnesses, flu and skin infections spread fastest when water, soap and sewers fail. A few habits prevent most of it.",
+      "tags": [
+        "disease",
+        "outbreak",
+        "hygiene",
+        "handwashing",
+        "flies",
+        "rats",
+        "cholera",
+        "norovirus"
+      ],
+      "problems": [
+        "stop disease spreading",
+        "everyone getting sick",
+        "diarrhea spreading"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Wash hands with soap and water for 20 seconds after the toilet, after cleaning, before cooking and before eating. Ash and water work if there is no soap.",
+        "Drink and brush teeth only with safe water (boiled, disinfected or filtered).",
+        "Keep toilets, waste and garbage away from water sources, kitchens and gardens.",
+        "Cook food well, eat it hot, and keep it covered from flies.",
+        "Clean shared surfaces (door handles, taps, toilet seats) daily with a bleach solution: 1 teaspoon of bleach in 1 litre of water, made fresh each day.",
+        "Keep sick people apart, with their own cup, towel and toilet if possible, and one caregiver.",
+        "Control flies, rats and mice: lidded garbage, no food scraps lying around, and screens or nets where you can."
+      ],
+      "sections": [
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Several people with watery diarrhea or vomiting at once.",
+            "Fever with a rash.",
+            "Anyone who can't keep fluids down. See 'Diarrhea and dehydration' and 'Infection and sepsis'."
+          ]
+        }
+      ],
+      "related": [
+        "handwashing-station",
+        "dehydration-diarrhea",
+        "pandemic",
+        "infection-sepsis",
+        "boiling-water"
+      ],
+      "photoQuery": [
+        "handwashing soap water",
+        "washing hands",
+        "hand washing"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    }
+  ]
+}

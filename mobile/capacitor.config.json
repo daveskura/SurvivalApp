@@ -1,0 +1,12 @@
+{
+  "appId": "ca.survivalguide.offline",
+  "appName": "Survival Guide",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 0 }
+  }
+}

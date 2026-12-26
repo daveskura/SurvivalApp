@@ -1,0 +1,23 @@
+{
+  "name": "survival-guide-app",
+  "version": "1.0.0",
+  "description": "Android app wrapper for the offline survival guide",
+  "scripts": {
+    "prepare-web": "node scripts/prepare-web.js",
+    "sync": "npm run prepare-web && npx cap sync android",
+    "apk": "npm run sync && node scripts/build-apk.js",
+    "icons": "npx capacitor-assets generate --android"
+  },
+  "author": "",
+  "license": "SEE LICENSE IN ../LICENSE",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0"
+  },
+  "private": true
+}

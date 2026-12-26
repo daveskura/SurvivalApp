@@ -1,0 +1,518 @@
+{
+  "category": "rural",
+  "entries": [
+    {
+      "id": "rural-first-week",
+      "title": "Rural with no power or gas: the first week",
+      "priority": "critical",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "Far from town with no electricity or gas, everything depends on staying warm, having water and making your supplies last.",
+      "tags": [
+        "rural",
+        "off grid",
+        "no electricity",
+        "no gas",
+        "long outage",
+        "remote",
+        "farm",
+        "cabin"
+      ],
+      "problems": [
+        "no power for weeks",
+        "stuck in the country",
+        "no gas",
+        "off grid"
+      ],
+      "sections": [
+        {
+          "heading": "Day one",
+          "list": [
+            "Pick one room to live in, ideally with a wood stove or the fewest outside walls. Close off the rest of the house.",
+            "Count what you have: food, water, fuel, firewood, medicines, batteries. Write it down.",
+            "Fill every container with water while taps or the pressure tank still give some.",
+            "Keep freezers shut; in winter, move frozen food to a cold, shaded spot outside, safe from animals."
+          ]
+        },
+        {
+          "heading": "First week",
+          "list": [
+            "Ration fuel and batteries from the start. Use daylight hours for work.",
+            "Find your neighbours. Pooling skills, tools and supplies is the biggest advantage rural people have.",
+            "Listen to a battery or crank radio at set times for news.",
+            "Set up a toilet that needs no water (bucket toilet or outhouse) and a hand-washing station."
+          ]
+        }
+      ],
+      "related": [
+        "rural-heat",
+        "rural-water",
+        "rural-food",
+        "rural-light-cooking",
+        "power-outage-home",
+        "latrine-sanitation"
+      ],
+      "photoQuery": [
+        "farmhouse winter snow",
+        "rural house winter",
+        "cabin in winter"
+      ],
+      "phases": [
+        "24h",
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "rural-heat",
+      "title": "Staying warm with no power or gas",
+      "priority": "critical",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "fall",
+        "winter",
+        "spring"
+      ],
+      "summary": "Wood heat is the backbone of rural warmth. Without a stove, heat one small room and keep bodies, not buildings, warm.",
+      "tags": [
+        "heat",
+        "wood stove",
+        "firewood",
+        "warmth",
+        "no heat",
+        "winter",
+        "cord"
+      ],
+      "problems": [
+        "no heat",
+        "house freezing",
+        "keep warm without power"
+      ],
+      "sections": [
+        {
+          "heading": "With a wood stove",
+          "list": [
+            "A cord of wood is a stack 4 x 4 x 8 feet (1.2 x 1.2 x 2.4 m). A house heated only by wood often burns 4 to 8 cords a winter, depending on size and climate.",
+            "Dry wood burns hot and clean. Freshly cut wood needs 6 to 12 months split and stacked under cover.",
+            "Burn small, hot fires rather than smouldering ones. Smouldering builds creosote in the chimney, which causes chimney fires.",
+            "Clean the chimney at least once a year, more with heavy use."
+          ]
+        },
+        {
+          "heading": "Without a stove",
+          "list": [
+            "Choose a small inside room. Hang blankets over doors and windows, put rugs or cardboard on the floor.",
+            "Everyone sleeps in that room, close together, in sleeping bags with hats on.",
+            "Eat and drink warm food: your body makes heat from calories.",
+            "Seal drafts with towels; cover windows with plastic sheeting or bubble wrap at night."
+          ]
+        },
+        {
+          "heading": "Keep pipes from bursting",
+          "text": "If you can't heat the house, shut off the main water valve and drain the pipes, water heater and toilets before they freeze."
+        }
+      ],
+      "warnings": [
+        "Never use a barbecue, camp stove, outdoor propane heater or generator inside, even with a window open. Carbon monoxide has no smell and kills.",
+        "Keep a working battery smoke alarm and CO alarm in the room you heat."
+      ],
+      "related": [
+        "rural-first-week",
+        "carbon-monoxide",
+        "fire-safety",
+        "hypothermia",
+        "layering",
+        "heating-one-room",
+        "wood-stove-chimney",
+        "frozen-pipes"
+      ],
+      "photoQuery": [
+        "category:Wood-burning stoves",
+        "wood stove",
+        "firewood stack"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "heating-one-room",
+      "title": "Heating and insulating one room",
+      "summary": "Without central heat, close off the rest of the house and keep one small room warm, with everyone in it.",
+      "tags": [
+        "heating",
+        "warm room",
+        "insulate",
+        "no heat",
+        "passive solar",
+        "winter outage",
+        "blankets"
+      ],
+      "problems": [
+        "house is cold",
+        "no heat",
+        "power outage",
+        "winter outage"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Choose a small room on the sunny south side, ideally with few windows and away from outside walls, and not the basement unless it is the warmest.",
+        "Close doors to other rooms. Hang blankets over doorways and stuff towels along the bottom of doors.",
+        "Cover windows with blankets, bubble wrap, foam board or cardboard at night. Open curtains on sunny south windows in the day to let the sun in, and close them at sunset.",
+        "Put rugs, foam or cardboard on the floor.",
+        "Put everyone in the one room. Each person gives off about as much heat as a 100 W bulb.",
+        "Build a tent or blanket fort over a bed, or sleep together in sleeping bags, and wear hats and layers indoors.",
+        "Heat only with safe heat: a properly installed wood stove or fireplace insert, or an indoor-rated heater used exactly as the label says, with a CO alarm."
+      ],
+      "warnings": [
+        "Never use barbecues, camp stoves, outdoor propane heaters or generators indoors, or the oven to heat a room. They cause deadly carbon monoxide.",
+        "Candles cause many house fires in outages. Use battery lights instead."
+      ],
+      "related": [
+        "rural-heat",
+        "carbon-monoxide",
+        "frozen-pipes",
+        "wood-stove-chimney",
+        "power-outage-home"
+      ],
+      "photoQuery": [
+        "blanket over doorway insulation",
+        "window insulation film",
+        "family blankets winter"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "wood-stove-chimney",
+      "title": "Wood stoves, chimneys and firewood",
+      "summary": "A certified wood stove is the most reliable heat without gas or power, but chimney fires and carbon monoxide are real dangers. Plan your firewood a year ahead.",
+      "tags": [
+        "wood stove",
+        "chimney",
+        "chimney fire",
+        "creosote",
+        "firewood",
+        "cord",
+        "seasoned wood"
+      ],
+      "problems": [
+        "heat with wood",
+        "chimney fire",
+        "how much firewood"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Have the stove and chimney installed to code, and inspected and swept at least once a year (more often with heavy use).",
+        "Burn only dry, seasoned firewood (split and stacked for 6 to 12 months, with cracks on the ends). Wet wood makes creosote, which causes chimney fires.",
+        "Burn small, hot fires rather than a smouldering fire with the air shut down.",
+        "Keep 1 metre clear around the stove. Use a metal ash bucket with a lid, kept outside on bare ground or concrete; ashes stay hot for days.",
+        "Have a CO alarm and a smoke alarm in the room, and an ABC fire extinguisher nearby.",
+        "Never burn garbage, plastic, painted or treated wood, or use gasoline to start a fire."
+      ],
+      "sections": [
+        {
+          "heading": "How much firewood",
+          "list": [
+            "A full cord is a stack 1.2 m × 1.2 m × 2.4 m (4 × 4 × 8 feet).",
+            "Heating a whole house all winter in Southern Ontario can take 3 to 6 full cords. Heating one or two rooms for an emergency winter, 1 to 2 cords.",
+            "Hardwoods (maple, oak, ash, beech, birch) give much more heat per cord than softwoods (pine, spruce, poplar).",
+            "Store it off the ground and covered on top, with the sides open to the wind."
+          ]
+        },
+        {
+          "heading": "Chimney fire",
+          "list": [
+            "Signs: a loud roaring sound, sparks or flames from the top of the chimney, the pipe glowing red or hot.",
+            "Close the stove's air controls and door, get everyone out, and call 911.",
+            "Don't use the stove again until the chimney has been inspected."
+          ]
+        }
+      ],
+      "related": [
+        "rural-heat",
+        "heating-one-room",
+        "carbon-monoxide",
+        "house-fire",
+        "fire-safety"
+      ],
+      "photoQuery": [
+        "wood stove",
+        "firewood stack",
+        "chimney sweep"
+      ],
+      "phases": [
+        "before",
+        "d2-3",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "frozen-pipes",
+      "title": "Preventing and thawing frozen pipes",
+      "summary": "In a winter outage, pipes in an unheated house freeze and burst. Drain them or keep a trickle running, and thaw them slowly.",
+      "tags": [
+        "frozen pipes",
+        "burst pipe",
+        "drain plumbing",
+        "winterize",
+        "thaw pipes"
+      ],
+      "problems": [
+        "pipes frozen",
+        "pipe burst",
+        "house is cold",
+        "winter outage"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "If the house will drop below freezing for long, shut off the main water valve and drain the pipes: open all taps, starting upstairs, and flush toilets.",
+        "Drain the hot-water tank if it will freeze (turn off its power or gas first).",
+        "Pour a little RV (non-toxic) antifreeze into sink traps, toilet bowls and floor drains.",
+        "If you are keeping the water on, let taps on outside walls drip and open cabinet doors under sinks.",
+        "To thaw a frozen pipe: open the tap, then warm the pipe with a hair dryer, warm towels or a heating pad, working from the tap end back.",
+        "If a pipe bursts, shut the main valve at once."
+      ],
+      "warnings": [
+        "Never use an open flame or torch to thaw pipes. It starts fires."
+      ],
+      "related": [
+        "heating-one-room",
+        "rural-heat",
+        "power-outage-home"
+      ],
+      "photoQuery": [
+        "frozen pipe",
+        "pipe insulation",
+        "main water shut off valve"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "rural-water",
+      "title": "Water when the well pump has no power",
+      "priority": "critical",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "Most rural wells use an electric pump. Without power, you need another way to lift water, or another source.",
+      "tags": [
+        "well",
+        "water",
+        "pump",
+        "no power",
+        "hand pump",
+        "spring",
+        "rural"
+      ],
+      "problems": [
+        "well pump not working",
+        "no water",
+        "rural water"
+      ],
+      "sections": [
+        {
+          "heading": "Options",
+          "list": [
+            "Hand pump installed on the well (some fit beside the electric pump). Worth buying before you need it.",
+            "Well bucket: a narrow tube-shaped bucket on a rope that fits down a well casing. Works in many wells if the cap can be removed.",
+            "A generator or solar setup sized to run the pump for an hour a day to fill containers.",
+            "Rain and snowmelt from the roof into clean barrels.",
+            "Springs, streams and lakes: always treat the water."
+          ]
+        },
+        {
+          "heading": "Make it safe",
+          "text": "Boil, filter or disinfect any water that doesn't come straight from a sealed, tested well (see Water)."
+        }
+      ],
+      "warnings": [
+        "Never climb into a well or dug cistern. Bad air at the bottom can kill in minutes."
+      ],
+      "related": [
+        "rural-first-week",
+        "boiling-water",
+        "chemical-treatment",
+        "rain-collection",
+        "snow-water"
+      ],
+      "photoQuery": [
+        "category:Hand pumps",
+        "hand water pump well",
+        "old hand pump"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "rural-food",
+      "title": "Food in the country for the long haul",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "Combine stored food, a garden, small livestock, fishing and foraging. No single source is enough.",
+      "tags": [
+        "rural food",
+        "livestock",
+        "chickens",
+        "hunting",
+        "fishing",
+        "foraging",
+        "long term food"
+      ],
+      "problems": [
+        "food running out",
+        "long term food",
+        "rural survival"
+      ],
+      "sections": [
+        {
+          "heading": "Sources, most reliable first",
+          "list": [
+            "Stored staples: rice, oats, flour, dried beans, canned food. The base for months.",
+            "A garden: one good season can feed you through the next winter (see Growing food).",
+            "Chickens: eggs every day from spring to fall; easy to keep. Rabbits breed fast and need little space.",
+            "Fishing: lakes and rivers are one of the most dependable wild foods in Canada.",
+            "Hunting and trapping, if you are licensed and know how.",
+            "Foraging: berries, greens and nuts in season (see Edible plants)."
+          ]
+        },
+        {
+          "heading": "Make it last",
+          "list": [
+            "Preserve everything you can't eat fresh: drying, smoking, salting, root cellar.",
+            "Trade and share with neighbours; a surplus of one thing buys what you lack."
+          ]
+        }
+      ],
+      "warnings": [
+        "Follow provincial hunting and fishing rules. In a real emergency, authorities will tell you what's allowed."
+      ],
+      "related": [
+        "garden-start-here",
+        "food-drying",
+        "improvised-fishing",
+        "small-game-snares",
+        "foraging-rules",
+        "cold-storage-root-cellar",
+        "garden-calories",
+        "poultry-small-livestock",
+        "pressure-canning"
+      ],
+      "photoQuery": [
+        "category:Chickens",
+        "backyard chickens",
+        "chicken coop farm"
+      ],
+      "phases": [
+        "w2-4",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "rural-light-cooking",
+      "title": "Light and cooking without power or gas",
+      "priority": "normal",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "Cook on a wood stove, an outdoor fire or a rocket stove, and light the house with lanterns and lamps used safely.",
+      "tags": [
+        "cooking",
+        "light",
+        "oil lamp",
+        "lantern",
+        "candles",
+        "wood stove cooking"
+      ],
+      "problems": [
+        "cook without power",
+        "no light",
+        "no gas"
+      ],
+      "sections": [
+        {
+          "heading": "Cooking",
+          "list": [
+            "A wood stove top cooks well; a cast-iron pan and a Dutch oven work on it or in coals.",
+            "Outside: a fire pit, a barbecue or a rocket stove, which cooks with a handful of sticks.",
+            "A 'haybox' cooker saves fuel: bring a pot to a boil, then bury it in a box of hay or blankets to finish cooking for hours."
+          ]
+        },
+        {
+          "heading": "Light",
+          "list": [
+            "LED headlamps and lanterns with rechargeable batteries and a solar charger last longest.",
+            "Oil or kerosene lamps give steady light; keep spare wicks and use the right fuel.",
+            "Candles: in a jar or holder, away from curtains, never left alone.",
+            "Work in daylight; go to bed early in winter."
+          ]
+        }
+      ],
+      "warnings": [
+        "Every flame indoors is a fire and carbon monoxide risk. Keep a fire extinguisher and smoke and CO alarms working."
+      ],
+      "related": [
+        "rocket-stove",
+        "cooking-without-power",
+        "diy-lighting",
+        "carbon-monoxide"
+      ],
+      "photoQuery": [
+        "category:Oil lamps",
+        "oil lamp",
+        "cast iron cooking wood stove"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="800" fill="#fff"/>
+<text x="600" y="68" font-size="52" font-weight="700" text-anchor="middle" fill="#222">Grab 10 things, in this order</text>
+<g font-size="28" text-anchor="middle" fill="#222" font-weight="600">
+<!-- cells: 5 cols x 2 rows, 228 wide, start x=10, rows y=100 and 450 -->
+<g id="cells" fill="#f4f7fb" stroke="#c7d3e3" stroke-width="3">
+<rect x="14" y="100" width="222" height="330" rx="20"/><rect x="250" y="100" width="222" height="330" rx="20"/><rect x="486" y="100" width="222" height="330" rx="20"/><rect x="722" y="100" width="222" height="330" rx="20"/><rect x="958" y="100" width="222" height="330" rx="20"/>
+<rect x="14" y="450" width="222" height="330" rx="20"/><rect x="250" y="450" width="222" height="330" rx="20"/><rect x="486" y="450" width="222" height="330" rx="20"/><rect x="722" y="450" width="222" height="330" rx="20"/><rect x="958" y="450" width="222" height="330" rx="20"/>
+</g>
+<g fill="#c62828" font-size="40" font-weight="800">
+<text x="50" y="150">1</text><text x="286" y="150">2</text><text x="522" y="150">3</text><text x="758" y="150">4</text><text x="994" y="150">5</text>
+<text x="50" y="500">6</text><text x="286" y="500">7</text><text x="522" y="500">8</text><text x="758" y="500">9</text><text x="1004" y="500">10</text>
+</g>
+<text x="125" y="375">Phone, cable</text><text x="125" y="410">and power bank</text>
+<text x="361" y="375">Medicines</text><text x="361" y="410">and a list</text>
+<text x="597" y="375">Warm layers</text><text x="597" y="410">hat, mitts, socks</text>
+<text x="833" y="375">Water</text><text x="833" y="410">1 L per person</text>
+<text x="1069" y="375">Wallet: ID,</text><text x="1069" y="410">cards, cash</text>
+<text x="125" y="725">Keys</text><text x="125" y="760">house and car</text>
+<text x="361" y="725">Flashlight</text><text x="361" y="760">or headlamp</text>
+<text x="597" y="725">Lighter or</text><text x="597" y="760">matches</text>
+<text x="833" y="725">First aid kit</text><text x="833" y="760">small</text>
+<text x="1069" y="725">Emergency</text><text x="1069" y="760">blanket</text>
+</g>
+<g stroke="#333" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<!-- 1 phone + power bank -->
+<rect x="70" y="175" width="62" height="115" rx="10" fill="#222"/><rect x="78" y="187" width="46" height="86" rx="5" fill="#7fd0ff" stroke="none"/>
+<rect x="145" y="215" width="50" height="80" rx="8" fill="#9e9e9e"/><path d="M132 280 Q140 320 170 295" fill="none"/>
+<!-- 2 pill bottle + list -->
+<rect x="300" y="200" width="60" height="95" rx="8" fill="#ff9800"/><rect x="295" y="180" width="70" height="25" rx="5" fill="#fff"/>
+<rect x="375" y="190" width="60" height="100" rx="4" fill="#fff"/><line x1="385" y1="215" x2="425" y2="215"/><line x1="385" y1="240" x2="425" y2="240"/><line x1="385" y1="265" x2="415" y2="265"/>
+<!-- 3 toque + mitt -->
+<path d="M535 270 Q535 190 590 190 Q645 190 645 270 Z" fill="#e53935"/><rect x="528" y="262" width="124" height="28" rx="8" fill="#b71c1c"/><circle cx="590" cy="182" r="14" fill="#fff"/>
+<path d="M655 300 L655 230 Q655 210 675 210 Q695 210 695 235 L695 300 Z" fill="#43a047"/>
+<!-- 4 water bottle -->
+<rect x="808" y="170" width="50" height="22" rx="4" fill="#1565c0"/><path d="M800 200 Q800 190 813 190 L853 190 Q866 190 866 200 L866 300 Q866 312 853 312 L813 312 Q800 312 800 300 Z" fill="#bfe3ff"/><path d="M803 240 L863 240 L863 300 Q863 309 853 309 L813 309 Q803 309 803 300 Z" fill="#64b5f6" stroke="none"/>
+<!-- 5 wallet -->
+<rect x="1010" y="200" width="120" height="85" rx="12" fill="#795548"/><rect x="1080" y="225" width="55" height="35" rx="8" fill="#5d4037"/><circle cx="1100" cy="242" r="6" fill="#ffd54f"/>
+<!-- 6 keys -->
+<circle cx="100" cy="580" r="28" fill="#ffd54f"/><circle cx="100" cy="580" r="10" fill="#f4f7fb"/><path d="M125 595 L180 630 M160 617 L150 632 M172 625 L164 640" fill="none"/>
+<circle cx="90" cy="630" r="22" fill="#bdbdbd"/><path d="M95 652 L105 690 M100 672 L114 668" fill="none"/>
+<!-- 7 headlamp/flashlight -->
+<g transform="translate(-25,0)"><path d="M300 570 L400 570 L430 545 L430 625 L400 600 L300 600 Z" fill="#424242"/><path d="M432 555 L480 530 M432 585 L485 585 M432 615 L480 640" stroke="#ffb300" stroke-width="6"/></g>
+<!-- 8 lighter -->
+<rect x="572" y="575" width="50" height="95" rx="9" fill="#e53935"/><rect x="576" y="548" width="42" height="30" rx="4" fill="#bbb"/><path d="M597 545 Q580 515 597 490 Q614 515 597 545 Z" fill="#ffb300" stroke="#e65100"/>
+<!-- 9 first aid -->
+<rect x="775" y="550" width="115" height="100" rx="12" fill="#fff"/><rect x="815" y="532" width="35" height="22" rx="5" fill="none"/><path d="M832 568 L832 632 M800 600 L864 600" stroke="#c62828" stroke-width="16"/>
+<!-- 10 blanket -->
+<path d="M1010 560 L1130 545 L1140 660 L1020 675 Z" fill="#ffd54f"/><path d="M1015 600 L1135 585 M1018 638 L1138 622" stroke="#c9a227"/>
+</g>
+</svg>

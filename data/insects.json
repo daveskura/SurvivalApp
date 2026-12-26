@@ -1,0 +1,240 @@
+{
+  "category": "insects",
+  "entries": [
+    {
+      "id": "bee-wasp-nests",
+      "title": "Wild bees, wasps and hornet nests",
+      "summary": "Most stings happen when a nest is disturbed. Learn where nests hide, back away calmly, and run if many insects attack.",
+      "tags": [
+        "bees",
+        "wasps",
+        "hornets",
+        "yellowjackets",
+        "nest",
+        "hive",
+        "swarm",
+        "bumblebee"
+      ],
+      "problems": [
+        "bee nest",
+        "wasp nest",
+        "attacked by bees",
+        "swarm",
+        "many stings"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "high",
+      "sections": [
+        {
+          "heading": "Where nests are",
+          "list": [
+            "Yellowjackets often nest in holes in the ground, rotten logs and stumps. Stepping on or mowing over them is a common cause of mass stings.",
+            "Bald-faced hornets build grey paper footballs in trees and shrubs.",
+            "Paper wasps hang small open-comb nests under eaves, picnic tables and outhouse roofs.",
+            "Bumblebees nest in old rodent burrows and grass tussocks. They are gentle unless the nest is disturbed.",
+            "Wild honeybee colonies live in hollow trees and walls. Very rare in the wild in most of Canada."
+          ]
+        },
+        {
+          "heading": "Swarms",
+          "text": "A ball of bees hanging from a branch is usually a honeybee swarm looking for a new home. Swarming bees have no nest to defend and are generally calm. Leave it alone and it will move on within a day or two."
+        }
+      ],
+      "steps": [
+        "Watch for insects flying in and out of one spot in a steady line. That is a nest entrance. Mark it and give it 3 m or more.",
+        "If a few insects buzz around you, move away slowly. Swatting releases alarm scent that calls more.",
+        "If many insects attack: cover your face and neck with your shirt or hands and RUN in a straight line to a car, building or thick brush. Most will give up after 50 to 100 m.",
+        "Do not jump into water to escape. They wait above the surface.",
+        "Once safe, scrape out honeybee stingers quickly and count stings."
+      ],
+      "warnings": [
+        "Dozens of stings can be dangerous even without allergy, especially for children and the elderly. Watch for vomiting, dizziness, swelling far from the stings, or trouble breathing.",
+        "Any sign of a severe allergic reaction needs epinephrine immediately."
+      ],
+      "related": [
+        "insect-stings",
+        "allergic-reaction",
+        "biting-flies"
+      ],
+      "photoQuery": [
+        "wasp nest",
+        "paper wasp nest",
+        "hornet nest"
+      ]
+    },
+    {
+      "id": "biting-flies",
+      "title": "Mosquitoes, black flies and deer flies",
+      "summary": "Canada's biting insects can make life miserable and spread disease. Cover up, use repellent and smoke, and choose campsites carefully.",
+      "tags": [
+        "mosquito",
+        "black fly",
+        "deer fly",
+        "horse fly",
+        "no-see-um",
+        "repellent",
+        "bug net",
+        "West Nile"
+      ],
+      "problems": [
+        "bugs biting",
+        "mosquitoes",
+        "black flies",
+        "itchy bites"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Wear long sleeves and pants, tucked in, in light colours. Black flies crawl under cuffs and collars.",
+        "Use a head net in peak black fly season (late May to early July in the boreal forest).",
+        "Use DEET or icaridin repellent on skin and clothing. Follow label limits for children.",
+        "Camp on breezy points and open ridges away from still water. Wind keeps insects down.",
+        "Smoky fires help: add green leaves or punky wood.",
+        "Bites itch less if you don't scratch. A cool compress or crushed plantain leaf helps."
+      ],
+      "warnings": [
+        "Mosquitoes in southern Canada can carry West Nile virus. Fever, severe headache and stiff neck after bites need medical attention."
+      ],
+      "related": [
+        "insect-stings",
+        "plantain",
+        "ticks-lyme"
+      ],
+      "photoQuery": "black fly"
+    },
+    {
+      "id": "spiders",
+      "title": "Spiders in Canada",
+      "summary": "Almost all Canadian spiders are harmless. The black widow, found in parts of southern Canada, is the one to know.",
+      "tags": [
+        "spider",
+        "black widow",
+        "spider bite",
+        "brown recluse"
+      ],
+      "problems": [
+        "spider bite",
+        "black widow"
+      ],
+      "regions": [
+        "pacific",
+        "mountains",
+        "prairies",
+        "great-lakes"
+      ],
+      "seasons": [
+        "spring",
+        "summer",
+        "fall"
+      ],
+      "priority": "normal",
+      "sections": [
+        {
+          "heading": "Black widow",
+          "list": [
+            "Shiny black body, about 1 cm, with a red hourglass on the underside of the round abdomen.",
+            "Lives in dark sheltered spots: woodpiles, sheds, outhouses, under rocks and in dry grasslands of southern BC, the Prairies and southern Ontario.",
+            "Bite may feel like a pinprick, then cause muscle cramps, belly pain, sweating and nausea within hours."
+          ]
+        },
+        {
+          "heading": "Brown recluse",
+          "text": "Not established in Canada. Most 'spider bites' with a sore that won't heal are actually skin infections."
+        }
+      ],
+      "steps": [
+        "Wash the bite with soap and water. Apply a cool compress.",
+        "Keep the person calm and still. Severe cramps or trouble breathing need medical care.",
+        "Shake out boots, gloves and clothing left outside or in sheds before putting them on."
+      ],
+      "related": [
+        "wound-care"
+      ],
+      "photoQuery": "black widow spider"
+    },
+    {
+      "id": "leeches",
+      "title": "Leeches",
+      "summary": "Common in warm, still Canadian lakes. Harmless but unpleasant. Slide them off rather than pulling.",
+      "tags": [
+        "leech",
+        "bloodsucker",
+        "swimming",
+        "lake"
+      ],
+      "problems": [
+        "leech",
+        "bloodsucker on skin"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "summer"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Find the small sucker at the narrow (head) end.",
+        "Slide a fingernail or card along the skin under the sucker to break the seal, then flick the leech off. Repeat at the other end.",
+        "Wash the spot. It may bleed for a while because leeches inject an anticoagulant. Apply pressure and a bandage.",
+        "Watch for infection over the next few days."
+      ],
+      "warnings": [
+        "Avoid burning leeches or dousing them in salt while attached. It can make them regurgitate into the wound."
+      ],
+      "related": [
+        "wound-care"
+      ],
+      "photoQuery": "leech"
+    },
+    {
+      "id": "caterpillars-and-blister-beetles",
+      "title": "Stinging caterpillars and irritating insects",
+      "summary": "Some hairy caterpillars and beetles cause rashes and blisters. Look, don't touch.",
+      "tags": [
+        "caterpillar",
+        "hairy caterpillar",
+        "rash",
+        "blister beetle",
+        "browntail moth"
+      ],
+      "problems": [
+        "rash from caterpillar",
+        "insect rash",
+        "itchy welts"
+      ],
+      "regions": [
+        "atlantic",
+        "great-lakes",
+        "pacific"
+      ],
+      "seasons": [
+        "spring",
+        "summer"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Do not handle hairy or spiny caterpillars. Browntail moth caterpillars in Nova Scotia and New Brunswick shed hairs that cause severe itchy rashes, even from the air.",
+        "If touched, press sticky tape on the skin and peel it off to remove hairs, then wash with soap and water.",
+        "Cool compresses calm the itching. Avoid rubbing your eyes."
+      ],
+      "related": [
+        "poison-ivy"
+      ],
+      "photoQuery": "browntail moth caterpillar"
+    }
+  ]
+}

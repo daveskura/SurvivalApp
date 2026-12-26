@@ -1,0 +1,350 @@
+{
+  "category": "community",
+  "entries": [
+    {
+      "id": "community-organizing",
+      "title": "Organizing your neighbours",
+      "summary": "In a long emergency, a street or building that works together has more skills, tools and eyes than any household alone.",
+      "tags": [
+        "neighbours",
+        "community",
+        "organize",
+        "block",
+        "street",
+        "mutual aid",
+        "skills"
+      ],
+      "problems": [
+        "long emergency",
+        "help neighbours",
+        "community"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Start before anything happens: get to know your neighbours and swap phone numbers.",
+        "Hold a short meeting in the first days of a long outage. Agree on a meeting place and time (for example, the corner at 10 a.m. daily).",
+        "Make a list of skills and equipment: nurses, electricians, mechanics, people with generators, wood stoves, wells, chainsaws, radios or medical training.",
+        "Make a list of people who may need help: older adults living alone, people with disabilities or medical devices, families with babies.",
+        "Pick a few volunteers to coordinate: one for checking on people, one for supplies, one for news and communication.",
+        "Keep decisions open and fair, and write them down."
+      ],
+      "related": [
+        "community-sharing",
+        "community-vulnerable",
+        "community-communication-points",
+        "family-emergency-plan"
+      ],
+      "photoQuery": [
+        "neighbours meeting street",
+        "community meeting",
+        "neighbourhood"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "community-sharing",
+      "title": "Sharing resources fairly",
+      "summary": "Sharing tools, heat, water and food stretches everything further, but it works only when it is fair and organized.",
+      "tags": [
+        "sharing",
+        "resources",
+        "mutual aid",
+        "barter",
+        "tool sharing",
+        "warming centre"
+      ],
+      "problems": [
+        "share food",
+        "share generator",
+        "long emergency"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Share things that multiply value: one wood stove can warm several households in one room; one generator can run several freezers in turns.",
+        "Keep a simple written log of what was shared and borrowed, so trust is kept.",
+        "Share skills as much as things: teaching someone to make a bucket toilet or splint a limb protects everyone.",
+        "Pool cooking: one big pot of soup uses far less fuel than several small meals.",
+        "Barter fairly, and keep your own household's critical supplies (medicine, a few weeks of food) private and separate."
+      ],
+      "related": [
+        "community-organizing",
+        "community-food-water"
+      ],
+      "photoQuery": [
+        "community kitchen",
+        "sharing food",
+        "tool library"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "community-communication-points",
+      "title": "Message boards and communication points",
+      "summary": "When phones fail, a fixed place and time for news and messages keeps everyone informed and stops rumours.",
+      "tags": [
+        "message board",
+        "communication",
+        "notice board",
+        "radio",
+        "rumours",
+        "news"
+      ],
+      "problems": [
+        "no phone service",
+        "how to get news",
+        "contact neighbours"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Choose a central, visible spot: a community centre, school, library, fire hall or a big tree at an intersection.",
+        "Post a board with paper, pens and tape: news, needs, offers, and 'I am safe' messages with names and dates.",
+        "Set check-in times (for example 9 a.m. and 6 p.m.).",
+        "Have someone with a battery radio share official news on the board, with the time heard.",
+        "Use runners on foot or bike between streets, and FRS radios between blocks.",
+        "Write the date and source on every notice. Mark rumours as unconfirmed."
+      ],
+      "related": [
+        "community-organizing",
+        "family-reunification",
+        "emergency-radios",
+        "comms-family-plan"
+      ],
+      "photoQuery": [
+        "community notice board",
+        "message board",
+        "bulletin board"
+      ],
+      "phases": [
+        "d2-3",
+        "d4-7"
+      ]
+    },
+    {
+      "id": "family-reunification",
+      "title": "Finding family after a disaster",
+      "summary": "Agree now where to meet and who to contact if you are separated, because phones and roads may not work.",
+      "tags": [
+        "reunification",
+        "missing person",
+        "family",
+        "meeting place",
+        "out-of-town contact",
+        "Red Cross"
+      ],
+      "problems": [
+        "can't find family",
+        "separated from family",
+        "missing person"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Agree on two meeting places: one near home (a neighbour's door, a park corner) and one outside the neighbourhood (a relative's house, a school).",
+        "Choose one out-of-town contact everyone calls or texts. Long-distance calls and texts often get through when local ones don't.",
+        "Give children a card with names, phone numbers and the meeting places. Teach them to look for a police officer, firefighter or a parent with children if lost.",
+        "If someone is missing, leave a dated note on your door and at community message points saying where you went.",
+        "Register at reception or evacuation centres. They keep lists of who has arrived.",
+        "Texting uses less network capacity than calls. Keep messages short."
+      ],
+      "related": [
+        "family-emergency-plan",
+        "community-communication-points",
+        "comms-family-plan",
+        "numbers-my-local"
+      ],
+      "photoQuery": [
+        "family meeting place",
+        "evacuation centre registration",
+        "emergency shelter registration"
+      ],
+      "phases": [
+        "before",
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "community-vulnerable",
+      "title": "Protecting vulnerable people",
+      "summary": "Older adults, people with disabilities or illnesses, babies, and people living alone are the first to be harmed in cold, heat and shortages.",
+      "tags": [
+        "vulnerable",
+        "elderly",
+        "seniors",
+        "disability",
+        "check on neighbours",
+        "babies",
+        "isolation"
+      ],
+      "problems": [
+        "check on neighbours",
+        "elderly neighbour",
+        "person alone"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Make a quiet list of neighbours who may need help, and who will check on each one.",
+        "Check on them at least once a day in an outage, more often in extreme cold or heat.",
+        "Look for: enough warmth, water, food and medicines; working medical devices; signs of confusion, hypothermia or heat illness.",
+        "Bring people together into one warm or cool space when homes become dangerous.",
+        "Help with heavy tasks: carrying water, clearing snow, chopping wood.",
+        "Watch for scams and exploitation. Protect people who are easy targets."
+      ],
+      "related": [
+        "community-organizing",
+        "chronic-conditions",
+        "hypothermia",
+        "heat-illness",
+        "medical-equipment-outage"
+      ],
+      "photoQuery": [
+        "checking on elderly neighbour",
+        "senior with volunteer",
+        "helping elderly"
+      ],
+      "phases": [
+        "24h",
+        "d2-3",
+        "d4-7",
+        "w2-4"
+      ]
+    },
+    {
+      "id": "community-food-water",
+      "title": "Community food and water distribution",
+      "summary": "When supplies arrive or are pooled, an orderly, fair system keeps peace and gets food to those who need it.",
+      "tags": [
+        "food distribution",
+        "water distribution",
+        "food bank",
+        "rationing",
+        "queue",
+        "community kitchen"
+      ],
+      "problems": [
+        "food shortage",
+        "share food",
+        "community"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Use one central spot with a clear schedule, posted on message boards.",
+        "Keep a list of households and how many people are in each, so shares are fair.",
+        "Deliver to people who can't come: the sick, disabled and elderly.",
+        "Serve in a line with volunteers handing out, rather than letting people take freely.",
+        "Keep food hygiene strict: handwashing, covered food, safe water for cooking and washing.",
+        "Be transparent: post what came in and what went out."
+      ],
+      "related": [
+        "community-sharing",
+        "community-organizing",
+        "sanitation-disease-prevention"
+      ],
+      "photoQuery": [
+        "food distribution line",
+        "food bank volunteers",
+        "community kitchen"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3",
+        "m3+"
+      ]
+    },
+    {
+      "id": "personal-security",
+      "title": "Avoiding conflict and staying safe",
+      "summary": "Most people help each other in disasters. Avoid drawing attention, calm tense situations, and protect your household quietly.",
+      "tags": [
+        "security",
+        "safety",
+        "conflict",
+        "de-escalation",
+        "theft",
+        "looting",
+        "home security"
+      ],
+      "problems": [
+        "feel unsafe",
+        "conflict with neighbours",
+        "someone threatening",
+        "theft"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "Keep a low profile: don't advertise food, fuel or a generator. Keep lights and cooking smells modest at night.",
+        "Lock doors, keep valuables out of sight, and store fuel and supplies securely.",
+        "Travel in pairs and in daylight. Let someone know where you are going.",
+        "Calm tense situations: speak slowly and quietly, keep your hands visible, give space, and don't argue over things that can be replaced.",
+        "Walk away from danger. No supplies are worth an injury when there is no hospital.",
+        "Strong neighbourhood ties are the best protection. A street where people know each other is a hard target.",
+        "Report crimes to police when phones work. Write down what happened, when and who was involved."
+      ],
+      "related": [
+        "community-organizing",
+        "community-sharing"
+      ],
+      "photoQuery": [
+        "neighbourhood watch sign",
+        "locked door",
+        "neighbourhood watch"
+      ],
+      "phases": [
+        "d4-7",
+        "w2-4",
+        "m2-3"
+      ]
+    }
+  ]
+}

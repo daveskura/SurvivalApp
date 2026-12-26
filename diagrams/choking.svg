@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" font-family="Segoe UI, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#c62828"/></marker></defs>
+<rect width="1200" height="800" fill="#fff"/>
+<text x="600" y="78" font-size="56" font-weight="700" text-anchor="middle" fill="#222">Choking, alone: two ways</text>
+<rect x="30" y="115" width="555" height="650" rx="24" fill="#eef5ff" stroke="#7aa7e0" stroke-width="4"/>
+<rect x="615" y="115" width="555" height="650" rx="24" fill="#eef5ff" stroke="#7aa7e0" stroke-width="4"/>
+<text x="70" y="185" font-size="64" font-weight="800" fill="#1d5fb0">1</text>
+<text x="655" y="185" font-size="64" font-weight="800" fill="#1d5fb0">2</text>
+<!-- Panel 1 -->
+<g stroke="#333" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="290" cy="215" r="42" fill="#ffd9b8"/>
+<path d="M285 258 q-25 80 -10 170 q5 40 8 60"/>
+<path d="M303 258 q40 50 42 110 q2 50 -15 110"/>
+<path d="M283 488 l-12 150 M305 488 l18 150"/>
+<path d="M295 300 q25 55 45 85"/>
+<circle cx="348" cy="392" r="20" fill="#ffd9b8"/>
+</g>
+<path d="M440 430 L385 400 L392 350" fill="none" stroke="#c62828" stroke-width="10" stroke-linecap="round" marker-end="url(#ar)"/>
+<circle cx="338" cy="430" r="7" fill="#1d5fb0"/>
+<path d="M332 432 L215 470" stroke="#1d5fb0" stroke-width="3"/>
+<text x="140" y="485" font-size="32" fill="#1d5fb0" font-weight="600">navel</text>
+<text x="307" y="695" font-size="38" font-weight="700" fill="#222" text-anchor="middle">Fist just above your navel,</text>
+<text x="307" y="740" font-size="38" font-weight="700" fill="#222" text-anchor="middle">thrust in and up, hard</text>
+<!-- Panel 2 -->
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M930 430 V640 M930 540 H1070 M1070 540 V640 M922 430 H940" stroke="#8d5a2b" stroke-width="14"/>
+<g stroke="#333" stroke-width="8">
+<path d="M865 485 Q900 450 930 438 Q975 425 1010 432"/>
+<path d="M865 485 L845 640 M868 485 L895 640"/>
+<path d="M1005 435 L1020 525"/>
+<circle cx="1052" cy="450" r="38" fill="#ffd9b8"/>
+</g></g>
+<path d="M930 300 V405" stroke="#c62828" stroke-width="10" stroke-linecap="round" marker-end="url(#ar)"/>
+<text x="892" y="695" font-size="38" font-weight="700" fill="#222" text-anchor="middle">Lean over a chair back and</text>
+<text x="892" y="740" font-size="38" font-weight="700" fill="#222" text-anchor="middle">drop your upper belly onto it</text>
+</svg>
