@@ -22,4 +22,4 @@ Rebuilding with `python3 tools/build.py` replaces `index.html` with one that onl
 3. Save it in `images/` under the exact name in the `file` column.
 4. Run `pip install pillow` once, then `python3 tools/build.py`.
 
-You can do this for as many photos as you like. Topics without a photo still work. `.gitignore` lists these file names so that they are not committed by accident. If you add another Pixabay photo, add its name there too.
+You can do this for as many photos as you like. Topics without a photo still work. `.gitignore` lists these file names so that they are not committed by accident. `tools/fetch_photos.py` adds any new Pixabay photo it saves to that list. After adding one by hand, with its row in `images/credits.csv`, run `python3 tools/skip_list.py`.

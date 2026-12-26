@@ -43,6 +43,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import skip_list
+
 # Wikimedia asks automated tools to include a way to contact the operator.
 # Put your email or a web page here (optional but recommended).
 CONTACT = "dskura@gmail.com"
@@ -398,6 +400,7 @@ def write_credits(rows):
         w = csv.DictWriter(fh, fieldnames=["file", "caption", "credit", "license", "source"], extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
+    skip_list.update()
 
 
 def apply_picks(path):
@@ -757,6 +760,7 @@ def auto_mode(todo, per_topic):
             if not exists:
                 w.writeheader()
             w.writerows(new_credits)
+        skip_list.update()
 
     # A page to check every new photo quickly.
     rows = "".join(
