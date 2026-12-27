@@ -146,6 +146,7 @@
   .seclinks { margin: 8px 0 4px; }
   .meslot { display: block; border: 1px dashed var(--border); border-radius: 12px; padding: 10px 12px; margin: 8px 0; }
   @media print { .meslot { display: none !important; } }
+  .mecard select { max-width: 100%; }
   .chip.mini { padding: 1px 8px; font-size: 0.8em; }
   .vaultfind { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 12px; margin: 8px 0; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
   .meform label .chip { margin-top: 6px; }
@@ -712,12 +713,161 @@
     d.items = meLoad().items; alert(NOT_SAVED); return false;
   };
   const meId = () => Math.random().toString(36).slice(2, 10);
+
+  // ---------- recognizing the same entry on two devices, so a QR update changes it instead of adding a second one ----------
+  // Every entry has its own id. A share carries the entry's id plus the ids it is known by on other devices ("ids"),
+  // and the receiving device remembers them. After that, changing the name, phone or category never loses the match.
+  const idsOf = x => [x.id, ...(Array.isArray(x.ids) ? x.ids : [])].filter(Boolean);
+  const cleanIds = a => Array.isArray(a) ? [...new Set(a.filter(i => typeof i === "string" && /^[a-z0-9]{1,12}$/.test(i)))].slice(0, 12) : [];
+  const setIds = (x, ids) => { const a = cleanIds(ids.filter(i => i !== x.id)); if (a.length) x.ids = a; else delete x.ids; return x; };
+  const forShare = ({ id, ids, from, updated, ...rest }) => ({ ...rest, ids: cleanIds(idsOf({ id, ids })) });
+  const sameId = (a, b) => idsOf(a).some(i => idsOf(b).includes(i));
+  const plain = t => (t || "").normalize("NFKC").trim().toLowerCase().replace(/\s+/g, " ");
+  const digits = t => (t || "").replace(/\D/g, "").slice(-10);
+  const samePhone = (a, b) => digits(a.phone).length >= 7 && digits(a.phone) === digits(b.phone);
+  // How sure we are that two entries are the same one: 0 = not, higher = surer.
+  function meSame(a, b) {
+    if (a.kind !== b.kind) return 0;
+    if (sameId(a, b)) return 9;
+    if (plain(a.name) === plain(b.name)) return a.slot === b.slot ? 5 : samePhone(a, b) ? 4 : 3;
+    if (a.slot === "home" && b.slot === "home") return 2;
+    if (["birth", "healthcard"].some(f => a[f] && b[f] && plain(a[f]) !== plain(b[f]))) return 0; // two people sharing a phone
+    return samePhone(a, b) ? 1 : 0;
+  }
+  const acct = x => plain(x.account).replace(/[\s-]/g, "");
+  function vaultSame(a, b) {
+    if (sameId(a, b)) return 9;
+    const title = plain(a.title) === plain(b.title), user = plain(a.username) && plain(a.username) === plain(b.username);
+    if (title && a.type === b.type) return user ? 6 : plain(a.username) && plain(b.username) ? 0 : 5; // two usernames: two accounts, such as his and her Gmail
+    if (title && user) return 4;
+    return acct(a).length >= 6 && acct(a) === acct(b) && a.type === b.type ? 2 : 0;
+  }
+  // Pairs each incoming entry with one of mine, surest pairs first. Each of mine is used once, so two incoming entries never overwrite the same one.
+  function pairUp(incoming, mine, same) {
+    const all = incoming.flatMap((a, i) => mine.map((b, j) => ({ i, j, n: same(a, b) }))).filter(x => x.n).sort((x, y) => y.n - x.n || x.i - y.i || x.j - y.j);
+    const out = incoming.map(() => null), used = new Set();
+    for (const { i, j } of all) if (!out[i] && !used.has(j)) { out[i] = mine[j]; used.add(j); }
+    return out;
+  }
+  // The "What to do" choice for one incoming entry: update the matched one, update another one, or add it.
+  function howSelect(match, others, nameOf, word) {
+    if (!match && !others.length) return null;
+    const first = match ? [match, ...others.filter(x => x !== match)] : others;
+    const sel = el("select", {}, match ? null : el("option", { value: "", text: "Add as a new " + word }),
+      first.map(x => el("option", { value: x.id, text: "Update my " + word + ": " + nameOf(x) })),
+      match ? el("option", { value: "", text: "Add as a new " + word }) : null);
+    return sel;
+  }
+  // Puts the chosen entries into list. rows: [{ nu, to }], to = id of mine to update, or "" to add.
+  function takeIn(list, rows) {
+    for (const { nu, to } of rows) {
+      const ex = to ? list.find(x => x.id === to) : null, ids = cleanIds(nu.ids);
+      if (ex) {
+        const all = [...ids, ...idsOf(ex)];
+        for (const o of list) if (o !== ex && o.ids) setIds(o, o.ids.filter(i => !ids.includes(i))); // these ids now mean ex
+        Object.assign(ex, nu, { id: ex.id }); setIds(ex, all);
+      } else {
+        const known = new Set(list.flatMap(idsOf));
+        list.push(setIds({ ...nu, id: meId() }, ids.filter(i => !known.has(i))));
+      }
+    }
+  }
+  const twice = rows => { const t = rows.map(r => r.to).filter(Boolean); return t.length !== new Set(t).size; };
+  const TWICE = "Two of these are set to update the same entry, so one would erase the other. Change \"What to do\" on one of them.";
+
+  // ---------- cleaning up entries that are already in here twice ----------
+  // Looser than matching a QR code, because the owner checks each pair before anything changes.
+  function meTwin(a, b) {
+    if (a.kind !== b.kind) return false;
+    if (sameId(a, b) || plain(a.name) === plain(b.name)) return true;
+    if (a.kind === "person") return samePhone(a, b) && !["birth", "healthcard", "relation"].some(f => a[f] && b[f] && plain(a[f]) !== plain(b[f]));
+    return samePhone(a, b) || !!a.slot && a.slot === b.slot && !ME_SLOT.get(a.slot).repeat && plain(meLabel(a)) === plain(meLabel(b));
+  }
+  function vaultTwin(a, b) {
+    if (vaultSame(a, b) || plain(a.title) === plain(b.title) && a.type === b.type) return true;
+    return !!plain(a.username) && plain(a.username) === plain(b.username) && !!plain(a.website) && plain(a.website) === plain(b.website);
+  }
+  const pairKey = (a, b) => [a.id, b.id].sort().join("+");
+  function findTwins(items, twin, notDup) { // each entry is in at most one pair at a time; a third copy shows up after the first two are combined
+    const out = [], used = new Set(), skip = new Set(notDup);
+    items.forEach((a, i) => {
+      if (used.has(a.id)) return;
+      const rest = items.slice(i + 1).filter(b => !used.has(b.id) && !skip.has(pairKey(a, b)) && twin(a, b));
+      const b = rest.find(x => !twinDiff(a, x).length) || rest[0]; // exact copies first
+      if (b) { out.push([a, b]); used.add(a.id); used.add(b.id); }
+    });
+    return out;
+  }
+  const TWIN_SKIP = ["id", "ids", "from", "updated", "kind"];
+  const twinDiff = (a, b) => [...new Set([...Object.keys(a), ...Object.keys(b)])].filter(f => !TWIN_SKIP.includes(f) && a[f] && b[f] && a[f].trim() !== b[f].trim());
+  // One entry holding everything from both. pick[f] = "a" or "b" where they differ; the value not picked goes into the notes.
+  function twinMerge(a, b, pick, labels, notesKey) {
+    const out = { ...b, ...a }, old = [];
+    for (const f of twinDiff(a, b)) {
+      const [win, lose] = pick[f] === "a" ? [a, b] : [b, a];
+      out[f] = win[f];
+      if (f === notesKey) out[f] = win[f] + "\n" + lose[f];
+      else old.push((labels[f] || f) + ": " + (f === "slot" ? ME_SLOT.get(lose[f]).label : lose[f]));
+    }
+    if (old.length) out[notesKey] = (out[notesKey] ? out[notesKey] + "\n" : "") + "From the duplicate: " + old.join("; ");
+    if (a.updated && b.updated) out.updated = a.updated > b.updated ? a.updated : b.updated;
+    return setIds(out, [...idsOf(a), ...idsOf(b)]);
+  }
+  // The screen for both family info and the vault. o: { items(), save(items) → true when saved, twin, nameOf, sub, labels, secret, notesKey, max, notDup(), setNotDup(list), back }
+  function twinScreen(o) {
+    const box = el("div", {});
+    const apply = async pairs => { // pairs: [a, b, pick]
+      const made = pairs.map(([a, b, pick]) => [a, b, twinMerge(a, b, pick, o.labels, o.notesKey)]);
+      const long = made.find(([, , m]) => (m[o.notesKey] || "").length > o.max);
+      if (long) { alert("The notes for " + o.nameOf(long[2]) + " would be too long to share later. Shorten them with Edit first."); return; }
+      const into = new Map(made.map(([a, , m]) => [a.id, m])), gone = new Set(made.map(([, b]) => b.id));
+      if (await o.save(o.items().filter(x => !gone.has(x.id)).map(x => into.get(x.id) || x))) draw();
+    };
+    const draw = () => {
+      const pairs = findTwins(o.items(), o.twin, o.notDup()), easy = pairs.filter(([a, b]) => !twinDiff(a, b).length), hard = pairs.filter(p => !easy.includes(p));
+      if (!pairs.length) { box.replaceChildren(el("p", { text: "✅ No duplicates found." }), el("p", {}, el("a", { class: "chip on", href: o.back, text: "Done" }))); return; }
+      const notDup = (a, b) => el("button", { class: "chip", type: "button", onclick: () => { o.setNotDup([...o.notDup(), pairKey(a, b)].slice(-300)); draw(); } }, "Not duplicates, keep both");
+      box.replaceChildren(...[
+        easy.length ? el("div", { class: "mecard" }, el("b", { text: easy.length === 1 ? "1 pair with nothing to decide" : easy.length + " pairs with nothing to decide" }),
+          el("p", { class: "muted small", text: "The two copies agree. Anything filled in on only one of them is kept." }),
+          easy.map(([a, b]) => el("div", { class: "mefield" }, o.nameOf(a) + " ", el("span", { class: "muted small", text: o.sub(a) + " " }), notDup(a, b))),
+          el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: () => apply(easy.map(([a, b]) => [a, b, {}])) }, easy.length === 1 ? "Combine them" : "Combine all " + easy.length))) : null,
+        ...hard.map(([a, b]) => {
+          const pick = {};
+          return el("div", { class: "mecard" }, el("b", { text: o.nameOf(a) + (o.nameOf(a) === o.nameOf(b) ? "" : " / " + o.nameOf(b)) }), el("span", { class: "muted small", text: " " + o.sub(a) }),
+            twinDiff(a, b).map(f => {
+              if (f === o.notesKey) return el("div", { class: "mefield muted small", text: "Notes: both are kept." });
+              pick[f] = "b"; // the later copy is usually the newer one
+              const say = x => f === "slot" ? ME_SLOT.get(x[f]).label : x[f], hide = o.secret.has(f), name = "tw" + a.id + b.id + f;
+              const row = (w, x) => {
+                const t = el("span", { text: hide ? "••••••" : say(x) });
+                return el("label", { class: "mecheck" }, el("input", { type: "radio", name, checked: w === "b" ? "checked" : null, onchange: () => { pick[f] = w; } }), " ", t,
+                  hide ? el("button", { class: "chip mini", type: "button", onclick: ev => { ev.preventDefault(); const on = t.textContent === "••••••"; t.textContent = on ? x[f] : "••••••"; ev.target.textContent = on ? "Hide" : "Show"; } }, "Show") : null);
+              };
+              return el("div", { class: "mefield" }, el("div", { class: "muted small", text: (o.labels[f] || f) + ": which one is right?" }), row("a", a), row("b", b));
+            }),
+            el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: () => apply([[a, b, pick]]) }, "Combine these two"), notDup(a, b)));
+        })].filter(Boolean));
+    };
+    draw();
+    return [el("p", { class: "muted", text: "These look like the same entry saved twice. Combining keeps one, with everything from both. Where they differ, the one you don't pick is copied into the notes, so nothing is lost." }), box];
+  }
+  const twinNote = (n, href) => n ? el("div", { class: "warnbox" }, n === 1 ? "One entry looks like it is in here twice. " : n + " entries look like they are in here twice. ", el("a", { href, text: "Check and combine duplicates →" })) : null;
+  const meTwins = d => findTwins(d.items, meTwin, store.get("menotdup", []));
+  function viewMeTwins() {
+    const labels = Object.fromEntries(Object.values(ME_KINDS).flatMap(k => k.fields.map(([f, l]) => [f, l.replace(/ \(.*\)$/, "")])));
+    return [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })), el("h1", { text: "🧹 Combine duplicates" }),
+      twinScreen({ items: () => meLoad().items, save: items => meSave({ items }), twin: meTwin, nameOf: x => ME_KINDS[x.kind].icon + " " + x.name,
+        sub: x => meLabel(x) || ME_KINDS[x.kind].label, labels: { ...labels, name: "Name", notes: "Notes", slot: "Line on the checklist", label: "Label" }, secret: new Set(), notesKey: "notes", max: 2000,
+        notDup: () => store.get("menotdup", []), setNotDup: l => store.set("menotdup", l), back: "#/me" })];
+  }
   function meClean(it) { // keep only known kinds and short text fields (also used for imported data)
     const k = ME_KINDS[it && it.kind];
     if (!k) return null;
     const out = { kind: it.kind };
     for (const [f] of k.fields) if (typeof it[f] === "string" && it[f].trim()) out[f] = it[f].slice(0, 2000);
     if (typeof it.from === "string") out.from = it.from.slice(0, 80);
+    if (cleanIds(it.ids).length) out.ids = cleanIds(it.ids);
     if (typeof it.slot === "string" && ME_SLOT.has(it.slot) && ME_SLOT.get(it.slot).kind === it.kind) out.slot = it.slot;
     if (typeof it.label === "string" && it.label.trim()) out.label = it.label.trim().slice(0, 120);
     if (!out.name && out.kind === "home" && out.address) out.name = "Home";
@@ -782,7 +932,7 @@
       const f = ev.target.files[0]; if (!f) return;
       try {
         const j = JSON.parse(await f.text());
-        const items = (j.items || []).map(meClean).filter(Boolean);
+        const items = (j.items || []).map(x => meClean(x && { ...x, ids: idsOf(x) })).filter(Boolean); // keep the old ids, so QR updates still find these
         if (!items.length) throw new Error("no entries");
         if (!confirm(`Add ${items.length} entries from this backup to your info?`)) return;
         d.items.push(...items.map(x => ({ ...x, id: meId() }))); if (meSave(d)) route();
@@ -796,6 +946,7 @@
       el("p", { class: "muted small", text: "Saved only on this device, in this browser. The guide never uploads it, and it is not in copies of the guide you send. It leaves this device only when you share it by QR code, print it or save a backup file." }),
       el("p", { class: "muted small", text: "It is not locked: anyone using this device while it is unlocked can read it. Clearing your browser data erases it, so keep a backup file or a printed copy." }),
       iosTabNote(),
+      twinNote(meTwins(d).length, "#/me/duplicates"),
       el("p", { class: "muted", text: "Tap a ＋ line to fill it in. Anything you add here also shows on the \"My local numbers and family information\" page." }),
       el("div", { class: "mebtns" }, el("a", { class: "chip on", href: "#/me/share", text: "📤 Share by QR code" }), el("a", { class: "chip", href: "#/me/scan", text: "📷 Scan a QR code" })),
       meChecklist(d, true),
@@ -928,7 +1079,7 @@
     let timer = null;
     const make = async () => {
       clearInterval(timer);
-      const chosen = d.items.filter(i => checks.get(i.id).checked).map(({ id, from, ...rest }) => rest);
+      const chosen = d.items.filter(i => checks.get(i.id).checked).map(forShare);
       if (!chosen.length) { out.replaceChildren(el("p", { class: "warnbox", text: "Tick at least one entry to share." })); return; }
       store.set("mefrom", fromIn.value.trim());
       const packed = await zipText(JSON.stringify({ v: 1, from: fromIn.value.trim().slice(0, 80), items: chosen }));
@@ -958,7 +1109,7 @@
   }
 
   function viewMeScan() {
-    const parts = new Map(); let total = 0, set = null, done = false;
+    const parts = new Map(); let total = 0, set = null, done = false, saved = false;
     const status = el("p", { class: "center", text: "Point the camera at the QR code on the other phone." });
     const result = el("div", {});
     const video = el("video", { playsinline: "", muted: "", class: "mevideo" }); video.muted = true;
@@ -976,17 +1127,18 @@
       try {
         const data = JSON.parse(await unzipText([...Array(total)].map((_, i) => parts.get(i + 1)).join("")));
         const items = (data.items || []).map(x => meClean({ ...x, from: data.from || "a QR code" })).filter(Boolean);
-        const mine = meLoad().items;
-        const digits = t => (t || "").replace(/\D/g, "").slice(-10);
-        const rows = items.map(it => {
-          const match = mine.find(m => m.kind === it.kind && ((it.slot === "home" && m.slot === "home") || m.name.trim().toLowerCase() === it.name.trim().toLowerCase() || (digits(m.phone).length >= 7 && digits(m.phone) === digits(it.phone))));
+        const mine = meLoad().items, matches = pairUp(items, mine, meSame);
+        const rows = items.map((it, i) => {
+          const match = matches[i];
+          const linked = match && sameId(match, it), renamed = match && plain(match.name) !== plain(it.name);
           const keep = el("input", { type: "checkbox", checked: "checked" });
-          const name = el("input", { type: "text", value: match ? match.name : it.name });
+          const name = el("input", { type: "text", value: match && !(linked && it.kind !== "person") ? match.name : it.name });
+          const theirs = renamed && name.value !== it.name ? el("button", { class: "chip mini", type: "button", onclick: () => { name.value = it.name; } }, "They wrote: " + it.name + ". Use this") : null;
           const rel = it.kind === "person" ? el("input", { type: "text", value: match ? (match.relation || "") : "", placeholder: "Their relationship to you (" + (it.relation ? "they wrote: " + it.relation : "for example: brother") + ")" }) : null;
-          const how = match ? el("select", {}, el("option", { value: "update", text: "Update my entry for " + match.name }), el("option", { value: "new", text: "Add as a new entry" })) : null;
+          const how = howSelect(match, mine.filter(m => m.kind === it.kind), m => m.name + (meLabel(m) ? " (" + meLabel(m) + ")" : ""), "entry");
           const row = el("div", { class: "mecard" },
             el("label", { class: "mecheck" }, keep, " " + ME_KINDS[it.kind].icon + " " + (meLabel(it) || ME_KINDS[it.kind].label) + (match ? " (you already have this one)" : " (new)")),
-            el("label", { class: "meform" }, el("span", { class: "muted small", text: "Name" }), name),
+            el("label", { class: "meform" }, el("span", { class: "muted small", text: "Name" }), name, theirs),
             rel ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "Relationship to you" }), rel) : null,
             how ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "What to do" }), how) : null);
           return { it, match, keep, name, rel, how, row };
@@ -996,15 +1148,15 @@
           ...rows.map(r => r.row),
           el("p", {}, el("button", { class: "chip on", type: "button", onclick: () => {
             const d = meLoad();
-            for (const r of rows) {
-              if (!r.keep.checked) continue;
+            const chosen = rows.filter(r => r.keep.checked).map(r => {
               const nu = { ...r.it, name: r.name.value.trim() || r.it.name };
               if (r.rel) { if (r.rel.value.trim()) nu.relation = r.rel.value.trim(); else delete nu.relation; }
-              const ex = r.match && r.how.value === "update" ? d.items.find(x => x.id === r.match.id) : null;
-              if (ex) Object.assign(ex, nu, { id: ex.id });
-              else d.items.push({ ...nu, id: meId() });
-            }
-            if (meSave(d)) location.hash = "#/me";
+              return { nu, to: r.how ? r.how.value : "" };
+            });
+            if (twice(chosen)) { alert(TWICE); return; }
+            if (saved) return; // a second tap must not add everything again
+            takeIn(d.items, chosen); saved = meSave(d);
+            if (saved) location.hash = "#/me";
           } }, "Save to my info")));
         status.textContent = "Done. Choose what to keep.";
       } catch (e) { status.textContent = "Could not read the codes (" + e.message + "). Try again."; done = false; parts.clear(); }
@@ -1160,6 +1312,22 @@
     return left < 8 ? "That is too easy to guess: it is mostly a common password, a pattern or a repeat." + tip : "";
   }
 
+  // Fields every item can have. Secret ones stay hidden until Show; copyable ones get a Copy button.
+  const VF = [["website", "Website or app"], ["username", "Username or email", "copy"], ["password", "Password or PIN", "secret copy"],
+    ["account", "Account, card or document number", "secret copy"], ["expiry", "Expiry date"], ["phone", "Phone number (lost card, support)"],
+    ["security", "Security questions and answers", "secret area"], ["details", "Notes", "secret area"]];
+  function viewVaultTwins() {
+    const head = [el("p", { class: "crumbs" }, el("a", { href: "#/vault", text: "← Private vault" })), el("h1", { text: "🧹 Combine duplicates" })];
+    if (!vault.key) return [...head, el("p", {}, "Unlock the vault first. ", el("a", { href: "#/vault", text: "Open the vault" }))];
+    const change = async part => { // on failure the vault stays as it was
+      const before = { ...vault.data }; Object.assign(vault.data, part);
+      try { await vaultWrite(); return true; } catch (e) { vault.data = before; alert(e.message); return false; }
+    };
+    return [...head, twinScreen({ items: () => vault.data.items, save: items => change({ items }), twin: vaultTwin, nameOf: x => x.title, sub: x => x.type,
+      labels: { ...Object.fromEntries(VF.map(([f, l]) => [f, l])), title: "Name", type: "Category" }, secret: new Set(VF.filter(([, , o = ""]) => o.includes("secret")).map(([f]) => f)), notesKey: "details", max: 5000,
+      notDup: () => vault.data.notDup || [], setNotDup: l => { change({ notDup: l }); }, back: "#/vault" })];
+  }
+
   function viewVault() {
     const head = [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })), el("h1", { text: "🔒 Private vault" })];
     if (!vaultOK()) return [...head, el("p", { class: "warnbox", text: "This browser can't encrypt here. Open the guide from its web address (https) or install it, then try again." })];
@@ -1229,10 +1397,6 @@
       try { await vaultWrite(); } catch (e) { d.items = before; alert(e.message); return; }
       route();
     };
-    // Fields every item can have. Secret ones stay hidden until Show; copyable ones get a Copy button.
-    const VF = [["website", "Website or app"], ["username", "Username or email", "copy"], ["password", "Password or PIN", "secret copy"],
-      ["account", "Account, card or document number", "secret copy"], ["expiry", "Expiry date"], ["phone", "Phone number (lost card, support)"],
-      ["security", "Security questions and answers", "secret area"], ["details", "Notes", "secret area"]];
     const editor = (it) => {
       const type = el("select", {}, VAULT_TYPES.map(t => el("option", { value: t, text: t, selected: (it ? it.type : "Other") === t ? "selected" : null })));
       const title = el("input", { type: "text", autocomplete: "off", value: it ? it.title : "", placeholder: "For example: Alectra hydro, Netflix, Gmail (dave), RBC chequing" });
@@ -1251,7 +1415,7 @@
         el("div", { class: "mebtns" },
           el("button", { class: "chip on", type: "button", onclick: async () => {
             if (!title.value.trim()) { alert("Please give it a name."); return; }
-            const nu = { id: it ? it.id : meId(), type: type.value, title: title.value.trim(), updated: new Date().toISOString().slice(0, 10) };
+            const nu = { id: it ? it.id : meId(), ...(it && it.ids ? { ids: it.ids } : {}), type: type.value, title: title.value.trim(), updated: new Date().toISOString().slice(0, 10) };
             for (const [f] of VF) if (inputs[f].value.trim()) nu[f] = inputs[f].value;
             await save(it ? d.items.map(x => x.id === it.id ? nu : x) : [...d.items, nu]);
           } }, "Save"),
@@ -1314,6 +1478,7 @@
         el("button", { class: "chip", type: "button", onclick: changePass }, "🔑 Change passphrase"),
         el("a", { class: "chip", href: "#/vault/share", text: "📤 Share by QR" }),
         el("a", { class: "chip", href: "#/me/scan", text: "📥 Receive by QR" })),
+      twinNote(findTwins(d.items, vaultTwin, d.notDup || []).length, "#/vault/duplicates"),
       box,
       d.items.length > 3 ? el("input", { type: "search", class: "vaultfind", placeholder: "🔍 Find (name, category, website, username)", autocomplete: "off", oninput: ev => {
         const q = ev.target.value.trim().toLowerCase();
@@ -1348,6 +1513,7 @@
     return (data.items || []).filter(x => x && typeof x.title === "string").map(x => {
       const it = { type: VAULT_TYPES.includes(VAULT_RENAME[x.type] || x.type) ? (VAULT_RENAME[x.type] || x.type) : "Other", title: x.title.slice(0, 200) };
       for (const k of ["website", "username", "password", "account", "expiry", "phone", "security", "details"]) if (typeof x[k] === "string" && x[k]) it[k] = x[k].slice(0, 5000);
+      if (cleanIds(x.ids).length) it.ids = cleanIds(x.ids);
       return it;
     });
   }
@@ -1362,7 +1528,7 @@
     let timer = null;
     const make = async () => {
       clearInterval(timer);
-      const chosen = sorted.filter(i => checks.get(i.id).checked).map(({ id, updated, ...rest }) => rest);
+      const chosen = sorted.filter(i => checks.get(i.id).checked).map(forShare);
       if (!chosen.length) { msg.textContent = "Tick at least one item."; return; }
       if (passWeak(pass.value)) { msg.textContent = passWeak(pass.value); return; }
       msg.textContent = "Encrypting…";
@@ -1399,49 +1565,60 @@
     const msg = el("p", { class: "muted" }), area = el("div", {});
     const sp = passInput("Passphrase for the shared codes");
     const review = items => {
-      const mine = vault.key ? vault.data.items : [];
-      const rows = items.map(it => {
-        const match = mine.find(m => m.type === it.type && m.title.trim().toLowerCase() === it.title.trim().toLowerCase());
+      const mine = vault.key ? vault.data.items : [], matches = pairUp(items, mine, vaultSame);
+      const rows = items.map((it, i) => {
+        const match = matches[i];
         const keep = el("input", { type: "checkbox", checked: "checked" });
         const name = el("input", { type: "text", value: it.title });
-        const how = match ? el("select", {}, el("option", { value: "update", text: "Update my " + match.title }), el("option", { value: "new", text: "Add as a new item" })) : null;
+        const how = howSelect(match, mine, m => m.title + " (" + m.type + ")", "item");
         return { it, match, keep, name, how, row: el("div", { class: "mecard" },
           el("label", { class: "mecheck" }, keep, " " + it.type + (match ? " (you already have this one)" : " (new)")),
           el("label", { class: "meform" }, el("span", { class: "muted small", text: "Name" }), name),
           how ? el("label", { class: "meform" }, el("span", { class: "muted small", text: "What to do" }), how) : null) };
       });
-      const own = passInput(store.get("vault", null) ? "Your own vault passphrase" : "Choose a passphrase for the vault on this phone");
-      const needOwn = !vault.key;
+      const own = passInput("Choose a passphrase for the vault on this phone");
+      const needOwn = !vault.key; // no vault here yet: a locked one is opened before this list is made, so its items can be matched
+      let saving = false;
       const saveBtn = el("button", { class: "chip on", type: "button", onclick: async () => {
+        if (saving) return; // a second tap must not add everything again
+        const chosen = rows.filter(r => r.keep.checked).map(r => ({ nu: { ...r.it, title: r.name.value.trim() || r.it.title, updated: new Date().toISOString().slice(0, 10) }, to: r.how ? r.how.value : "" }));
+        if (twice(chosen)) { msg.textContent = TWICE; return; }
+        saving = true; let ok = false;
         try {
           if (needOwn) {
-            if (store.get("vault", null)) {
-              msg.textContent = "Unlocking your vault…";
-              try { const r = await vaultOpen(own.value); vault.key = r.key; vault.data = r.data; } catch (e) { msg.textContent = "That passphrase didn't open the vault on this phone."; return; }
-            } else {
-              if (passWeak(own.value)) { msg.textContent = passWeak(own.value); return; }
-              if (!confirm("Your new vault passphrase is:\n\n" + own.value + "\n\nHave you written it down? If it is lost, the vault cannot be opened.")) return;
-              vault.data = null; await vaultCreate(own.value);
-            }
+            if (passWeak(own.value)) { msg.textContent = passWeak(own.value); return; }
+            if (!confirm("Your new vault passphrase is:\n\n" + own.value + "\n\nHave you written it down? If it is lost, the vault cannot be opened.")) return;
+            msg.textContent = "Creating your vault…";
+            vault.data = null; await vaultCreate(own.value);
           }
           const before = JSON.stringify(vault.data);
-          for (const r of rows) {
-            if (!r.keep.checked) continue;
-            const nu = { ...r.it, title: r.name.value.trim() || r.it.title, updated: new Date().toISOString().slice(0, 10) };
-            const ex = r.match && r.how.value === "update" ? vault.data.items.find(x => x.id === r.match.id) : null;
-            if (ex) Object.assign(ex, nu); else vault.data.items.push({ ...nu, id: meId() });
-          }
+          takeIn(vault.data.items, chosen);
           try { await vaultWrite(); } catch (e) { vault.data = JSON.parse(before); throw e; }
-          vaultTouch(); vaultIncoming = null; location.hash = "#/vault";
+          ok = true; vaultTouch(); vaultIncoming = null; location.hash = "#/vault";
         } catch (e) { msg.textContent = "Could not save (" + e.message + ")."; }
+        finally { saving = ok; } // after a failure it can be tried again
       } }, "Save to my vault");
       area.replaceChildren(...[el("h2", { text: items.length + " items" }), ...rows.map(r => r.row),
-        needOwn ? el("div", { class: "meform" }, el("label", {}, el("span", { text: store.get("vault", null) ? "Your vault on this phone is locked. Enter its passphrase to add these items:" : "There is no vault on this phone yet. Choose a passphrase to create one (at least 12 characters; you can use the same one):" }), own), passToggle()) : null,
+        needOwn ? el("div", { class: "meform" }, el("label", {}, el("span", { text: "There is no vault on this phone yet. Choose a passphrase to create one (at least 12 characters; you can use the same one):" }), own), passToggle()) : null,
         el("p", {}, saveBtn)].filter(Boolean));
+    };
+    // The vault here has to be open before the list is shown. Otherwise nothing in it can be matched, and every item would look new.
+    const unlockFirst = items => {
+      if (vault.key || !store.get("vault", null)) { review(items); return; }
+      const own = passInput("Your own vault passphrase");
+      const open = async () => {
+        msg.textContent = "Unlocking your vault…";
+        try { const r = await vaultOpen(own.value); vault.key = r.key; vault.data = r.data; vaultTouch(); }
+        catch (e) { msg.textContent = "That passphrase didn't open the vault on this phone."; return; }
+        msg.textContent = ""; review(items);
+      };
+      own.addEventListener("keydown", e => { if (e.key === "Enter") open(); });
+      area.replaceChildren(el("div", { class: "meform" }, el("label", {}, el("span", { text: "The codes are open. Now enter the passphrase for the vault on this phone, so items you already have are updated instead of added twice:" }), own)),
+        el("p", {}, el("button", { class: "chip on", type: "button", onclick: open }, "🔓 Unlock my vault")));
     };
     const go = async () => {
       msg.textContent = "Decrypting…";
-      try { const items = await vaultUnpack(vaultIncoming, sp.value); msg.textContent = ""; review(items); }
+      try { const items = await vaultUnpack(vaultIncoming, sp.value); msg.textContent = ""; unlockFirst(items); }
       catch (e) { msg.textContent = "That passphrase didn't open these codes. Check capitals and spaces."; }
     };
     sp.addEventListener("keydown", e => { if (e.key === "Enter") go(); });
@@ -1773,9 +1950,9 @@
       case "problems": view = viewProblems(); tab = "find"; break;
       case "timeline": view = viewTimeline(arg); tab = "find"; break;
       case "sky": view = viewSky(arg); break;
-      case "vault": view = arg === "share" ? viewVaultShare() : arg === "receive" ? viewVaultReceive() : viewVault(); tab = "vault"; break;
+      case "vault": view = arg === "share" ? viewVaultShare() : arg === "receive" ? viewVaultReceive() : arg === "duplicates" ? viewVaultTwins() : viewVault(); tab = "vault"; break;
       case "setup": view = viewSetup(); break;
-      case "me": view = !arg ? viewMe() : arg === "share" ? viewMeShare() : arg === "scan" ? viewMeScan() : viewMeEdit(arg); tab = "me"; break;
+      case "me": view = !arg ? viewMe() : arg === "share" ? viewMeShare() : arg === "scan" ? viewMeScan() : arg === "duplicates" ? viewMeTwins() : viewMeEdit(arg); tab = "me"; break;
       case "sos": view = viewSOS(); tab = "sos"; break;
       case "credits": view = viewCredits(); break;
       case "saved": view = viewSaved(); tab = "find"; break;

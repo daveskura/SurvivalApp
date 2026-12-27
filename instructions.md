@@ -145,6 +145,8 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 The `#/me` page lets each person enter family members, medical details, meeting places, neighbours and important numbers. It is stored only in that browser (`localStorage`, key `sg.me`), never in the data files or `index.html`. People can share chosen entries face to face as QR codes (several codes in a row when there is a lot), scan them in with the camera or from a photo, print them, and save or restore a backup file. None of this is encrypted: not the stored info, the QR codes (`SG1:`) or the backup file.
 
+**Updating by QR.** Each entry has an `id`. A share carries that id and any others the entry is known by (`ids`), and the receiving device keeps them, so later updates find the same entry even after its name changes. Entries that were never linked are matched by name, then phone (`meSame`), or by category, name, username and account number in the vault (`vaultSame`). `pairUp` uses each existing entry only once. A locked vault is opened before matching. `#/me/duplicates` and `#/vault/duplicates` combine entries that are already in twice (`twinMerge`): a value that isn't picked goes into the notes.
+
 ## Get ready in 5 steps
 
 The `#/setup` page is the newcomer checklist, and the home page shows its progress. Installing, and adding a family member plus a meeting place, tick themselves; people tick the rest. Ticks are stored in `localStorage` key `sg.setup`. The steps are the `SETUP` list in `app.html`.
