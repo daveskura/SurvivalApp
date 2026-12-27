@@ -46,6 +46,9 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "vet"
       ]
     },
     {

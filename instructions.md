@@ -110,6 +110,7 @@ Each topic is an entry in its category file:
   "phases": ["24h", "d2-3"],              // optional; ids from "phases" in _categories.json (shown on the Timeline)
   "order": 1,                              // optional; sorts topics of the same priority (used for the almanac months)
   "tool": "sky",                           // optional; adds a button: "sky" (sun and moon calendar), "me" (My family info), "savecopy" (save or send the guide)
+  "mine": ["plumber", "home"],             // optional; shows these My family info answers on the topic. Names are the slots in ME_SLOTS in app.html; "person" is all family members
   "sections": [{ "heading": "...", "text": "...", "list": ["..."], "links": ["other-topic-id"], "phases": ["24h"] }],  // links and phases are optional and show as buttons under the section. "Ongoing care" and "Danger signs" headings get their own colours
   "warnings": ["Shown in a red box at the top."],
   "related": ["other-topic-id"],
@@ -144,6 +145,8 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 ## My family info
 
 The `#/me` page lets each person enter family members, medical details, meeting places, neighbours and important numbers. It is stored only in that browser (`localStorage`, key `sg.me`), never in the data files or `index.html`. People can share chosen entries face to face as QR codes (several codes in a row when there is a lot), scan them in with the camera or from a photo, print them, and save or restore a backup file. None of this is encrypted: not the stored info, the QR codes (`SG1:`) or the backup file.
+
+**The checklist.** `ME_SLOTS` in `app.html` lists every question. The answers show on `#/me`, on the "My local numbers and family information" topic (`"tool": "me"`, with blanks to write on when printed), on topics that name a line in `"mine"`, in search results, and the home address on the emergency page. To add a question, add a line to `ME_SLOTS` with a new `slot` name. Don't rename or remove slots: saved entries use them. On topics marked critical that have steps, only answers already filled in are shown.
 
 **Updating by QR.** Each entry has an `id`. A share carries that id and any others the entry is known by (`ids`), and the receiving device keeps them, so later updates find the same entry even after its name changes. Entries that were never linked are matched by name, then phone (`meSame`), or by category, name, username and account number in the vault (`vaultSame`). `pairUp` uses each existing entry only once. A locked vault is opened before matching. `#/me/duplicates` and `#/vault/duplicates` combine entries that are already in twice (`twinMerge`): a value that isn't picked goes into the notes.
 

@@ -49,6 +49,11 @@
         "d2-3",
         "d4-7",
         "w2-4"
+      ],
+      "mine": [
+        "neighbour-help",
+        "neighbour-1",
+        "neighbour-2"
       ]
     },
     {
@@ -193,6 +198,12 @@
         "before",
         "24h",
         "d2-3"
+      ],
+      "mine": [
+        "meet-near",
+        "meet-far",
+        "out-of-town",
+        "school"
       ]
     },
     {

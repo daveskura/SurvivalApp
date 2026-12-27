@@ -136,7 +136,7 @@
   .mehead { display: flex; align-items: baseline; gap: 6px; } .meedit { margin-left: auto; font-size: 0.9em; }
   .mefield { white-space: pre-wrap; margin-top: 2px; }
   .meform label { display: block; margin: 10px 0; } .meform label span { display: block; font-size: 0.9em; color: var(--muted); }
-  .meform input, .meform textarea, .mecheck input[type=text] { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
+  .meform input, .meform select, .meform textarea, .mecheck input[type=text] { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
   .mecheck { display: block; padding: 6px 0; }
   details.mecard > summary { cursor: pointer; list-style: none; }
   details.mecard > summary::-webkit-details-marker { display: none; }
@@ -145,7 +145,9 @@
   details.mecard[open] > summary { margin-bottom: 6px; }
   .seclinks { margin: 8px 0 4px; }
   .meslot { display: block; border: 1px dashed var(--border); border-radius: 12px; padding: 10px 12px; margin: 8px 0; }
-  @media print { .meslot { display: none !important; } }
+  .meblank { border-style: dashed; } .meblank .meedit { white-space: nowrap; }
+  @media print { .mecard { padding: 3px 8px; margin: 3px 0; } .meblank { border: 0; } .mesummary h2 { margin: 10px 0 2px; } }
+  @media print { .mefor .mebtns, .meslot { display: none !important; } }
   .mecard select { max-width: 100%; }
   .chip.mini { padding: 1px 8px; font-size: 0.8em; }
   .vaultfind { width: 100%; box-sizing: border-box; font: inherit; padding: 8px 12px; margin: 8px 0; border-radius: 10px; border: 1px solid var(--border); background: var(--panel); color: var(--text); }
@@ -688,25 +690,80 @@
       { slot: "pharmacy", kind: "service", label: "Pharmacy, and whether it delivers" },
       { slot: "pharmacy-24", kind: "service", label: "A 24-hour pharmacy" },
       { slot: "vet", kind: "service", label: "Vet or emergency animal hospital" },
-      { slot: "health-other", kind: "service", label: "Another doctor, specialist, dentist or clinic", repeat: true, more: "Add another doctor or health contact" }] }];
+      { slot: "health-other", kind: "service", label: "Another doctor, specialist, dentist or clinic", repeat: true, optional: true, more: "Add another doctor or health contact" }] },
+    { sec: "🏛 Local services", items: [
+      { slot: "police", kind: "service", label: "Police non-emergency" },
+      { slot: "fire", kind: "service", label: "Fire non-emergency" },
+      { slot: "city", kind: "service", label: "City or town (311 or direct number)" },
+      { slot: "region", kind: "service", label: "Region or county emergency management" },
+      { slot: "power-outage", kind: "service", label: "Electricity outage line" },
+      { slot: "gas-leak", kind: "service", label: "Gas leak line (on your gas bill)" },
+      { slot: "water-emergency", kind: "service", label: "Water and sewer emergency" },
+      { slot: "radio", kind: "service", label: "Local CBC Radio One frequency, and an AM news station", ask: "Stations and frequencies" }] },
+    { sec: "🗳 Your elected representatives", note: "They can help when a government service is stuck, for example a lost passport before a trip or a benefit that stopped. Find your MP by postal code at elections.ca, your MPP or MLA on your provincial elections website, and your mayor and councillor on your city's website.", items: [
+      { slot: "mp", kind: "service", label: "Member of Parliament (MP), federal", ask: "Name" },
+      { slot: "mpp", kind: "service", label: "MPP, MLA or MNA (provincial)", ask: "Name" },
+      { slot: "mayor", kind: "service", label: "Mayor", ask: "Name" },
+      { slot: "councillor", kind: "service", label: "City or town councillor", ask: "Name" }] },
+    { sec: "🔧 Car and home repairs", note: "Pick these before you need them. In a storm everyone calls at once, and you want someone you already trust. Ask neighbours for names, and check that trades are licensed and insured.", items: [
+      { slot: "roadside", kind: "service", label: "Roadside help (CAA 1-800-222-4357, or your insurance or credit card)" },
+      { slot: "tow", kind: "service", label: "Tow truck" },
+      { slot: "plumber", kind: "service", label: "Plumber (burst pipes, sump pump)" },
+      { slot: "electrician", kind: "service", label: "Electrician" },
+      { slot: "furnace", kind: "service", label: "Furnace and heating repair" },
+      { slot: "locksmith", kind: "service", label: "Locksmith" },
+      { slot: "roofer", kind: "service", label: "Roofer or tree removal" },
+      { slot: "landlord", kind: "service", label: "Landlord or building superintendent" }] },
+    { sec: "🛒 Food and supplies", items: [
+      { slot: "grocery", kind: "service", label: "Grocery store that delivers", repeat: true, more: "Add another grocery store" },
+      { slot: "food-bank", kind: "service", label: "Nearest food bank" },
+      { slot: "warming", kind: "service", label: "Local community or emergency warming and cooling centre", repeat: true, more: "Add another warming or cooling centre" },
+      { slot: "hardware", kind: "service", label: "Hardware store" },
+      { slot: "gas-station", kind: "service", label: "Gas station with a backup generator, if you know one" }] },
+    { sec: "📄 Accounts and policies", note: "This page is not locked. Keep bank account, card and ID numbers in the private vault instead.", items: [
+      { slot: "home-insurance", kind: "service", label: "Home or tenant insurance company and policy number" },
+      { slot: "car-insurance", kind: "service", label: "Car insurance company and policy number" },
+      { slot: "bank", kind: "service", label: "Bank phone line (from the back of your card)" },
+      { slot: "telecom", kind: "service", label: "Phone and internet company" }] }];
   const ME_SLOT = new Map(ME_SLOTS.flatMap(s => s.items).filter(x => x.slot).map(x => [x.slot, x]));
   const meLabel = it => it.label || (it.slot && ME_SLOT.has(it.slot) ? ME_SLOT.get(it.slot).label : ""); // your own label wins over the checklist's
   const meInLine = (line, x) => line.slot ? x.slot === line.slot : x.kind === line.kind && !x.slot;
+  const meNewHref = line => "#/me/new/" + line.kind + (line.slot ? "/" + line.slot : "");
+  function meBlank(line) { // an unanswered line on the topic page: a blank to write on when printed, and a link to fill it in
+    const row = t => el("div", { class: "mefield" }, el("span", { class: "muted", text: t + ": ____" }));
+    return el("div", { class: "mecard meblank" }, el("div", { class: "mehead" }, el("span", { class: "muted", text: line.label + ": ____" }), el("a", { class: "meedit", href: meNewHref(line), text: "Fill in" })),
+      line.kind === "person" ? ME_KINDS.person.fields.filter(([f]) => !["gps", "notes"].includes(f)).map(([, l]) => row(l)) : null);
+  }
   function meChecklist(d, editable) {
     const used = new Set();
-    const out = ME_SLOTS.map(sec => [el("h2", { text: sec.sec }), sec.items.map(line => {
-      if (line.repeat) {
-        const people = d.items.filter(x => meInLine(line, x)); people.forEach(p => used.add(p.id));
-        return [people.map(meCard), editable ? el("a", { class: "meslot", href: "#/me/new/" + line.kind + (line.slot ? "/" + line.slot : ""), text: "＋ " + (people.length ? line.more : line.label) }) : (people.length || line.slot ? null : el("p", { class: "muted", text: line.label + ": ____" }))];
-      }
-      const its = d.items.filter(x => x.slot === line.slot); // a line can hold several, such as two family doctors
-      if (its.length) { its.forEach(x => used.add(x.id)); return its.map(meCard); }
-      return editable ? el("a", { class: "meslot", href: `#/me/new/${line.kind}/${line.slot}`, text: "＋ " + line.label }) : el("p", { class: "muted", text: line.label + ": ____" });
+    const out = ME_SLOTS.map(sec => [el("h2", { text: sec.sec }), sec.note ? el("p", { class: "muted small", text: sec.note }) : null, sec.items.map(line => {
+      const its = d.items.filter(x => meInLine(line, x)); // a line can hold several, such as two family doctors
+      its.forEach(x => used.add(x.id));
+      if (its.length && !(editable && line.repeat)) return its.map(meCard);
+      if (editable) return [its.map(meCard), el("a", { class: "meslot", href: meNewHref(line), text: "＋ " + (its.length ? line.more : line.label) })];
+      return line.optional ? null : meBlank(line);
     })]);
     const rest = d.items.filter(x => !used.has(x.id));
     if (rest.length) out.push(el("h2", { text: "📎 Other people, places and numbers" }), rest.map(meCard));
     return out;
   }
+  // Answers that belong with another topic, such as your plumber on the frozen pipes page. The topic's "mine" lists the lines ("person" = family members).
+  function meForTopic(e) {
+    const d = meLoad(), lines = (e.mine || []).map(m => m === "person" ? ME_SLOTS.flatMap(s => s.items).find(l => l.kind === "person") : ME_SLOT.get(m)).filter(Boolean);
+    const has = l => d.items.filter(x => meInLine(l, x)), missing = lines.filter(l => !has(l).length);
+    const urgent = e.priority === "critical" && (e.steps || []).length; // no "fill this in" in the middle of an emergency
+    if (!lines.length || urgent && missing.length === lines.length) return null;
+    return el("section", { class: "mefor" }, el("h2", { text: "👪 From your family info" }), lines.flatMap(has).map(meCard),
+      urgent || !missing.length ? null : el("div", { class: "mebtns" }, missing.map(l => el("a", { class: "chip", href: meNewHref(l), text: "＋ " + shortLabel(l) }))));
+  }
+  const shortLabel = line => line.kind === "person" ? "Family member" : line.slot === "home" ? "Home address" : line.slot === "out-of-town" ? "Out-of-town contact" : line.label.split(/ \(|, /)[0];
+  function meFind(q) { // your own entries that match a search, such as "plumber"
+    const words = norm(q).split(" ").filter(Boolean);
+    if (!words.length || words.join("").length < 3) return [];
+    return meLoad().items.filter(x => { const t = " " + norm([x.name, meLabel(x), x.relation].filter(Boolean).join(" ")); return words.every(w => t.includes(" " + w)); }).slice(0, 5);
+  }
+  let meBack = { href: "#/me", y: 0 }, meScroll = null; // where the form was opened from, so saving returns there
+  function meDone() { meScroll = meBack.y; location.hash = meBack.href; }
   const meLoad = () => { const d = store.get("me", null); return d && Array.isArray(d.items) ? d : { items: [] }; };
   const meSave = d => { // tells the person when it fails, and puts d back to what is really stored
     if (store.set("me", d)) return true;
@@ -902,6 +959,7 @@
         f.startsWith("phone") ? el("a", { href: "tel:" + it[f].replace(/[^0-9+]/g, ""), text: it[f] }) : f === "gps" ? meGpsLine(it[f]) : it[f]));
     const edit = el("a", { class: "meedit", href: "#/me/edit/" + it.id, text: "Edit" });
     const slotLabel = meLabel(it) ? el("div", { class: "muted small", text: meLabel(it) }) : null;
+    const sameAsLabel = it.slot && ME_SLOT.has(it.slot) && it.name === shortLabel(ME_SLOT.get(it.slot)) && !it.label;
     if (it.kind === "person") { // family members fold up: name, relationship and phone show; tap to see the rest
       const det = el("details", { class: "mecard" },
         el("summary", { class: "mehead" }, el("b", { text: k.icon + " " + it.name }),
@@ -912,7 +970,7 @@
       det.addEventListener("toggle", () => det.open ? meOpen.add(it.id) : meOpen.delete(it.id));
       return det;
     }
-    return el("div", { class: "mecard" }, slotLabel,
+    return el("div", { class: "mecard" }, sameAsLabel ? null : slotLabel,
       el("div", { class: "mehead" }, el("b", { text: k.icon + " " + it.name }),
         it.from ? el("span", { class: "muted small", text: " from " + it.from }) : null, edit),
       lines);
@@ -920,11 +978,11 @@
   const meOpen = new Set(); // which family members are unfolded, kept while the guide is open
   window.addEventListener("beforeprint", () => document.querySelectorAll("details.mecard").forEach(x => x.open = true));
 
-  function meSummary() { // the family info entered on this phone, shown inside a guide topic
+  function meSummary() { // the family info entered on this phone, with blanks for what is missing, shown inside a guide topic
     const d = meLoad();
     return el("div", { class: "mesummary" },
-      d.items.length ? meChecklist(d, false) : el("p", { class: "muted", text: "Nothing entered yet on this phone." }),
-      el("a", { class: "toolbtn", href: "#/me", text: d.items.length ? "👪 Add or change in My family info" : "👪 Start filling in My family info" }));
+      el("a", { class: "toolbtn", href: "#/me", text: d.items.length ? "👪 Add or change in My family info" : "👪 Start filling in My family info" }),
+      meChecklist(d, false));
   }
   function viewMe() {
     const d = meLoad();
@@ -947,7 +1005,7 @@
       el("p", { class: "muted small", text: "It is not locked: anyone using this device while it is unlocked can read it. Clearing your browser data erases it, so keep a backup file or a printed copy." }),
       iosTabNote(),
       twinNote(meTwins(d).length, "#/me/duplicates"),
-      el("p", { class: "muted", text: "Tap a ＋ line to fill it in. Anything you add here also shows on the \"My local numbers and family information\" page." }),
+      el("p", { class: "muted", text: "Tap a ＋ line to fill it in. Your answers also show on the \"My local numbers and family information\" page, on topics where they help (such as your plumber on the frozen pipes page) and when you search." }),
       el("div", { class: "mebtns" }, el("a", { class: "chip on", href: "#/me/share", text: "📤 Share by QR code" }), el("a", { class: "chip", href: "#/me/scan", text: "📷 Scan a QR code" })),
       meChecklist(d, true),
       el("h3", { text: "Add something else" }),
@@ -993,22 +1051,23 @@
       ev.preventDefault();
       const nu = { ...it };
       for (const [f] of k.fields) { const v = inputs[f].value.trim(); if (v) nu[f] = v; else delete nu[f]; }
-      if (!nu.name) { alert("Please fill in the first box."); return; }
-      if (lineSel) {
+            if (lineSel) {
         const slot = lineSel.value, lab = labelIn.value.trim();
         if (slot) nu.slot = slot; else delete nu.slot;
         if (lab && lab !== (slot ? ME_SLOT.get(slot).label : "")) nu.label = lab; else delete nu.label;
       }
+      if (!nu.name && nu.slot && k.fields.some(([f]) => nu[f])) nu.name = shortLabel(ME_SLOT.get(nu.slot)); // only a phone number or address was typed
+      if (!nu.name) { alert("Please fill in the first box."); return; }
       if (nu.gps && !meParseGps(nu.gps)) { alert("The GPS location should be two numbers: latitude, longitude (for example 43.59012, -79.64412)."); return; }
       if (nu.id) d.items[d.items.findIndex(i => i.id === nu.id)] = nu; else d.items.push({ ...nu, id: meId() });
-      if (meSave(d)) location.hash = "#/me";
+      if (meSave(d)) meDone();
     } },
       lineSel ? [el("label", {}, el("span", { text: "Which line on the checklist" }), lineSel),
         el("label", {}, el("span", { text: "Label (change it to anything, for example: Family doctor (Dr. Lee))" }), labelIn)] : null,
       k.fields.map(([f, label, type]) => {
         const inp = type === "area" ? el("textarea", { rows: 2 }) : el("input", { type: type === "gps" ? "text" : type || "text", autocomplete: "off", placeholder: type === "gps" ? "for example 43.59012, -79.64412" : null });
         inp.value = it[f] || ""; inputs[f] = inp;
-        if (type !== "gps") return el("label", {}, el("span", { text: label }), inp);
+        if (type !== "gps") return el("label", {}, el("span", { text: f === "name" && it.slot && ME_SLOT.get(it.slot).ask || label }), inp);
         const note = el("span", { class: "muted small" });
         const here = el("button", { class: "chip", type: "button", onclick: () => {
           if (!navigator.geolocation) { note.textContent = " This device cannot share its location."; return; }
@@ -1018,14 +1077,14 @@
         } }, "📍 Use where I am now");
         return el("div", { class: "megps" }, el("label", {}, el("span", { text: label + ". Stand at the spot and tap the button, or type it in." }), inp), el("div", { class: "mebtns" }, here, note));
       }),
-      el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "submit" }, "Save"), el("a", { class: "chip", href: "#/me", text: "Cancel" }),
+      el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "submit" }, "Save"), el("a", { class: "chip", href: meBack.href, onclick: () => { meScroll = meBack.y; }, text: "Cancel" }),
         it.id ? el("button", { class: "chip", type: "button", onclick: () => {
           if (!confirm("Delete " + it.name + "?")) return;
-          d.items = d.items.filter(i => i.id !== it.id); if (meSave(d)) location.hash = "#/me";
+          d.items = d.items.filter(i => i.id !== it.id); if (meSave(d)) meDone();
         } }, "🗑 Delete") : null));
-    return [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })),
+    return [el("p", { class: "crumbs" }, el("a", { href: meBack.href, onclick: () => { meScroll = meBack.y; }, text: meBack.href === "#/me" ? "← My family info" : "← Back" })),
       el("h1", { text: k.icon + " " + (it.id ? it.name : meLabel(it) || "New " + k.label.toLowerCase()) }),
-      it.slot && !it.id ? el("p", { class: "muted small", text: "Put the name in the first box (for example the hospital's or neighbour's name), then the rest." }) : null, form];
+      it.slot && !it.id ? el("p", { class: "muted small", text: "Fill in what you know and leave the rest empty. You can add more later." }) : null, form];
   }
 
   // --- packing info into QR codes: JSON, compressed when the browser can, split into numbered parts ---
@@ -1807,7 +1866,9 @@
   }
   function viewSOS() {
     const list = sortEntries(KB.entries.filter(e => e.priority === "critical"));
+    const homes = meLoad().items.filter(x => x.kind === "home" && (x.address || x.intersection));
     return [el("h1", { text: "🚨 Emergency topics" }), el("p", { class: "muted", text: "Life-threatening situations, most urgent first." }),
+      homes.length ? el("section", { class: "mefor" }, el("p", { class: "muted small", text: "If you are at home, tell 911 this address:" }), homes.map(meCard)) : null,
       el("div", { class: "list" }, list.map(itemLink))];
   }
   function viewCategory(id) {
@@ -1822,7 +1883,9 @@
   function viewSearch(q) {
     const { list: res, fixed } = search(q);
     const shown = res.filter(matchesFilters);
+    const mine = meFind(q);
     return [el("h1", { text: `Results for “${q}”` }),
+      mine.length ? el("section", { class: "mefor" }, el("h2", { text: "👪 From your family info" }), mine.map(meCard)) : null,
       fixed ? el("p", { class: "muted" }, `“${q}” is not in the guide as typed. Showing results for `, el("b", { text: fixed }), ".") : null,
       shown.length ? el("div", { class: "list" }, shown.slice(0, 40).map(itemLink))
         : el("p", { class: "muted" }, "Nothing found. Try a simpler word like ", el("b", { text: "water" }), ", ", el("b", { text: "fire" }), " or ", el("b", { text: "berries" }), "."),
@@ -1899,7 +1962,10 @@
     }
     if (e.steps && e.steps.length)
       out.push(el("h2", { class: e.stepsHeading === "Immediate action" ? "ia" : null, text: e.stepsHeading === "Immediate action" ? "🚑 Immediate action" : (e.stepsHeading || "What to do") }), el("ol", { class: "steps" }, e.steps.map(s => el("li", { text: s }))));
-    for (const s of e.sections || []) {
+    const mine = meForTopic(e); // after the steps, or after the first section when there are none
+    if (mine && (e.steps || []).length) out.push(mine);
+    for (const [i, s] of (e.sections || []).entries()) {
+      if (mine && i === 1 && !(e.steps || []).length) out.push(mine);
       const hk = s.heading === "Ongoing care" ? ["oc", "🩹 Ongoing care"] : /^Danger signs/.test(s.heading) ? ["ds", "⚠️ " + s.heading] : [null, s.heading];
       out.push(el("h2", { class: hk[0], text: hk[1] }));
       if (s.text) out.push(el("p", { text: s.text }));
@@ -1936,11 +2002,15 @@
   q.addEventListener("keydown", ev => { if (ev.key === "Enter") q.blur(); });
   document.getElementById("homeBtn").addEventListener("click", () => { q.value = ""; location.hash = "#/"; });
 
+  let lastHash = "", wasForm = false;
   function route(fromTyping) {
     meStopCamera();
     const h = location.hash.replace(/^#\/?/, "");
     const [kind, ...rest] = h.split("/");
     const arg = decodeURIComponent(rest.join("/"));
+    const isForm = kind === "me" && /^(new|edit)\//.test(arg);
+    if (isForm && !wasForm) meBack = { href: /^#\/(e|s|sos)(\/|$)/.test(lastHash) ? lastHash : "#/me", y: window.scrollY };
+    wasForm = isForm; lastHash = location.hash;
     let view, tab = "";
     switch (kind) {
       case "e": view = viewEntry(arg); break;
@@ -1961,7 +2031,8 @@
     if (kind !== "s" && !fromTyping) q.value = "";
     app.replaceChildren(...[].concat(view).flat(Infinity).filter(Boolean));
     document.querySelectorAll("nav.tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
-    if (!fromTyping) window.scrollTo(0, 0);
+    if (!fromTyping) window.scrollTo(0, meScroll || 0);
+    meScroll = null;
   }
   window.addEventListener("hashchange", () => route(false));
 

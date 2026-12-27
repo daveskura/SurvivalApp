@@ -122,7 +122,7 @@ def main() -> int:
             for s in e.get("seasons", []):
                 if s not in seasons:
                     errors.append(f"{where}: unknown season '{s}'")
-            for k in ("tags", "problems", "regions", "seasons", "steps", "warnings", "related", "phases"):
+            for k in ("tags", "problems", "regions", "seasons", "steps", "warnings", "related", "phases", "mine"):
                 if k in e and not (isinstance(e[k], list) and all(isinstance(x, str) for x in e[k])):
                     errors.append(f"{where}: '{k}' must be a list of text")
             for sec in e.get("sections", []):
@@ -133,6 +133,13 @@ def main() -> int:
             if not (e.get("steps") or e.get("sections") or e.get("plant")):
                 warnings.append(f"{where}: has no steps, sections or plant info")
             entries.append(e)
+
+    # "mine" names lines of the My family info checklist (ME_SLOTS in app.html)
+    slots = set(re.findall(r'\{ slot: "([^"]+)"', (ROOT / "app.html").read_text(encoding="utf-8"))) | {"person"}
+    for e in entries:
+        for m in e.get("mine", []):
+            if m not in slots:
+                errors.append(f"{e.get('id', '?')}: 'mine' has '{m}', which is not on the My family info checklist")
 
     ids = [e["id"] for e in entries if "id" in e]
     for d in {i for i in ids if ids.count(i) > 1}:

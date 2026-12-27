@@ -373,6 +373,10 @@
       ],
       "phases": [
         "24h"
+      ],
+      "mine": [
+        "roadside",
+        "tow"
       ]
     },
     {
@@ -908,6 +912,9 @@
       ],
       "phases": [
         "24h"
+      ],
+      "mine": [
+        "power-outage"
       ]
     },
     {

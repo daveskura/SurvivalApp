@@ -456,6 +456,12 @@
       ],
       "phases": [
         "before"
+      ],
+      "mine": [
+        "meet-near",
+        "meet-far",
+        "out-of-town",
+        "radio"
       ]
     },
     {

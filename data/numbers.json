@@ -166,12 +166,22 @@
       "verified": "December 2026",
       "phases": [
         "24h"
+      ],
+      "mine": [
+        "home",
+        "hospital-1",
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
       "id": "numbers-my-local",
       "title": "My local numbers and family information",
-      "summary": "Your family's people, meeting places, medical details and important numbers, from My family info. Below is a checklist of what to add.",
+      "summary": "Your family's people, meeting places, medical details and important numbers, filled in from My family info on this device. Tap Fill in on any blank line.",
       "tags": [
         "phone numbers",
         "local numbers",
@@ -185,7 +195,22 @@
         "tow truck",
         "plumber",
         "electrician",
-        "furnace repair"
+        "furnace repair",
+        "insurance",
+        "MP",
+        "councillor",
+        "locksmith",
+        "roofer",
+        "landlord",
+        "vet",
+        "food bank",
+        "hardware store",
+        "outage line",
+        "meeting place",
+        "out-of-town contact",
+        "home address",
+        "neighbour",
+        "school"
       ],
       "problems": [
         "who do I call",
@@ -201,113 +226,10 @@
       ],
       "priority": "high",
       "steps": [
-        "Add each item from the checklist below in My family info, as a family member, neighbour, meeting place or important number. It shows up on this page by itself.",
+        "Tap Fill in beside a blank line above, or open My family info. Your answers are saved on this device and show here by themselves.",
         "Look numbers up on official websites or your bills, not from search ads.",
         "Print this page and keep copies on the fridge, in your wallet, your car and your go-bag.",
         "Check it once a year, for example when you change smoke alarm batteries."
-      ],
-      "sections": [
-        {
-          "heading": "Your home",
-          "list": [
-            "Home address and nearest intersection: ____",
-            "Family meeting place nearby: ____",
-            "Meeting place out of the area: ____",
-            "Out-of-town contact who relays news (long distance often works when local lines are jammed): ____",
-            "Neighbour who can help: ____"
-          ]
-        },
-        {
-          "heading": "Family and neighbours",
-          "list": [
-            "Family member, phone and where they work or go to school: ____",
-            "Family member, phone and where they work or go to school: ____",
-            "Out-of-town contact everyone checks in with: ____",
-            "Nearby neighbour: ____",
-            "Second nearby neighbour: ____",
-            "Children's school or daycare and its emergency plan: ____"
-          ]
-        },
-        {
-          "heading": "Medical information for each person",
-          "list": [
-            "Name, date of birth and health card number: ____",
-            "Medical conditions: ____",
-            "Allergies and what happens: ____",
-            "Medicines and doses (see 'Medication inventory and paper records'): ____",
-            "Devices (pacemaker, insulin pump, oxygen, CPAP) and suppliers: ____",
-            "Blood type, if known: ____",
-            "Family doctor and pharmacy: ____"
-          ]
-        },
-        {
-          "heading": "Health",
-          "list": [
-            "Nearest hospital emergency department: ____",
-            "Second-closest hospital: ____",
-            "Walk-in or urgent care clinic: ____",
-            "Family doctor: ____",
-            "Pharmacy, and whether it delivers: ____",
-            "A 24-hour pharmacy: ____",
-            "Vet or emergency animal hospital: ____"
-          ]
-        },
-        {
-          "heading": "Local services",
-          "list": [
-            "Police non-emergency: ____",
-            "Fire non-emergency: ____",
-            "City or town (311 or direct number): ____",
-            "Region or county emergency management: ____",
-            "Electricity outage line: ____",
-            "Gas leak line (on your gas bill): ____",
-            "Water and sewer emergency: ____",
-            "Local CBC Radio One frequency, and an AM news station: ____"
-          ]
-        },
-        {
-          "heading": "Your elected representatives",
-          "text": "They can help when a government service is stuck, for example a lost passport before a trip or a benefit that stopped. Find your MP by postal code at elections.ca, your MPP or MLA on your provincial elections website, and your mayor and councillor on your city's website.",
-          "list": [
-            "Member of Parliament (MP), federal: ____",
-            "MPP, MLA or MNA (provincial): ____",
-            "Mayor: ____",
-            "City or town councillor: ____"
-          ]
-        },
-        {
-          "heading": "Car and home repairs",
-          "text": "Pick these before you need them. In a storm everyone calls at once, and you want someone you already trust. Ask neighbours for names, and check that trades are licensed and insured.",
-          "list": [
-            "Roadside help (CAA 1-800-222-4357, or your insurance or credit card): ____",
-            "Tow truck: ____",
-            "Plumber (burst pipes, sump pump): ____",
-            "Electrician: ____",
-            "Furnace and heating repair: ____",
-            "Locksmith: ____",
-            "Roofer or tree removal: ____",
-            "Landlord or building superintendent: ____"
-          ]
-        },
-        {
-          "heading": "Food and supplies",
-          "list": [
-            "Grocery stores that deliver, and their phone numbers: ____",
-            "Nearest food bank: ____",
-            "Local community or emergency warming and cooling centres: ____",
-            "Hardware store: ____",
-            "Gas station with a backup generator, if you know one: ____"
-          ]
-        },
-        {
-          "heading": "Accounts and policies",
-          "list": [
-            "Home or tenant insurance company and policy number: ____",
-            "Car insurance and roadside assistance: ____",
-            "Bank phone line (from the back of your card): ____",
-            "Phone and internet company: ____"
-          ]
-        }
       ],
       "warnings": [
         "Don't dial 911 to test whether your phone works."
@@ -387,6 +309,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -439,6 +369,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -504,6 +442,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -556,6 +502,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -609,6 +563,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -671,6 +633,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -733,6 +703,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -801,6 +779,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -864,6 +850,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -925,6 +919,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -986,6 +988,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -1047,6 +1057,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     },
     {
@@ -1109,6 +1127,14 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "police",
+        "fire",
+        "city",
+        "power-outage",
+        "gas-leak",
+        "water-emergency"
       ]
     }
   ]

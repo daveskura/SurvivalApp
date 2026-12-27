@@ -311,6 +311,12 @@
         "24h",
         "d2-3",
         "d4-7"
+      ],
+      "mine": [
+        "power-outage",
+        "electrician",
+        "warming",
+        "neighbour-help"
       ]
     },
     {
@@ -617,6 +623,10 @@
       "phases": [
         "24h",
         "d2-3"
+      ],
+      "mine": [
+        "gas-leak",
+        "furnace"
       ]
     },
     {
@@ -752,6 +762,11 @@
       "phases": [
         "24h",
         "d2-3"
+      ],
+      "mine": [
+        "meet-near",
+        "neighbour-help",
+        "home-insurance"
       ]
     },
     {
@@ -821,6 +836,14 @@
       ],
       "phases": [
         "before"
+      ],
+      "mine": [
+        "home",
+        "meet-near",
+        "meet-far",
+        "out-of-town",
+        "neighbour-help",
+        "school"
       ]
     },
     {
@@ -890,6 +913,10 @@
       ],
       "phases": [
         "before"
+      ],
+      "mine": [
+        "roadside",
+        "tow"
       ]
     },
     {
@@ -945,6 +972,12 @@
       "phases": [
         "before",
         "24h"
+      ],
+      "mine": [
+        "person",
+        "power-outage",
+        "hospital-1",
+        "pharmacy"
       ]
     }
   ]

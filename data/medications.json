@@ -129,6 +129,12 @@
       "phases": [
         "before",
         "d4-7"
+      ],
+      "mine": [
+        "person",
+        "doctor",
+        "pharmacy",
+        "pharmacy-24"
       ]
     },
     {
@@ -251,6 +257,12 @@
         "d4-7",
         "w2-4",
         "m2-3"
+      ],
+      "mine": [
+        "person",
+        "doctor",
+        "pharmacy",
+        "hospital-1"
       ]
     },
     {
@@ -399,6 +411,11 @@
       "phases": [
         "d4-7",
         "w2-4"
+      ],
+      "mine": [
+        "doctor",
+        "pharmacy",
+        "pharmacy-24"
       ]
     },
     {

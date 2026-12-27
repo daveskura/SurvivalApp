@@ -198,6 +198,10 @@
       "phases": [
         "24h",
         "d2-3"
+      ],
+      "mine": [
+        "furnace",
+        "warming"
       ]
     },
     {
@@ -318,6 +322,10 @@
       "phases": [
         "24h",
         "d2-3"
+      ],
+      "mine": [
+        "plumber",
+        "water-emergency"
       ]
     },
     {
