@@ -14098,12 +14098,16 @@ function findAlignmentPattern(matrix, alignmentPatternQuads, topRight, topLeft, 
     };
     const box = el("div", {});
     let clipTimer = null;
+    // A browser refuses this while the person is in another app, pasting. Then it is tried again when they come back.
+    const clearCopied = () => navigator.clipboard.writeText("").catch(() => {
+      window.addEventListener("focus", () => setTimeout(clearCopied, 300), { once: true });
+    });
     const copy = async (text, btn) => {
       try {
         await navigator.clipboard.writeText(text);
         btn.textContent = "Copied"; setTimeout(() => btn.textContent = "Copy", 1500);
         clearTimeout(clipTimer);
-        clipTimer = setTimeout(() => { navigator.clipboard.writeText("").catch(() => {}); }, 30000); // clear it again after 30 seconds
+        clipTimer = setTimeout(clearCopied, 30000); // clear it again after 30 seconds
       } catch (e) { alert("This browser would not copy. Tap Show and copy it by hand."); }
     };
     const card = it => {
