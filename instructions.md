@@ -140,6 +140,13 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 The member file needs a riding (or constituency) column, and a name column or first and last name columns. Province, party, phone, email, address and website columns are used if they are there. The headings the build recognizes are in `REP_COLUMNS` in `tools/build.py`; it warns about any others. Rows with an end date are left out.
 
+## The Ontario MPP and mayor lists
+
+- **MPPs** (`#/reps/mpp`, `data/mpps.csv`): from the contact CSV at https://www.ola.org/en/members/current/contact-information, with one line per MPP. Their local office comes first; more offices go in "Other Offices", separated by ` | `.
+- **Mayors and reeves** (`#/reps/mayor`, `data/mayors.csv`): the winners on https://elections2026.amo.on.ca/, with each municipal office's phone from the same site and websites from https://data.ontario.ca/dataset/municipalities. Emails are only listed where they belong to an office, such as clerk@, not to a named employee. County wardens and regional chairs are not included. The next election is in October 2030; mayors who leave before then have to be changed by hand.
+
+Edit either file in Excel (save as "CSV UTF-8"), change `asOf` under `reps` in `data/_categories.json`, and run the build.
+
 ## Content status
 
 320 topics in 31 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.

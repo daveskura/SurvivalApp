@@ -1,13 +1,22 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.9.15",
+  "contentVersion": "0.9.16",
   "reps": {
     "mp": {
       "file": "mps.csv",
       "contacts": "mps-contacts.csv",
       "asOf": "2026-12",
       "note": "Parry Sound—Muskoka in Ontario is not listed because its seat was vacant."
+    },
+    "mpp": {
+      "file": "mpps.csv",
+      "asOf": "2026-12"
+    },
+    "mayor": {
+      "file": "mayors.csv",
+      "asOf": "2026-12",
+      "note": "It shows who was elected in the October 26, 2026 municipal election."
     }
   },
   "featured": [

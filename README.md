@@ -43,7 +43,7 @@ After installing, open the guide from its new icon while you're online and keep 
 - **Lists who to call.** There are emergency numbers for Canada as a whole and for every province and territory.
 - **Works out sun and moon times** on your device, with no connection.
 - **Keeps your family's details together.** Save contacts, meeting places and medical information, then print them or share them face to face by QR code. They stay on your device unless you share them, but they are not locked.
-- **Lists every federal MP.** Search by riding, name or province with no internet, see their phone numbers and offices, and save yours to your family info.
+- **Lists every federal MP, and every MPP and mayor in Ontario.** Search by place or name with no internet, see their phone numbers and offices, and save yours to your family info.
 - **Locks away sensitive details.** An encrypted vault holds things like ID and account numbers, and opens only with your passphrase. You can share items you choose by encrypted QR code. A forgotten passphrase can't be recovered.
 - **Passes itself on.** You can save or send a copy of the whole guide from inside the app.
 

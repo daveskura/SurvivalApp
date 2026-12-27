@@ -700,7 +700,7 @@
       { slot: "gas-leak", kind: "service", label: "Gas leak line (on your gas bill)" },
       { slot: "water-emergency", kind: "service", label: "Water and sewer emergency" },
       { slot: "radio", kind: "service", label: "Local CBC Radio One frequency, and an AM news station", ask: "Stations and frequencies" }] },
-    { sec: "🗳 Your elected representatives", note: "They can help when a government service is stuck, for example a lost passport before a trip or a benefit that stopped. Find your MP by postal code at elections.ca, your MPP or MLA on your provincial elections website, and your mayor and councillor on your city's website.", items: [
+    { sec: "🗳 Your elected representatives", note: "They can help when a government service is stuck, for example a lost passport before a trip or a benefit that stopped. The lists here work offline and have every MP in Canada, and every MPP and mayor or reeve in Ontario. When you are online, find your MP by postal code at elections.ca, your MLA or MNA on your provincial elections website, and your councillor on your city's website.", items: [
       { slot: "mp", kind: "service", label: "Member of Parliament (MP), federal", ask: "Name" },
       { slot: "mpp", kind: "service", label: "MPP, MLA or MNA (provincial)", ask: "Name" },
       { slot: "mayor", kind: "service", label: "Mayor", ask: "Name" },
@@ -736,7 +736,7 @@
   }
   function meChecklist(d, editable) {
     const used = new Set();
-    const out = ME_SLOTS.map(sec => [el("h2", { text: sec.sec }), sec.note ? el("p", { class: "muted small", text: sec.note }) : null, sec.items.filter(l => repList(l.slot).length).map(l => el("p", { class: "noprint" }, repLink(l.slot))), sec.items.map(line => {
+    const out = ME_SLOTS.map(sec => [el("h2", { text: sec.sec }), sec.note ? el("p", { class: "muted small", text: sec.note }) : null, sec.items.some(l => repList(l.slot).length) ? el("div", { class: "mebtns noprint" }, sec.items.filter(l => repList(l.slot).length).map(l => repLink(l.slot))) : null, sec.items.map(line => {
       const its = d.items.filter(x => meInLine(line, x)); // a line can hold several, such as two family doctors
       its.forEach(x => used.add(x.id));
       if (its.length && !(editable && line.repeat)) return its.map(meCard);
@@ -978,8 +978,14 @@
   const meOpen = new Set(); // which family members are unfolded, kept while the guide is open
   window.addEventListener("beforeprint", () => document.querySelectorAll("details.mecard").forEach(x => x.open = true));
 
-  // ---------- find your MP (KB.reps, built from the CSV files named in data/_categories.json) ----------
-  const REP_KINDS = { mp: { title: "Find your MP", link: "🔎 Find your MP in the list", mine: "my MP", many: "MPs", tip: "Search by riding, name or province. Your riding is on your voter card. Riding names often include your city or area." } };
+  // ---------- find your MP, MPP or mayor (KB.reps, built from the CSV files named in data/_categories.json) ----------
+  const REP_KINDS = {
+    mp: { title: "Find your MP", link: "🔎 Find your MP", mine: "my MP", many: "MPs", group: "Members of Parliament", place: "Riding", phone2: "Ottawa office phone", office: "Local office",
+      tip: "Search by riding, name or province. Your riding is on your voter card. Riding names often include your city or area.", hint: "Riding or name", area: "All provinces and territories", check: "Members change after an election or by-election. When you are online, check at ourcommons.ca." },
+    mpp: { title: "Find your Ontario MPP", link: "🔎 Find your Ontario MPP", mine: "my MPP", many: "MPPs", group: "Ontario MPPs", place: "Riding", phone2: "Queen's Park or ministry phone", office: "Local office",
+      tip: "For Ontario only. Search by riding or name. Riding names often include your city or area. Your provincial riding can have a different name from your federal one.", hint: "Riding or name", check: "Members change after an election or by-election. When you are online, check at ola.org." },
+    mayor: { title: "Find your Ontario mayor", link: "🔎 Find your Ontario mayor", mine: "my mayor", many: "mayors and reeves", group: "Ontario mayors and reeves", place: "Municipality", phone: "Municipal office phone", email: "Municipal office email",
+      tip: "For Ontario only. Search by town, city, township or name. If your community isn't listed, it is part of a larger municipality: look on your property tax bill, or choose your county or district below.", hint: "Town, city or name", area: "All counties, regions and districts", check: "Mayors can change between elections. When you are online, check your municipality's website." } };
   const HOUSE_PHONE = "1-866-599-4999", HOUSE_ADDRESS = "House of Commons, Ottawa, Ontario K1A 0A6"; // from ourcommons.ca/en/contact-us
   const repList = slot => (REP_KINDS[slot] && KB.reps && KB.reps[slot] && KB.reps[slot].people) || [];
   const repLink = slot => el("a", { class: "chip", href: "#/reps/" + slot, text: REP_KINDS[slot].link });
@@ -988,52 +994,54 @@
     const words = norm(text).split(" ").filter(Boolean);
     return repList(slot).filter(r => (!prov || r.prov === prov) && words.every(w => repText(r).includes(" " + w)));
   }
-  function repSearch(q) { // for the main search: whole words of a name or riding only, so "water" doesn't bring up Waterloo
+  function repSearch(slot, q) { // for the main search: whole words of a name or riding only, so "water" doesn't bring up Waterloo
     const words = norm(q).split(" ").filter(Boolean);
-    return words.join("").length < 3 ? [] : repList("mp").filter(r => { const t = " " + norm(r.name + " " + r.riding) + " "; return words.every(w => t.includes(" " + w + " ")); });
+    return words.join("").length < 3 ? [] : repList(slot).filter(r => { const t = " " + norm(r.name + " " + r.riding) + " "; return words.every(w => t.includes(" " + w + " ")); });
   }
-  const repNotes = r => [["Riding", [r.riding, r.prov].filter(Boolean).join(", ")], ["Party", r.party], ["Ottawa office phone", r.phone && r.phone2], ["Email", r.email], ["Other offices", (r.more || "").split(" | ").join("; ")], ["Website", r.web], ["House of Commons information line", !r.phone && !r.phone2 && HOUSE_PHONE]].filter(x => x[1]).map(x => x.join(": ")).join("\n");
+  const repPlace = r => r.riding.replace(/^.* of | County$/g, "") === r.prov ? r.riding : [r.riding, r.prov].filter(Boolean).join(", "); // not "City of Toronto, Toronto"
+  const repNotes = (slot, r) => [[REP_KINDS[slot].place, repPlace(r)], ["Role", r.role], ["Party", r.party], ["Toll-free", r.free], [REP_KINDS[slot].phone2, r.phone && r.phone2], ["Email", r.email], ["Other offices", (r.more || "").split(" | ").join("; ")], ["Website", r.web], ["House of Commons information line", slot === "mp" && !r.phone && !r.phone2 && HOUSE_PHONE]].filter(x => x[1]).map(x => x.join(": ")).join("\n");
   function repSave(slot, r) { // fills the MP line in My family info, replacing the MP saved before
     const d = meLoad(), old = d.items.find(x => x.slot === slot);
     if (old && !confirm(`Replace ${old.name} with ${r.name}? Anything you added to that entry will be replaced too.`)) return;
-    const nu = { ...(old ? { id: old.id, ...(old.ids ? { ids: old.ids } : {}) } : { id: meId() }), kind: "service", slot, name: r.name, notes: repNotes(r) };
+    const nu = { ...(old ? { id: old.id, ...(old.ids ? { ids: old.ids } : {}) } : { id: meId() }), kind: "service", slot, name: r.name, notes: repNotes(slot, r) };
     if (r.phone || r.phone2) nu.phone = r.phone || r.phone2;
-    nu.address = r.address || HOUSE_ADDRESS + " (no stamp needed)";
+    if (r.address) nu.address = r.address; else if (slot === "mp") nu.address = HOUSE_ADDRESS + " (no stamp needed)";
     if (old) d.items[d.items.indexOf(old)] = nu; else d.items.push(nu);
     if (meSave(d)) { meScroll = window.scrollY; route(true); }
   }
   function repCard(slot, r) {
     const tel = p => el("a", { href: "tel:" + p.replace(/(ext|x).*$/i, "").replace(/[^0-9+]/g, ""), text: p });
-    const row = (label, v) => v ? el("div", { class: "mefield" }, el("span", { class: "muted", text: label + ": " }), v) : null;
+    const k = REP_KINDS[slot], row = (label, v) => v ? el("div", { class: "mefield" }, el("span", { class: "muted", text: label + ": " }), v) : null;
     const mine = meLoad().items.some(x => x.slot === slot && x.name === r.name && (x.notes || "").includes(r.riding));
     return el("div", { class: "mecard" }, el("div", { class: "mehead" }, el("b", { text: r.name })),
-      el("div", { text: [r.riding, r.prov].filter(Boolean).join(", ") }), r.party ? el("div", { class: "muted small", text: r.party }) : null,
-      row("Local office phone", r.phone && tel(r.phone)), row("Ottawa office phone", r.phone2 && tel(r.phone2)),
-      row("Email", r.email && el("a", { href: "mailto:" + r.email, text: r.email })), row("Local office", r.address),
-      r.more ? el("details", { class: "mefield" }, el("summary", { class: "muted", text: "Other offices" }), r.more.split(" | ").map(o => el("div", { text: o }))) : null, row("Website", r.web),
+      el("div", { text: repPlace(r) }), r.party || r.role ? el("div", { class: "muted small", text: r.party || r.role }) : null,
+      row(k.phone || "Local office phone", r.phone && tel(r.phone)), row("Toll-free", r.free && tel(r.free)), row(k.phone2, r.phone2 && tel(r.phone2)),
+      row(k.email || "Email", r.email && el("a", { href: "mailto:" + r.email, text: r.email })), row(k.office, r.address),
+      r.more ? el("details", { class: "mefield" }, el("summary", { class: "muted", text: "Other offices" }), r.more.split(" | ").map(o => el("div", { text: o }))) : null, row("Website", r.web && el("a", { href: r.web, target: "_blank", rel: "noopener", text: r.web.replace(/^https?:\/\/|\/$/g, "") })),
       el("div", { class: "mebtns" }, mine ? el("span", { class: "muted", text: "✓ Saved as " + REP_KINDS[slot].mine }) : el("button", { class: "chip", type: "button", onclick: () => repSave(slot, r) }, "Save as " + REP_KINDS[slot].mine)));
   }
-  const repState = { text: "", prov: "", all: false }; // kept while the guide is open, so coming back shows the same list
+  const repStates = {}; // kept while the guide is open, so coming back shows the same list
   function viewReps(slot) {
     const all = repList(slot), k = REP_KINDS[slot];
     if (!all.length) return viewNotFound();
+    const repState = repStates[slot] = repStates[slot] || { text: "", prov: "", all: false };
     const { asOf, note } = KB.reps[slot], box = el("div"), count = el("p", { class: "muted small", role: "status" });
     const show = () => {
       const hits = repFind(slot, repState.text, repState.prov), some = repState.all ? hits : hits.slice(0, 30);
-      count.textContent = hits.length ? `${hits.length} of ${all.length} ${k.many}` : "Nobody matches. Try part of the riding name, or choose all provinces.";
+      count.textContent = hits.length ? `${hits.length} of ${all.length} ${k.many}` : `Nobody matches. Try part of the ${k.place.toLowerCase()} name${provs.length > 1 ? ", and check the list below the search box" : ""}.`;
       box.replaceChildren(...some.map(r => repCard(slot, r)),
         ...(some.length < hits.length ? [el("button", { class: "chip", type: "button", onclick: () => { repState.all = true; show(); } }, `Show all ${hits.length}`)] : []));
     };
-    const find = el("input", { class: "vaultfind", type: "search", placeholder: "Riding or name", "aria-label": "Search by riding or name", autocomplete: "off", oninput: () => { repState.text = find.value; repState.all = false; show(); } });
+    const find = el("input", { class: "vaultfind", type: "search", placeholder: k.hint, "aria-label": k.hint, autocomplete: "off", oninput: () => { repState.text = find.value; repState.all = false; show(); } });
     const provs = [...new Set(all.map(r => r.prov).filter(Boolean))].sort();
-    const sel = el("select", { class: "vaultfind", "aria-label": "Province or territory", onchange: () => { repState.prov = sel.value; repState.all = false; show(); } },
-      el("option", { value: "", text: "All provinces and territories" }), provs.map(p => el("option", { value: p, text: p })));
+    const sel = el("select", { class: "vaultfind", "aria-label": k.area || "", onchange: () => { repState.prov = sel.value; repState.all = false; show(); } },
+      el("option", { value: "", text: k.area || "All" }), provs.map(p => el("option", { value: p, text: p })));
     find.value = repState.text; sel.value = repState.prov;
     show();
     return [el("p", { class: "crumbs" }, el("a", { href: "#/e/numbers-my-local", text: "← My local numbers" })), el("h1", { text: "🗳 " + k.title }),
       el("p", { text: k.tip }),
-      el("p", { class: "muted small", text: (asOf ? `This list is from ${new Date(asOf + "-15T12:00:00").toLocaleDateString("en-CA", { year: "numeric", month: "long" })}. ` : "") + "Members change after an election or by-election. When you are online, check at ourcommons.ca." + (note ? " " + note : "") }),
-      el("p", {}, el("b", { text: "If a number doesn't work: " }), "call the House of Commons information line at ", el("a", { href: "tel:18665994999", text: HOUSE_PHONE }), `, or write to your MP by name at ${HOUSE_ADDRESS}. Mail to an MP there needs no stamp. Local offices can move, so call before you travel to one.`),
+      el("p", { class: "muted small", text: (asOf ? `This list is from ${new Date(asOf + "-15T12:00:00").toLocaleDateString("en-CA", { year: "numeric", month: "long" })}. ` : "") + k.check + (note ? " " + note : "") }),
+      slot !== "mp" ? null : el("p", {}, el("b", { text: "If a number doesn't work: " }), "call the House of Commons information line at ", el("a", { href: "tel:18665994999", text: HOUSE_PHONE }), `, or write to your MP by name at ${HOUSE_ADDRESS}. Mail to an MP there needs no stamp. Local offices can move, so call before you travel to one.`),
       find, provs.length > 1 ? sel : null, count, box];
   }
 
@@ -1942,15 +1950,18 @@
   function viewSearch(q) {
     const { list: res, fixed } = search(q);
     const shown = res.filter(matchesFilters);
-    const mine = meFind(q), reps = repSearch(q);
+    const mine = meFind(q);
     return [el("h1", { text: `Results for “${q}”` }),
       mine.length ? el("section", { class: "mefor" }, el("h2", { text: "👪 From your family info" }), mine.map(meCard)) : null,
       fixed ? el("p", { class: "muted" }, `“${q}” is not in the guide as typed. Showing results for `, el("b", { text: fixed }), ".") : null,
       shown.length ? el("div", { class: "list" }, shown.slice(0, 40).map(itemLink))
         : el("p", { class: "muted" }, "Nothing found. Try a simpler word like ", el("b", { text: "water" }), ", ", el("b", { text: "fire" }), " or ", el("b", { text: "berries" }), "."),
       filterNote(res.length - shown.length),
-      reps.length ? [el("h2", { text: "🗳 Members of Parliament" }), reps.slice(0, 5).map(r => repCard("mp", r)),
-        reps.length > 5 ? el("a", { class: "chip", href: "#/reps/mp", onclick: () => { repState.text = q; repState.prov = ""; }, text: `See all ${reps.length}` }) : null] : null];
+      ["mayor", "mpp", "mp"].map(slot => { // elected people last, so they never push down survival topics
+        const reps = repSearch(slot, q);
+        return reps.length ? [el("h2", { text: "🗳 " + REP_KINDS[slot].group }), reps.slice(0, 3).map(r => repCard(slot, r)),
+          reps.length > 3 ? el("a", { class: "chip", href: "#/reps/" + slot, onclick: () => { repStates[slot] = { text: q, prov: "", all: false }; }, text: `See all ${reps.length}` }) : null] : null;
+      })];
   }
   function viewSaved() {
     const list = [...state.saved].map(id => byId.get(id)).filter(Boolean);

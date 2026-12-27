@@ -80,11 +80,13 @@ REP_COLUMNS = {
     "name": ["name", "fullname", "mp", "mpname", "member", "memberofparliament", "representative"],
     "first": ["firstname", "first", "givenname"],
     "last": ["lastname", "last", "surname", "familyname"],
-    "riding": ["riding", "ridingname", "constituency", "constituencyname", "electoraldistrict", "electoraldistrictname", "district", "districtname"],
-    "prov": ["province", "provinceterritory", "provinceorterritory", "constituencyprovince", "prov", "provincename"],
+    "riding": ["riding", "ridingname", "constituency", "constituencyname", "electoraldistrict", "electoraldistrictname", "district", "districtname", "municipality"],
+    "prov": ["province", "provinceterritory", "provinceorterritory", "constituencyprovince", "prov", "provincename", "region"],
+    "role": ["role", "position"],
     "party": ["party", "partyname", "politicalaffiliation", "caucus", "affiliation"],
     "phone": ["phone", "telephone", "phonenumber", "tel", "localphone", "constituencyphone", "ridingphone", "constituencyofficephone", "officephone"],
-    "phone2": ["phone2", "ottawaphone", "hillphone", "parliamentphone", "hillofficephone"],
+    "phone2": ["phone2", "ottawaphone", "hillphone", "parliamentphone", "hillofficephone", "queensparkphone"],
+    "free": ["tollfree", "tollfreephone"],
     "email": ["email", "emailaddress"],
     "address": ["address", "constituencyaddress", "constituencyoffice", "constituencyofficeaddress", "officeaddress", "localoffice", "mailingaddress"],
     "more": ["otheroffices"],  # several are separated by " | "
@@ -95,8 +97,9 @@ REP_COLUMNS = {
 REP_IGNORED = {"honorifictitle", "startdate"}  # in the House of Commons export, but not shown
 
 
-def load_reps(path, errors, warnings, contacts=None):
-    """Read a member list. contacts is an optional second file with phones and offices, matched by Person ID."""
+def load_reps(path, errors, warnings, contacts=None, by_place=False):
+    """Read a member list. contacts is an optional second file with phones and offices, matched by Person ID.
+    by_place sorts by municipality ("Town of Ajax" under A) instead of by province and riding."""
     extra = {}
     if contacts:
         with contacts.open(newline="", encoding="utf-8-sig") as fh:
@@ -145,6 +148,8 @@ def load_reps(path, errors, warnings, contacts=None):
             if pid not in extra:
                 warnings.append(f"{contacts.name}: no contact details for {r['name']}, {r['riding']} (Person ID {pid or 'missing'})")
         out.append(r)
+    if by_place:
+        return sorted(out, key=lambda r: re.sub(r"^(City|Town|Township|United Townships|Village|Municipality|County) of |^The ", "", r["riding"]))
     return sorted(out, key=lambda r: (r.get("prov", ""), r["riding"]))
 
 
@@ -282,7 +287,7 @@ def main() -> int:
         if missing:
             errors.extend(f"data/{m} is missing" for m in missing)
         else:
-            reps[kind] = {"asOf": info.get("asOf", ""), "note": info.get("note", ""), "people": load_reps(path, errors, warnings, contacts)}
+            reps[kind] = {"asOf": info.get("asOf", ""), "note": info.get("note", ""), "people": load_reps(path, errors, warnings, contacts, kind == "mayor")}
 
     for w in warnings:
         print("warning:", w)
