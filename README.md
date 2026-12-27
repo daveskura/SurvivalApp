@@ -37,7 +37,8 @@ After installing, open the guide from its new icon while you're online and keep 
 ## What it does
 
 - **Shows newcomers where to start.** The home page has an emergency button and three choices: find an answer, family info and the vault. A 5-step checklist covers installing, testing with no internet, adding family details, sharing and backing up.
-- **Finds answers quickly.** Search by word, open the emergency topics, or pick a plain-language problem such as "need tinder".
+- **Finds answers quickly.** Search in your own words, such as "tooth hurts" or "pipes froze". It understands everyday words, brand names and typing mistakes, and shows the step or section that matches. You can also open the emergency topics or pick a problem.
+- **Has an A to Z index.** Look up a word, like in the back of a book, and see every topic about it.
 - **Fits the situation.** Filter by region of Canada and by season, or use the timeline, which runs from the first 24 hours to beyond three months. "Months without power" is a step-by-step plan for a long outage.
 - **Helps you tell plants apart.** Plant pages list identifying features, and some also describe dangerous lookalikes.
 - **Lists who to call.** There are emergency numbers for Canada as a whole and for every province and territory.

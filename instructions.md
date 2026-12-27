@@ -130,6 +130,18 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 `data/_categories.json` also holds the survival phases (`phases`), the emergency quick-reference cards on the home screen (`quickRef`, `infraFailure`), the content version and the `updated` date shown at the bottom of the app. Bump `contentVersion` and `updated` when you publish changes.
 
+## Search and the A to Z index
+
+Both are built inside the app from the topics, so new topics are included after a build. They use the `title`, `tags`, `problems`, section headings and text, so good `tags` matter most: each one becomes a line in the index (`#/index`).
+
+`data/_search.json` holds the parts written by hand:
+
+- **`means`**: everyday words and brand names, and the guide's words for them, such as `"puking": ["vomiting"]`. The search looks for both, and the index shows a "see" line. Add a line when someone searches for a word and doesn't find the right topic. The build warns if a word on the right is nowhere in the guide.
+- **`best`**: the topic ids to show first for the most common searches, such as `"fire": ["fire-basics", "house-fire"]`.
+- **`notInIndex`**: words left out of the index because they are no use there, such as "tips".
+
+How results are ordered (`search` in `app.html`): a match in a title or tag counts most, then headings, the summary and the text, and rare words count for more. Words that say someone is hurt (`HURT`) move first aid up. A result can open a topic at the matching step or section (`#/e/<topic>/at/s2`). The search includes family info and elected people, but never the vault.
+
 ## The MP list
 
 "Find your MP" (`#/reps/mp`, linked from My local numbers) is built from `data/mps.csv` (the members) and `data/mps-contacts.csv` (their phones, emails and offices, matched by Person ID). To update it after an election or by-election:

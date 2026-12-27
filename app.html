@@ -83,7 +83,18 @@
   .gallery figcaption { font-size: 0.85em; margin-top: 4px; }
   .gallery .credit { font-size: 0.72em; color: var(--muted); }
   .credits li { margin: 6px 0; font-size: 0.85em; }
-  mark { background: var(--warn-bg); color: inherit; }
+  mark { background: var(--warn-bg); color: inherit; font-weight: 600; }
+  .here { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 6px; }
+  .hitplace { display: block; margin: -4px 0 12px 14px; padding: 6px 12px; border-left: 3px solid var(--accent); font-size: 0.88em; color: var(--text); }
+  .hitplace b { color: var(--muted); font-weight: 600; }
+  .list a.item.mention { padding: 9px 14px; } .mention .s mark { color: var(--text); }
+  .letters { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 6px; margin: 10px 0; }
+  .letters a { display: flex; align-items: center; justify-content: center; min-height: 42px; background: var(--panel); border: 1px solid var(--border); border-radius: 10px; font-weight: 700; color: var(--text); }
+  .letters a.on { background: var(--accent); color: #000; border-color: var(--accent); }
+  .ixline { padding: 8px 0; border-bottom: 1px solid var(--border); }
+  .ixline a { display: block; padding: 6px 0 6px 14px; } .ixline .see a { display: inline; padding: 6px 0; }
+  .ixline summary { cursor: pointer; padding: 6px 0 6px 14px; color: var(--muted); }
+  .plainstrip { background: var(--panel); border-color: var(--border); margin-top: 0; }
   .qr { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
   .qr .card { background: var(--danger-bg); border: 1px solid var(--danger); border-radius: 14px; padding: 12px 14px; }
   .qr .card h3 { margin: 0; font-size: 1.05em; }
@@ -284,49 +295,77 @@
   const sortEntries = list => list.sort((a, b) => (PRI[a.priority] - PRI[b.priority]) || ((a.order ?? 999) - (b.order ?? 999)) || a.title.localeCompare(b.title));
 
   // ---------- search ----------
-  const STOP = new Set(["a", "an", "the", "to", "of", "in", "on", "for", "is", "it", "my", "i", "how", "do", "what", "can", "and", "or", "with", "be", "are", "you", "there", "this", "that", "not", "cant", "wont", "has", "have", "someone"]);
-  const SYN = { // tiny synonym table for plain-language searches; these count for less than the word itself
-    bleed: ["bleeding", "blood"], blood: ["bleeding"], cold: ["hypothermia", "freezing"], freezing: ["hypothermia", "frostbite"],
-    eat: ["edible", "food"], food: ["edible"], drink: ["water"], thirsty: ["water"], lost: ["navigation", "signal"],
-    warm: ["fire", "shelter", "hypothermia"], sick: ["poisoning", "diarrhea"], poop: ["diarrhea"],
-    pain: ["willow", "headache"], rash: ["poison ivy", "itch"], berry: ["berries"], berries: ["berry"], mushroom: ["mushrooms", "fungi"],
-    fish: ["fishing"], hunt: ["hunting", "snare"], rabbit: ["hare", "snare"], broken: ["fracture"], fever: ["willow", "yarrow"],
-    phone: ["battery", "solar"], charge: ["solar", "battery"], medicine: ["medicinal", "remedy"],
-    baby: ["infant"], infant: ["baby"], newborn: ["baby"], toddler: ["child"], kid: ["child"], children: ["child"],
-    snake: ["rattlesnake"], unconscious: ["unresponsive"], breathe: ["breathing"], cut: ["wound", "bleeding"], drown: ["drowning"], drowned: ["drowning"], ate: ["swallowed", "eaten"]
-  };
-  const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/['\u2018\u2019]/g, "").replace(/[^a-z0-9|]+/g, " ").trim();
-  function entryIndex(e) {
-    if (e._idx) return e._idx;
-    const body = [];
-    (e.steps || []).forEach(x => body.push(x));
-    (e.warnings || []).forEach(x => body.push(x));
-    (e.sections || []).forEach(s => { body.push(s.heading || "", s.text || ""); (s.list || []).forEach(x => body.push(x)); });
+  // How it works: words are cut to their stem ("bleeding" and "bleeds" -> "bleed"), everyday words also look for the guide's
+  // own words (data/_search.json), and rare words count for more than common ones. A word in a title or search word counts
+  // most, then a heading, the summary and the text.
+  const STOP = new Set(("a an the to of in on for from at by is it its im ive my me i we us our he she his her him they them their how do does did what whats when where which who why can could should would will and or with be been are was were am you your there this that these those not cant wont dont doesnt didnt isnt has have had someone somebody if so as but any some no get got getting go going just really very about into out up off keep need want help please than then too after much many wife husband mom dad mother father mum brother sister friend buddy guy man woman person").split(" "));
+  const IRREGULAR = { wolves: "wolf", knives: "knife", leaves: "leaf", feet: "foot", teeth: "tooth", mice: "mouse", children: "child", men: "man", women: "woman", frozen: "freez", froze: "freez", broken: "break", broke: "break", bitten: "bite", stung: "sting", burnt: "burn", swollen: "swell", ate: "eat", eaten: "eat", drank: "drink", drunk: "drink", fell: "fall", fallen: "fall", bled: "bleed", lit: "light", canning: "canning", canned: "canning", hives: "hives", news: "news", aches: "ache", fired: "fire", tying: "tie", dying: "die", shoes: "shoe", toes: "toe" };
+  const unaccent = s => /[^\x00-\x7f]/.test(s) ? s.normalize("NFD").replace(/[\u0300-\u036f]/g, "") : s;
+  const norm = s => unaccent(s.toLowerCase()).replace(/['\u2018\u2019]/g, "").replace(/[^a-z0-9|]+/g, " ").trim();
+  const stems = new Map();
+  function stem(w) {
+    let s = stems.get(w);
+    if (s === undefined) stems.set(w, s = IRREGULAR[w] || cutWord(w));
+    return s;
+  }
+  function cutWord(w) {
+    if (w.length < 4 || /\d/.test(w)) return w;
+    let s = w;
+    if (s.length > 4 && s.endsWith("ies")) s = s.slice(0, -3) + "y";
+    else if (/(s|x|z|ch|sh)es$/.test(s)) s = s.slice(0, -2);
+    else if (/[^sui]s$/.test(s)) s = s.slice(0, -1);
+    const m = /^(.*[aeiouy].*)(ing|ed)$/.exec(s);
+    if (m && s.length > 4 && !s.endsWith("eed") && m[1].length > 2) {
+      s = m[1].replace(/([bdgkmnprt])\1$/, "$1");
+      if (s === m[1] && /^[^aeiou]+[aeiou][^aeiouwxy]$/.test(s)) s += "e"; // hiking -> hike, but cutting -> cut
+    }
+    if (s.length > 6 && /[ts]ion$/.test(s)) s = s.slice(0, -3); // evacuation, evacuated, evacuate
+    if (s.length > 4 && s.endsWith("e")) s = s.slice(0, -1);
+    return s;
+  }
+  const splitWords = s => norm(s).split(/[ |]+/).filter(Boolean);
+  const stemText = s => " " + norm(s).split(" ").map(w => w === "|" ? w : stem(w)).join(" ") + " "; // so " word " finds whole words only
+  const meaningful = s => splitWords(s).filter(w => !STOP.has(w));
+
+  // The pieces of a topic, in reading order. "at" is where a search result opens it: "t2" is step 3, "s0" the first section.
+  function passages(e) {
+    const out = [], add = (at, text, heading) => { if (text) out.push({ at, text, heading: heading || "" }); };
+    (e.warnings || []).forEach(x => add("w", x, "Warning"));
     if (e.plant) {
       const p = e.plant;
-      body.push(p.latin || "", p.habitat || "", p.when || "");
-      ["identify", "edibleParts", "uses"].forEach(k => (p[k] || []).forEach(x => body.push(x)));
-      (p.lookalikes || []).forEach(l => body.push(l.name, l.note));
+      add("p", p.latin); add("p", p.habitat, "Where"); add("p", p.when, "When");
+      [["identify", "How to identify"], ["edibleParts", "What to eat and how"], ["uses", "Uses"]].forEach(([k, name]) => (p[k] || []).forEach(x => add("p", x, name)));
+      (p.lookalikes || []).forEach(l => add("l", l.name + ": " + l.note, "Dangerous lookalikes"));
     }
-    const pad = s => " " + norm(s) + " "; // so " word" finds only the start of a word ("not" must not match "knots")
+    (e.steps || []).forEach((x, i) => add("t" + i, x, "Step " + (i + 1)));
+    (e.sections || []).forEach((s, i) => { add("s" + i, s.text, s.heading); (s.list || []).forEach(x => add("s" + i, x, s.heading)); });
+    return out;
+  }
+  function entryIndex(e) {
+    if (e._idx) return e._idx;
+    const parts = passages(e), heads = (e.sections || []).map(s => s.heading || "").join(" | ");
+    const keys = [e.title, ...(e.tags || []), ...(e.problems || [])];
     e._idx = {
-      title: pad(e.title),
-      keys: pad([...(e.tags || []), ...(e.problems || [])].join(" | ")),
-      summary: pad(e.summary),
-      body: pad(body.join(" "))
+      parts,
+      title: stemText(e.title), keys: stemText(keys.slice(1).join(" | ")), heads: stemText(heads), summary: stemText(e.summary), body: stemText(parts.map(p => p.text).join(" | ")),
+      raw: " " + norm([e.title, ...keys, heads, e.summary].join(" ")) + " ",
+      phrases: keys.map((k, i) => ({ words: [...new Set(meaningful(k).map(stem))], text: stemText(k), title: i === 0 }))
     };
+    e._idx.all = e._idx.title + "|" + e._idx.keys + "|" + e._idx.heads + "|" + e._idx.summary + "|" + e._idx.body;
     return e._idx;
   }
   let vocab = null; // every word in the guide, and the ones in titles and search words (used to fix typing mistakes)
   function words() {
     if (vocab) return vocab;
-    const all = new Set(), main = new Set();
+    const all = new Set(), main = new Set(), names = new Set();
     for (const e of KB.entries) {
       const ix = entryIndex(e);
-      (ix.title + ix.keys).split(/[ |]+/).forEach(w => { if (w.length > 2) { main.add(w); all.add(w); } });
-      (ix.summary + ix.body).split(/[ |]+/).forEach(w => w && all.add(w));
+      splitWords([e.title, ...(e.tags || []), ...(e.problems || [])].join(" ")).forEach(w => { if (w.length > 2) { main.add(w); all.add(w); } });
+      splitWords([e.summary, ...ix.parts.map(p => p.heading + " " + p.text)].join(" ")).forEach(w => all.add(w));
     }
-    return vocab = { all: [...all], allSet: all, main: [...main], mainSet: main };
+    for (const k of MEANS.keys()) k.split(" ").forEach(w => { if (w.length > 2) { main.add(w); all.add(w); } });
+    for (const slot of ["mp", "mpp", "mayor"]) repList(slot).forEach(r => splitWords(r.name + " " + r.riding).forEach(w => names.add(w)));
+    return vocab = { all: [...all], main: [...main], mainSet: main, mainStems: new Set([...main].map(stem)), names };
   }
   function typos(a, b, max) { // letters to add, drop, change or swap to get from a to b; stops counting past max
     if (Math.abs(a.length - b.length) > max) return max + 1;
@@ -342,54 +381,158 @@
     }
     return p[b.length];
   }
+  const skeleton = w => w.replace(/(.)\1+/g, "$1").replace(/[aeiouy]/g, ""); // "concusion" and "concussion" sound the same
   // A word that is nowhere in the guide: split it ("beesting" -> bee sting) or take the closest spelling.
   function fixWord(t) {
     const v = words();
-    if (t.length < 4 || /\d/.test(t) || v.all.some(w => w.startsWith(t))) return null;
+    if (t.length < 4 || /\d/.test(t) || STOP.has(t) || v.names.has(t) || v.all.some(w => w.startsWith(t) || stem(w) === stem(t))) return null;
     for (let i = 3; i <= t.length - 3; i++) if (v.mainSet.has(t.slice(0, i)) && v.mainSet.has(t.slice(i))) return [t.slice(0, i), t.slice(i)];
-    const max = t.length >= 8 ? 2 : 1;
-    let best = null, d = max + 1;
+    const max = t.length >= 6 ? 2 : 1, sk = skeleton(t);
+    let best = null, d = 9;
     for (const w of v.main) {
       if (w[0] !== t[0] || w.length < 4) continue;
-      const x = typos(t, w, max);
-      if (x < d) { d = x; best = w; }
+      const same = skeleton(w) === sk, x = typos(t, w, same ? max + 1 : max) - (same ? 0.7 : 0);
+      if (x <= max && x < d) { d = x; best = w; }
     }
     return best ? [best] : null;
   }
-  function search(q) {
-    let raw = norm(q).replace(/\|/g, " ").split(/\s+/).filter(t => t && !STOP.has(t));
-    let fixed = false;
+  const MEANS = new Map(Object.entries((KB.search && KB.search.means) || {}).map(([k, v]) => [norm(k), v]));
+  const meansStem = new Map([...MEANS].map(([k, v]) => [stemText(k).trim(), v]));
+  const BEST = new Map(Object.entries((KB.search && KB.search.best) || {}).map(([k, v]) => [meaningful(k).map(stem).join(" "), v]));
+  // Words that say somebody is hurt put the first aid topics ahead: "burned my hand on the stove" is about the burn, not the stove
+  const HURT = new Set("burned burnt cut hurt hurts hit bit bitten stung swallowed drank ate broke fell injured bleeding choking choked collapsed fainted passed unconscious poisoned pain pains sore swollen vomiting puking".split(" "));
+  const HELP_CATS = new Set(["first-aid", "cold", "poisonous"]);
+  const rarity = new Map(); // 1 = in one topic, close to 0 = in nearly every topic, 0 = nowhere
+  function rare(t) {
+    let r = rarity.get(t);
+    if (r === undefined) {
+      const s = " " + t + " ", n = KB.entries.filter(e => entryIndex(e).all.includes(s)).length;
+      rarity.set(t, r = n ? Math.max(0.08, Math.log(KB.entries.length / n) / Math.log(KB.entries.length)) : 0);
+    }
+    return r;
+  }
+  // Turns what was typed into groups. A topic should match every group, by any one of the group's words.
+  function readQuery(q) {
+    let raw = splitWords(q), fixed = false;
     raw = raw.flatMap(t => { const f = fixWord(t); if (f) fixed = true; return f || [t]; });
-    if (!raw.length) return { list: [], fixed: null };
-    const groups = raw.map(t => { const one = t.endsWith("s") && t.length > 3 ? t.slice(0, -1) : null; return [[t, 1], ...(one ? [[one, 1]] : []), ...(SYN[t] || SYN[one] || []).map(s => [s, 0.6])]; });
-    const phrases = [fixed ? raw.join(" ") : norm(q)];
-    // "frost bite" also looks for "frostbite"
-    for (let i = 0; i + 1 < raw.length; i++) if (words().mainSet.has(raw[i] + raw[i + 1])) phrases.push(raw[i] + raw[i + 1]);
-    const out = [];
+    const groups = [], alsoFor = [];
+    for (let i = 0; i < raw.length;) {
+      let n = Math.min(4, raw.length - i), means = null;
+      for (; n > 0; n--) { // the longest everyday phrase starting here, such as "passed out"
+        const said = raw.slice(i, i + n).join(" ");
+        means = MEANS.get(said) || (n > 1 || !STOP.has(said) ? meansStem.get(stemText(said).trim()) : null);
+        if (means) break;
+      }
+      const said = raw.slice(i, i + (n || 1));
+      i += n || 1;
+      if (!means && STOP.has(said[0])) continue;
+      const own = said.map(stem).join(" "), terms = [{ t: own, w: 1 }];
+      if (said.length > 1 && words().mainStems.has(stem(said.join("")))) terms.push({ t: stem(said.join("")), w: 1 });
+      (means || []).forEach((m, j) => { const t = stemText(m).trim(); if (!terms.some(x => x.t === t)) terms.push({ t, w: j ? 0.75 : 0.85 }); });
+      if (means && !rare(own)) alsoFor.push([said.join(" "), means]);
+      const last = i >= raw.length && said.length === 1 && said[0].length > 1 ? said[0] : null; // may still be half typed
+      groups.push({ said: said.join(" "), terms: terms.map(x => ({ ...x, r: rare(x.t) })), start: last || (said.length === 1 && said[0].length > 3 ? said[0] : null), last: !!last });
+    }
+    for (let i = 0; i + 1 < groups.length; i++) { // "frost bite" also looks for "frostbite"
+      const both = groups[i].said + groups[i + 1].said;
+      if (words().mainStems.has(stem(both))) { const x = { t: stem(both), w: 1, r: rare(stem(both)) }; groups[i].terms.push(x); groups[i + 1].terms.push(x); }
+    }
+    for (const g of groups) {
+      if (g.start && !(g.last ? g.terms[0].r && !g.terms[0].r : g.terms[0].r)) g.startR = rarePart(g.start);
+      else if (g.start && g.last) g.startR = rarePart(g.start) * 0.6;
+      g.worth = Math.max(0, ...g.terms.map(x => x.w * x.r), g.startR || 0);
+    }
+    return { groups, alsoFor, fixed: fixed ? raw.join(" ") : null, typed: raw };
+  }
+  const rarePart = t => { const n = KB.entries.filter(e => entryIndex(e).raw.includes(" " + t)).length; return n ? Math.max(0.08, Math.log(KB.entries.length / n) / Math.log(KB.entries.length)) * 0.9 : 0; };
+  const count = (text, s) => { let n = 0, i = -1; while (n < 5 && (i = text.indexOf(s, i + 1)) >= 0) n++; return n; };
+  function search(q) {
+    const query = readQuery(q), groups = query.groups.filter(g => g.worth > 0), unknown = query.groups.filter(g => !g.worth).map(g => g.said), partOnly = query.groups.filter(g => g.worth && !g.terms.some(x => x.r)).map(g => g.said);
+    const total = groups.reduce((n, g) => n + g.worth, 0);
+    if (!groups.length) return { list: [], ...query, unknown };
+    const typed = stemText(query.typed.join(" ")), hurt = query.typed.some(w => HURT.has(w)), out = [];
+    const first = BEST.get(query.typed.filter(w => !STOP.has(w)).map(stem).join(" ")) || BEST.get(groups.map(g => g.terms.length > 1 ? g.terms[1].t : g.terms[0].t).join(" ")) || [];
     for (const e of KB.entries) {
       const ix = entryIndex(e);
-      let score = 0, hitGroups = 0;
-      for (const g of groups) {
-        let best = 0;
-        for (const [t, w] of g) {
-          const s = " " + t, whole = s + " ";
-          if (ix.title.includes(s)) best = Math.max(best, w * (ix.title.includes(whole) ? 10 : 8));
-          if (ix.keys.includes(s)) best = Math.max(best, w * (ix.keys.includes(whole) ? 7 : 6));
-          if (ix.summary.includes(s)) best = Math.max(best, w * 3);
-          if (ix.body.includes(s)) best = Math.max(best, w);
+      let score = 0, found = 0, strong = 0;
+      const hit = groups.map(g => {
+        let best = 0, place = 0;
+        for (const { t, w, r } of g.terms) {
+          if (!r) continue;
+          const s = " " + t + " ";
+          if (!ix.all.includes(s)) continue;
+          const where = [ix.title.includes(s) ? 10 : 0, ix.keys.includes(s) ? 7 : 0, ix.heads.includes(s) ? 4 : 0, ix.summary.includes(s) ? 3 : 0, 0.8 + 0.3 * count(ix.body, s)];
+          const top = Math.max(...where), v = w * r * (top + 0.25 * (where.reduce((a, b) => a + b, 0) - top));
+          if (v > best) best = v;
+          if (w * top > place) place = w * top;
         }
-        if (best) hitGroups++;
-        score += best;
+        if (g.startR && ix.raw.includes(" " + g.start)) { const v = g.startR * 6; if (v > best) best = v; place = Math.max(place, 5); }
+        if (best) { found += g.worth * (place >= 2 ? 1 : 0.7); score += best; } // only in the text counts less
+        if (place >= 2) strong += g.worth;
+        return place;
+      });
+      if (!score && !first.includes(e.id)) continue;
+      // Phrases people would use ("pipes frozen"): does one say all of what was typed, or is all of it in what was typed?
+      let phrase = 0;
+      for (const p of ix.phrases) {
+        if (!p.words.length) continue;
+        let got = 0; const used = new Set();
+        const covered = p.words.every(w => { const i = groups.findIndex(g => g.terms.some(x => x.w >= 0.75 && x.r && (" " + x.t + " ").includes(" " + w + " "))); if (i >= 0 && !used.has(i)) { used.add(i); got += groups[i].worth; } return i >= 0; });
+        if (!covered) continue;
+        const exact = used.size === groups.length, said = p.text === typed;
+        phrase = Math.max(phrase, got * (exact ? 12 : 6) * (p.title ? 1.2 : 1) + (said ? 6 : 0));
       }
-      const near = phrases.some(p => ix.title.includes(" " + p) || ix.keys.includes(" " + p));
-      if (!score && !near) continue;
-      if (hitGroups === groups.length) score *= 2;      // every word matched
-      if (near) score += 15;
-      if (ix.keys.split("|").some(k => phrases.includes(k.trim()))) score += 20;   // exact tag match
-      if (e.priority === "critical") score += 2;
-      out.push({ e, score });
+      const share = found / total;
+      score = (score + phrase) * share * Math.sqrt(share) * (e.priority === "critical" ? 1.15 : e.priority === "high" ? 1.05 : 1);
+      if (hurt && (HELP_CATS.has(e.category) || e.stepsHeading === "Immediate action")) score *= 3;
+      const pin = first.indexOf(e.id);
+      out.push({ e, score, pin: pin < 0 ? 99 : pin, share, strong: strong / total });
     }
-    return { list: out.sort((a, b) => b.score - a.score).map(x => x.e), fixed: fixed ? raw.join(" ") : null };
+    out.sort((a, b) => a.pin - b.pin || b.score - a.score); // "best" in data/_search.json picks the first topics for the most common searches
+    if (out.length && out[0].share < 0.9) unknown.push(...partOnly); // "lice" is only there as the start of "licence"
+    return { list: out, ...query, groups, unknown };
+  }
+  const saysGroup = (g, text, raw) => Math.max(0, ...g.terms.map(x => x.r && text.includes(" " + x.t + " ") ? x.w * x.r : 0), g.startR && raw.includes(" " + g.start) ? g.startR : 0);
+  function passageFor(e, groups) { // the part of a topic that says the most about the search
+    let best = null, top = 0;
+    for (const p of entryIndex(e).parts) {
+      const text = p.stem || (p.stem = stemText(p.text)), raw = " " + norm(p.text), head = p.heading ? stemText(p.heading) : "";
+      const v = groups.reduce((n, g) => n + saysGroup(g, text, raw) + 0.4 * saysGroup(g, head, ""), 0);
+      if (v > top + 0.001) { top = v; best = p; }
+    }
+    return best;
+  }
+  // The A to Z index, made from the search words of every topic. Everyday words get a "see" line: "Zoloft: see sertraline".
+  let book = null;
+  function bookIndex() {
+    if (book) return book;
+    const lines = new Map(), skip = new Set(((KB.search && KB.search.notInIndex) || []).map(k => stemText(k).trim()));
+    const key = k => stemText(k).trim();
+    const label = k => { const i = k.search(/\p{L}/u); return i < 0 ? k : k.slice(0, i) + k[i].toUpperCase() + k.slice(i + 1); };
+    for (const e of KB.entries) for (const k of e.tags || []) {
+      const id = key(k);
+      if (!id || skip.has(id)) continue;
+      if (!lines.has(id)) lines.set(id, { word: label(k), topics: [], see: [] });
+      const l = lines.get(id);
+      if (!l.topics.includes(e)) l.topics.push(e);
+    }
+    for (const [said, means] of MEANS) {
+      const id = key(said);
+      if (lines.has(id) || skip.has(id)) continue;
+      const see = [...new Set(means.map(key))].filter(k => lines.has(k));
+      if (see.length) lines.set(id, { word: label(said), topics: [], see: see.map(k => lines.get(k)) });
+    }
+    // A line also lists the topics that use its word in their title, search words or a heading
+    lines.forEach((l, id) => { if (l.topics.length) for (const e of KB.entries) { const ix = entryIndex(e); if (!l.topics.includes(e) && [ix.title, ix.keys, ix.heads].some(x => x.includes(" " + id + " "))) l.topics.push(e); } });
+    const main = (l, e) => (entryIndex(e).title.includes(" " + key(l.word) + " ") ? 0 : 4) + PRI[e.priority];
+    lines.forEach((l, id) => { l.key = " " + id + " "; l.find = " " + norm(l.word); l.topics.sort((a, b) => main(l, a) - main(l, b) || a.title.localeCompare(b.title)); });
+    return book = [...lines.values()].sort((a, b) => a.word.localeCompare(b.word, "en", { sensitivity: "base", numeric: true }));
+  }
+  const letterOf = l => { const c = norm(l.word)[0]; return /[a-z]/.test(c) ? c.toUpperCase() : "0–9"; };
+  function marked(text, groups) { // the text with the words that match highlighted
+    const own = new Set(groups.flatMap(g => g.terms.filter(x => x.r).flatMap(x => x.t.split(" ").filter(w => !STOP.has(w)))));
+    const hit = w => { const n = norm(w); return own.has(stem(n)) || groups.some(g => g.startR && n.startsWith(g.start)); };
+    return text.split(/([\p{L}\p{N}'’]+)/u).map((w, i) => i % 2 && hit(w) ? el("mark", { text: w }) : w);
   }
 
   // ---------- sun and moon (calculated on the device, no network) ----------
@@ -758,7 +901,7 @@
   }
   const shortLabel = line => line.kind === "person" ? "Family member" : line.slot === "home" ? "Home address" : line.slot === "out-of-town" ? "Out-of-town contact" : line.label.split(/ \(|, /)[0];
   function meFind(q) { // your own entries that match a search, such as "plumber"
-    const words = norm(q).split(" ").filter(Boolean);
+    const words = keepWords(q);
     if (!words.length || words.join("").length < 3) return [];
     return meLoad().items.filter(x => { const t = " " + norm([x.name, meLabel(x), x.relation].filter(Boolean).join(" ")); return words.every(w => t.includes(" " + w)); }).slice(0, 5);
   }
@@ -994,9 +1137,12 @@
     const words = norm(text).split(" ").filter(Boolean);
     return repList(slot).filter(r => (!prov || r.prov === prov) && words.every(w => repText(r).includes(" " + w)));
   }
+  const REP_WORDS = { mp: "mp", mpp: "mpp", mayor: "mayor", reeve: "mayor" };
+  const repAsked = q => splitWords(q).map(w => REP_WORDS[w]).find(Boolean); // "mayor of Ajax" asks for a mayor
+  const keepWords = q => { const all = splitWords(q), some = all.filter(w => !STOP.has(w)); return some.length ? some : all; }; // "my plumber" -> plumber
   function repSearch(slot, q) { // for the main search: whole words of a name or riding only, so "water" doesn't bring up Waterloo
-    const words = norm(q).split(" ").filter(Boolean);
-    return words.join("").length < 3 ? [] : repList(slot).filter(r => { const t = " " + norm(r.name + " " + r.riding) + " "; return words.every(w => t.includes(" " + w + " ")); });
+    const asked = repAsked(q), words = keepWords(q).filter(w => !REP_WORDS[w]);
+    return (asked && asked !== slot) || words.join("").length < 3 ? [] : repList(slot).filter(r => { const t = " " + norm(r.name + " " + r.riding) + " "; return words.every(w => t.includes(" " + w + " ")); });
   }
   const repPlace = r => r.riding.replace(/^.* of | County$/g, "") === r.prov ? r.riding : [r.riding, r.prov].filter(Boolean).join(", "); // not "City of Toronto, Toronto"
   const repNotes = (slot, r) => [[REP_KINDS[slot].place, repPlace(r)], ["Role", r.role], ["Party", r.party], ["Toll-free", r.free], [REP_KINDS[slot].phone2, r.phone && r.phone2], ["Email", r.email], ["Other offices", (r.more || "").split(" | ").join("; ")], ["Website", r.web], ["House of Commons information line", slot === "mp" && !r.phone && !r.phone2 && HOUSE_PHONE]].filter(x => x[1]).map(x => x.join(": ")).join("\n");
@@ -1874,7 +2020,7 @@
       el("a", { class: "sosbig", href: "#/sos" }, el("span", { text: "🚨" }), "Someone needs help right now"),
       setupCount() === SETUP.length ? null : setupStrip(), // under the emergency button until it is finished, then below the choices
       el("div", { class: "doors" },
-        door("📖", "Find an answer", "Power, water, injuries, food, heat and more.", "Pick the problem →", "#/problems"),
+        door("📖", "Find an answer", "Power, water, injuries, food, heat and more.", "Search, browse or pick the problem →", "#/problems"),
         door("👪", "My family info", "Contacts, meeting places, medical details. Shared by code.", meLoad().items.length ? "Open my family info →" : "Start with one person →", "#/me"),
         door("🔒", "Private vault", "Bank and ID details. Opens only with your passphrase.", store.get("vault", null) ? "Open my vault →" : "Create my vault →", "#/vault")),
       setupCount() === SETUP.length ? setupStrip() : null,
@@ -1893,10 +2039,8 @@
       planLink(),
       el("div", { class: "chips" }, phases.map(p => el("a", { class: "chip", href: "#/timeline/" + p.id, text: p.name }))),
       el("h2", { text: "Browse" }),
-      el("div", { class: "grid" }, cats.map(c => {
-        const n = KB.entries.filter(e => e.category === c.id && matchesFilters(e)).length;
-        return el("a", { class: "tile", href: "#/c/" + c.id }, el("span", { class: "ico", text: c.icon }), el("b", { text: c.name }), el("span", { class: "n", text: n + " topics" }));
-      })),
+      el("a", { class: "setupstrip plainstrip", href: "#/index" }, el("span", { text: "🔤 A to Z index of everything in the guide" }), el("span", { text: "→" })),
+      categoryTiles(),
       el("h2", { text: "❓ I have a problem…" }),
       problemChips(14),
       el("p", {}, el("a", { href: "#/problems", text: "See all problems →" }))
@@ -1913,16 +2057,59 @@
     return m;
   }
   function problemChips(limit) {
-    let list = [...problemIndex().entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+    const urgent = es => es.reduce((n, e) => n + [4, 2, 0.2][PRI[e.priority]], 0); // problems with urgent topics first
+    let list = [...problemIndex().entries()].sort((a, b) => urgent(b[1]) - urgent(a[1]) || a[0].localeCompare(b[0]));
     if (limit) list = list.slice(0, limit);
     return el("div", { class: "chips" }, list.map(([p]) => el("a", { class: "chip", href: "#/p/" + encodeURIComponent(p), text: p })));
   }
+  const findLinks = () => el("div", { class: "doors" },
+    door("🔤", "A to Z index", "Every subject in the guide, like the back of a book.", "Browse the index →", "#/index"),
+    door("🗂", "All categories", `${KB.entries.length} topics in ${cats.length} groups.`, "Browse by category →", "#/categories"));
+  function categoryTiles() {
+    return el("div", { class: "grid" }, cats.map(c => {
+      const n = KB.entries.filter(e => e.category === c.id && matchesFilters(e)).length;
+      return el("a", { class: "tile", href: "#/c/" + c.id }, el("span", { class: "ico", text: c.icon }), el("b", { text: c.name }), el("span", { class: "n", text: n + " topics" }));
+    }));
+  }
+  const viewCategories = () => [el("p", { class: "crumbs" }, el("a", { href: "#/problems", text: "← Find" })), el("h1", { text: "🗂 All categories" }), categoryTiles()];
   function viewProblems() {
-    const all = [...problemIndex().keys()].sort();
-    return [el("h1", { text: "❓ What's the problem?" }),
-      el("p", { class: "muted", text: "Tap the one that fits best, or search above." }),
+    const mine = c => [...new Set(KB.entries.filter(e => e.category === c.id).flatMap(e => (e.problems || []).map(p => p.toLowerCase())))].sort();
+    return [el("h1", { text: "🔎 Find an answer" }),
+      el("p", { class: "muted" }, "Search above in your own words, such as ", el("a", { href: "#/s/" + encodeURIComponent("tooth hurts"), text: "tooth hurts" }), " or ", el("a", { href: "#/s/" + encodeURIComponent("pipes froze"), text: "pipes froze" }), ". Or browse:"),
+      findLinks(),
       el("div", { class: "mebtns" }, el("a", { class: "chip", href: "#/timeline", text: "🕒 By how long it has lasted" }), el("a", { class: "chip", href: "#/saved", text: "⭐ Saved topics" })),
-      el("div", { class: "chips" }, all.map(p => el("a", { class: "chip", href: "#/p/" + encodeURIComponent(p), text: p })))];
+      el("h2", { text: "❓ What's the problem?" }),
+      el("p", { class: "muted", text: "The most urgent ones, then all of them by subject. Tap a subject to open it." }),
+      problemChips(14),
+      cats.map(c => [c, mine(c)]).filter(([, ps]) => ps.length).map(([c, ps]) => el("details", { class: "mecard" },
+        el("summary", {}, el("b", { text: c.icon + " " + c.name }), el("span", { class: "muted small", text: "  " + ps.length })),
+        el("div", { class: "chips" }, ps.map(p => el("a", { class: "chip", href: "#/p/" + encodeURIComponent(p), text: p })))))];
+  }
+  function indexLine(l) {
+    const link = e => el("a", { href: "#/e/" + e.id, text: e.title });
+    return el("div", { class: "ixline" }, el("b", { text: l.word }),
+      l.see.length ? el("span", { class: "see" }, " see ", l.see.map((s, i) => [i ? ", " : "", el("a", { href: "#/index/" + encodeURIComponent(s.word.toLowerCase()), text: s.word })])) : null,
+      l.topics.slice(0, 6).map(link),
+      l.topics.length > 6 ? el("details", {}, el("summary", { text: `${l.topics.length - 6} more` }), l.topics.slice(6).map(link)) : null);
+  }
+  function viewIndex(arg) { // arg is a letter, or a word to look up
+    const all = bookIndex(), letters = [...new Set(all.map(letterOf))];
+    const letter = letters.includes(arg) ? arg : arg ? "" : "A", box = el("div", {}), count = el("p", { class: "muted small", role: "status" });
+    const show = text => {
+      const t = norm(text), exact = all.filter(l => t && norm(l.word) === t);
+      const hits = t ? [...exact, ...all.filter(l => !exact.includes(l) && l.find.includes(" " + t))] : all.filter(l => letterOf(l) === (letter || "A"));
+      count.textContent = !t ? "" : hits.length ? `${hits.length} ${hits.length === 1 ? "line" : "lines"} with “${text.trim()}”` : "";
+      box.replaceChildren(...hits.map(indexLine), ...(t && !hits.length ? [el("p", {}, `No index line has “${text.trim()}”. `, el("a", { href: "#/s/" + encodeURIComponent(text.trim()), text: "Search the whole guide for it →" }))] : []));
+      row.querySelectorAll("a").forEach(a => a.classList.toggle("on", !t && a.textContent === (letter || "A")));
+    };
+    const row = el("nav", { class: "letters", "aria-label": "Letters" }, letters.map(c => el("a", { href: "#/index/" + c, text: c })));
+    const find = el("input", { class: "vaultfind", type: "search", placeholder: "Find a word in the index", "aria-label": "Find a word in the index", autocomplete: "off", value: letter ? "" : arg, oninput: () => {
+      history.replaceState(null, "", "#/index" + (find.value.trim() ? "/" + encodeURIComponent(find.value.trim().toLowerCase()) : letter ? "/" + letter : "")); show(find.value); } });
+    show(find.value);
+    const i = letters.indexOf(letter);
+    return [el("p", { class: "crumbs" }, el("a", { href: "#/problems", text: "← Find" })), el("h1", { text: "🔤 A to Z index" }),
+      el("p", { class: "muted", text: "Look up a word to see every topic about it." }), row, find, count, box,
+      letter ? el("div", { class: "monthnav" }, i > 0 ? el("a", { href: "#/index/" + letters[i - 1], text: "‹ " + letters[i - 1] }) : el("span"), i < letters.length - 1 ? el("a", { href: "#/index/" + letters[i + 1], text: letters[i + 1] + " ›" }) : el("span")) : null];
   }
   function viewProblem(p) {
     const list = sortEntries((problemIndex().get(p) || []).slice());
@@ -1947,21 +2134,52 @@
       el("h1", { text: c.icon + " " + c.name }), el("p", { class: "muted", text: c.description }),
       el("div", { class: "list" }, shown.map(itemLink)), filterNote(list.length - shown.length)];
   }
+  const clip = (t, groups) => { // a long passage, cut to the part around the first match
+    if (t.length < 190) return t;
+    const bits = marked(t, groups), i = bits.findIndex(b => typeof b !== "string");
+    const pos = i < 0 ? 0 : bits.slice(0, i).join("").length, from = pos < 90 ? 0 : t.lastIndexOf(" ", pos - 60) + 1, end = from + 180;
+    return (from ? "… " : "") + t.slice(from, end >= t.length ? t.length : t.lastIndexOf(" ", end)) + (end >= t.length ? "" : " …");
+  };
+  const hitText = (p, groups) => [p.heading ? el("b", { text: p.heading + ": " }) : null, marked(clip(p.text, groups), groups)];
+  function mentionLink(x, groups) { // a topic that only says the words somewhere in its text: open it right there
+    const p = passageFor(x.e, groups);
+    return el("a", { class: "item mention", href: "#/e/" + x.e.id + (p ? "/at/" + p.at : "") }, el("div", { class: "t", text: x.e.title }), el("div", { class: "s" }, p ? hitText(p, groups) : x.e.summary));
+  }
+  function moreList(items, n) { // the first n, and a button for the rest
+    const box = el("div", { class: "list" }, items.slice(0, n).map(f => f()));
+    if (items.length > n) box.append(el("button", { class: "chip", type: "button", onclick: ev => { ev.target.remove(); box.append(...items.slice(n).map(f => f())); } }, `Show ${items.length - n} more`));
+    return box;
+  }
   function viewSearch(q) {
-    const { list: res, fixed } = search(q);
-    const shown = res.filter(matchesFilters);
-    const mine = meFind(q);
+    const found = search(q), { groups, fixed } = found, shown = found.list.filter(x => matchesFilters(x.e)), mine = meFind(q);
+    const top = Math.max(0, ...shown.map(x => x.score));
+    const isBest = x => x.pin < 99 || (x.strong > 0 && x.score >= top * 0.3);
+    const best = shown.filter(isBest), rest = shown.filter(x => !isBest(x) && x.share >= Math.min(0.6, shown[0].share));
+    const card = x => {
+      const p = x.strong < 0.99 || groups.length > 1 ? passageFor(x.e, groups) : null;
+      return p ? [itemLink(x.e), el("a", { class: "hitplace", href: "#/e/" + x.e.id + "/at/" + p.at }, hitText(p, groups))] : itemLink(x.e);
+    };
+    const quote = l => l.map(w => `“${w}”`).join(" and ");
+    // Elected people come last, so they never push down survival topics, unless the search is clearly for one of them
+    const asked = repAsked(q), people = ["mayor", "mpp", "mp"].map(slot => [slot, repSearch(slot, q)]).filter(([, r]) => r.length);
+    const peopleFirst = people.length && (asked || !shown.length || (keepWords(q).length > 1 && (found.unknown.length || shown[0].share < 0.99)));
+    const reps = [people.map(([slot, r]) => [el("h2", { text: "🗳 " + REP_KINDS[slot].group }), r.slice(0, 3).map(x => repCard(slot, x)),
+      r.length > 3 ? el("a", { class: "chip", href: "#/reps/" + slot, onclick: () => { repStates[slot] = { text: keepWords(q).filter(w => !REP_WORDS[w]).join(" "), prov: "", all: false }; }, text: `See all ${r.length}` }) : null]),
+      asked && !people.length && repList(asked).length ? el("p", {}, repLink(asked)) : null];
+    const own = groups.filter(g => g.terms[0].r).map(g => " " + g.terms[0].t + " ");
+    const inBook = own.length ? bookIndex().filter(l => l.topics.length && own.some(t => own.length > 1 ? l.key === t : l.key.includes(t))).sort((a, b) => own.includes(b.key) - own.includes(a.key)).slice(0, 8) : [];
     return [el("h1", { text: `Results for “${q}”` }),
       mine.length ? el("section", { class: "mefor" }, el("h2", { text: "👪 From your family info" }), mine.map(meCard)) : null,
       fixed ? el("p", { class: "muted" }, `“${q}” is not in the guide as typed. Showing results for `, el("b", { text: fixed }), ".") : null,
-      shown.length ? el("div", { class: "list" }, shown.slice(0, 40).map(itemLink))
-        : el("p", { class: "muted" }, "Nothing found. Try a simpler word like ", el("b", { text: "water" }), ", ", el("b", { text: "fire" }), " or ", el("b", { text: "berries" }), "."),
-      filterNote(res.length - shown.length),
-      ["mayor", "mpp", "mp"].map(slot => { // elected people last, so they never push down survival topics
-        const reps = repSearch(slot, q);
-        return reps.length ? [el("h2", { text: "🗳 " + REP_KINDS[slot].group }), reps.slice(0, 3).map(r => repCard(slot, r)),
-          reps.length > 3 ? el("a", { class: "chip", href: "#/reps/" + slot, onclick: () => { repStates[slot] = { text: q, prov: "", all: false }; }, text: `See all ${reps.length}` }) : null] : null;
-      })];
+      found.alsoFor.map(([said, means]) => el("p", { class: "muted" }, `The guide doesn't say “${said}”, so this also looks for `, el("b", { text: means.join(", ") }), ".")),
+      peopleFirst ? reps : null,
+      shown.length && found.unknown.length && !peopleFirst ? el("p", { class: "muted", text: `The guide has nothing on ${quote(found.unknown)}. These topics match the rest.` }) : null,
+      best.length ? moreList(best.map(x => () => el("div", {}, card(x))), 8) : null,
+      !shown.length && !peopleFirst ? el("p", { class: "muted" }, "Nothing found. Try a simpler word, or look in the ", el("a", { href: "#/index", text: "A to Z index" }), ".") : null,
+      filterNote(found.list.length - shown.length),
+      rest.length ? [el("h2", { text: "Also mentioned in" }), moreList(rest.map(x => () => mentionLink(x, groups)), 6)] : null,
+      inBook.length ? [el("h2", { text: "🔤 In the A to Z index" }), el("div", { class: "chips" }, inBook.map(l => el("a", { class: "chip", href: "#/index/" + encodeURIComponent(l.word.toLowerCase()), text: l.word })))] : null,
+      peopleFirst ? null : reps];
   }
   function viewSaved() {
     const list = [...state.saved].map(id => byId.get(id)).filter(Boolean);
@@ -1985,8 +2203,8 @@
   }
   function list(items) { return el("ul", { class: "plain" }, items.map(x => el("li", { text: x }))); }
 
-  function viewEntry(id) {
-    const e = byId.get(id);
+  function viewEntry(arg) {
+    const [id, at] = arg.split("/at/"), e = byId.get(id);
     if (!e) return viewNotFound();
     const c = catById.get(e.category);
     const isSaved = state.saved.has(id);
@@ -2013,11 +2231,11 @@
       e.tool === "savecopy" ? saveCopyButton() : null
     ];
     if (e.warnings && e.warnings.length)
-      out.push(el("div", { class: "warnbox" }, el("b", { text: "⚠️ Warning" }), list(e.warnings)));
+      out.push(el("div", { class: "warnbox", "data-at": "w" }, el("b", { text: "⚠️ Warning" }), list(e.warnings)));
 
     if (e.plant) {
       const p = e.plant;
-      const box = el("div", { class: "plantbox" });
+      const box = el("div", { class: "plantbox", "data-at": "p" });
       if (p.latin) box.append(el("p", { class: "muted small" }, el("i", { text: p.latin })));
       if (p.identify) box.append(el("h3", { text: "🔍 How to identify" }), list(p.identify));
       if (p.edibleParts && p.edibleParts.length) box.append(el("h3", { text: "🍽 What to eat and how" }), list(p.edibleParts));
@@ -2026,20 +2244,22 @@
       if (p.when) box.append(el("p", {}, el("b", { text: "When: " }), p.when));
       out.push(box);
       if (p.lookalikes && p.lookalikes.length) {
-        out.push(el("h2", { text: "⚠️ Dangerous lookalikes" }));
+        out.push(el("h2", { "data-at": "l", text: "⚠️ Dangerous lookalikes" }));
         for (const l of p.lookalikes) out.push(el("div", { class: "lookalike" },
           l.id && byId.has(l.id) ? el("a", { href: "#/e/" + l.id }, el("b", { text: l.name })) : el("b", { text: l.name }),
           el("div", { text: l.note })));
       }
     }
     if (e.steps && e.steps.length)
-      out.push(el("h2", { class: e.stepsHeading === "Immediate action" ? "ia" : null, text: e.stepsHeading === "Immediate action" ? "🚑 Immediate action" : (e.stepsHeading || "What to do") }), el("ol", { class: "steps" }, e.steps.map(s => el("li", { text: s }))));
+      out.push(el("h2", { class: e.stepsHeading === "Immediate action" ? "ia" : null, text: e.stepsHeading === "Immediate action" ? "🚑 Immediate action" : (e.stepsHeading || "What to do") }), el("ol", { class: "steps" }, e.steps.map((s, n) => el("li", { "data-at": "t" + n, text: s }))));
     const mine = meForTopic(e); // after the steps, or after the first section when there are none
     if (mine && (e.steps || []).length) out.push(mine);
     for (const [i, s] of (e.sections || []).entries()) {
       if (mine && i === 1 && !(e.steps || []).length) out.push(mine);
       const hk = s.heading === "Ongoing care" ? ["oc", "🩹 Ongoing care"] : /^Danger signs/.test(s.heading) ? ["ds", "⚠️ " + s.heading] : [null, s.heading];
-      out.push(el("h2", { class: hk[0], text: hk[1] }));
+      const head = el("h2", { class: hk[0], "data-at": "s" + i, text: hk[1] });
+      out.push(head);
+      if (at === "s" + i && e.warnings && e.warnings.length) out.push(el("p", { class: "small noprint" }, el("a", { href: "#/e/" + id, text: "⚠️ This topic has a warning. Read it from the top ↑" })));
       if (s.text) out.push(el("p", { text: s.text }));
       if (s.list) out.push(list(s.list));
       if (s.links) out.push(el("div", { class: "chips seclinks" }, s.links.map(id => byId.get(id)).filter(Boolean).map(x => el("a", { class: "chip", href: "#/e/" + x.id, text: x.title })),
@@ -2072,8 +2292,12 @@
     }, 150);
   });
   q.addEventListener("keydown", ev => { if (ev.key === "Enter") q.blur(); });
-  document.getElementById("homeBtn").addEventListener("click", () => { q.value = ""; location.hash = "#/"; });
+  document.getElementById("homeBtn").addEventListener("click", () => { q.value = ""; wasTap = true; location.hash = "#/"; });
 
+  // Going back to a list returns to the same place in it; tapping a link opens the new page at the top.
+  const leftAt = new Map();
+  let wasTap = false;
+  document.addEventListener("click", ev => { const a = ev.target.closest && ev.target.closest('a[href^="#"]'); if (a && a.getAttribute("href") !== location.hash) { leftAt.set(location.hash, window.scrollY); wasTap = true; } }, true);
   let lastHash = "", wasForm = false;
   function route(fromTyping) {
     meStopCamera();
@@ -2089,6 +2313,8 @@
       case "c": view = viewCategory(arg); break;
       case "s": view = viewSearch(arg); if (!fromTyping) q.value = arg; break;
       case "p": view = viewProblem(arg); tab = "find"; break;
+      case "index": view = viewIndex(arg); tab = "find"; break;
+      case "categories": view = viewCategories(); tab = "find"; break;
       case "problems": view = viewProblems(); tab = "find"; break;
       case "timeline": view = viewTimeline(arg); tab = "find"; break;
       case "sky": view = viewSky(arg); break;
@@ -2104,8 +2330,10 @@
     if (kind !== "s" && !fromTyping) q.value = "";
     app.replaceChildren(...[].concat(view).flat(Infinity).filter(Boolean));
     document.querySelectorAll("nav.tabs a").forEach(a => a.classList.toggle("on", a.dataset.tab === tab));
-    if (!fromTyping) window.scrollTo(0, meScroll || 0);
-    meScroll = null;
+    if (!fromTyping) window.scrollTo(0, meScroll || (wasTap ? 0 : leftAt.get(location.hash)) || 0);
+    meScroll = null; wasTap = false;
+    const at = !fromTyping && kind === "e" && arg.includes("/at/") && app.querySelector(`[data-at="${CSS.escape(arg.split("/at/")[1])}"]`);
+    if (at) { at.classList.add("here"); window.scrollTo(0, at.getBoundingClientRect().top + window.scrollY - document.querySelector("header").offsetHeight - 10); }
   }
   window.addEventListener("hashchange", () => route(false));
 
@@ -2122,6 +2350,8 @@
   window.addEventListener("appinstalled", () => { store.set("setup", { ...store.get("setup", {}), install: true }); if (/^(#\/?|#\/setup)?$/.test(location.hash)) route(false); });
   installBtn.addEventListener("click", async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; installBtn.hidden = true; });
   route(false);
+  // Get the search ready a few topics at a time, so the page never freezes on a slow phone
+  (function warm(i) { if (i < KB.entries.length) { KB.entries.slice(i, i + 8).forEach(entryIndex); setTimeout(warm, 15, i + 8); } else words(); })(0);
   saveOffline();
   checkKeep();
 })();
