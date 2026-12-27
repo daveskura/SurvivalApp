@@ -130,6 +130,16 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 `data/_categories.json` also holds the survival phases (`phases`), the emergency quick-reference cards on the home screen (`quickRef`, `infraFailure`), the content version and the `updated` date shown at the bottom of the app. Bump `contentVersion` and `updated` when you publish changes.
 
+## The MP list
+
+"Find your MP" (`#/reps/mp`, linked from My local numbers) is built from `data/mps.csv` (the members) and `data/mps-contacts.csv` (their phones, emails and offices, matched by Person ID). To update it after an election or by-election:
+
+1. Download the member list as a CSV from https://www.ourcommons.ca/members/en/search and save it over `data/mps.csv`.
+2. In `data/_categories.json`, under `reps`, change `asOf` (year and month) and `note` (any vacant ridings).
+3. Run the build. It warns about any member with no line in `data/mps-contacts.csv`. Add one from https://www.ourcommons.ca/members/en/addresses (emails are on each member's own page). Separate several "Other offices" with ` | `.
+
+The member file needs a riding (or constituency) column, and a name column or first and last name columns. Province, party, phone, email, address and website columns are used if they are there. The headings the build recognizes are in `REP_COLUMNS` in `tools/build.py`; it warns about any others. Rows with an end date are left out.
+
 ## Content status
 
 320 topics in 31 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.

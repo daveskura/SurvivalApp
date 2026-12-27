@@ -1,7 +1,15 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.9.13",
+  "contentVersion": "0.9.15",
+  "reps": {
+    "mp": {
+      "file": "mps.csv",
+      "contacts": "mps-contacts.csv",
+      "asOf": "2026-12",
+      "note": "Parry Sound—Muskoka in Ontario is not listed because its seat was vacant."
+    }
+  },
   "featured": [
     "emergency-numbers-canada",
     "severe-bleeding",
