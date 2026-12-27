@@ -1,4 +1,4 @@
-# 🧭 Offline Survival Guide: Canada
+# 🧭 Offline Survival Guide: Canada: https://daveskura.github.io/SurvivalApp/
 
 **A survival guide that still works when the internet doesn't.** It has 320 topics and 648 photos and diagrams, from stopping severe bleeding to charging a phone without grid power, all in one HTML file that runs in a web browser.
 
