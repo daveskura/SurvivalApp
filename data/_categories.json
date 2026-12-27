@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.9.8",
+  "contentVersion": "0.9.9",
   "featured": [
     "emergency-numbers-canada",
     "severe-bleeding",
@@ -360,7 +360,8 @@
         "heating-one-room",
         "food-cold-storage",
         "diy-lighting",
-        "phone-battery"
+        "phone-battery",
+        "months-without-power"
       ]
     },
     {
@@ -406,7 +407,8 @@
       "links": [
         "heating-one-room",
         "power-outage-home",
-        "frozen-pipes"
+        "frozen-pipes",
+        "months-without-power"
       ]
     },
     {

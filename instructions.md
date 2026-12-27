@@ -23,6 +23,7 @@ The app is that one complete HTML page, which people put on their own device. Th
 - **Saved data belongs to one copy.** `localStorage` is separate for the website and for each downloaded file. On iPhone, the installed app is also separate from Safari. People should install first, enter family info in the copy they will keep, and use the backup files to move it.
 - **Safari can erase a site that is not installed.** After seven days of Safari use without a visit, it can delete the site's `localStorage` and offline copy ([WebKit's explanation](https://webkit.org/?p=10218)). In an iPhone or iPad browser, the app shows a warning to install first (`iosTabNote` in `app.html`).
 - **Clearing browser data** erases family info and the vault, and can erase the installed copy.
+- **Low storage:** a browser can clear a site's data by itself when the device runs low on space. When someone saves family info or the vault, the app asks the browser to keep it (`navigator.storage.persist()`, `askKeep` in `app.html`). The browser can refuse, so the note on those pages shows its real answer. A yes doesn't cover the owner clearing data or a lost device, and Safari's seven-day rule may still apply to a page that is not installed. Backups still matter.
 
 Keep it to one file: don't add anything that loads from a web address, because it would fail offline.
 
@@ -109,7 +110,7 @@ Each topic is an entry in its category file:
   "phases": ["24h", "d2-3"],              // optional; ids from "phases" in _categories.json (shown on the Timeline)
   "order": 1,                              // optional; sorts topics of the same priority (used for the almanac months)
   "tool": "sky",                           // optional; adds a button: "sky" (sun and moon calendar), "me" (My family info), "savecopy" (save or send the guide)
-  "sections": [{ "heading": "...", "text": "...", "list": ["..."] }],  // "Ongoing care" and "Danger signs" headings get their own colours
+  "sections": [{ "heading": "...", "text": "...", "list": ["..."], "links": ["other-topic-id"], "phases": ["24h"] }],  // links and phases are optional and show as buttons under the section. "Ongoing care" and "Danger signs" headings get their own colours
   "warnings": ["Shown in a red box at the top."],
   "related": ["other-topic-id"],
   "plant": {                             // optional, for plants, trees and fungi
@@ -130,7 +131,7 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 ## Content status
 
-319 topics in 31 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
+320 topics in 31 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
 **Nothing has been reviewed by a doctor, pharmacist, botanist or wilderness instructor yet.** That review is essential before a public release, especially for Medications, First aid and the plant pages.
 
 ## Publishing a new version

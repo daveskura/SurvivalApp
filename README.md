@@ -1,6 +1,6 @@
 # 🧭 Offline Survival Guide: Canada
 
-**A survival guide that still works when the internet doesn't.** It has 319 topics and 648 photos and diagrams, from stopping severe bleeding to charging a phone without grid power, all in one HTML file that runs in a web browser.
+**A survival guide that still works when the internet doesn't.** It has 320 topics and 648 photos and diagrams, from stopping severe bleeding to charging a phone without grid power, all in one HTML file that runs in a web browser.
 
 ### [▶ Open the guide](https://daveskura.github.io/SurvivalApp/)
 
@@ -38,7 +38,7 @@ After installing, open the guide from its new icon while you're online and keep 
 
 - **Shows newcomers where to start.** The home page has an emergency button and three choices: find an answer, family info and the vault. A 5-step checklist covers installing, testing with no internet, adding family details, sharing and backing up.
 - **Finds answers quickly.** Search by word, open the emergency topics, or pick a plain-language problem such as "need tinder".
-- **Fits the situation.** Filter by region of Canada and by season, or use the timeline, which runs from the first 24 hours to beyond three months.
+- **Fits the situation.** Filter by region of Canada and by season, or use the timeline, which runs from the first 24 hours to beyond three months. "Months without power" is a step-by-step plan for a long outage.
 - **Helps you tell plants apart.** Plant pages list identifying features, and some also describe dangerous lookalikes.
 - **Lists who to call.** There are emergency numbers for Canada as a whole and for every province and territory.
 - **Works out sun and moon times** on your device, with no connection.

@@ -139,6 +139,13 @@ def main() -> int:
         errors.append(f"duplicate id '{d}'")
     idset = set(ids)
     for e in entries:
+        for sec in e.get("sections", []):
+            for r in sec.get("links", []):
+                if r not in idset:
+                    errors.append(f"{e['id']}: section link '{r}' does not exist")
+            for p in sec.get("phases", []):
+                if p not in {x["id"] for x in meta.get("phases", [])}:
+                    errors.append(f"{e['id']}: section '{sec.get('heading')}' has unknown phase '{p}'")
         for r in e.get("related", []):
             if r not in idset:
                 errors.append(f"{e['id']}: related id '{r}' does not exist")

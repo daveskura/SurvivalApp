@@ -231,6 +231,7 @@
         "If your home is getting dangerously cold, go to a warming centre or someone else's heated home before anyone becomes hypothermic."
       ],
       "related": [
+        "months-without-power",
         "carbon-monoxide",
         "food-cold-storage",
         "home-emergency-kit",
@@ -310,6 +311,248 @@
         "24h",
         "d2-3",
         "d4-7"
+      ]
+    },
+    {
+      "id": "months-without-power",
+      "title": "Months without power: a step-by-step plan",
+      "priority": "high",
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "summary": "If nobody can say when the power is coming back, plan as if it will be months. This page takes you through the first day, week and month and beyond, in order.",
+      "tags": [
+        "long outage",
+        "long blackout",
+        "grid down",
+        "no electricity",
+        "months",
+        "long term",
+        "plan",
+        "checklist",
+        "collapse",
+        "step by step"
+      ],
+      "problems": [
+        "long power outage",
+        "no power for months",
+        "where do I start"
+      ],
+      "phases": [
+        "before",
+        "24h",
+        "d2-3",
+        "d4-7",
+        "w2-4",
+        "m2-3",
+        "m3+"
+      ],
+      "warnings": [
+        "Get out early if someone's life depends on power or regular treatment, such as oxygen or dialysis. Go while roads are open and you still have fuel.",
+        "Keep generators, barbecues, camp stoves and charcoal outside, away from doors and windows. Carbon monoxide has no smell and kills.",
+        "If you can reach 911, a hospital or a pharmacist, use them. This plan is for when you can't."
+      ],
+      "sections": [
+        {
+          "heading": "How to use this plan",
+          "text": "Work from the top. The times are only a guide: if water, heat or medicine is running out sooner, deal with that first. Print this page or copy it onto paper while you can, in case your phone dies."
+        },
+        {
+          "heading": "First day: stay safe and save what you have",
+          "phases": [
+            "24h"
+          ],
+          "list": [
+            "Check whether the neighbours are out too. Turn on a battery or crank radio for official news.",
+            "Fill clean containers with drinking water while the taps still run. Then fill the bathtub for washing and flushing.",
+            "Keep the fridge and freezer shut. A closed fridge stays cold for about 4 hours, a full freezer for about 48 and a half-full one for about 24.",
+            "In cold weather, move everyone into one room and close off the rest. In heat, stay on the lowest floor and close the curtains on sunny windows.",
+            "Find out how long any medical device will run on its battery, and keep fridge medicines cool. Decide now where that person will go if it runs out.",
+            "Put phones in low power mode. Text instead of calling.",
+            "Check on neighbours who are older, ill or alone."
+          ],
+          "links": [
+            "power-outage-home",
+            "water-system-failure",
+            "heating-one-room",
+            "medical-equipment-outage",
+            "generator-safety",
+            "phone-battery"
+          ]
+        },
+        {
+          "heading": "First week: set up water, toilets, heat and food",
+          "phases": [
+            "d2-3",
+            "d4-7"
+          ],
+          "list": [
+            "Water: plan on at least 4 litres per person per day. Find your next source before the stored water is gone, and boil or treat it.",
+            "Never ration drinking water. Drink what you need today, and look for more for tomorrow.",
+            "Toilets: set up a bucket toilet and a place to wash hands before the drains back up.",
+            "Food: eat what is in the fridge first, then the freezer, then cans and dry food. Throw out meat, dairy, eggs and leftovers that have been above 4°C for more than 2 hours.",
+            "Count everything and write it down: food, water, fuel, firewood, batteries, and how many days of each medicine are left.",
+            "Medicines: get advice and refills now, not when the bottle is empty. Don't stop or cut a dose on your own.",
+            "Neighbours: agree on a time and place to meet every day.",
+            "Power: use small solar panels, car batteries and USB chargers for phones, radios and lights. Don't try to run the whole house.",
+            "Decide whether to stay or go. Leave if you can't keep warm, find water or get care for someone who needs it."
+          ],
+          "links": [
+            "boiling-water",
+            "chemical-treatment",
+            "sanitation-emergency-toilet",
+            "food-cold-storage",
+            "meds-inventory",
+            "meds-never-stop-suddenly",
+            "community-organizing",
+            "power-load-priorities",
+            "solar-charging",
+            "rural-first-week"
+          ]
+        },
+        {
+          "heading": "First month: turn it into a routine",
+          "phases": [
+            "w2-4"
+          ],
+          "list": [
+            "Do the weekly count below, on the same day every week.",
+            "Water: collect more than the minimum. Aid agencies aim for about 15 litres per person per day for drinking, cooking and washing. Catch rain, and reuse wash water for flushing.",
+            "Waste: bury it or store it sealed, at least 30 metres from wells, streams and lakes.",
+            "Food: if it will run short, healthy adults can eat less and do less for a while. Don't cut food for children, or for anyone who is pregnant, breastfeeding or ill.",
+            "Wild food and fish help, but don't count on them. Eat a wild plant only if you are certain what it is.",
+            "Heat: bring in dry firewood, and check the chimney often for creosote.",
+            "Health: wash hands, clean every small cut, look after teeth, and keep sick people apart from the others.",
+            "People: give everyone a job, children too. Keep regular meals and bedtimes, listen to the news only at set times, and plan something enjoyable every week."
+          ],
+          "links": [
+            "rain-collection",
+            "greywater-reuse",
+            "sanitation-waste-disposal",
+            "sanitation-disease-prevention",
+            "wound-care",
+            "chronic-conditions",
+            "wood-stove-chimney",
+            "foraging-rules",
+            "improvised-fishing",
+            "community-sharing",
+            "personal-security"
+          ]
+        },
+        {
+          "heading": "Months 2 and 3: make more than you use",
+          "phases": [
+            "m2-3"
+          ],
+          "list": [
+            "Start or enlarge a garden if the season allows. Put most of the space into potatoes, beans, squash and corn. Check frost dates before planting.",
+            "Outside the growing season, collect seeds, tools, containers and compost, and plan the beds.",
+            "Preserve food as it comes in, by drying, fermenting or smoking it. Can vegetables, beans, meat and fish only in a pressure canner, with a tested recipe.",
+            "Cut and split firewood for next winter now. Fresh wood needs 6 to 12 months to dry.",
+            "Household bleach gets weaker with age. After about a year don't rely on it for drinking water: boil instead.",
+            "Look after what keeps you going: stove, chimney, tools, bicycles, batteries and solar gear.",
+            "Share the work with neighbours: water, wood, gardens, child care, checking on people and nursing the sick."
+          ],
+          "links": [
+            "garden-start-here",
+            "garden-best-crops",
+            "almanac-frost-dates",
+            "garden-no-power",
+            "food-drying",
+            "pressure-canning",
+            "fuel-substitutes",
+            "battery-bank-safety",
+            "caring-for-sick-person",
+            "community-food-water"
+          ]
+        },
+        {
+          "heading": "Beyond 3 months: get ready for the next season",
+          "phases": [
+            "m3+"
+          ],
+          "list": [
+            "Always work one season ahead: food and firewood before winter, seeds before spring, water before a dry summer.",
+            "Save seed from your best plants, and keep some potatoes and garlic to replant.",
+            "Store the harvest somewhere cool, dark and safe from mice, and use the oldest food first.",
+            "Build up the soil with compost, and change what grows in each bed every year.",
+            "Small animals such as chickens or rabbits help if you can feed and water them through the winter.",
+            "Teach each other. At least two people should know how to do every important job.",
+            "Look again at whether to stay. Moving in with others, or to a place with heat, water and care, may be safer than another winter alone."
+          ],
+          "links": [
+            "garden-calories",
+            "garden-seed-saving",
+            "cold-storage-root-cellar",
+            "food-rotation",
+            "garden-rotation-compost",
+            "poultry-small-livestock",
+            "soap-making",
+            "rural-food",
+            "sun-moon-calendar"
+          ]
+        },
+        {
+          "heading": "Every week: count what is left",
+          "text": "Write down how many days you have left of each one. Whatever will run out first is this week's main job.",
+          "list": [
+            "Safe drinking water, and the fuel to boil more.",
+            "Food.",
+            "Each person's medicines.",
+            "Heating fuel or firewood.",
+            "Soap, bleach and toilet supplies.",
+            "Batteries and ways to charge.",
+            "People: who is sick, cold, worn out or not coping? Who has nobody checking on them?"
+          ],
+          "links": [
+            "meds-inventory",
+            "community-vulnerable"
+          ]
+        },
+        {
+          "heading": "When the power comes back",
+          "list": [
+            "It may come and go at first. Keep your supplies and routines until it has been steady for a while.",
+            "Turn things on one at a time, a few minutes apart, starting with heat. Make sure the hot-water tank is full before you switch it on.",
+            "Keep boiling or treating tap water until officials say it is safe.",
+            "See a doctor or pharmacist about any medicine that was missed or changed. Don't restart it at the full dose on your own.",
+            "Refill water, medicines, food, fuel and batteries before you relax."
+          ],
+          "links": [
+            "power-outage-home"
+          ]
+        },
+        {
+          "heading": "If the power is still on: do these first",
+          "phases": [
+            "before"
+          ],
+          "list": [
+            "Store two weeks of water and food, and ask your pharmacist about keeping extra medicine.",
+            "Get a safe way to heat one room, a carbon monoxide alarm that runs on batteries, a radio and a small solar charger.",
+            "Agree with your family on where to meet, and write phone numbers on paper.",
+            "Put this guide on every phone in the family."
+          ],
+          "links": [
+            "prep-home-supplies",
+            "water-storage",
+            "comms-family-plan",
+            "share-guide-offline"
+          ]
+        }
+      ],
+      "related": [
+        "power-outage-home",
+        "rural-first-week",
+        "prep-home-supplies",
+        "community-organizing"
+      ],
+      "photoQuery": [
+        "candle lantern dark house blackout",
+        "power outage dark city"
       ]
     },
     {

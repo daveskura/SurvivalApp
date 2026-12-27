@@ -143,6 +143,7 @@
   details.mecard > summary::before { content: "▸ "; color: var(--muted); }
   details.mecard[open] > summary::before { content: "▾ "; }
   details.mecard[open] > summary { margin-bottom: 6px; }
+  .seclinks { margin: 8px 0 4px; }
   .meslot { display: block; border: 1px dashed var(--border); border-radius: 12px; padding: 10px 12px; margin: 8px 0; }
   @media print { .meslot { display: none !important; } }
   .chip.mini { padding: 1px 8px; font-size: 0.8em; }
@@ -227,7 +228,11 @@
   }
   const store = {
     get(k, d) { try { const v = localStorage.getItem("sg." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
-    set(k, v) { try { localStorage.setItem("sg." + k, JSON.stringify(v)); return true; } catch { return false; } } // false = not saved (storage full or turned off)
+    set(k, v) { // false = not saved (storage full or turned off)
+      try { localStorage.setItem("sg." + k, JSON.stringify(v)); } catch { return false; }
+      if (v && (k === "me" || k === "vault")) askKeep();
+      return true;
+    }
   };
   const NOT_SAVED = "NOT SAVED. This browser's storage is full or turned off (private browsing can do this). Write the details on paper for now, then free up space or open the guide in a normal window and try again.";
 
@@ -603,6 +608,43 @@
       el("p", { class: "muted small", text: "Times are for flat, open ground and are usually right within a minute or two. Hills, trees and buildings change when you actually see the sun. \"First light\" and \"last light\" (civil twilight) are when there is enough light to work outside without a lamp." })];
   }
 
+  // ---------- ask the browser to keep saved data ----------
+  // Browsers can clear a site's data when a device runs low on space, unless they agree to keep it. They may refuse, so
+  // the note says what this browser really answered. A yes does not cover the owner clearing data, a lost device, or
+  // Safari's seven-day rule for pages that are not installed.
+  let keep = null; // null = not known yet, true = agreed, false = refused, "no" = this copy can't ask
+  let keepAsked = false;
+  const canKeep = () => !isFile && !!(navigator.storage && navigator.storage.persist && navigator.storage.persisted);
+  const KEEP_TEXT = {
+    yes: "🛡 This browser agreed not to clear what you save here by itself when the device runs low on space. It can still be lost if you clear browser data, remove the app or lose the device, so keep a backup.",
+    refused: "⚠️ This browser has not agreed to protect what you save here. It could clear it if the device runs very low on space. Keep a backup. Installing the guide and opening it often can change the answer. ",
+    no: "⚠️ This copy can't ask the browser to protect what you save here, so keep a backup."
+  };
+  function fillKeepNote(n) {
+    const macSafari = keep === true && !isInstalled() && navigator.vendor === "Apple Computer, Inc.";
+    n.replaceChildren(...(keep === null ? [] : keep === true ? [KEEP_TEXT.yes + (macSafari ? " Safari may also erase it after seven days of use without opening this page, unless you install the guide." : "")] :
+      keep === "no" ? [KEEP_TEXT.no] : [KEEP_TEXT.refused, el("button", { class: "chip mini", type: "button", onclick: () => askKeep(true) }, "Ask again")]));
+  }
+  // iosTabNote() already gives the stronger warning on an iPhone or iPad that has not installed the guide.
+  function keepNote() { if (iosTab) return null; const n = el("p", { class: "muted small", id: "keepNote", role: "status" }); fillKeepNote(n); return n; }
+  function setKeep(v) { keep = v; const n = document.getElementById("keepNote"); if (n) fillKeepNote(n); }
+  async function askKeep(again) { // Firefox shows the person a question, so ask only once per visit unless they tap "Ask again"
+    if (!canKeep()) { setKeep("no"); return; }
+    try {
+      if (await navigator.storage.persisted()) { setKeep(true); return; }
+      if (keepAsked && !again) return;
+      keepAsked = true;
+      setKeep(await navigator.storage.persist());
+      const n = document.getElementById("keepNote");
+      if (again && n && !keep) n.append(" Asked again: the answer is still no.");
+    } catch (e) { setKeep("no"); }
+  }
+  async function checkKeep() { // at startup: ask again only if something is saved and the browser decides without a question
+    if ((store.get("me", null) || store.get("vault", null)) && !/Firefox/.test(navigator.userAgent)) return askKeep();
+    if (!canKeep()) { setKeep("no"); return; }
+    try { setKeep(await navigator.storage.persisted() || (store.get("me", null) || store.get("vault", null) ? false : null)); } catch (e) { setKeep("no"); }
+  }
+
   // ---------- my family info (stays on this device) ----------
   const ME_KINDS = {
     person: { icon: "👤", label: "Family member", plural: "Family", fields: [
@@ -768,6 +810,7 @@
         el("button", { class: "chip", type: "button", onclick: backup }, "💾 Save a backup file"),
         el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a backup"), fileIn),
       el("p", { class: "muted small", text: "The backup file is not encrypted: anyone who gets it can read everything in it. Keep it somewhere private." }),
+      keepNote(),
       el("h2", { text: "🔒 Private vault" }),
       el("p", {}, "For bank, card, ID and passport numbers. It is encrypted and opens only with your passphrase. You can share items you choose by encrypted QR code; nothing else in it is shared. ", el("a", { href: "#/vault", text: "Open the vault →" })),
       el("p", {}, el("a", { href: "#/e/share-guide-offline", text: "How to share the whole guide with no internet →" }))];
@@ -1277,7 +1320,8 @@
         document.querySelectorAll(".vaultlist .mecard").forEach(c => c.style.display = !q || c.dataset.find.includes(q) ? "" : "none");
       } }) : null,
       d.items.length ? el("div", { class: "vaultlist" }, sorted.map(card)) : el("p", { class: "muted", text: "Empty. Tap + Add to put in your first item." }),
-      el("p", { class: "muted small", text: "Clearing your browser data, or losing this device, loses the vault, so save a new encrypted backup after each change. The file opens only with the passphrase the vault had when you saved it. With a strong passphrase you can keep it on a USB stick or your computer. If you forget the passphrase, nobody can recover what is in it." })];
+      el("p", { class: "muted small", text: "Clearing your browser data, or losing this device, loses the vault, so save a new encrypted backup after each change. The file opens only with the passphrase the vault had when you saved it. With a strong passphrase you can keep it on a USB stick or your computer. If you forget the passphrase, nobody can recover what is in it." }),
+      keepNote()];
   }
 
   // --- sharing vault items by QR: only encrypted bytes go in the codes; the passphrase never does ---
@@ -1543,6 +1587,7 @@
       el("h2", { text: "🚨 Right now" }),
       el("div", { class: "sos" }, crit.map(e => el("a", { href: "#/e/" + e.id, text: e.title }))),
       el("h2", { text: "🕒 By how long it has lasted" }),
+      planLink(),
       el("div", { class: "chips" }, phases.map(p => el("a", { class: "chip", href: "#/timeline/" + p.id, text: p.name }))),
       el("h2", { text: "Browse" }),
       el("div", { class: "grid" }, cats.map(c => {
@@ -1611,6 +1656,7 @@
     return [el("h1", { text: "⭐ Saved" }),
       list.length ? el("div", { class: "list" }, list.map(itemLink)) : el("p", { class: "muted", text: "Tap ☆ Save on any topic to keep it here." })];
   }
+  const planLink = () => byId.has("months-without-power") ? el("a", { class: "setupstrip", href: "#/e/months-without-power" }, el("span", { text: "🗺 Months without power: the plan, step by step" }), el("span", { text: "→" })) : null;
   function viewTimeline(pid) {
     const cur = phaseById.get(pid) || phases.find(p => p.id === "24h") || phases[0];
     if (!cur) return viewNotFound();
@@ -1618,6 +1664,7 @@
     const shown = lst.filter(matchesFilters);
     return [el("h1", { text: "🕒 Survival timeline" }),
       el("p", { class: "muted", text: "Surviving a three-day blackout and a months-long breakdown are different challenges. Pick how long it has lasted, or how far ahead you are planning." }),
+      planLink(),
       el("div", { class: "tabsrow" }, phases.map(p => el("a", { href: "#/timeline/" + p.id, class: p.id === cur.id ? "on" : null, text: p.name }))),
       el("h2", { text: cur.name }), el("p", {}, el("b", { text: "Main goal: " }), cur.goal),
       ...cats.filter(c => shown.some(e => e.category === c.id)).flatMap(c => [el("h3", { text: c.icon + " " + c.name }),
@@ -1680,6 +1727,8 @@
       out.push(el("h2", { class: hk[0], text: hk[1] }));
       if (s.text) out.push(el("p", { text: s.text }));
       if (s.list) out.push(list(s.list));
+      if (s.links) out.push(el("div", { class: "chips seclinks" }, s.links.map(id => byId.get(id)).filter(Boolean).map(x => el("a", { class: "chip", href: "#/e/" + x.id, text: x.title })),
+        (s.phases || []).map(p => phaseById.get(p)).filter(Boolean).map(p => el("a", { class: "chip", href: "#/timeline/" + p.id, text: "🕒 All topics: " + p.name }))));
     }
     const rel = (e.related || []).map(r => byId.get(r)).filter(Boolean);
     if (rel.length) out.push(el("h2", { text: "Related" }), el("div", { class: "list" }, rel.map(itemLink)));
@@ -1753,6 +1802,7 @@
   installBtn.addEventListener("click", async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; installBtn.hidden = true; });
   route(false);
   saveOffline();
+  checkKeep();
 })();
 </script>
 </body>
