@@ -257,16 +257,18 @@
   const sortEntries = list => list.sort((a, b) => (PRI[a.priority] - PRI[b.priority]) || ((a.order ?? 999) - (b.order ?? 999)) || a.title.localeCompare(b.title));
 
   // ---------- search ----------
-  const STOP = new Set(["a", "an", "the", "to", "of", "in", "on", "for", "is", "it", "my", "i", "how", "do", "what", "can", "and", "or", "with", "be", "are", "you", "there", "this", "that"]);
-  const SYN = { // tiny synonym table for plain-language searches
+  const STOP = new Set(["a", "an", "the", "to", "of", "in", "on", "for", "is", "it", "my", "i", "how", "do", "what", "can", "and", "or", "with", "be", "are", "you", "there", "this", "that", "not", "cant", "wont", "has", "have", "someone"]);
+  const SYN = { // tiny synonym table for plain-language searches; these count for less than the word itself
     bleed: ["bleeding", "blood"], blood: ["bleeding"], cold: ["hypothermia", "freezing"], freezing: ["hypothermia", "frostbite"],
     eat: ["edible", "food"], food: ["edible"], drink: ["water"], thirsty: ["water"], lost: ["navigation", "signal"],
-    warm: ["fire", "shelter", "hypothermia"], heat: ["fire"], sick: ["poisoning", "diarrhea"], poop: ["diarrhea"],
+    warm: ["fire", "shelter", "hypothermia"], sick: ["poisoning", "diarrhea"], poop: ["diarrhea"],
     pain: ["willow", "headache"], rash: ["poison ivy", "itch"], berry: ["berries"], berries: ["berry"], mushroom: ["mushrooms", "fungi"],
     fish: ["fishing"], hunt: ["hunting", "snare"], rabbit: ["hare", "snare"], broken: ["fracture"], fever: ["willow", "yarrow"],
-    phone: ["battery", "solar"], charge: ["solar", "battery"], tea: ["tea"], medicine: ["medicinal", "remedy"]
+    phone: ["battery", "solar"], charge: ["solar", "battery"], medicine: ["medicinal", "remedy"],
+    baby: ["infant"], infant: ["baby"], newborn: ["baby"], toddler: ["child"], kid: ["child"], children: ["child"],
+    snake: ["rattlesnake"], unconscious: ["unresponsive"], breathe: ["breathing"], cut: ["wound", "bleeding"], drown: ["drowning"], drowned: ["drowning"], ate: ["swallowed", "eaten"]
   };
-  const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/['\u2018\u2019]/g, "").replace(/[^a-z0-9|]+/g, " ").trim();
   function entryIndex(e) {
     if (e._idx) return e._idx;
     const body = [];
@@ -279,42 +281,88 @@
       ["identify", "edibleParts", "uses"].forEach(k => (p[k] || []).forEach(x => body.push(x)));
       (p.lookalikes || []).forEach(l => body.push(l.name, l.note));
     }
+    const pad = s => " " + norm(s) + " "; // so " word" finds only the start of a word ("not" must not match "knots")
     e._idx = {
-      title: norm(e.title),
-      keys: norm([...(e.tags || []), ...(e.problems || [])].join(" | ")),
-      summary: norm(e.summary),
-      body: norm(body.join(" "))
+      title: pad(e.title),
+      keys: pad([...(e.tags || []), ...(e.problems || [])].join(" | ")),
+      summary: pad(e.summary),
+      body: pad(body.join(" "))
     };
     return e._idx;
   }
+  let vocab = null; // every word in the guide, and the ones in titles and search words (used to fix typing mistakes)
+  function words() {
+    if (vocab) return vocab;
+    const all = new Set(), main = new Set();
+    for (const e of KB.entries) {
+      const ix = entryIndex(e);
+      (ix.title + ix.keys).split(/[ |]+/).forEach(w => { if (w.length > 2) { main.add(w); all.add(w); } });
+      (ix.summary + ix.body).split(/[ |]+/).forEach(w => w && all.add(w));
+    }
+    return vocab = { all: [...all], allSet: all, main: [...main], mainSet: main };
+  }
+  function typos(a, b, max) { // letters to add, drop, change or swap to get from a to b; stops counting past max
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    let p2 = [], p = Array.from({ length: b.length + 1 }, (_, i) => i);
+    for (let i = 1; i <= a.length; i++) {
+      const c = [i];
+      for (let j = 1; j <= b.length; j++) {
+        c[j] = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) c[j] = Math.min(c[j], p2[j - 2] + 1);
+      }
+      if (Math.min(...c) > max) return max + 1;
+      p2 = p; p = c;
+    }
+    return p[b.length];
+  }
+  // A word that is nowhere in the guide: split it ("beesting" -> bee sting) or take the closest spelling.
+  function fixWord(t) {
+    const v = words();
+    if (t.length < 4 || /\d/.test(t) || v.all.some(w => w.startsWith(t))) return null;
+    for (let i = 3; i <= t.length - 3; i++) if (v.mainSet.has(t.slice(0, i)) && v.mainSet.has(t.slice(i))) return [t.slice(0, i), t.slice(i)];
+    const max = t.length >= 8 ? 2 : 1;
+    let best = null, d = max + 1;
+    for (const w of v.main) {
+      if (w[0] !== t[0] || w.length < 4) continue;
+      const x = typos(t, w, max);
+      if (x < d) { d = x; best = w; }
+    }
+    return best ? [best] : null;
+  }
   function search(q) {
-    const raw = norm(q).replace(/[^a-z0-9' ]+/g, " ").split(/\s+/).filter(t => t && !STOP.has(t));
-    if (!raw.length) return [];
-    const groups = raw.map(t => [t, ...(SYN[t] || []), t.endsWith("s") && t.length > 3 ? t.slice(0, -1) : null].filter(Boolean));
-    const phrase = norm(q).trim();
+    let raw = norm(q).replace(/\|/g, " ").split(/\s+/).filter(t => t && !STOP.has(t));
+    let fixed = false;
+    raw = raw.flatMap(t => { const f = fixWord(t); if (f) fixed = true; return f || [t]; });
+    if (!raw.length) return { list: [], fixed: null };
+    const groups = raw.map(t => { const one = t.endsWith("s") && t.length > 3 ? t.slice(0, -1) : null; return [[t, 1], ...(one ? [[one, 1]] : []), ...(SYN[t] || SYN[one] || []).map(s => [s, 0.6])]; });
+    const phrases = [fixed ? raw.join(" ") : norm(q)];
+    // "frost bite" also looks for "frostbite"
+    for (let i = 0; i + 1 < raw.length; i++) if (words().mainSet.has(raw[i] + raw[i + 1])) phrases.push(raw[i] + raw[i + 1]);
     const out = [];
     for (const e of KB.entries) {
       const ix = entryIndex(e);
       let score = 0, hitGroups = 0;
       for (const g of groups) {
         let best = 0;
-        for (const t of g) {
-          if (ix.title.includes(t)) best = Math.max(best, 10);
-          else if (ix.keys.includes(t)) best = Math.max(best, 7);
-          else if (ix.summary.includes(t)) best = Math.max(best, 3);
-          else if (ix.body.includes(t)) best = Math.max(best, 1);
+        for (const [t, w] of g) {
+          const s = " " + t, whole = s + " ";
+          if (ix.title.includes(s)) best = Math.max(best, w * (ix.title.includes(whole) ? 10 : 8));
+          if (ix.keys.includes(s)) best = Math.max(best, w * (ix.keys.includes(whole) ? 7 : 6));
+          if (ix.summary.includes(s)) best = Math.max(best, w * 3);
+          if (ix.body.includes(s)) best = Math.max(best, w);
         }
         if (best) hitGroups++;
         score += best;
       }
-      if (!score) continue;
+      const near = phrases.some(p => ix.title.includes(" " + p) || ix.keys.includes(" " + p));
+      if (!score && !near) continue;
       if (hitGroups === groups.length) score *= 2;      // every word matched
-      if (ix.title.includes(phrase) || ix.keys.includes(phrase)) score += 15;
-      if (ix.keys.split(" | ").includes(phrase)) score += 20;   // exact tag match
+      if (near) score += 15;
+      if (ix.keys.split("|").some(k => phrases.includes(k.trim()))) score += 20;   // exact tag match
       if (e.priority === "critical") score += 2;
       out.push({ e, score });
     }
-    return out.sort((a, b) => b.score - a.score).map(x => x.e);
+    return { list: out.sort((a, b) => b.score - a.score).map(x => x.e), fixed: fixed ? raw.join(" ") : null };
   }
 
   // ---------- sun and moon (calculated on the device, no network) ----------
@@ -940,7 +988,12 @@
     try {
       let html;
       if (/^https?:$/.test(location.protocol)) html = await (await fetch(location.pathname, { cache: "force-cache" })).text();
-      else html = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+      else { // opened as a file: copy the page without what this script added to it, or menus would double in the copy
+        const page = document.documentElement.cloneNode(true);
+        page.querySelectorAll("#region, #season, #app, #foot").forEach(n => n.replaceChildren());
+        page.querySelector("body").removeAttribute("class");
+        html = "<!DOCTYPE html>\n" + page.outerHTML;
+      }
       const name = "survival-guide.html";
       const file = new File([html], name, { type: "text/html" });
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
@@ -1431,9 +1484,10 @@
       el("div", { class: "list" }, shown.map(itemLink)), filterNote(list.length - shown.length)];
   }
   function viewSearch(q) {
-    const res = search(q);
+    const { list: res, fixed } = search(q);
     const shown = res.filter(matchesFilters);
     return [el("h1", { text: `Results for “${q}”` }),
+      fixed ? el("p", { class: "muted" }, `“${q}” is not in the guide as typed. Showing results for `, el("b", { text: fixed }), ".") : null,
       shown.length ? el("div", { class: "list" }, shown.slice(0, 40).map(itemLink))
         : el("p", { class: "muted" }, "Nothing found. Try a simpler word like ", el("b", { text: "water" }), ", ", el("b", { text: "fire" }), " or ", el("b", { text: "berries" }), "."),
       filterNote(res.length - shown.length)];
@@ -1521,7 +1575,7 @@
     const rows = [];
     for (const e of KB.entries) for (const im of e.images || []) rows.push([e, im]);
     return [el("h1", { text: "Photo credits" }),
-      el("p", { class: "muted", text: "Photos are used under open licences from Wikimedia Commons. Thank you to the photographers." }),
+      el("p", { class: "muted", text: "Photos come from Pixabay, Wikimedia Commons, iNaturalist, Flickr and Geograph. Each is used under the licence shown beside it. Thank you to the photographers." }),
       el("ul", { class: "credits" }, rows.map(([e, im]) => el("li", {},
         el("a", { href: "#/e/" + e.id, text: e.title }), ": " + im.credit + ", " + im.license + (im.source ? " (" + im.source + ")" : ""))))];
   }

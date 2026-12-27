@@ -183,6 +183,7 @@
         "A hypothermic person may look dead. If they are very cold, check breathing (and the pulse in the neck, if you know how) for a full 60 seconds before starting CPR, as both can be very slow. In cold-water cases keep going much longer; people have recovered after long CPR once rewarmed."
       ],
       "related": [
+        "cpr-child-baby",
         "recovery-position",
         "hypothermia",
         "cold-water-immersion"
@@ -307,6 +308,7 @@
         "For pregnant or very large people, do chest thrusts instead of abdominal thrusts."
       ],
       "related": [
+        "cpr-child-baby",
         "cpr"
       ],
       "photoQuery": [
@@ -1015,7 +1017,7 @@
         "Give up to 5 firm back blows between the shoulder blades with the heel of your hand.",
         "Turn the baby face up along your other forearm, head low. Put the heel of one hand on the breastbone, just below the nipple line, and give up to 5 quick chest pushes about 4 cm deep. Don't use just 2 fingers: they don't push deep enough.",
         "Repeat 5 back blows and 5 chest pushes until the object comes out or the baby goes limp.",
-        "If the baby becomes unresponsive, start baby CPR on a firm, flat surface: 30 pushes about 4 cm deep, at 100 to 120 a minute, then 2 small puffs over the mouth and nose. Push with the heel of one hand, or with both thumbs side by side and your hands wrapped around the chest. Look in the mouth each time and remove an object only if you can see it."
+        "If the baby becomes unresponsive, start baby CPR (see CPR for a child or baby) on a firm, flat surface: 30 pushes about 4 cm deep, at 100 to 120 a minute, then 2 small puffs over the mouth and nose. Push with the heel of one hand, or with both thumbs side by side and your hands wrapped around the chest. Look in the mouth each time and remove an object only if you can see it."
       ],
       "warnings": [
         "Never do abdominal thrusts on a baby. They can damage the liver.",
@@ -1023,6 +1025,7 @@
         "Get the baby checked afterwards if at all possible."
       ],
       "related": [
+        "cpr-child-baby",
         "choking",
         "cpr"
       ],
@@ -1211,6 +1214,230 @@
         "d4-7",
         "w2-4",
         "m2-3"
+      ]
+    },
+    {
+      "id": "cpr-child-baby",
+      "title": "CPR for a child or baby",
+      "summary": "For a child or baby who is unresponsive and not breathing normally. Breaths matter more than in adults, so give them if you can.",
+      "tags": [
+        "CPR",
+        "child",
+        "baby",
+        "infant",
+        "toddler",
+        "newborn",
+        "kid",
+        "not breathing",
+        "cardiac arrest",
+        "drowning"
+      ],
+      "problems": [
+        "baby not breathing",
+        "child not breathing",
+        "child collapsed",
+        "child CPR",
+        "baby CPR"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "critical",
+      "steps": [
+        "Tap the child and shout, or flick the sole of a baby's foot. If there is no response, shout for help. Have someone call 911 and find an AED (defibrillator). If you have a phone, call on speaker while you start.",
+        "Check breathing for no more than 10 seconds. Gasping is not normal breathing. If they are not breathing normally, start CPR.",
+        "Lay them on their back on a firm, flat surface.",
+        "Child (1 year to puberty): push on the lower half of the breastbone with one hand, or two for a bigger child, about 5 cm deep.",
+        "Baby (under 1): push on the breastbone just below the nipple line, about 4 cm deep, with the heel of one hand, or with both thumbs side by side and your hands wrapped around the chest. Don't use just 2 fingers.",
+        "Give 30 pushes at 100 to 120 a minute. Let the chest come all the way back up after each one.",
+        "Give 2 breaths, about 1 second each, just enough to see the chest rise. Tilt a child's head back and lift the chin, pinch the nose and seal your mouth over theirs. Keep a baby's head level, not tipped far back, and seal your mouth over the mouth and nose.",
+        "Repeat 30 pushes and 2 breaths. If you are alone with no phone, do this 5 times (about 2 minutes), then go for help and an AED. Carry a baby or small child with you if you can.",
+        "Use an AED as soon as it arrives and follow its voice. Use child pads if it has them. If not, use adult pads and make sure they don't touch each other; on a small chest, put one on the front and one on the back.",
+        "Keep going until they breathe normally, help takes over, or you can't continue."
+      ],
+      "warnings": [
+        "If you can't or won't give breaths, still push. Any CPR is better than none.",
+        "If they are very cold, check breathing (and the pulse, if you know how) for a full 60 seconds before starting CPR, and keep going much longer.",
+        "If they were choking, look in the mouth before each set of breaths. Take an object out only if you can see it."
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "If they start breathing normally, roll them onto their side, keep them warm and keep checking breathing. Hold a baby on their side with the head slightly down.",
+            "Any child who needed CPR needs a hospital as soon as possible, even if they seem well."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Breathing stops again: restart CPR.",
+            "Vomiting: turn them on their side, clear the mouth, then continue."
+          ]
+        }
+      ],
+      "related": [
+        "cpr",
+        "choking-infant",
+        "choking",
+        "recovery-position"
+      ],
+      "photoQuery": [
+        "infant CPR mannequin",
+        "child CPR training"
+      ],
+      "phases": [
+        "24h"
+      ]
+    },
+    {
+      "id": "head-injury",
+      "title": "Head injury and concussion",
+      "summary": "Any blow to the head or hard jolt to the body can cause a concussion, even without passing out. Watch closely for signs of bleeding in the brain.",
+      "tags": [
+        "concussion",
+        "head injury",
+        "hit head",
+        "bump on head",
+        "skull",
+        "brain injury",
+        "knocked out",
+        "fall"
+      ],
+      "problems": [
+        "hit head",
+        "head injury",
+        "concussion",
+        "knocked out"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "high",
+      "steps": [
+        "If they are unresponsive, check breathing. If they are not breathing normally, start CPR.",
+        "If they passed out, or have neck pain, weakness or tingling, treat it as a neck injury: keep the head and neck still and don't move them unless they are in danger. Leave a helmet on unless it blocks the airway.",
+        "Call 911 or get to a hospital for any danger sign listed below.",
+        "Press gently on a bleeding scalp with a clean cloth. If the skull feels soft or dented, don't press on that spot; cover it loosely.",
+        "Stop the activity right away and don't go back to it that day, even if they feel fine.",
+        "Stay with them and check them often for at least the first 24 to 48 hours. Get them checked by a doctor as soon as you can."
+      ],
+      "warnings": [
+        "A person on blood thinners who hits their head needs a hospital, even if they feel well.",
+        "Don't put a bandage or cloth in an ear or nose that is leaking clear or bloody fluid. Let it drain and get help."
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "Signs of concussion",
+          "list": [
+            "Headache or pressure in the head, dizziness, poor balance, nausea.",
+            "Blurred vision; light or noise is bothersome.",
+            "Feeling slow, foggy or confused, trouble remembering or concentrating.",
+            "Unusually upset, sad, anxious or tired. Signs can take hours or days to show."
+          ]
+        },
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "Take it easy for the first 24 to 48 hours. Light activity at home, such as short walks, is fine. Limit screens.",
+            "They can sleep, but check now and then that they wake normally.",
+            "No alcohol, driving or risky work until they have recovered.",
+            "Acetaminophen can ease a headache. Avoid ibuprofen, naproxen and aspirin at first, as they can make bleeding worse.",
+            "Go back to normal activity step by step, and slow down if signs get worse. Avoid another blow to the head until fully recovered."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Passed out, or getting harder to wake.",
+            "A headache that is severe or getting worse.",
+            "Vomiting more than once.",
+            "A seizure.",
+            "Growing confusion, restlessness or strange behaviour.",
+            "Weakness, numbness or tingling in the arms or legs, trouble walking, or slurred speech.",
+            "Double vision, or one pupil larger than the other.",
+            "Neck pain, clear or bloody fluid from the nose or ears, or bruising around both eyes or behind an ear.",
+            "In a baby: won't stop crying, won't feed, or a bulging soft spot."
+          ]
+        }
+      ],
+      "related": [
+        "recovery-position",
+        "cpr",
+        "severe-bleeding",
+        "blood-thinners"
+      ],
+      "photoQuery": [
+        "head bandage first aid"
+      ],
+      "phases": [
+        "24h",
+        "d2-3"
+      ]
+    },
+    {
+      "id": "nosebleed",
+      "title": "Nosebleed",
+      "summary": "Sit up, lean forward and pinch the soft part of the nose for 10 to 15 minutes without letting go.",
+      "tags": [
+        "nosebleed",
+        "nose bleed",
+        "bloody nose",
+        "bleeding nose"
+      ],
+      "problems": [
+        "nosebleed"
+      ],
+      "regions": [
+        "all"
+      ],
+      "seasons": [
+        "all"
+      ],
+      "priority": "normal",
+      "steps": [
+        "Sit down and lean forward, so blood doesn't run down the throat. Don't lie down or tip the head back.",
+        "Pinch the soft part of the nose, just above the nostrils, and breathe through the mouth.",
+        "Hold for 10 to 15 minutes without letting go to check. Spit out any blood in the mouth.",
+        "If it is still bleeding after that, get medical help. Keep pinching while you wait."
+      ],
+      "sections": [
+        {
+          "heading": "Ongoing care",
+          "list": [
+            "For 24 hours: don't blow or pick the nose, lift heavy things, exercise hard, lie flat, or have alcohol or hot drinks.",
+            "Dry winter air is a common cause. A little petroleum jelly inside the nostrils, or a pot of water near the heater, can help."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "Bleeding lasts more than 10 to 15 minutes of steady pinching, or is very heavy.",
+            "It started after a blow to the head (see Head injury and concussion).",
+            "Weakness, dizziness or trouble breathing.",
+            "Swallowing a lot of blood and vomiting.",
+            "The person takes blood thinners or has a clotting problem, or is a child under 2: get medical advice even if it stops."
+          ]
+        }
+      ],
+      "related": [
+        "severe-bleeding",
+        "head-injury",
+        "blood-thinners"
+      ],
+      "photoQuery": [
+        "nosebleed"
+      ],
+      "phases": [
+        "24h"
       ]
     }
   ]

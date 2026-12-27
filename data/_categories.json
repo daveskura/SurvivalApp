@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.9.5",
+  "contentVersion": "0.9.6",
   "featured": [
     "emergency-numbers-canada",
     "severe-bleeding",
@@ -320,6 +320,7 @@
       "links": [
         "severe-bleeding",
         "cpr",
+        "cpr-child-baby",
         "stroke",
         "burns",
         "choking",

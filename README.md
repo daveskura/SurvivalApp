@@ -1,6 +1,6 @@
 # 🧭 Offline Survival Guide: Canada
 
-**A survival guide that still works when the internet doesn't.** It has 316 topics and 648 photos and diagrams, from stopping severe bleeding to charging a phone without grid power, all in one HTML file that runs in a web browser.
+**A survival guide that still works when the internet doesn't.** It has 319 topics and 648 photos and diagrams, from stopping severe bleeding to charging a phone without grid power, all in one HTML file that runs in a web browser.
 
 ### [▶ Open the guide](https://daveskura.github.io/SurvivalApp/)
 

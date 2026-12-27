@@ -6,6 +6,7 @@
       "title": "Making water safe by boiling",
       "summary": "A rolling boil for 1 minute kills the germs that cause illness. The most reliable method without equipment.",
       "tags": [
+        "water",
         "boil",
         "purify",
         "drinking water",
@@ -112,6 +113,7 @@
       "title": "Finding water",
       "summary": "No natural water source is automatically safe. Springs, streams and rain can all be contaminated, so treat all of them before drinking.",
       "tags": [
+        "water",
         "find water",
         "stream",
         "lake",
