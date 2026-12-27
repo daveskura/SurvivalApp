@@ -4,7 +4,7 @@
     {
       "id": "plant-poisoning",
       "title": "Someone ate a poisonous plant or mushroom",
-      "summary": "Act fast. Keep a sample of what was eaten and get any medical help you can.",
+      "summary": "Act fast, even if they feel fine. Call for help, keep a sample of what was eaten, and don't make them vomit.",
       "tags": [
         "poisoning",
         "ate plant",
@@ -26,12 +26,12 @@
       ],
       "priority": "critical",
       "steps": [
-        "Remove any remaining plant from the mouth. Rinse the mouth.",
-        "Keep a sample of the plant or mushroom (and any vomit) to help identify it.",
-        "Do not make the person vomit unless a medical professional tells you to.",
-        "If they are unconscious but breathing, place them in the recovery position. If not breathing, start CPR.",
-        "During seizures (water hemlock), move hard objects away and do not hold them down or put anything in their mouth.",
-        "If any phone or radio works, call 911 or your Poison Centre (1-844-POISON-X, which is 1-844-764-7669, in most provinces)."
+        "Call 911 if they are unresponsive, having a seizure or struggling to breathe. If they are not breathing normally, start CPR. If they are breathing but unresponsive, roll them onto their side.",
+        "Take any remaining plant or mushroom out of the mouth. Rinse the mouth and wash the hands.",
+        "If they are awake and breathing well, call the Poison Centre right away: 1-844-764-7669 (1-844-POISON-X), or 1-800-463-5060 in Quebec. Don't wait for symptoms.",
+        "Do not make them vomit. Give nothing to eat or drink unless the poison centre tells you to.",
+        "Keep a sample of the plant or mushroom (and any vomit), or take photos. Write down what was eaten, how much and when.",
+        "During seizures (water hemlock), move hard objects away and do not hold them down or put anything in their mouth."
       ],
       "warnings": [
         "Deadly mushroom poisoning often feels better after a day or so, then destroys the liver. Anyone who ate an unknown mushroom and got sick needs a hospital, even if they recover."
@@ -50,6 +50,29 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "stepsHeading": "Immediate action",
+      "sections": [
+        {
+          "heading": "If you can't reach anyone",
+          "list": [
+            "Start for a hospital or nursing station if you can get there safely, and take the sample. Go even if they feel fine or many hours have passed. Don't let them drive.",
+            "Keep trying 911 and the Poison Centre. Look for anyone with a working phone, radio or satellite device.",
+            "Stay with them. Keep them resting on their side and check their breathing often.",
+            "If they are fully awake and losing fluid from vomiting or diarrhea, give small sips of water or oral rehydration drink.",
+            "Don't give milk, salt water, vinegar, charcoal or home remedies.",
+            "Keep watching for at least 24 hours after eating a plant, and for 6 days after eating a mushroom. Check anyone else who ate it too."
+          ]
+        },
+        {
+          "heading": "Danger signs",
+          "list": [
+            "A seizure, or getting harder to wake.",
+            "Trouble breathing, or weakness that is spreading.",
+            "Fainting, or a very slow, fast or irregular heartbeat.",
+            "After a mushroom: stomach cramps, vomiting or diarrhea that start 6 hours or more after eating, or yellow skin or eyes in the days after."
+          ]
+        }
       ]
     },
     {
@@ -104,6 +127,20 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "Call 911 right away, even if they feel fine. If 911 can't be reached, try the Poison Centre: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "Seizures can start within the first hour. Move hard objects away, and don't hold them down or put anything in their mouth.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        }
       ]
     },
     {
@@ -158,6 +195,20 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "Call 911 right away, even if they feel fine. If 911 can't be reached, try the Poison Centre: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "Weakness can spread until they can't breathe. If they stop breathing, start CPR with rescue breaths.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        }
       ]
     },
     {
@@ -207,6 +258,20 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "If they collapse, have a seizure or struggle to breathe, call 911. Otherwise call the Poison Centre right away, even if they feel fine: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "It can cause vomiting, a slow heartbeat and fainting. Keep them lying down and watch their breathing.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        }
       ]
     },
     {
@@ -255,6 +320,20 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "If they collapse, have a seizure or struggle to breathe, call 911. Otherwise call the Poison Centre right away, even if they feel fine: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "Watch for vomiting, dizziness and a fast or irregular heartbeat. Keep them resting.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        }
       ]
     },
     {
@@ -305,6 +384,20 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "Call 911 right away, even if they feel fine. If 911 can't be reached, try the Poison Centre: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "It can stop the heart with little warning. Keep them lying down and don't leave them. If they are unresponsive and not breathing normally, start CPR.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        }
       ]
     },
     {
@@ -349,6 +442,20 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "If they collapse, have a seizure or struggle to breathe, call 911. Otherwise call the Poison Centre right away, even if they feel fine: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "It can cause vomiting and a slow or irregular heartbeat. Keep them resting.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        }
       ]
     },
     {
@@ -396,6 +503,20 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "If they collapse, have a seizure or struggle to breathe, call 911. Otherwise call the Poison Centre right away, even if they feel fine: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "It can cause vomiting, a slow heartbeat and fainting. Keep them lying down and watch their breathing.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        }
       ]
     },
     {
@@ -439,6 +560,20 @@
       "phases": [
         "w2-4",
         "m2-3"
+      ],
+      "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "If they collapse, have a seizure or struggle to breathe, call 911. Otherwise call the Poison Centre right away, even if they feel fine: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "It can cause a burning mouth, vomiting and diarrhea. Watch for signs of dehydration.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        }
       ]
     },
     {
@@ -573,6 +708,18 @@
       ],
       "priority": "critical",
       "sections": [
+        {
+          "heading": "If someone ate it",
+          "list": [
+            "If they collapse, have a seizure or struggle to breathe, call 911. Otherwise call the Poison Centre right away, even if they feel fine: 1-844-764-7669, or 1-800-463-5060 in Quebec.",
+            "Take any pieces out of the mouth and rinse it. Do not make them vomit. Keep a sample or a photo.",
+            "Don't wait for symptoms. They may start 6 to 24 hours later, then fade for up to 3 days while the liver is failing. Go to a hospital even if they feel better, and check everyone who shared the meal.",
+            "If you can't get through to anyone, start for a hospital if you safely can, and follow the steps on the page below."
+          ],
+          "links": [
+            "plant-poisoning"
+          ]
+        },
         {
           "heading": "Amanita warning signs",
           "list": [

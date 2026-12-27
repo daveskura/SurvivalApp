@@ -198,12 +198,13 @@
         "Turn toward the direction you came from; that ice held you before.",
         "Put your arms flat on the ice. Kick your legs hard to bring your body horizontal, and pull and kick yourself onto the ice like a seal.",
         "Once out, do not stand up. Roll away from the hole, spreading your weight, until you reach solid ice or shore.",
+        "Once you are off the ice, call 911 if anyone is still in the water, or if anyone is hurt, confused or very drowsy. If you can't get through, carry on and keep trying.",
         "Get to shelter, remove wet clothes and treat for hypothermia immediately."
       ],
       "sections": [
         {
           "heading": "Rescuing someone else",
-          "text": "Reach, throw, don't go. Call to them, then reach with a long branch, rope, or ladder while lying flat on shore or strong ice. Do not walk out onto ice that just broke."
+          "text": "Have someone call 911 right away. If you are alone or can't get through, start the rescue from shore and keep trying. Reach, throw, don't go. Call to them, then reach with a long branch, rope, or ladder while lying flat on shore or strong ice. Do not walk out onto ice that just broke."
         },
         {
           "heading": "Ice thickness guideline (clear blue ice, Canadian Red Cross)",
@@ -381,6 +382,7 @@
       "steps": [
         "Heat exhaustion (heavy sweating, weakness, headache, nausea): move to shade, loosen clothes, sip water, cool with wet cloths.",
         "Heat stroke (hot skin, confusion, collapse, possibly no sweating): cool them immediately and aggressively. Immerse in cool water if possible, or soak them and fan hard.",
+        "For heat stroke, have someone call 911 while you cool the person. If you are alone, start cooling first, then call on speaker. If you can't get through, keep cooling them and keep trying.",
         "Put cold packs or wet cloths on the neck, armpits and groin."
       ],
       "warnings": [

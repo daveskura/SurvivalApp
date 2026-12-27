@@ -79,6 +79,14 @@
       "priority": "critical",
       "sections": [
         {
+          "heading": "If someone is trapped or swept away",
+          "list": [
+            "Call 911 and say where you last saw them.",
+            "Don't go into moving water after them. Reach with a pole, or throw a rope or something that floats.",
+            "If you can't get through, keep them in sight, signal for help and keep trying."
+          ]
+        },
+        {
           "heading": "On foot",
           "list": [
             "Move to higher ground immediately. Don't wait for an order.",
@@ -218,7 +226,8 @@
         "Get rid of skis or poles if possible. Swim hard to stay near the surface.",
         "As the snow slows, push one arm up toward the surface and cup your other hand in front of your face to make an air pocket.",
         "Take a deep breath to expand your chest before the snow sets like concrete.",
-        "Rescuers: watch the victim and mark the last-seen point. Search immediately; survival drops sharply after 15 minutes. Do not leave to get help unless help is very close."
+        "Rescuers: watch the victim and mark the last-seen point. Search immediately; survival drops sharply after 15 minutes. Do not leave to get help unless help is very close.",
+        "If there are several of you, have one person call 911 or send a satellite SOS while the others search. If you are alone, search first. If you can't get through, keep searching."
       ],
       "related": [
         "hypothermia",
@@ -559,6 +568,7 @@
       "priority": "high",
       "steps": [
         "Move away from the spill: uphill, upwind and upstream. Don't walk through liquid, mist or smoke.",
+        "Once you are a safe distance away, call 911 and say where the spill is. If you can't get through, stay away, warn others and keep trying.",
         "If told to shelter in place: go indoors, close all doors and windows, turn off furnace, air conditioner and fans, and go to an inside room. Seal gaps with wet towels and tape.",
         "If you were exposed: remove outer clothing (cut it off rather than pulling over the head), bag it, and wash skin with lots of soap and water.",
         "Flush eyes with clean water for 15 minutes.",
