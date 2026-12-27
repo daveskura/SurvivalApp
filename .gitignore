@@ -36,18 +36,12 @@ tools/pixabay-key.txt
 images/_small/
 __pycache__/
 
-# Android app (mobile/): dependencies, copied web files and build output
-mobile/node_modules/
-mobile/www/
-mobile/android/app/src/main/assets/public/
-mobile/android/app/src/main/assets/capacitor.config.json
-mobile/android/capacitor-cordova-android-plugins/
-!mobile/android/gradle/wrapper/gradle-wrapper.jar
+# Leftovers of the old Android wrapper, which is no longer part of the project
+/mobile/
 # Signing keys never go in git (the real one is in C:\Users\<you>\SurvivalApp-signing\)
 *.jks
 *.keystore
 signing.properties
-mobile/release/
 
 # Pixabay photos: their license does not allow sharing the separate files (see README.md)
 images/antibiotics-2.jpg

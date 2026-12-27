@@ -84,7 +84,7 @@
         "Use plain unscented bleach with 5 to 6% sodium hypochlorite. No scented, splash-less or colour-safe kinds.",
         "Filter or settle cloudy water first.",
         "Add 2 drops of bleach per litre of clear water (4 drops if cloudy or very cold).",
-        "Stir and wait at least 30 minutes. It should have a slight chlorine smell. If not, repeat and wait another 15 minutes.",
+        "Stir and wait at least 30 minutes, or 1 to 2 hours if the water is cloudy or colder than 10°C. It should have a slight chlorine smell. If not, repeat and wait another 15 minutes.",
         "For purification tablets, follow the package directions exactly."
       ],
       "warnings": [
@@ -489,7 +489,7 @@
           "list": [
             "Use food-grade barrels (usually blue, marked HDPE or #2) or water jugs. Keep them off concrete floors, out of sunlight and away from fuel or chemicals.",
             "Tap water from a treated city supply keeps well in clean, sealed containers. Rotate it every 6 to 12 months.",
-            "Well water or water you are unsure about: treat it before storing. Add 2 drops of unscented household bleach (5 to 6%) per litre, or ¼ teaspoon per 4 litres, and let it stand 30 minutes. It should smell slightly of chlorine.",
+            "Well water or water you are unsure about: treat it before storing. Add 2 drops of unscented household bleach (5 to 6%) per litre (8 drops per 4 litres), and let it stand 30 minutes. If it is cloudy or colder than 10°C, use twice as much and wait 1 to 2 hours. It should smell slightly of chlorine.",
             "Keep a siphon or pump for barrels, and a clean scoop or tap. Don't dip dirty hands or cups into stored water.",
             "Use the oldest water first and refill as you go."
           ]

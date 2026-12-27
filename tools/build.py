@@ -10,7 +10,7 @@ images/credits.csv. Photos are shrunk automatically into images/_small/
 
 Outputs:
   index.html             the whole app in one file (viewer + data + photos). Works offline, anywhere.
-  dist/kb.json           all content in one JSON file (for the future mobile app)
+  dist/kb.json           all content in one JSON file (for reuse in other tools)
   kb.bundle.js           data as a script, used by app.html while editing
   images-needed.csv      every topic that still has no photo
   sw.js                  service worker so the guide installs and works offline

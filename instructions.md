@@ -1,7 +1,29 @@
 # Offline Survival Guide: Canada
 
 A survival knowledge base stored as plain JSON files, with a single-page app that works with no internet.
-Goal: a free Android and iPhone app.
+The app is that one complete HTML page, which people put on their own device. There is no native Android or Apple app.
+
+## Architecture
+
+`tools/build.py` combines `app.html` (the viewer), `data/*.json` (the content), `images/` (the photos) and `lib/` (the QR code tools) into one file, `index.html`. Nothing in it loads from the internet. It reaches people in two ways:
+
+| | Installed from the website | Downloaded or shared file |
+|---|---|---|
+| **How** | Open the https address, then **Install** or **Add to Home Screen** | Save `index.html`, or use "Save or send a copy of the guide" in the app |
+| **Files needed** | `index.html`, `sw.js`, `manifest.webmanifest`, `icon-192.png` and `icon-512.png` | `index.html` only |
+| **Works offline because** | `sw.js` saves the page in the browser's storage | The whole guide is in the file |
+| **Updates** | `sw.js` gets the new version when the app is opened online; it shows the next time the app is opened | Never; send or download a new file |
+| **Best for** | iPhone, iPad and Android | Computers, backups, and sharing with no internet |
+
+**Limits to design around**
+
+- **iPhone and iPad:** the Files app previews an HTML file without running its scripts, and Safari doesn't offer to open one. A downloaded copy is not usable there, so people need to install from the website.
+- **Android:** Chrome can usually open a downloaded file, but this depends on the file manager. Camera, location and saved data may not work from a file, so test on real phones before relying on them.
+- **Computers:** a downloaded file runs in full in Chrome. What other browsers save for a local file can vary, and moving or renaming the file can hide what was entered.
+- **Saved data belongs to one copy.** `localStorage` is separate for the website and for each downloaded file. On iPhone, the installed app is also separate from Safari. People should enter family info in the copy they will keep, and use the backup file to move it.
+- **Clearing browser data** erases family info and the vault, and can erase the installed copy.
+
+Keep it to one file: don't add anything that loads from a web address, because it would fail offline.
 
 ## Files
 
@@ -110,11 +132,12 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 316 topics in 31 categories. Written from general survival, first-aid and pharmacy knowledge; emergency phone numbers were checked against official sources in December 2026.
 **Nothing has been reviewed by a doctor, pharmacist, botanist or wilderness instructor yet.** That review is essential before a public release, especially for Medications, First aid and the plant pages.
 
-## Path to a phone app
+## Publishing a new version
 
-1. Keep adding content and photos, and get expert review.
-2. The website already works as a **PWA**: open it on a phone over https (for example GitHub Pages) and choose "Install" or "Add to Home Screen". `sw.js` (made by the build), `manifest.webmanifest` and the two icons make it work with no internet afterwards. For app-store versions, wrap the same HTML with **Capacitor**.
-3. Ship `dist/kb.json` and the `images/_small/` photos inside the app.
+1. Get expert review of new medical, medication and plant content.
+2. Bump `contentVersion` and `updated` in `data/_categories.json`, then run the build.
+3. Commit and push. GitHub Pages serves the repository at https://daveskura.github.io/SurvivalApp/, and installed copies update the next time they are opened online.
+4. Check the live page on a phone: install it, turn on airplane mode and open it from its icon.
 
 ## My family info
 
