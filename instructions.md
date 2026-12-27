@@ -144,6 +144,10 @@ Only `id`, `title`, `summary`, `tags`, `regions`, `seasons` and `priority` are r
 
 The `#/me` page lets each person enter family members, medical details, meeting places, neighbours and important numbers. It is stored only in that browser (`localStorage`, key `sg.me`), never in the data files or `index.html`. People can share chosen entries face to face as QR codes (several codes in a row when there is a lot), scan them in with the camera or from a photo, print them, and save or restore a backup file. None of this is encrypted: not the stored info, the QR codes (`SG1:`) or the backup file.
 
+## Get ready in 5 steps
+
+The `#/setup` page is the newcomer checklist, and the home page shows its progress. Installing, and adding a family member plus a meeting place, tick themselves; people tick the rest. Ticks are stored in `localStorage` key `sg.setup`. The steps are the `SETUP` list in `app.html`.
+
 ## Private vault
 
 The `#/vault` page holds the most sensitive details (bank, card, ID and passport numbers). It is encrypted in the browser with AES-256-GCM, using a key made from the owner's passphrase with PBKDF2-SHA256 (600,000 rounds, random salt), and stored in `localStorage` key `sg.vault`. A new passphrase needs at least 12 characters, and obviously weak ones are refused (`passWeak` in `app.html`); this is never checked when opening an existing vault. The passphrase is never stored, so a forgotten passphrase cannot be recovered. It locks after an idle time the owner chooses (1, 5, 15 or 60 minutes; default 5). It is never in the family backup or copies of the guide, and has its own encrypted backup file. Chosen items can be shared by QR code (`SV1:` codes): they are encrypted with a separate share passphrase (fresh salt and IV) before going into the codes, and the receiving phone asks for that passphrase, then saves them into its own vault.

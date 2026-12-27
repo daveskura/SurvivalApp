@@ -109,6 +109,25 @@
   .skytable { width: 100%; border-collapse: collapse; font-size: 0.85em; }
   .skytable th, .skytable td { text-align: left; padding: 5px 3px; border-bottom: 1px solid var(--border); white-space: nowrap; }
   .skytable tr.today { background: var(--panel); font-weight: 700; }
+  .sosbig, .setupstrip { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 8px 16px; margin: 12px 0; border-radius: 14px; font-weight: 700; }
+  .sosbig { background: #ff6b5e; color: #1d0705; font-size: 1.1em; }
+  .setupstrip { justify-content: space-between; background: var(--warn-bg); color: var(--text); border: 1px solid var(--warn); font-size: 0.95em; }
+  .setupstrip span:last-child { flex: none; }
+  .doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
+  .door { display: flex; gap: 12px; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; color: var(--text); }
+  .door .ico { font-size: 1.7em; line-height: 1.2; }
+  .door b { display: block; font-size: 1.05em; }
+  .door .d { display: block; font-size: 0.88em; color: var(--muted); margin: 2px 0; }
+  .door .go { font-size: 0.92em; font-weight: 600; color: var(--link); }
+  .progress { height: 10px; border-radius: 5px; background: var(--panel2); border: 1px solid var(--border); overflow: hidden; }
+  .progress div { height: 100%; background: var(--accent); }
+  .setupstep { display: flex; gap: 12px; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; margin: 10px 0; }
+  .setupstep.done { border-color: var(--accent); }
+  .setupstep > div { flex: 1; min-width: 0; }
+  .setupstep p { margin: 2px 0 8px; font-size: 0.92em; }
+  .tick { flex: none; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--accent); background: none; color: #000; font-weight: 800; font-size: 1.1em; padding: 0; }
+  .tick[aria-pressed=true] { background: var(--accent); }
+  .tick:disabled { border-style: dashed; cursor: default; }
   .toolbtn { display: inline-block; margin: 8px 0 12px; padding: 10px 14px; border-radius: 12px; background: var(--accent); color: #000; font-weight: 700; }
   .mebtns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
   .mebtns.center, .center { justify-content: center; text-align: center; }
@@ -165,9 +184,9 @@
 <nav class="tabs">
   <a href="#/" data-tab="home"><span>🏠</span>Home</a>
   <a href="#/sos" data-tab="sos"><span>🚨</span>Emergency</a>
-  <a href="#/problems" data-tab="problems"><span>❓</span>Problems</a>
-  <a href="#/timeline" data-tab="timeline"><span>🕒</span>Timeline</a>
-  <a href="#/saved" data-tab="saved"><span>⭐</span>Saved</a>
+  <a href="#/problems" data-tab="find"><span>🔎</span>Find</a>
+  <a href="#/me" data-tab="me"><span>👪</span>Family</a>
+  <a href="#/vault" data-tab="vault"><span>🔒</span>Vault</a>
 </nav>
 
 <!-- The knowledge base. Built from data/*.json by tools/build.py -->
@@ -1449,11 +1468,69 @@
     } catch (e) { setOffline("failed"); }
   }
 
+  function door(ico, title, text, go, href) {
+    return el("a", { class: "door", href }, el("span", { class: "ico", text: ico }),
+      el("span", {}, el("b", { text: title }), el("span", { class: "d", text }), el("span", { class: "go", text: go })));
+  }
+
+  // ---------- get ready in 5 steps ----------
+  // A step is done when the person ticks it, or when the guide can tell by itself. Ticks are kept on this device only.
+  const isInstalled = () => isFile || !!navigator.standalone || matchMedia("(display-mode: standalone)").matches;
+  const SETUP = [
+    { id: "install", title: "Put the guide on this device", auto: isInstalled,
+      text: () => isInstalled() ? "Done: you are using your own copy." :
+        iosTab ? "Do this first. In Safari, tap Share, then Add to Home Screen, and carry on from the new icon. What you type in Safari doesn't move to the installed app. This step ticks itself there." :
+        !installBtn.hidden ? "Do this first, while you have internet." :
+        "Do this first, while you have internet. Choose Install or Add to Home Screen in your browser's menu. On a computer you can save a copy instead.",
+      links: () => isInstalled() || iosTab ? [] : !installBtn.hidden ? [el("button", { class: "chip on", type: "button", onclick: () => installBtn.click() }, "⬇ Install")] : [el("a", { class: "chip", href: "#/e/share-guide-offline", text: "Other ways to keep a copy" })] },
+    { id: "test", title: "Test it with no internet", text: () => "Turn on airplane mode, open the guide the way you will in an emergency, and open any topic. If it shows, you are ready.", links: () => [] },
+    { id: "family", title: "Add your family and a meeting place", auto: () => { const its = meLoad().items; return its.some(x => x.kind === "person") && its.some(x => x.kind === "place"); },
+      text: () => "Start with one person and one place to meet. Add doctors, medicines and an out-of-town contact when you can.", links: () => [el("a", { class: "chip", href: "#/me", text: "👪 Open My family info" })] },
+    { id: "share", title: "Share it with your family", text: () => "They need the guide on their phone too. Show them your code, and they scan it. No internet needed.", links: () => [el("a", { class: "chip", href: "#/me/share", text: "📤 Share by QR code" })] },
+    { id: "backup", title: "Save a backup or print a copy", text: () => "Keep it somewhere other than this device. The family backup is not encrypted, so store it privately. If you use the vault, save its own backup too.",
+      links: () => [el("a", { class: "chip", href: "#/me", text: "💾 Family backup" }), store.get("vault", null) ? el("a", { class: "chip", href: "#/vault", text: "🔒 Vault backup" }) : null] }
+  ];
+  const setupDone = s => { const t = store.get("setup", {})[s.id]; return t == null || (s.id === "install" && iosTab) ? !!(s.auto && s.auto()) : t; };
+  const setupCount = () => SETUP.filter(setupDone).length;
+  function setupStrip() {
+    const n = setupCount();
+    return n === SETUP.length ? el("p", { class: "small" }, el("a", { href: "#/setup", text: "✅ All 5 setup steps done. See them →" })) :
+      el("a", { class: "setupstrip", href: "#/setup" }, el("span", { text: n ? "Get ready →" : "New here? Get ready →" }), el("span", { text: `${n} of 5 done` }));
+  }
+  function viewSetup() {
+    const n = setupCount();
+    return [el("p", { class: "crumbs" }, el("a", { href: "#/", text: "← Home" })),
+      el("h1", { text: "Get ready while you still have internet" }),
+      el("p", { class: "muted", text: "Tap the circle when a step is done. You can stop and come back." }),
+      el("div", { class: "progress", "aria-hidden": "true" }, el("div", { style: `width: ${n * 20}%` })),
+      el("p", { role: "status" }, el("b", { text: n === SETUP.length ? "✅ All 5 done. You are ready." : `${n} of 5 done` })),
+      SETUP.map(s => {
+        const done = setupDone(s);
+        return el("div", { class: "setupstep" + (done ? " done" : "") },
+          el("button", { class: "tick", type: "button", id: "tick-" + s.id, "aria-pressed": String(done), "aria-label": s.title, disabled: s.id === "install" && (iosTab || isInstalled()) ? "" : null, onclick: () => {
+            if (!store.set("setup", { ...store.get("setup", {}), [s.id]: !done })) { alert(NOT_SAVED); return; }
+            const y = window.scrollY; route(false); window.scrollTo(0, y);
+            document.getElementById("tick-" + s.id).focus({ preventScroll: true });
+          } }, done ? "✓" : ""),
+          el("div", {}, el("b", { text: s.title }), el("p", { class: "muted", text: s.text() }), el("div", { class: "chips" }, s.links())));
+      }),
+      el("p", { class: "muted small" }, "Optional: keep bank, card and ID details in the ", el("a", { href: "#/vault", text: "🔒 Private vault" }), "."),
+      offlineNote()];
+  }
+
   function viewHome() {
     const crit = (KB.featured || []).map(id => byId.get(id)).filter(Boolean);
     return [
-      el("h1", { text: KB.title }),
-      el("p", { class: "muted" }, `${KB.entries.length} topics. Search above, or pick a topic.`),
+      el("div", { class: "muted small", text: KB.title }),
+      el("h1", { text: "Help that works when the internet doesn't" }),
+      el("p", { class: "muted", style: "margin: 0" }, `${KB.entries.length} topics, your family's details and a locked vault, all on this device.`),
+      el("a", { class: "sosbig", href: "#/sos" }, el("span", { text: "🚨" }), "Someone needs help right now"),
+      setupCount() === SETUP.length ? null : setupStrip(), // under the emergency button until it is finished, then below the choices
+      el("div", { class: "doors" },
+        door("📖", "Find an answer", "Power, water, injuries, food, heat and more.", "Pick the problem →", "#/problems"),
+        door("👪", "My family info", "Contacts, meeting places, medical details. Shared by code.", meLoad().items.length ? "Open my family info →" : "Start with one person →", "#/me"),
+        door("🔒", "Private vault", "Bank and ID details. Opens only with your passphrase.", store.get("vault", null) ? "Open my vault →" : "Create my vault →", "#/vault")),
+      setupCount() === SETUP.length ? setupStrip() : null,
       offlineNote(),
       el("h2", { text: "🚨 Emergency quick reference" }),
       el("div", { class: "qr" }, (KB.quickRef || []).map(q => el("div", { class: "card" },
@@ -1463,7 +1540,6 @@
         el("h3", { text: "🏚 Infrastructure failure" }),
         KB.infraFailure.map(f => el("div", {}, el("b", { text: f.label + ": " }), f.links.map(linkTo)))) : null,
       viewSkyStrip(),
-      el("a", { class: "skystrip", href: "#/me" }, el("b", { text: "👪 My family info: " }), "your people, meeting places, medical info and numbers. Kept on this device unless you share it. →"),
       el("h2", { text: "🚨 Right now" }),
       el("div", { class: "sos" }, crit.map(e => el("a", { href: "#/e/" + e.id, text: e.title }))),
       el("h2", { text: "🕒 By how long it has lasted" }),
@@ -1496,7 +1572,8 @@
   function viewProblems() {
     const all = [...problemIndex().keys()].sort();
     return [el("h1", { text: "❓ What's the problem?" }),
-      el("p", { class: "muted", text: "Tap the one that fits best." }),
+      el("p", { class: "muted", text: "Tap the one that fits best, or search above." }),
+      el("div", { class: "mebtns" }, el("a", { class: "chip", href: "#/timeline", text: "🕒 By how long it has lasted" }), el("a", { class: "chip", href: "#/saved", text: "⭐ Saved topics" })),
       el("div", { class: "chips" }, all.map(p => el("a", { class: "chip", href: "#/p/" + encodeURIComponent(p), text: p })))];
   }
   function viewProblem(p) {
@@ -1643,15 +1720,16 @@
       case "e": view = viewEntry(arg); break;
       case "c": view = viewCategory(arg); break;
       case "s": view = viewSearch(arg); if (!fromTyping) q.value = arg; break;
-      case "p": view = viewProblem(arg); tab = "problems"; break;
-      case "problems": view = viewProblems(); tab = "problems"; break;
-      case "timeline": view = viewTimeline(arg); tab = "timeline"; break;
+      case "p": view = viewProblem(arg); tab = "find"; break;
+      case "problems": view = viewProblems(); tab = "find"; break;
+      case "timeline": view = viewTimeline(arg); tab = "find"; break;
       case "sky": view = viewSky(arg); break;
-      case "vault": view = arg === "share" ? viewVaultShare() : arg === "receive" ? viewVaultReceive() : viewVault(); break;
-      case "me": view = !arg ? viewMe() : arg === "share" ? viewMeShare() : arg === "scan" ? viewMeScan() : viewMeEdit(arg); break;
+      case "vault": view = arg === "share" ? viewVaultShare() : arg === "receive" ? viewVaultReceive() : viewVault(); tab = "vault"; break;
+      case "setup": view = viewSetup(); break;
+      case "me": view = !arg ? viewMe() : arg === "share" ? viewMeShare() : arg === "scan" ? viewMeScan() : viewMeEdit(arg); tab = "me"; break;
       case "sos": view = viewSOS(); tab = "sos"; break;
       case "credits": view = viewCredits(); break;
-      case "saved": view = viewSaved(); tab = "saved"; break;
+      case "saved": view = viewSaved(); tab = "find"; break;
       default: view = viewHome(); tab = "home";
     }
     if (kind !== "s" && !fromTyping) q.value = "";
@@ -1670,7 +1748,8 @@
   // Offline install (PWA): only when served over http(s), not when opened as a file.
   const installBtn = document.getElementById("install");
   let deferredPrompt = null;
-  window.addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); deferredPrompt = ev; installBtn.hidden = false; });
+  window.addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); deferredPrompt = ev; installBtn.hidden = false; if (location.hash === "#/setup") route(false); });
+  window.addEventListener("appinstalled", () => { store.set("setup", { ...store.get("setup", {}), install: true }); if (/^(#\/?|#\/setup)?$/.test(location.hash)) route(false); });
   installBtn.addEventListener("click", async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; installBtn.hidden = true; });
   route(false);
   saveOffline();

@@ -5,7 +5,7 @@
 ### [▶ Open the guide](https://daveskura.github.io/SurvivalApp/)
 
 <p>
-  <img src="docs/screenshots/home.png" width="24%" alt="Home screen with search and the emergency quick reference">
+  <img src="docs/screenshots/home.png" width="24%" alt="Home page with an emergency button and three choices: find an answer, my family info, private vault">
   <img src="docs/screenshots/stroke.png" width="24%" alt="Stroke topic with a FAST diagram: face, arms, speech, time">
   <img src="docs/screenshots/spruce-tips.png" width="24%" alt="Edible plant topic for spruce, fir and pine needles, with a photo">
   <img src="docs/screenshots/sun-moon.png" width="24%" alt="Sun and moon calendar showing sunrise, sunset and moon phase for Toronto">
@@ -36,6 +36,7 @@ After installing, open the guide from its new icon while you're online and keep 
 
 ## What it does
 
+- **Shows newcomers where to start.** The home page has an emergency button and three choices: find an answer, family info and the vault. A 5-step checklist covers installing, testing with no internet, adding family details, sharing and backing up.
 - **Finds answers quickly.** Search by word, open the emergency topics, or pick a plain-language problem such as "need tinder".
 - **Fits the situation.** Filter by region of Canada and by season, or use the timeline, which runs from the first 24 hours to beyond three months.
 - **Helps you tell plants apart.** Plant pages list identifying features, and some also describe dangerous lookalikes.
