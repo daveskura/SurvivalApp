@@ -558,10 +558,10 @@
       ],
       "priority": "normal",
       "steps": [
-        "Best: install it on every family phone now, while the internet works. Open the guide's web address and choose Install (Android) or Share → Add to Home Screen (iPhone).",
+        "Best: install it on every family phone now, while the internet works. Open the guide's web address and choose Install (Android) or Share → Add to Home Screen (iPhone or iPad). On an iPhone or iPad, install it before entering family info or using the vault, because details typed in the browser do not move to the installed app.",
         "Without internet, tap \"Save or send a copy of the guide\" below. On most phones this opens the share menu: choose Quick Share or Bluetooth to send it to an Android phone, or AirDrop to send it from an iPhone to a Mac. Otherwise the file is saved to Downloads.",
         "On Android or a computer, the other person opens survival-guide.html in a web browser such as Chrome. On an iPhone or iPad the file won't work properly: install the guide from its web address instead, while there is internet. The file is the full guide with all photos. Your family info is never in this copy.",
-        "Family info (people, meeting places, medical details) is shared separately: My family info → Share by QR code."
+        "Family info (people, meeting places, medical details) is shared separately: My family info → Share by QR code. That code is not encrypted, so show it only to people you trust. Vault items have their own encrypted codes."
       ],
       "sections": [
         {

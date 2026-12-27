@@ -732,7 +732,9 @@
       const a = el("a", { href: URL.createObjectURL(blob), download: "family-info-backup.json" }); document.body.append(a); a.click(); a.remove();
     };
     return [el("h1", { text: "👪 My family info" }),
-      el("p", { class: "muted small", text: "Saved only on this phone, in this browser. It is never uploaded and is not part of the guide that anyone else gets. Clearing your browser data erases it, so keep a backup file or a printed copy." }),
+      el("p", { class: "muted small", text: "Saved only on this device, in this browser. The guide never uploads it, and it is not in copies of the guide you send. It leaves this device only when you share it by QR code, print it or save a backup file." }),
+      el("p", { class: "muted small", text: "It is not locked: anyone using this device while it is unlocked can read it. Clearing your browser data erases it, so keep a backup file or a printed copy." }),
+      iosTabNote(),
       el("p", { class: "muted", text: "Tap a ＋ line to fill it in. Anything you add here also shows on the \"My local numbers and family information\" page." }),
       el("div", { class: "mebtns" }, el("a", { class: "chip on", href: "#/me/share", text: "📤 Share by QR code" }), el("a", { class: "chip", href: "#/me/scan", text: "📷 Scan a QR code" })),
       meChecklist(d, true),
@@ -746,9 +748,9 @@
         el("button", { class: "chip", type: "button", onclick: () => window.print() }, "🖨 Print"),
         el("button", { class: "chip", type: "button", onclick: backup }, "💾 Save a backup file"),
         el("button", { class: "chip", type: "button", onclick: () => fileIn.click() }, "↩ Restore a backup"), fileIn),
-      el("p", { class: "muted small", text: "The backup file holds all of this information unlocked. Keep it somewhere private." }),
+      el("p", { class: "muted small", text: "The backup file is not encrypted: anyone who gets it can read everything in it. Keep it somewhere private." }),
       el("h2", { text: "🔒 Private vault" }),
-      el("p", {}, "For bank, card, ID and passport numbers: locked with a passphrase only you know, and never shared. ", el("a", { href: "#/vault", text: "Open the vault →" })),
+      el("p", {}, "For bank, card, ID and passport numbers. It is encrypted and opens only with your passphrase. You can share items you choose by encrypted QR code; nothing else in it is shared. ", el("a", { href: "#/vault", text: "Open the vault →" })),
       el("p", {}, el("a", { href: "#/e/share-guide-offline", text: "How to share the whole guide with no internet →" }))];
   }
 
@@ -878,7 +880,7 @@
       out.replaceChildren(...[holder, label, n > 1 ? el("div", { class: "mebtns center" },
         el("button", { class: "chip", type: "button", onclick: () => { i = (i + n - 1) % n; show(); } }, "‹ Back"), playBtn,
         el("button", { class: "chip", type: "button", onclick: () => { i = (i + 1) % n; show(); } }, "Next ›")) : null,
-        el("p", { class: "muted small", text: `${chosen.length} entries. Only what you ticked is in the code. Anyone who can see your screen can scan it, so share it face to face.` })].filter(Boolean));
+        el("p", { class: "muted small", text: `${chosen.length} entries. Only what you ticked is in the code. The code is not encrypted: anyone who can see your screen, or a photo of it, can read it. Share it face to face.` })].filter(Boolean));
       show();
       if (n > 1) timer = setInterval(() => { if (!document.body.contains(holder)) return clearInterval(timer); if (playing) { i = (i + 1) % n; show(); } }, 1200);
       out.scrollIntoView({ behavior: "smooth" });
@@ -980,7 +982,7 @@
       el("h1", { text: "📷 Scan a QR code" }), el("p", { class: "muted small", text: "Works for family info codes and for encrypted vault codes." }), video, status,
       el("div", { class: "mebtns center" }, el("button", { class: "chip", type: "button", onclick: () => photoIn.click() }, "📸 Scan from a photo"), photoIn),
       result,
-      el("p", { class: "muted small", text: "Scanned info is added to My family info on this phone only." })];
+      el("p", { class: "muted small", text: "Scanned family info is saved in My family info on this device. Vault codes ask for their passphrase first." })];
   }
 
   // --- save a copy of the whole guide (no personal info is in it) ---
@@ -1074,6 +1076,28 @@
     return b;
   };
 
+  // Why a new passphrase is too easy to guess, or "" if it is fine. Only for setting one: opening a vault never checks this,
+  // so a vault made with a weaker passphrase still opens.
+  const PASS_COMMON = /pass(word|phrase|code)?|qwerty(uiop)?|asdf(ghjkl)?|zxcv(bnm)?|1q2w3e4r(5t)?|1qaz2wsx|letmein|welcome|iloveyou|admin|login|secret|sunshine|princess|football|baseball|hockey|monkey|dragon|master|changeme|trustno1|survival|guide|offline|vault|canada|bank/g;
+  function passWeak(pass) {
+    const tip = " Try four or five random words.";
+    if (pass.length < 12) return "Please use at least 12 characters." + tip;
+    const p = pass.normalize("NFKC").toLowerCase(), words = p.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    if (words.join(" ") === "canoe lantern maple seventeen gravel") return "That is the example from this page. Please make up your own." + tip;
+    if (/^[\d\s().+/-]+$/.test(p)) return "Numbers alone, such as a phone number or a date, are too easy to guess." + tip;
+    if (new Set(p.replace(/\s/g, "")).size < 6) return "That repeats the same few characters, so it is too easy to guess." + tip;
+    // Count what is left after common passwords, repeats ("canoe canoe canoe") and runs ("abcdef", "87654").
+    const plain = p.replace(/@/g, "a").replace(/\$/g, "s").replace(/0/g, "o");
+    let s = [p, plain].map(x => [...new Set(x.split(/\s+/))].join("").replace(PASS_COMMON, "").replace(/(.+?)\1+/gu, "$1")).sort((a, b) => a.length - b.length)[0];
+    let left = 0, step = null;
+    for (let i = 0; i < s.length; i++) {
+      const d = i ? s.charCodeAt(i) - s.charCodeAt(i - 1) : null;
+      if (!(d !== null && Math.abs(d) <= 1 && d === step)) left++;
+      step = d;
+    }
+    return left < 8 ? "That is too easy to guess: it is mostly a common password, a pattern or a repeat." + tip : "";
+  }
+
   function viewVault() {
     const head = [el("p", { class: "crumbs" }, el("a", { href: "#/me", text: "← My family info" })), el("h1", { text: "🔒 Private vault" })];
     if (!vaultOK()) return [...head, el("p", { class: "warnbox", text: "This browser can't encrypt here. Open the guide from its web address (https) or install it, then try again." })];
@@ -1094,16 +1118,19 @@
     if (!stored) { // create
       const p1 = passInput("Choose a passphrase"), p2 = passInput("Type it again");
       return [...head,
-        el("p", {}, "A locked place for the most sensitive details: bank accounts, card numbers, driver's licence, passport and health card numbers, insurance policies. Only you can open it, with a passphrase you make up."),
+        el("p", {}, "A locked place for the most sensitive details: bank accounts, card numbers, driver's licence, passport and health card numbers, insurance policies. It is encrypted on this device (AES-256) and opens only with the passphrase you choose."),
+        iosTabNote(),
         el("div", { class: "warnbox" }, el("b", { text: "⚠️ If you forget the passphrase, everything in the vault is gone for good." }),
           list(["Nobody can recover it: not you, not the guide, not anyone else. It is never written down or sent anywhere.",
-                "Use a long phrase you will remember, like four or five random words (for example: \"canoe lantern maple seventeen gravel\"). Longer is much safer than complicated.",
+                "The vault is only as strong as your passphrase. Anyone who gets a copy of the locked vault can keep guessing, so don't use names, dates, famous phrases or repeated letters.",
+                "Use four or five random words, like \"canoe lantern maple seventeen gravel\" (but not that one). Longer is much safer than complicated.",
                 "Write the passphrase on paper and keep it somewhere very safe, apart from the phone.",
                 "What you type is shown so you can check it. Make sure nobody is looking over your shoulder, or tap \"Hide what I type\".",
+                "Clearing your browser data, or losing this device, loses the vault too. After you add things, tap \"Save an encrypted backup\" and keep the file somewhere else.",
                 "The vault is not in the family backup or in copies of the guide. You can share chosen items by QR code, but only encrypted, and only someone you tell the passphrase can open them."])),
         el("div", { class: "meform" }, el("label", {}, el("span", { text: "Passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Same passphrase again" }), p2), passToggle()),
         el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: async () => {
-          if (p1.value.length < 12) { msg.textContent = "Please use at least 12 characters. A few random words works well."; return; }
+          if (passWeak(p1.value)) { msg.textContent = passWeak(p1.value); return; }
           if (!confirm("Your passphrase is:\n\n" + p1.value + "\n\nHave you written it down? If it is lost, the vault cannot be opened.")) return;
           if (p1.value !== p2.value) { msg.textContent = "The two passphrases don't match."; return; }
           msg.textContent = "Creating…"; vault.data = null;
@@ -1203,7 +1230,7 @@
       box.replaceChildren(el("div", { class: "mecard meform" }, el("h3", { text: "Change passphrase" }),
         el("label", {}, el("span", { text: "New passphrase (at least 12 characters)" }), p1), el("label", {}, el("span", { text: "Again" }), p2), passToggle(),
         el("div", { class: "mebtns" }, el("button", { class: "chip on", type: "button", onclick: async () => {
-          if (p1.value.length < 12) { m.textContent = "At least 12 characters, please."; return; }
+          if (passWeak(p1.value)) { m.textContent = passWeak(p1.value); return; }
           if (p1.value !== p2.value) { m.textContent = "They don't match."; return; }
           m.textContent = "Changing…";
           try { await vaultCreate(p1.value); } catch (e) { m.textContent = "The passphrase was not changed. Your old one still works."; alert(e.message); return; }
@@ -1213,10 +1240,11 @@
     };
     const sorted = [...d.items].sort((a, b) => a.type.localeCompare(b.type) || a.title.localeCompare(b.title));
     return [...head,
-      el("p", { class: "muted small" }, "Unlocked. Everything is encrypted on this phone (AES-256) with your passphrase. Lock it yourself when you're done, or it locks after ",
+      el("p", { class: "muted small" }, "Unlocked. The vault is always saved encrypted (AES-256) with your passphrase, but while it is open, anyone holding this device can read it. Lock it yourself when you're done, or it locks after ",
         el("select", { "aria-label": "Lock after", onchange: ev => { store.set("vaultidle", +ev.target.value); vaultTouch(); } },
           [1, 5, 15, 60].map(n => el("option", { value: n, text: n === 60 ? "1 hour" : n + " min", selected: vaultIdleMin() === n ? "selected" : null }))),
         " without use. Switching apps to paste a password does not lock it."),
+      iosTabNote(),
       el("div", { class: "mebtns" },
         el("button", { class: "chip on", type: "button", onclick: () => box.replaceChildren(editor(null)) }, "+ Add"),
         el("button", { class: "chip", type: "button", onclick: vaultLock }, "🔒 Lock now"),
@@ -1230,7 +1258,7 @@
         document.querySelectorAll(".vaultlist .mecard").forEach(c => c.style.display = !q || c.dataset.find.includes(q) ? "" : "none");
       } }) : null,
       d.items.length ? el("div", { class: "vaultlist" }, sorted.map(card)) : el("p", { class: "muted", text: "Empty. Tap + Add to put in your first item." }),
-      el("p", { class: "muted small", text: "The encrypted backup file can only be opened with your passphrase, so it is safe to keep on a USB stick or your computer. Without the passphrase, nobody (including you) can open it." })];
+      el("p", { class: "muted small", text: "Clearing your browser data, or losing this device, loses the vault, so save a new encrypted backup after each change. The file opens only with the passphrase the vault had when you saved it. With a strong passphrase you can keep it on a USB stick or your computer. If you forget the passphrase, nobody can recover what is in it." })];
   }
 
   // --- sharing vault items by QR: only encrypted bytes go in the codes; the passphrase never does ---
@@ -1273,7 +1301,7 @@
       clearInterval(timer);
       const chosen = sorted.filter(i => checks.get(i.id).checked).map(({ id, updated, ...rest }) => rest);
       if (!chosen.length) { msg.textContent = "Tick at least one item."; return; }
-      if (pass.value.length < 12) { msg.textContent = "The passphrase must be at least 12 characters."; return; }
+      if (passWeak(pass.value)) { msg.textContent = passWeak(pass.value); return; }
       msg.textContent = "Encrypting…";
       const packed = await vaultPack(chosen, pass.value);
       msg.textContent = "";
@@ -1286,13 +1314,13 @@
       out.replaceChildren(...[holder, label, n > 1 ? el("div", { class: "mebtns center" },
         el("button", { class: "chip", type: "button", onclick: () => { i = (i + n - 1) % n; show(); } }, "‹ Back"), playBtn,
         el("button", { class: "chip", type: "button", onclick: () => { i = (i + 1) % n; show(); } }, "Next ›")) : null,
-        el("p", { class: "muted small", text: `${chosen.length} items, encrypted. The codes are useless without the passphrase. Tell the other person the passphrase in person, never in a text message or email.` })].filter(Boolean));
+        el("p", { class: "muted small", text: `${chosen.length} items, encrypted. The codes open only with the passphrase for this share. Tell the other person the passphrase in person, never in a text message or email.` })].filter(Boolean));
       show();
       if (n > 1) timer = setInterval(() => { if (!document.body.contains(holder)) return clearInterval(timer); if (playing) { i = (i + 1) % n; show(); } }, 1200);
       out.scrollIntoView({ behavior: "smooth" });
     };
     return [...head,
-      el("p", { class: "muted", text: "Tick what to share, choose a passphrase for this share (it can be your vault passphrase or a different one), and show the codes to the other phone. Only the encrypted data is in the codes." }),
+      el("p", { class: "muted", text: "Tick what to share, choose a passphrase for this share, and show the codes to the other phone. Only the encrypted data is in the codes. Use a different passphrase from your vault's: anyone who knows your vault passphrase could open your whole vault." }),
       el("div", { class: "mebtns" },
         el("button", { class: "chip", type: "button", onclick: () => checks.forEach(c => c.checked = true) }, "Tick all"),
         el("button", { class: "chip", type: "button", onclick: () => checks.forEach(c => c.checked = false) }, "Tick none")),
@@ -1328,7 +1356,7 @@
               msg.textContent = "Unlocking your vault…";
               try { const r = await vaultOpen(own.value); vault.key = r.key; vault.data = r.data; } catch (e) { msg.textContent = "That passphrase didn't open the vault on this phone."; return; }
             } else {
-              if (own.value.length < 12) { msg.textContent = "Please use at least 12 characters."; return; }
+              if (passWeak(own.value)) { msg.textContent = passWeak(own.value); return; }
               if (!confirm("Your new vault passphrase is:\n\n" + own.value + "\n\nHave you written it down? If it is lost, the vault cannot be opened.")) return;
               vault.data = null; await vaultCreate(own.value);
             }
@@ -1387,10 +1415,19 @@
     failed: "⚠️ Not ready offline. The guide could not be saved to this device. Check your connection and free space, then try again. ",
     unsupported: "⚠️ This browser can't keep the guide for offline use. "
   };
+  // On an iPhone or iPad, a page that is not installed can be erased after seven days of browser use without a visit,
+  // and the installed app does not get what was typed in the browser. So people need to install before they enter anything.
+  const iosTab = !isFile && !navigator.standalone && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1));
+  function iosTabNote() {
+    return iosTab ? el("div", { class: "warnbox" }, el("b", { text: "⚠️ On an iPhone or iPad, install the guide before you enter anything." }),
+      list(["If you use your browser for seven days without opening this page, it can erase the guide and everything you typed here.",
+            "To install: open this page in Safari, tap Share, then Add to Home Screen. From then on, open the guide from its new icon.",
+            "What you type here does not move to the installed app. If you have already entered details, save a backup here and restore it there. Family info and the vault each have their own backup."])) : null;
+  }
   function fillOfflineNote(n) {
     n.dataset.state = offline;
     n.className = offline === "failed" || offline === "unsupported" ? "warnbox" : "muted small";
-    n.replaceChildren(OFFLINE_TEXT[offline],
+    n.replaceChildren(offline === "ready" && iosTab ? "⚠️ Not installed yet. Your browser can erase this page, and anything you enter, after seven days of use without opening it. Before you enter anything, open this page in Safari, tap Share, then Add to Home Screen." : OFFLINE_TEXT[offline],
       ...(offline === "failed" ? [el("button", { class: "chip", type: "button", onclick: saveOffline }, "Try again"), " "] : []),
       ...(offline === "failed" || offline === "unsupported" ? [el("a", { href: "#/e/share-guide-offline", text: "Other ways to keep a copy" })] : []));
   }
@@ -1426,7 +1463,7 @@
         el("h3", { text: "🏚 Infrastructure failure" }),
         KB.infraFailure.map(f => el("div", {}, el("b", { text: f.label + ": " }), f.links.map(linkTo)))) : null,
       viewSkyStrip(),
-      el("a", { class: "skystrip", href: "#/me" }, el("b", { text: "👪 My family info: " }), "your people, meeting places, medical info and numbers. Kept only on this phone. →"),
+      el("a", { class: "skystrip", href: "#/me" }, el("b", { text: "👪 My family info: " }), "your people, meeting places, medical info and numbers. Kept on this device unless you share it. →"),
       el("h2", { text: "🚨 Right now" }),
       el("div", { class: "sos" }, crit.map(e => el("a", { href: "#/e/" + e.id, text: e.title }))),
       el("h2", { text: "🕒 By how long it has lasted" }),

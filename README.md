@@ -30,6 +30,7 @@ After installing, open the guide from its new icon while you're online and keep 
 
 - **On an iPhone or iPad, a downloaded file isn't enough.** The Files app only previews the page, so search and buttons don't work. Install it from the website instead.
 - **On Android, use the installed copy for family details and the vault.** A downloaded file is a good backup for reading, but whether it opens fully and keeps what you enter depends on the browser and file manager.
+- **On an iPhone or iPad, install before you enter anything.** If you only visit the website, Safari can erase the guide and everything you typed after seven days of Safari use without opening it. Details typed in Safari also don't move to the installed app. If you already entered some, save a backup in Safari and restore it in the installed app.
 - **Clearing your browser's data can remove an installed copy** and everything you entered in it. The downloaded file stays, but anything you entered in it can be erased too.
 - **Only the installed copy updates itself.** It checks for a new version when you open it online. To update a downloaded file, download it again.
 
@@ -40,8 +41,8 @@ After installing, open the guide from its new icon while you're online and keep 
 - **Helps you tell plants apart.** Plant pages list identifying features, and some also describe dangerous lookalikes.
 - **Lists who to call.** There are emergency numbers for Canada as a whole and for every province and territory.
 - **Works out sun and moon times** on your device, with no connection.
-- **Keeps your family's details together.** Save contacts, meeting places and medical information, then print them or share them face to face by QR code.
-- **Locks away sensitive details.** An encrypted vault holds things like ID and account numbers. A forgotten passphrase can't be recovered.
+- **Keeps your family's details together.** Save contacts, meeting places and medical information, then print them or share them face to face by QR code. They stay on your device unless you share them, but they are not locked.
+- **Locks away sensitive details.** An encrypted vault holds things like ID and account numbers, and opens only with your passphrase. You can share items you choose by encrypted QR code. A forgotten passphrase can't be recovered.
 - **Passes itself on.** You can save or send a copy of the whole guide from inside the app.
 
 You can also save topics, print them, enlarge the text, and switch between light and dark.
@@ -61,7 +62,13 @@ You can also save topics, print them, enlarge the text, and switch between light
 
 There are no accounts and no analytics. Family details and the vault are stored in your browser on your device, and the guide never uploads them. They are not included when you send someone a copy of the guide.
 
-The vault is encrypted with AES-256-GCM, using a key made from your passphrase. Family details outside the vault are **not** encrypted, and neither is their backup file. Clearing your browser's data erases both, so save a backup.
+**Family details are private, but not locked.** They leave your device only when you share them by QR code, print them or save a backup file. Anyone using your unlocked phone can read them, and the QR codes and the backup file are not encrypted.
+
+**The vault is encrypted** with AES-256-GCM, using a key made from your passphrase. [NIST expects AES to stay secure](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs) even against quantum computers, so the weak point is a passphrase that is easy to guess. The app refuses obviously weak ones, but it can't spot every easy guess, so use four or five random words. You can share items you choose by QR code, encrypted with a passphrase you set for that share. The vault's backup file is encrypted too.
+
+**Nobody can recover a forgotten passphrase.** Write it on paper and keep it somewhere safe, away from the phone.
+
+**Save a backup of each.** Clearing your browser's data or losing the phone loses both the family details and the vault, and each has its own backup.
 
 ## How it is designed
 
