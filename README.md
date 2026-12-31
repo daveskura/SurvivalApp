@@ -1,6 +1,6 @@
-# 🧭 Offline Survival Guide: Canada
+# 🧭 Offline Survival Guide: Canada: https://daveskura.github.io/SurvivalApp/
 
-**A survival guide that still works when the internet doesn't.** It has 320 topics and 648 photos and diagrams, from stopping severe bleeding to charging a phone without grid power, all in one HTML file that runs in a web browser.
+**A survival guide that still works when the internet doesn't.** It has 320 topics and 644 photos and diagrams, from stopping severe bleeding to charging a phone without grid power, all in one HTML file that runs in a web browser.
 
 ### [▶ Open the guide](https://daveskura.github.io/SurvivalApp/)
 
@@ -104,7 +104,7 @@ The content is plain JSON and the viewer is one HTML page with no framework, so 
 
 To make a change:
 
-1. Read [Photos that are not in this repository](#photos-that-are-not-in-this-repository). Building replaces the ready-made `index.html`, and without those photos yours will have 279 instead of 648.
+1. Read [Photos that are not in this repository](#photos-that-are-not-in-this-repository). Building replaces the ready-made `index.html`, and without those photos yours will have 278 instead of 644.
 2. Install Python 3, then run `pip install pillow` once.
 3. Edit the files in `data/` or `app.html`.
 4. Run `python3 tools/build.py` (on Windows, `python tools\build.py`). If it finds a mistake, such as a missing field or a broken link between topics, it tells you where and writes nothing.
@@ -116,7 +116,7 @@ If you use `tools/fetch_photos.py` to find photos, first change `CONTACT` near t
 
 ## Photos that are not in this repository
 
-369 of the photos in the app come from Pixabay. The [Pixabay Content License](https://pixabay.com/service/license-summary/) does not allow sharing its photos on their own, so those files are not in `images/`. The ready-made `index.html` already shows every photo, so you don't need to do anything just to use the guide.
+366 of the photos in the app come from Pixabay. The [Pixabay Content License](https://pixabay.com/service/license-summary/) does not allow sharing its photos on their own, so those files are not in `images/`. The ready-made `index.html` already shows every photo, so you don't need to do anything just to use the guide.
 
 To include them in your own build:
 

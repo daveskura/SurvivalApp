@@ -37,7 +37,7 @@ Keep it to one file: don't add anything that loads from a web address, because i
 | `images/` | Photos, named after topic ids, plus `images/credits.csv`. |
 | `images-needed.csv` | Every topic that still has no photo, with the file name to use. |
 | `lib/` | QR code maker ([qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), MIT) and scanner ([jsQR](https://github.com/cozmo/jsQR), Apache 2.0), built into `index.html` so they work offline. |
-| `tools/build.py` | Checks everything and rebuilds `index.html`, `kb.bundle.js` and `dist/kb.json`. |
+| `tools/build.py` | Checks everything and rebuilds `index.html`, `kb.bundle.js` and `sw.js`. |
 
 After any change, run:
 
