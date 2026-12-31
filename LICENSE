@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Dave Skura
+Copyright (c) 2026 David Skura
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+What this license covers
+
+The MIT License above covers the app's code. It does not cover:
+
+- The guide's text and diagrams, wherever they appear, including inside the
+  built app. They are licensed under CC BY-NC-ND 4.0. See LICENSE-TEXT.txt.
+- Photos. Each keeps its own license, listed in images/credits.csv.
+- The libraries in lib/. Each keeps its own license.

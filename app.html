@@ -2345,7 +2345,9 @@
     el("p", {}, el("b", { text: "Important: " }),
       "This guide is general information for emergencies when professional help is not available. It is not a substitute for medical care or training. " +
       "Never eat a wild plant or mushroom unless you are completely certain of its identity. If you can reach 911, call 911."),
-    el("p", {}, `Content v${KB.contentVersion}` + (KB.updated ? `, updated ${new Date(KB.updated + "T12:00:00").toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric" })}` : "") + ` · ${KB.entries.length} topics · `, el("a", { href: "#/credits", text: "Photo credits" }))
+    el("p", {}, `Content v${KB.contentVersion}` + (KB.updated ? `, updated ${new Date(KB.updated + "T12:00:00").toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric" })}` : "") + ` · ${KB.entries.length} topics · `, el("a", { href: "#/credits", text: "Photo credits" })),
+    el("p", {}, "© 2026 David Skura. You can share this guide for free, unchanged. You can't sell it or share a changed version. The text and diagrams are under ",
+      el("a", { href: "https://creativecommons.org/licenses/by-nc-nd/4.0/", text: "CC BY-NC-ND 4.0" }), ". Photos keep their own licences.")
   );
   // Offline install (PWA): only when served over http(s), not when opened as a file.
   const installBtn = document.getElementById("install");

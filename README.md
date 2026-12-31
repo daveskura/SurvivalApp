@@ -90,9 +90,11 @@ lib/         ┘
 
 The trade-off is that the browser is in charge of storage. It holds the installed copy and anything you enter, which is why backups matter.
 
-## Adapt it
+## Build on it
 
-The content is plain JSON and the viewer is one HTML page with no framework, so you can make your own version for another region or subject.
+The content is plain JSON and the viewer is one HTML page with no framework. You can use the code to make a guide of your own, for another region or subject, with your own text.
+
+The guide's text has a stricter license. You can change it for your own use, but you can't share a changed or translated version without permission. See [License](#license).
 
 | Path | What it is |
 |---|---|
@@ -131,9 +133,14 @@ You can do this for as many photos as you like, because topics without a photo s
 
 ## License
 
-The code in this repository is free to use, copy and adapt under the [MIT License](LICENSE).
+Copyright © 2026 David Skura. The code and the guide's text have different licenses.
 
-The MIT License does not cover:
+- **The app's code** is free to use, copy and adapt under the [MIT License](LICENSE). This covers `app.html`, `sw.js` and `tools/`, apart from any guide text inside them.
+- **The guide's text and diagrams** are under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) ([full license](LICENSE-TEXT.txt)). This covers the topics in `data/` and the drawings in `diagrams/`, and the copies built into `index.html` and the app. You can share them for free, unchanged and with David Skura credited. You can't sell them or share a changed version.
+
+**Passing along the whole app is welcome**, as long as it is free and unchanged.
+
+These keep their own terms:
 
 - **Photos.** Each photo keeps its own license, listed with its creator and source in [images/credits.csv](images/credits.csv). This also applies to the copies built into `index.html` and the app.
 - **Bundled libraries in `lib/`.** The QR code scanner, [jsQR](https://github.com/cozmo/jsQR), is under the [Apache License 2.0](lib/jsQR-LICENSE.txt). The QR code maker, [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), is under its own MIT license.

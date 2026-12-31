@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Offline Survival Guide: Canada",
-  "contentVersion": "0.9.20",
+  "contentVersion": "0.9.21",
   "reps": {
     "mp": {
       "file": "mps.csv",
@@ -328,7 +328,7 @@
       "goal": "Build a self-sufficient household and community."
     }
   ],
-  "updated": "2026-12-27",
+  "updated": "2026-12-31",
   "quickRef": [
     {
       "icon": "🩸",
